@@ -326,8 +326,8 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       {
         q: { de: "Wo startet die Tour?", en: "Where does the tour start?" },
         a: {
-          de: "In Ao Nang oder Krabi Town, je nach Wunsch. Taxis dorthin sind günstig.",
-          en: "In Ao Nang or Krabi Town, as you prefer. Taxis there are cheap.",
+          de: "In Ao Nang. Den genauen Treffpunkt bestätigen wir nach der Anfrage; Taxis dorthin sind günstig.",
+          en: "In Ao Nang. We confirm the exact meeting point after your enquiry; taxis there are cheap.",
         },
       },
       {

@@ -51,7 +51,7 @@ function Imprint({ lang }: { lang: "de" | "en" }) {
     [BRAND.email, "E-Mail"],
     [BRAND.whatsappDisplay, "WhatsApp"],
     [lang === "de" ? "Anfragen jederzeit · Antwort meist in 30 Minuten" : "Requests any time · reply usually within 30 minutes", lang === "de" ? "Erreichbarkeit" : "Availability"],
-    [lang === "de" ? "Abfahrten ab Ao Nang und Krabi Town" : "Departures from Ao Nang and Krabi Town", lang === "de" ? "Tourstart" : "Departures"],
+    [lang === "de" ? "Abfahrten ab Ao Nang" : "Departures from Ao Nang", lang === "de" ? "Tourstart" : "Departures"],
   ];
   return (
     <div className="mt-8 space-y-6 text-base leading-relaxed text-slate-200">

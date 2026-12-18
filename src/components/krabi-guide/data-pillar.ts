@@ -182,8 +182,8 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
       {
         q: { de: "Brauche ich eine Tour oder kann ich die Inseln selbst besuchen?", en: "Do I need a tour or can I visit the islands myself?" },
         a: {
-          de: "Die nahen Inseln erreichen Sie auch mit Longtail-Booten vom Strand in Ao Nang. Für entferntere Ziele, flexible Routen und gutes Timing ist ein privates Speedboat mit ortskundigem Kapitän deutlich komfortabler.",
-          en: "You can reach the nearby islands with longtail boats from Ao Nang beach. For more distant destinations, flexible routes and good timing, a private speedboat with a local captain is far more comfortable.",
+          de: "Die nahen Inseln erreichen Sie auch mit Longtail-Booten vom Strand in Ao Nang. Für entferntere Ziele und gutes Timing ist ein privates Boot – etwa ein Speedboat oder ein Katamaran – mit ortskundigem Kapitän deutlich komfortabler.",
+          en: "You can reach the nearby islands with longtail boats from Ao Nang beach. For more distant destinations and good timing, a private boat – such as a speedboat or a catamaran – with a local captain is far more comfortable.",
         },
       },
       {
@@ -379,8 +379,8 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
       en: "Krabi Island Hopping: Routes, Timing & Boats",
     },
     metaDescription: {
-      de: "Krabi Insel-Hopping richtig planen: die besten Routen ab Ao Nang, Longtail vs. Speedboat vs. Privatboot, Fahrzeiten, Gezeiten und Insider-Tipps für Ihren Tag.",
-      en: "Plan your Krabi island hopping: the best routes from Ao Nang, longtail vs speedboat vs private boat, travel times, tides and insider tips for a perfect day.",
+      de: "Krabi Insel-Hopping richtig planen: die besten Routen ab Ao Nang, Longtail vs. Speedboat vs. Katamaran, Fahrzeiten, Gezeiten und Insider-Tipps für Ihren Tag.",
+      en: "Plan your Krabi island hopping: the best routes from Ao Nang, longtail vs speedboat vs catamaran, travel times, tides and insider tips for a perfect day.",
     },
     h1: {
       de: "Krabi Insel-Hopping planen – Routen, Zeiten und das richtige Boot",
@@ -392,27 +392,27 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
     },
     sections: [
       {
-        h2: { de: "Longtail, Gruppen-Speedboat oder Privatboot?", en: "Longtail, group speedboat or private boat?" },
+        h2: { de: "Longtail, Gruppen-Speedboat oder privater Katamaran?", en: "Longtail, group speedboat or private catamaran?" },
         body: {
           de: [
             "Das Longtail-Boot ist das Wahrzeichen Krabis: Holzboot, langer Propellerschaft, laut und charmant. Für kurze Strecken zur Poda-Gruppe oder nach Railay ist es eine gute Wahl. Für weitere Ziele wird es langsam, nass und bei Wellen unbequem.",
-            "Gruppen-Speedboote sind schnell und günstig, folgen aber einem festen Plan. Sie teilen das Boot mit vielen Fremden und kommen meist dann an, wenn alle anderen auch da sind. Ein privates Speedboat kombiniert Tempo mit Freiheit: Sie bestimmen Startzeit, Route und Aufenthaltsdauer, und der Kapitän kann auf Gezeiten und Wetter reagieren.",
+            "Gruppen-Speedboote sind schnell und günstig, folgen aber einem festen Plan. Sie teilen das Boot mit vielen Fremden und kommen meist dann an, wenn alle anderen auch da sind. Ein privates Boot wie unser Power-Katamaran für bis zu 12 Gäste kombiniert Komfort mit Freiheit: Das Boot gehört nur Ihrer Gruppe, Sie stimmen die Aufenthaltsdauer mit dem Kapitän ab, und er kann die Reihenfolge der Stopps an Gezeiten und Wetter anpassen.",
           ],
           en: [
             "The longtail boat is Krabi’s icon: wooden hull, long propeller shaft, loud and charming. For short hops to the Poda group or Railay it is a fine choice. For further destinations it becomes slow, wet and uncomfortable in waves.",
-            "Group speedboats are fast and affordable but follow a fixed plan. You share the boat with many strangers and usually arrive when everyone else does. A private speedboat combines speed with freedom: you decide the start time, route and how long you stay, and the captain can react to tides and weather.",
+            "Group speedboats are fast and affordable but follow a fixed plan. You share the boat with many strangers and usually arrive when everyone else does. A private boat such as our power catamaran for up to 12 guests combines comfort with freedom: the boat belongs to your group alone, you agree how long you stay with the captain, and he can adapt the order of stops to tides and weather.",
           ],
         },
         list: {
           de: [
             "Longtail: ideal für 1–2 nahe Stopps, authentisch, wetterabhängig",
             "Gruppen-Speedboat: schnell und günstig, fester Ablauf, volle Spots",
-            "Privates Speedboat: flexible Route, eigenes Timing, Platz für Sie allein",
+            "Privater Katamaran: nur Ihre Gruppe bis 12 Gäste, viel Platz an Deck, ruhige Lage, Preis pro Boot",
           ],
           en: [
             "Longtail: ideal for 1–2 nearby stops, authentic, weather-dependent",
             "Group speedboat: fast and affordable, fixed schedule, busy spots",
-            "Private speedboat: flexible route, your own timing, space just for you",
+            "Private catamaran: your group only, up to 12 guests, plenty of deck space, a steady ride, price per boat",
           ],
         },
       },
@@ -430,14 +430,14 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
           de: [
             "4 Islands: Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang Cave Beach – perfekt für den ersten Tag",
             "Hong-Route: Koh Hong Lagune, Koh Lao Lading, Koh Pakbia – Lagunen und Schnorcheln",
-            "Phang-Nga-Route: Koh Roi, Koh Kudu, Koh Nok – Geheimtipps mit wenigen Besuchern",
-            "Phi Phi Early Bird: Maya Bay (Saison beachten), Pileh Lagoon, Bamboo Island – sehr früh starten",
+            "Phang-Nga-Route: James Bond Island und die Kalksteinlandschaft der Bucht, bei uns kombiniert mit der Hong-Lagune",
+            "Phi Phi: Maya Bay (Saison beachten), Pileh Lagoon, Viking Cave, Bamboo Island – der längste Tag",
           ],
           en: [
             "4 Islands: Koh Poda, Chicken Island, Tup sandbar, Phra Nang Cave Beach – perfect for day one",
             "Hong route: Koh Hong lagoon, Koh Lao Lading, Koh Pakbia – lagoons and snorkelling",
-            "Phang Nga route: Koh Roi, Koh Kudu, Koh Nok – hidden gems with few visitors",
-            "Phi Phi Early Bird: Maya Bay (check the season), Pileh Lagoon, Bamboo Island – start very early",
+            "Phang Nga route: James Bond Island and the bay’s limestone landscape, combined with Hong Lagoon on our tour",
+            "Phi Phi: Maya Bay (check the season), Pileh Lagoon, Viking Cave, Bamboo Island – the longest day",
           ],
         },
         tip: {
@@ -535,7 +535,7 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
         },
       },
       {
-        q: { de: "Wird man auf dem Speedboat seekrank?", en: "Do people get seasick on a speedboat?" },
+        q: { de: "Wird man auf der Bootstour seekrank?", en: "Do people get seasick on a Krabi boat tour?" },
         a: {
           de: "Bei ruhiger See selten. Wer empfindlich ist, sitzt am besten mittig oder hinten, schaut zum Horizont und nimmt bei Bedarf vorher ein Mittel gegen Reiseübelkeit.",
           en: "Rarely in calm seas. If you are sensitive, sit in the middle or at the back, look at the horizon and take motion-sickness medication beforehand if needed.",

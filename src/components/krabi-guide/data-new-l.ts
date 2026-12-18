@@ -6,7 +6,7 @@ import type { GuideArticleInput } from "./types";
  * Fact policy: health statements only as stated by the cited bodies (IARC, WHO, peer-reviewed reviews, CCAC/AIT project).
  * No exposure measurements for Krabi longtail passengers exist in what we found – the article says so openly and does not
  * invent numbers. Diesel exhaust = IARC Group 1, petrol exhaust = Group 2B. A single tour is not equated with years of
- * occupational exposure. No operator is named; our own speedboat is not claimed to be "clean".
+ * occupational exposure. No operator is named; our own catamaran is not claimed to be "clean" and no engine specs are claimed.
  */
 export const NEW_ARTICLES_L: GuideArticleInput[] = [
   {
@@ -178,15 +178,15 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
       },
       {
         id: "private-speedboat",
-        h2: { de: "Unser Speedboat: moderne Suzuki-Technik, nur für Ihre Gruppe", en: "Our speedboat: modern Suzuki power, just for your group" },
+        h2: { de: "Unser Katamaran: ein Boot nur für Ihre Gruppe", en: "Our catamaran: one boat just for your group" },
         body: {
           de: [
-            "Wir fahren kein Boot mit umgebautem Fahrzeugmotor. Unser privates Speedboat läuft auf zwei modernen Suzuki-Außenbordmotoren (je 300 PS, 4,0-Liter-V6-Viertakter), entwickelt für den Bootsbetrieb. Nach Herstellerangaben regelt die Lean-Burn-Technik dieser Motoren das Luft-Kraftstoff-Gemisch über eine Lambdasonde im Abgas, um Verbrauch und Emissionen zu senken. Dazu kommt ein Boot, das für den Tag nur Ihrer Gruppe von maximal 5 Gästen gehört: keine fremden Touristen, kein Umsteigen, keine Wartezeit auf andere. Sie bestimmen Abfahrtszeit und Tempo, und wir stimmen Sitzplatz und Route ab, wenn Sie empfindlich auf Abgase reagieren oder mit Kindern reisen.",
-            "Der Preis gilt pro Boot für bis zu 5 Gäste. Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt bei den Rangern bezahlt wird. Der Start ist in Ao Nang oder Krabi Town möglich.",
+            "Wir fahren einen weißen Power-Katamaran mit Schiffsmotoren für den Bootsbetrieb, kein Boot mit umgebautem Fahrzeugmotor. Das Boot gehört für die Tour nur Ihrer Gruppe von bis zu 12 Gästen: keine fremden Touristen, kein Umsteigen, keine Wartezeit auf andere. Auf dem breiten Deck finden Sie leicht einen Platz mit Abstand zu den Motoren, und wir stimmen den Sitzplatz ab, wenn Sie empfindlich auf Abgase reagieren oder mit Kindern reisen.",
+            "Der Preis gilt pro Boot für bis zu 12 Gäste. Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt bei den Rangern bezahlt wird. Die Touren starten in Ao Nang.",
           ],
           en: [
-            "We do not run a boat with a converted vehicle engine. Our private speedboat runs on two modern Suzuki outboard engines (300 hp each, 4.0-litre V6 four-strokes), developed for use on boats. According to the manufacturer, the Lean Burn technology of these engines adjusts the air-fuel mixture via an oxygen sensor in the exhaust to reduce consumption and emissions. On top of that, the boat is yours alone for the day, together with up to 5 guests: no strangers, no changing boats, no waiting for others. You decide departure time and pace, and we adapt seating and route if you are sensitive to exhaust or travel with children.",
-            "The price is per boat for up to 5 guests. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers. The start is possible in Ao Nang or Krabi Town.",
+            "We run a white power catamaran with marine engines built for boats, not a boat with a converted vehicle engine. The boat is yours alone for the trip, for your group of up to 12 guests: no strangers, no changing boats, no waiting for others. On the wide deck it is easy to find a seat away from the engines, and we adapt seating if you are sensitive to exhaust or travel with children.",
+            "The price is per boat for up to 12 guests. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers. Tours start in Ao Nang.",
           ],
         },
         tip: {
@@ -252,7 +252,6 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
             "WHO Europa: Health effects of black carbon, 2012 (who.int/europe/publications/i/item/9789289002653)",
             "Ultrafine particles: unique physicochemical properties relevant to health and disease (pmc.ncbi.nlm.nih.gov/articles/PMC7156720)",
             "Climate and Clean Air Coalition / AIT: Emissionsinventar der Binnenschifffahrt in Bangkok (ccacoalition.org, Projekt „Developing an emissions inventory for inland water transport in Bangkok“)",
-            "Suzuki Marine: Außenborder-Produktseite (globalsuzuki.com/marine/lineup/df300ap)",
             "Khaosod English, 6. Februar 2024: Krabi rushes to handle 120 tourist boats a day to Pileh Bay (khaosodenglish.com)",
             "Phuket News: Tour boats blamed for widespread reef damage (thephuketnews.com, Koh Kradan)",
             "Arab News / AFP, 2018: Once-pristine Thai bay from „The Beach“ to close to boats (arabnews.pk/node/1246341)",
@@ -265,7 +264,6 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
             "WHO Europe: Health effects of black carbon, 2012 (who.int/europe/publications/i/item/9789289002653)",
             "Ultrafine particles: unique physicochemical properties relevant to health and disease (pmc.ncbi.nlm.nih.gov/articles/PMC7156720)",
             "Climate and Clean Air Coalition / AIT: emissions inventory for inland water transport in Bangkok (ccacoalition.org, project \"Developing an emissions inventory for inland water transport in Bangkok\")",
-            "Suzuki Marine: outboard product page (globalsuzuki.com/marine/lineup/df300ap)",
             "Khaosod English, 6 February 2024: Krabi rushes to handle 120 tourist boats a day to Pileh Bay (khaosodenglish.com)",
             "Phuket News: Tour boats blamed for widespread reef damage (thephuketnews.com, Koh Kradan)",
             "Arab News / AFP, 2018: Once-pristine Thai bay from \"The Beach\" to close to boats (arabnews.pk/node/1246341)",
@@ -312,17 +310,17 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
         },
       },
       {
-        q: { de: "Ist Ihr Speedboat abgasfrei?", en: "Is your speedboat emission-free?" },
+        q: { de: "Ist Ihr Katamaran abgasfrei?", en: "Is your catamaran emission-free?" },
         a: {
-          de: "Kein Verbrennungsmotor ist abgasfrei, auch unserer nicht. Unser Boot fährt mit zwei modernen Suzuki-Außenbordmotoren (je 300 PS, 4,0-Liter-V6-Viertakter), die für den Bootsbetrieb entwickelt wurden, und nicht mit einem umgebauten Fahrzeugmotor. Das Boot gehört für den Tag Ihrer Gruppe von bis zu 5 Gästen.",
-          en: "No combustion engine is emission-free, ours included. Our boat runs on two modern Suzuki outboard engines (300 hp each, 4.0-litre V6 four-strokes), developed for use on boats, not on a converted vehicle engine. The boat is your group's of up to 5 guests for the day.",
+          de: "Nein. Kein Verbrennungsmotor ist abgasfrei, auch unserer nicht. Unser Katamaran fährt mit Schiffsmotoren für den Bootsbetrieb, nicht mit einem umgebauten Fahrzeugmotor. Das Boot gehört für die Tour Ihrer Gruppe von bis zu 12 Gästen.",
+          en: "No. No combustion engine is emission-free, ours included. Our catamaran runs on marine engines built for boats, not on a converted vehicle engine. The boat is your group's alone, for up to 12 guests.",
         },
       },
       {
         q: { de: "Was kostet eine private Bootstour?", en: "What does a private boat tour cost?" },
         a: {
-          de: "Bei uns ab 18.500 THB pro Boot für die 4 Islands, für bis zu 5 Gäste und nicht pro Person. Eine Eintrittsgebühr einiger Inseln wird vor Ort bei den Rangern bezahlt und ist nicht enthalten.",
-          en: "With us from 18,500 THB per boat for the 4 Islands, for up to 5 guests and not per person. An entrance fee at some islands is paid on site to the rangers and is not included.",
+          de: "Bei uns 16.800 THB pro Boot für die 4 Islands Tour, für bis zu 12 Gäste und nicht pro Person; die kürzere 4 Islands Sunset Tour kostet 8.400 THB. Eine Eintrittsgebühr einiger Inseln wird vor Ort bei den Rangern bezahlt und ist nicht enthalten.",
+          en: "With us 16,800 THB per boat for the 4 Islands Tour, for up to 12 guests and not per person; the shorter 4 Islands Sunset Tour costs 8,400 THB. An entrance fee at some islands is paid on site to the rangers and is not included.",
         },
       },
       {
@@ -459,10 +457,10 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
         },
       },
       {
-        q: { de: "Ist ein Speedboat umweltfreundlicher als ein Longtail?", en: "Is a speedboat more environmentally friendly than a longtail?" },
+        q: { de: "Ist ein privater Katamaran umweltfreundlicher als ein Longtail?", en: "Is a private catamaran more environmentally friendly than a longtail?" },
         a: {
-          de: "Jedes Motorboot verbrennt Kraftstoff. Unser Boot fährt mit modernen Suzuki-Außenbordmotoren statt mit einem umgebauten Fahrzeugmotor, es ist ein Boot für Ihre Gruppe von bis zu 5 Gästen und fährt ohne fremde Gruppe an Bord. Einen Messwert zum Umweltvorteil können wir nicht nennen.",
-          en: "Every motorboat burns fuel. Our boat runs on modern Suzuki outboard engines instead of a converted vehicle engine, it is one boat for your group of up to 5 guests and runs with no strangers' group on board. We cannot quote a measured environmental advantage.",
+          de: "Jedes Motorboot verbrennt Kraftstoff. Unser Katamaran fährt mit Schiffsmotoren für den Bootsbetrieb statt mit einem umgebauten Fahrzeugmotor, er ist ein Boot für Ihre Gruppe von bis zu 12 Gästen und fährt ohne fremde Gruppe an Bord. Einen Messwert zum Umweltvorteil können wir nicht nennen.",
+          en: "Every motorboat burns fuel. Our catamaran runs on marine engines built for boats instead of a converted vehicle engine, it is one boat for your group of up to 12 guests and runs with no strangers' group on board. We cannot quote a measured environmental advantage.",
         },
       },
       {

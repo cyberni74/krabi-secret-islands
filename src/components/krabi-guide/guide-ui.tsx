@@ -193,7 +193,7 @@ export function TourCard({ tour }: { tour: Tour }) {
       <div className="flex flex-1 flex-col p-5">
         <h3 className="text-lg font-extrabold leading-snug">
           {TOUR_SLUGS[tour.id] ? (
-            <Link to="/touren/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className="hover:text-cyan-200">
+            <Link to="/tours/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className="hover:text-cyan-200">
               {t(tour.title)}
             </Link>
           ) : (
@@ -212,7 +212,7 @@ export function TourCard({ tour }: { tour: Tour }) {
             {t({ de: "Diese Tour buchen", en: "Book this tour" })}
           </button>
           {TOUR_SLUGS[tour.id] ? (
-            <Link to="/touren/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className={cn(btn.glass, "px-4 text-sm")}>
+            <Link to="/tours/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className={cn(btn.glass, "px-4 text-sm")}>
               {t({ de: "Details & Ablauf", en: "Details & itinerary" })}
             </Link>
           ) : (

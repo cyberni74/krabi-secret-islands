@@ -145,12 +145,12 @@ export const EXTRA_SECTIONS: Record<string, GuideSection[]> = {
       h2: { de: "Sicherheit an Bord", en: "Safety on board" },
       body: {
         de: [
-          "Auf einem Speedboat sollten Kinder während der Fahrt immer sitzen, am besten in der Mitte oder hinten, wo das Boot am ruhigsten liegt. Schwimmwesten werden bei Kindern idealerweise die ganze Fahrt über getragen, nicht erst beim Baden.",
-          "Fragen Sie vor der Buchung, ob passende Kinderwesten an Bord sind, wie viel Schatten das Boot bietet und ob die Crew Erfahrung mit Familien hat. Ein kleines, privates Boot hat den Vorteil, dass sich die Crew wirklich um Ihre Kinder kümmern kann.",
+          "Auf jedem Boot sollten Kinder während der Fahrt sitzen, am besten in der Mitte oder hinten, wo das Boot am ruhigsten liegt. Schwimmwesten werden bei Kindern idealerweise die ganze Fahrt über getragen, nicht erst beim Baden.",
+          "Fragen Sie vor der Buchung, ob passende Kinderwesten an Bord sind, wie viel Schatten das Boot bietet und ob die Crew Erfahrung mit Familien hat. Ein privates Boot hat den Vorteil, dass sich die Crew wirklich um Ihre Kinder kümmern kann; auf einem breiten Katamaran haben Kinder zudem mehr Platz an Deck als auf einem schmalen Boot.",
         ],
         en: [
-          "On a speedboat, children should always be seated during the ride, ideally in the middle or at the back where the boat moves least. Ideally, children wear life jackets for the whole ride, not just when swimming.",
-          "Before booking, ask whether suitable children’s vests are on board, how much shade the boat offers and whether the crew is experienced with families. A small private boat has the advantage that the crew can really look after your children.",
+          "On any boat, children should stay seated during the ride, ideally in the middle or at the back where the boat moves least. Ideally, children wear life jackets for the whole ride, not just when swimming.",
+          "Before booking, ask whether suitable children’s vests are on board, how much shade the boat offers and whether the crew is experienced with families. A private boat has the advantage that the crew can really look after your children; on a wide catamaran children also have more deck space than on a narrow boat.",
         ],
       },
     },
@@ -204,11 +204,11 @@ export const EXTRA_SECTIONS: Record<string, GuideSection[]> = {
       body: {
         de: [
           "Fast jeder dieser Orte hat ein bestimmtes Zeitfenster. Lagunen mit engen Zugängen brauchen den passenden Wasserstand, Strände sind außerhalb der Gruppenzeiten am ruhigsten, und das Licht in den Lagunen ist am schönsten, wenn die Sonne über die Felskante fällt.",
-          "Mit einem kleinen, privaten Boot lassen sich diese Fenster an einem Tag kombinieren. Ihr Kapitän kennt die Gezeiten, die üblichen Routen der Ausflugsboote und weiß, welche Bucht an diesem Tag die ruhigste ist.",
+          "Mit einem privaten Boot lassen sich diese Fenster an einem Tag besser nutzen. Ihr Kapitän kennt die Gezeiten, die üblichen Routen der Ausflugsboote und weiß, welche Bucht an diesem Tag die ruhigste ist.",
         ],
         en: [
           "Almost every one of these places has a particular window. Lagoons with narrow entrances need the right water level, beaches are quietest outside group times, and the light in the lagoons is most beautiful when the sun spills over the rim of the cliffs.",
-          "With a small private boat, these windows can be combined in one day. Your captain knows the tides and the usual routes of the excursion boats, and knows which bay is quietest that day.",
+          "With a private boat, these windows are easier to use within one day. Your captain knows the tides and the usual routes of the excursion boats, and knows which bay is quietest that day.",
         ],
       },
     },
