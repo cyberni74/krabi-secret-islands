@@ -5,6 +5,8 @@
  * Former language URLs are folded into the English page with ONE 301 hop:
  * `/de/…`, `/en/…`, `/zh/…`, `/ko/…`, `/ja/…` lose their prefix, and any `?lang=` parameter is dropped.
  */
+import { TOURS_PATH, legacyTourLocation } from "./tour-slugs";
+
 export type LocaleId = "de" | "en" | "zh" | "ko" | "ja";
 
 /** Public HTML pages (cache headers). Assets, admin and sitemap are not content paths. */
@@ -35,7 +37,10 @@ export function localeRedirectTarget(pathname: string, search: string): string |
   // Old /secret-islands URLs are rewritten by their own route.
   if (trimmed === "/secret-islands" || trimmed.startsWith("/secret-islands/")) return null;
 
-  const path = splitLocalePrefix(trimmed).bare;
+  let path = splitLocalePrefix(trimmed).bare;
+  // Former German tour URLs go straight to the English tour page (one hop, also from `/en/touren/…`).
+  if (path === "/touren") path = TOURS_PATH;
+  else if (path.startsWith("/touren/")) path = legacyTourLocation(path.slice("/touren/".length));
   const params = new URLSearchParams(search.startsWith("?") ? search.slice(1) : search);
   params.delete("lang");
   const qs = params.toString();
