@@ -149,7 +149,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["chicken-island-tup-sandbar", "railay-phra-nang-cave", "avoid-crowds-krabi-timing", "krabi-bioluminescent-plankton-night-boat-tour"],
-    tourIds: ["4islands-sunset", "railay-escape", "sunset-dinner"],
+    tourIds: ["4-islands", "4-islands-sunset"],
     image: IMG.poda,
   },
 
@@ -252,8 +252,8 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
           ],
         },
         tip: {
-          de: "Für Drohnenaufnahmen gelten in Thailand Registrierungspflichten und in Nationalparks teils zusätzliche Regeln. Mit unserem Drohnen-Paket kümmern wir uns darum.",
-          en: "Drone flights in Thailand require registration, and national parks may have additional rules. With our drone package, we take care of that.",
+          de: "Für Drohnenaufnahmen gelten in Thailand Registrierungspflichten und in Nationalparks teils zusätzliche Regeln. Informieren Sie sich vor der Reise und sprechen Sie Flüge vorab mit dem Kapitän ab.",
+          en: "Drone flights in Thailand require registration, and national parks may have additional rules. Check before you travel and agree any flights with the captain in advance.",
         },
       },
     ],
@@ -281,7 +281,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["krabi-tides-guide", "koh-poda-guide", "krabi-with-kids", "krabi-photo-drone-spots"],
-    tourIds: ["4islands-sunset", "family-sandbars"],
+    tourIds: ["4-islands"],
     image: IMG.tupChicken,
   },
 
@@ -297,8 +297,8 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       en: "Railay & Phra Nang Cave Beach: Insider Guide",
     },
     metaDescription: {
-      de: "Railay und Phra Nang Cave Beach: Höhle der Prinzessin, Lagune und Viewpoint, beste Zeiten ohne Andrang, Sunset vom Boot und Tipps für Ihren Halbtagesausflug.",
-      en: "Railay and Phra Nang Cave Beach: the princess cave, the lagoon and viewpoint, best times without crowds, sunset from the boat and tips for your half-day escape.",
+      de: "Railay und Phra Nang Cave Beach: Höhle der Prinzessin, Lagune und Viewpoint, beste Zeiten ohne Andrang, Sunset vom Boot und Tipps für die Anfahrt per Boot.",
+      en: "Railay and Phra Nang Cave Beach: the princess cave, the lagoon and viewpoint, best times without crowds, sunset from the boat and tips for getting there by boat.",
     },
     h1: {
       de: "Railay & Phra Nang Cave Beach – Kalkfelsen, Höhle und Sunset",
@@ -420,7 +420,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["koh-poda-guide", "chicken-island-tup-sandbar", "krabi-photo-drone-spots", "secret-beaches-lagoons-krabi"],
-    tourIds: ["railay-escape", "4islands-sunset", "sunset-dinner"],
+    tourIds: ["4-islands", "4-islands-sunset"],
     image: IMG.railayBeach,
   },
 
@@ -559,7 +559,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["koh-lao-lading-koh-pakbia", "krabi-tides-guide", "secret-beaches-lagoons-krabi", "krabi-bioluminescent-plankton-night-boat-tour"],
-    tourIds: ["hong-lagoons", "plankton-night"],
+    tourIds: ["hong-island", "4-islands-sunset"],
     image: IMG.emeraldLagoon,
   },
 
@@ -673,8 +673,8 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Wie komme ich von Ao Nang nach Koh Lao Lading?", en: "How do you get from Ao Nang to Koh Lao Lading?" },
         a: {
-          de: "Nur per Boot. Im Tour-Baukasten rechnen wir ab Ao Nang mit etwa 35 Minuten Fahrt mit dem Speedboat. Koh Lao Lading ist ein Stopp unserer privaten Hong-Island-Tour, zusammen mit der Hong-Lagune und Koh Pakbia.",
-          en: "Only by boat. In our tour builder we count about 35 minutes by speedboat from Ao Nang. Koh Lao Lading is a stop on our private Hong Island tour, together with Hong Lagoon and Koh Pakbia.",
+          de: "Nur per Boot, die Fahrt ab Ao Nang dauert je nach Boot und Seegang etwa eine halbe bis eine Stunde. Koh Lao Lading ist ein Stopp unserer privaten Hong Island Tour mit dem Katamaran (20.400 THB pro Boot, bis zu 12 Gäste), zusammen mit der Hong-Lagune, Hong Beach und Koh Pakbia.",
+          en: "Only by boat; from Ao Nang the ride takes roughly half an hour to an hour depending on the boat and the sea. Koh Lao Lading is a stop on our private Hong Island tour by catamaran (20,400 THB per boat, up to 12 guests), together with Hong Lagoon, Hong Beach and Koh Pakbia.",
         },
       },
       {
@@ -700,7 +700,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["hong-island-krabi", "secret-beaches-lagoons-krabi", "krabi-tides-guide", "krabi-island-hopping-planner"],
-    tourIds: ["hong-lagoons"],
+    tourIds: ["hong-island"],
     image: IMG.beachBoats,
   },
 ];

@@ -201,14 +201,14 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
           de: [
             "Für uns ist diese Frage die wichtigste im Vergleich. Unsere privaten Speedboat-Touren starten ab Ao Nang; den Treffpunkt bestätigen wir nach Ihrer Anfrage. Wenn Sie in Ao Nang wohnen, ist der Weg zum Boot deshalb kurz und unkompliziert: Sie müssen morgens nicht erst eine Überfahrt organisieren, bevor Ihr Inseltag beginnt.",
             "Wenn Sie in Railay wohnen, sieht es anders aus. Ob ein Start von Railay aus möglich ist, hängt von Wasserstand, Wetter und der gewünschten Route ab und ist keine Selbstverständlichkeit. Sprechen Sie das bitte bei der Anfrage an, nennen Sie Ihre Unterkunft und Ihren Wunschtermin, und wir klären gemeinsam, wie der Treffpunkt aussehen kann. Versprechen können wir einen Railay-Start nicht ohne Rückfrage.",
-            "Die Startzeit ist der zweite Punkt. Frühe Touren wie Phi Phi Early Bird starten um 07:00 Uhr. Wer in Railay wohnt, muss für einen solchen Termin eventuell vorher mit einem Boot zum Festland, und das spricht in der Praxis für Ao Nang, wenn Sie vor allem frühe Touren planen. Nachmittagstouren oder der Sunset-Slot sind flexibler.",
-            "Umgekehrt gilt: Wer in Ao Nang wohnt, kann Railay unkompliziert als Teil einer Bootstour besuchen. Unsere Railay & Phra Nang Half-Day Escape dauert vier Stunden mit flexiblem Start, und die 4-Islands-Tour endet mit dem Sonnenuntergang vor den Felsen von Phra Nang. Sie erleben Railay, ohne dort wohnen zu müssen.",
+            "Die Startzeit ist der zweite Punkt. Unsere Ganztagestouren starten um 09:00 Uhr in Ao Nang. Wer in Railay wohnt, muss vorher mit einem Longtail zum Festland übersetzen, und das spricht in der Praxis für Ao Nang, wenn Sie mehrere Boottage planen. Die 4 Islands Sunset Tour um 17:00 Uhr ist von Railay aus entspannter erreichbar.",
+            "Umgekehrt gilt: Wer in Ao Nang wohnt, sieht Railay und Phra Nang unkompliziert vom Boot aus. Die 4 Islands Tour hält an der Phra Nang Cave, und die 4 Islands Sunset Tour endet mit dem Sonnenuntergang vor den Felsen von Phra Nang. Sie erleben die Kulisse, ohne dort wohnen zu müssen.",
           ],
           en: [
-            "For us this is the most important question in the comparison. Our private speedboat tours start from Ao Nang; we confirm the meeting point after your enquiry. If you stay in Ao Nang, the way to the boat is therefore short and uncomplicated: you do not first have to arrange a crossing in the morning before your island day begins.",
+            "For us this is the most important question in the comparison. Our private catamaran tours start from Ao Nang; we confirm the meeting point after your enquiry. If you stay in Ao Nang, the way to the boat is therefore short and uncomplicated.",
             "If you stay in Railay, things look different. Whether a start from Railay is possible depends on water level, weather and the route you want, and is not a given. Please raise it when you enquire, tell us your accommodation and preferred date, and we will work out together what the meeting point can look like. We cannot promise a start from Railay without checking first.",
-            "Start time is the second point. Early tours such as Phi Phi Early Bird leave at 7 am. If you stay in Railay, you might need to cross to the mainland by boat beforehand for such an appointment, and in practice that favours Ao Nang if you mainly plan early tours. Afternoon tours or the sunset slot are more flexible.",
-            "Conversely, if you stay in Ao Nang you can easily visit Railay as part of a boat tour. Our Railay & Phra Nang Half-Day Escape lasts four hours with a flexible start, and the 4-Islands tour ends with sunset in front of the cliffs of Phra Nang. You experience Railay without having to live there.",
+            "Start time is the second point. Our full-day trips start at 9 am in Ao Nang. If you stay in Railay, you first need to cross to the mainland by longtail, and in practice that favours Ao Nang if you plan several boat days. The 4 Islands Sunset Tour at 5 pm is easier to reach from Railay.",
+            "Conversely, if you stay in Ao Nang you can easily see Railay and Phra Nang from the boat. The 4 Islands Tour stops at Phra Nang Cave, and the 4 Islands Sunset Tour ends with the sunset in front of the Phra Nang cliffs. You experience the scenery without having to stay there.",
           ],
         },
         tip: {
@@ -244,12 +244,12 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
         body: {
           de: [
             "Wer sich nicht entscheiden kann, muss es nicht. Es gibt zwei Wege, beide Orte zu erleben. Der erste ist ein geteilter Aufenthalt: einige Nächte in Ao Nang für Ausflüge, Essen und Beweglichkeit, danach einige Nächte in Railay für Ruhe und Landschaft. So fahren Sie nur einmal mit Gepäck per Boot, und die Bootstage fallen in die Zeit in Ao Nang.",
-            "Der zweite ist ein Tagesausflug: Sie wohnen in Ao Nang und besuchen Railay per Boot, entweder als eigene Halbtagestour oder als Teil einer Inseltour. Auf diese Weise sehen Sie Phra Nang bei gutem Licht, schwimmen und gehen wieder zurück in Ihre Unterkunft. Das ist die einfachste Variante für alle, die Railay kennenlernen, aber nicht darin wohnen möchten.",
+            "Der zweite ist ein Tagesausflug: Sie wohnen in Ao Nang und besuchen Railay per Longtail oder sehen Phra Nang im Rahmen einer Inseltour. Auf diese Weise erleben Sie die Kulisse bei gutem Licht, schwimmen und gehen wieder zurück in Ihre Unterkunft. Das ist die einfachste Variante für alle, die Railay kennenlernen, aber nicht darin wohnen möchten.",
             "Beide Wege haben denselben Vorteil: Sie müssen sich nicht vorab auf einen Charakter festlegen. Beobachten Sie in den ersten Tagen, was Ihnen gefällt, und entscheiden Sie dann.",
           ],
           en: [
             "If you cannot decide, you do not have to. There are two ways to experience both places. The first is a split stay: a few nights in Ao Nang for excursions, food and mobility, then a few nights in Railay for quiet and scenery. That way you only travel by boat with luggage once, and the boat days fall in the time in Ao Nang.",
-            "The second is a day trip: you stay in Ao Nang and visit Railay by boat, either as a half-day tour of its own or as part of an island tour. This way you see Phra Nang in good light, swim and return to your accommodation. It is the simplest option for anyone who wants to get to know Railay but not live there.",
+            "The second is a day trip: you stay in Ao Nang and visit Railay by longtail, or see Phra Nang as part of an island tour. This way you see the scenery in good light, swim and return to your accommodation. It is the simplest option for anyone who wants to get to know Railay without staying there.",
             "Both ways have the same advantage: you do not have to commit to one character in advance. Watch in the first days what you like, then decide.",
           ],
         },
@@ -258,12 +258,12 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
         h2: { de: "Unsere Empfehlung", en: "Our recommendation" },
         body: {
           de: [
-            "Aus der Sicht eines Bootscharters ab Ao Nang: Für die erste Krabi-Reise und für alle, die mehrere Inseltage planen, ist Ao Nang die einfachere Basis. Kurze Wege, Straßenanbindung, viel Auswahl und ein kurzer Weg zum Boot. Railay lässt sich von dort aus jederzeit als Halbtagesausflug oder als Sunset-Stopp erleben.",
+            "Aus der Sicht eines Bootscharters ab Ao Nang: Für die erste Krabi-Reise und für alle, die mehrere Inseltage planen, ist Ao Nang die einfachere Basis. Kurze Wege, Straßenanbindung, viel Auswahl und ein kurzer Weg zum Boot. Railay lässt sich von dort aus per Longtail oder als Sunset-Kulisse auf dem Wasser erleben.",
             "Wer bewusst Ruhe und Kulisse sucht, wenig Gepäck hat und mit einem kleineren Angebot zufrieden ist, wird Railay lieben. Planen Sie dann frühe Startzeiten und den Zugang zum Boot mit etwas Puffer, und sprechen Sie uns auf einen möglichen Treffpunkt an.",
             "Ein ehrlicher Hinweis zum Schluss: Wir vermitteln keine Unterkünfte und nennen deshalb keine Namen. Prüfen Sie Lage, Zugang und aktuelle Bewertungen selbst. Wenn Sie uns Ihre Unterkunft nennen, planen wir Ihren Bootstag darum herum.",
           ],
           en: [
-            "From the point of view of a boat charter from Ao Nang: for a first Krabi trip and for anyone planning several island days, Ao Nang is the simpler base. Short distances, road connections, plenty of choice and a short way to the boat. Railay can be experienced from there at any time as a half-day trip or a sunset stop.",
+            "From the point of view of a boat charter from Ao Nang: for a first Krabi trip and for anyone planning several island days, Ao Nang is the simpler base. Short distances, road connections, plenty of choice and a short way to the boat. From there you can visit Railay by longtail or enjoy it as a sunset backdrop from the water.",
             "If you deliberately want quiet and scenery, have little luggage and are happy with a smaller offering, you will love Railay. Then plan early start times and boat access with some buffer, and ask us about a possible meeting point.",
             "One honest note at the end: we do not broker accommodation and therefore name no hotels. Check location, access and current reviews yourself. If you tell us your accommodation, we plan your boat day around it.",
           ],
@@ -288,8 +288,8 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
       {
         q: { de: "Wo übernachtet man am besten bei der ersten Krabi-Reise?", en: "Where should I stay in Krabi on my first trip?" },
         a: {
-          de: "Die meisten Erstbesucher sind in Ao Nang gut aufgehoben: kurze Wege, viele Restaurants, Straßenanbindung und ein kurzer Weg zu den Booten. Railay können Sie bequem als Halbtagesausflug oder als Teil einer Bootstour besuchen, ohne dort zu wohnen.",
-          en: "Most first-time visitors are well served in Ao Nang: short distances, many restaurants, road connections and a short way to the boats. You can easily visit Railay as a half-day trip or as part of a boat tour without staying there.",
+          de: "Die meisten Erstbesucher sind in Ao Nang gut aufgehoben: kurze Wege, viele Restaurants, Straßenanbindung und ein kurzer Weg zu den Booten. Railay können Sie bequem per Longtail besuchen oder vom Boot aus sehen, ohne dort zu wohnen.",
+          en: "Most first-time visitors are well served in Ao Nang: short distances, many restaurants, road connections and a short way to the boats. You can easily visit Railay by longtail or see it from a boat without staying there.",
         },
       },
       {
@@ -302,8 +302,8 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
       {
         q: { de: "Ist Railay etwas für Familien mit kleinen Kindern?", en: "Is Railay suitable for families with small children?" },
         a: {
-          de: "Es kann gehen, ist aber mit mehr Aufwand verbunden: Der Zugang erfolgt per Boot, bei niedrigem Wasser kann Waten nötig sein, und die Wege enthalten Treppen. Ao Nang ist für Familien meist praktischer. Eine Railay-Halbtagestour per Boot ist eine einfache Alternative.",
-          en: "It can work but involves more effort: access is by boat, wading may be necessary at low water, and the paths include steps. Ao Nang is usually more practical for families. A half-day Railay tour by boat is a simple alternative.",
+          de: "Es kann gehen, ist aber mit mehr Aufwand verbunden: Der Zugang erfolgt per Boot, bei niedrigem Wasser kann Waten nötig sein, und die Wege enthalten Treppen. Ao Nang ist für Familien meist praktischer; Railay erleben Sie dann per Longtail-Ausflug.",
+          en: "It can work but involves more effort: access is by boat, wading may be necessary at low water, and the paths include steps. Ao Nang is usually more practical for families; you can then visit Railay on a longtail outing.",
         },
       },
     ],
@@ -314,7 +314,7 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
       "best-time-to-visit-krabi",
       "krabi-tides-guide",
     ],
-    tourIds: ["railay-escape", "4islands-sunset"],
+    tourIds: ["4-islands"],
     image: IMG.krabiTown,
   },
 
@@ -564,15 +564,15 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
         body: {
           de: [
             "Phi Phi ist eines der meistbesuchten Ziele der Andamanensee. Die Hauptmenge der Ausflugsboote und Fähren trifft in der Regel am Vormittag und um die Mittagszeit ein. Wer früh dort ist, sieht Maya Bay und die Pileh-Lagune in weichem Licht und mit deutlich weniger Menschen. Das ist unser wichtigster Rat für jeden Phi-Phi-Tag.",
-            "Ein früher Start bedeutet für Sie: früh aufstehen, aber dafür die Highlights vor den Fähren genießen. Unsere Phi Phi Early Bird Tour startet um 07:00 Uhr aus genau diesem Grund. Wer lieber später aufbricht, kann den späten Nachmittag nutzen, wenn viele Boote bereits zurückfahren. Mittags ist es am vollsten und das Licht am härtesten.",
+            "Ein früher Besuch bedeutet: die Highlights möglichst vor oder nach dem großen Andrang genießen. Auf einer privaten Tour legt der Kapitän die Reihenfolge der Stopps danach. Wer lieber später aufbricht, kann den späten Nachmittag nutzen, wenn viele Boote bereits zurückfahren. Mittags ist es am vollsten und das Licht am härtesten.",
             "Auch die Wochentage und die Jahreszeit spielen eine Rolle. In der Hauptsaison ist mehr los, in den Randzeiten ruhiger, dafür wetterabhängiger. Mehr dazu in unserem Guide zu Krabi ohne Touristenmassen.",
-            "Ein ehrlicher Hinweis: Wir versprechen keine leeren Strände. Berühmte Orte bleiben berühmt. Aber mit frühem Start, guter Planung und einem kleinen Boot sehen Sie sie anders als die meisten Besucher.",
+            "Ein ehrlicher Hinweis: Wir versprechen keine leeren Strände. Berühmte Orte bleiben berühmt. Aber mit gutem Timing, guter Planung und einem privaten Boot sehen Sie sie anders als die meisten Besucher.",
           ],
           en: [
             "Phi Phi is one of the most visited destinations in the Andaman Sea. The main mass of excursion boats and ferries usually arrives in the morning and around midday. If you are there early, you see Maya Bay and Pileh Lagoon in soft light and with far fewer people. That is our most important advice for every Phi Phi day.",
-            "An early start means getting up early but enjoying the highlights ahead of the ferries. Our Phi Phi Early Bird tour leaves at 7 am for exactly this reason. If you prefer to set out later, you can use the late afternoon, when many boats are already heading back. Midday is busiest and the light harshest.",
+            "Timing means enjoying the highlights before or after the biggest rush where possible. On a private tour the captain orders the stops accordingly. If you prefer to set out later, you can use the late afternoon, when many boats are already heading back. Midday is busiest and the light harshest.",
             "Weekdays and season also play a role. In high season more is going on, in the shoulder periods it is quieter but more weather-dependent. More in our guide to Krabi without the tourist crowds.",
-            "One honest note: we do not promise empty beaches. Famous places stay famous. But with an early start, good planning and a small boat you will see them differently from most visitors.",
+            "One honest note: we do not promise empty beaches. Famous places stay famous. But with good timing, good planning and a private boat you will see them differently from most visitors.",
           ],
         },
         tip: {
@@ -587,30 +587,30 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Mit einem privaten Boot müssen Sie sich nicht zwischen Don und Leh entscheiden. Unsere Phi Phi Early Bird Tour startet um 07:00 Uhr und dauert etwa acht Stunden. Die Stopps sind Maya Bay, die Pileh-Lagune, die Viking Cave und Bamboo Island mit Mittagspause am weißen Strand. Sie erleben also Phi Phi Leh mit seinen Highlights und eine der kleineren Inseln der Gruppe, ohne auf Phi Phi Don übernachten zu müssen.",
-            "Schnorcheln, Schwimmen und Entspannen sind Teil der Tour. Schnorchelausrüstung ist bei uns kostenlos und wird bei der Buchung angekreuzt. Wünsche zum Ablauf, zum Beispiel ein Halt in der Nähe von Phi Phi Don oder Monkey Beach, besprechen wir bei Ihrer Anfrage; ob und wie sie sich einfügen, hängt von Wetter, Seegang und Parkregeln ab.",
-            "Wer zusätzlich Fotos aus der Luft möchte, kann das 4K-Drohnenpaket dazubuchen. Beachten Sie, dass in Nationalparks Regeln für Drohnen gelten und Flüge nicht überall erlaubt sind; Ihr Kapitän klärt das vor Ort.",
-            "Das Boot ist ein weißes Hardtop-Kabinenboot mit zwei Motoren zu je 300 PS, mit Sitzbank und bequemen Bootssesseln für höchstens fünf Gäste. Das Hardtop spendet Schatten. Wer Verpflegung wünscht, kann bei uns Catering für 500 THB pro Person dazubuchen.",
+            "Mit einem privaten Boot müssen Sie sich nicht zwischen Don und Leh entscheiden. Unsere Phi Phi Island Tour mit dem Katamaran läuft von 09:00 bis 17:00 Uhr. Die Stopps sind Maya Bay, die Pileh-Lagune, die Viking Cave und Bamboo Island mit Strandpause am weißen Sand. Sie erleben also Phi Phi Leh mit seinen Highlights und eine der kleineren Inseln der Gruppe, ohne auf Phi Phi Don übernachten zu müssen.",
+            "Schnorcheln, Schwimmen und Entspannen sind Teil der Tour; Schnorchelausrüstung, Schwimmwesten, Trinkwasser, Softdrinks und frisches Obst sind im Preis enthalten. Die Route ist fest; wie lange Sie an den Stopps bleiben, stimmen Sie mit dem Kapitän ab, abhängig von Wetter, Seegang und Parkregeln.",
+            "Wer Phi Phi mit einer zweiten Inselgruppe verbinden möchte, wählt die Kombi 4 Islands + Phi Phi (26.400 THB pro Boot) oder Phi Phi + Hong Island (33.600 THB pro Boot).",
+            "Das Boot ist ein weißer Power-Katamaran für bis zu 12 Gäste, mit viel Deckfläche und Schatten. Er liegt auch auf der längeren Überfahrt nach Phi Phi ruhig im Wasser. Der Preis beträgt 22.800 THB pro Boot, nicht pro Person.",
           ],
           en: [
-            "With a private boat you do not have to choose between Don and Leh. Our Phi Phi Early Bird tour leaves at 7 am and lasts about eight hours. The stops are Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island with a lunch break on the white beach. So you experience Phi Phi Leh with its highlights and one of the smaller islands of the group without having to stay overnight on Phi Phi Don.",
-            "Snorkelling, swimming and relaxing are part of the tour. Snorkel gear is free with us and is ticked when you book. Wishes about the programme, for example a stop near Phi Phi Don or Monkey Beach, we discuss when you enquire; whether and how they fit depends on weather, sea state and park rules.",
-            "If you also want aerial photos, you can add the 4K drone package. Note that rules for drones apply in national parks and flights are not allowed everywhere; your captain clarifies this on the spot.",
-            "The boat is a white hardtop cabin boat with two 300 hp engines, with a bench seat and comfortable boat seats for a maximum of five guests. The hardtop provides shade. If you want food, you can add catering for 500 THB per person.",
+            "With a private boat you do not have to choose between Don and Leh. Our Phi Phi Island Tour by catamaran runs from 9 am to 5 pm. The stops are Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island with a beach break on the white sand. So you experience Phi Phi Leh with its highlights and one of the smaller islands of the group without having to stay overnight on Phi Phi Don.",
+            "Snorkelling, swimming and relaxing are part of the tour; snorkel gear, life jackets, drinking water, soft drinks and fresh fruit are included in the price. The route is fixed; how long you stay at each stop you agree with the captain, depending on weather, sea state and park rules.",
+            "If you want to combine Phi Phi with a second island group, choose the 4 Islands + Phi Phi combo (26,400 THB per boat) or Phi Phi + Hong Island (33,600 THB per boat).",
+            "The boat is a white power catamaran for up to 12 guests, with plenty of deck space and shade. It sits steady in the water even on the longer crossing to Phi Phi. The price is 22,800 THB per boat, not per person.",
           ],
         },
         list: {
           de: [
-            "Phi Phi Early Bird: Start 07:00 Uhr, rund 8 Stunden, private Tour für bis zu 5 Gäste",
+            "Phi Phi Island Tour: 09:00–17:00 Uhr, 22.800 THB pro Boot, privat für bis zu 12 Gäste",
             "Stopps: Maya Bay, Pileh-Lagune, Viking Cave, Bamboo Island",
-            "Schnorchelausrüstung kostenlos, bei der Buchung ankreuzen",
-            "Optional: 4K-Drohnenpaket (kostenpflichtig), Catering 500 THB pro Person",
+            "Schnorchelausrüstung und Schwimmwesten inklusive",
+            "Optional: Sunset-Verlängerung bis 19:00 Uhr für 4.800 THB pro Boot",
           ],
           en: [
-            "Phi Phi Early Bird: start 7 am, around 8 hours, private tour for up to 5 guests",
+            "Phi Phi Island Tour: 9 am–5 pm, 22,800 THB per boat, private for up to 12 guests",
             "Stops: Maya Bay, Pileh Lagoon, Viking Cave, Bamboo Island",
-            "Snorkel gear free, tick it when booking",
-            "Optional: 4K drone package (extra charge), catering 500 THB per person",
+            "Snorkel gear and life jackets included",
+            "Optional: sunset extension until 7 pm for 4,800 THB per boat",
           ],
         },
       },
@@ -650,8 +650,8 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
       {
         q: { de: "Kann man beide Inseln an einem Tag sehen?", en: "Can you see both islands in one day?" },
         a: {
-          de: "Ja, die beiden Inseln liegen nah beieinander und lassen sich per Boot an einem Tag verbinden. Unsere Phi Phi Early Bird Tour führt zu Maya Bay, Pileh-Lagune, Viking Cave und Bamboo Island. Wünsche für zusätzliche Stopps besprechen wir bei der Anfrage, abhängig von Wetter und Parkregeln.",
-          en: "Yes, the two islands lie close together and can be combined by boat in one day. Our Phi Phi Early Bird tour goes to Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island. We discuss wishes for additional stops when you enquire, depending on weather and park rules.",
+          de: "Ja, die beiden Inseln liegen nah beieinander und lassen sich per Boot an einem Tag verbinden. Unsere Phi Phi Island Tour führt zu Maya Bay, Pileh-Lagune, Viking Cave und Bamboo Island. Phi Phi Don selbst ist kein fester Stopp.",
+          en: "Yes, the two islands lie close together and can be combined by boat in one day. Our Phi Phi Island Tour goes to Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island. Phi Phi Don itself is not a fixed stop.",
         },
       },
     ],
@@ -662,7 +662,7 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
       "krabi-island-hopping-planner",
       "maya-bay-open-closed-dates",
     ],
-    tourIds: ["phi-phi-early-bird"],
+    tourIds: ["phi-phi"],
     image: IMG.maya,
   },
 ];

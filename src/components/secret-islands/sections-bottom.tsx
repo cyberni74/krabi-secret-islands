@@ -229,18 +229,18 @@ export function LongtailFaq() {
               </p>
               <p className="mt-1.5 text-sm text-slate-300">
                 {t({
-                  de: "Privates Speedboat, max. 5 Gäste, Ihre Route. Unverbindlich anfragen – Antwort meist in 30 Minuten.",
-                  en: "Private speedboat, max. 5 guests, your route. No-obligation request – usually answered in 30 minutes.",
+                  de: "Privater Katamaran, bis 12 Gäste, Ihr Tempo. Unverbindlich anfragen – Antwort meist in 30 Minuten.",
+                  en: "Private catamaran, up to 12 guests, your pace. No-obligation request – usually answered in 30 minutes.",
                 })}
               </p>
             </div>
             <div className="flex w-full flex-col gap-3 sm:flex-row lg:w-auto lg:shrink-0">
               <button type="button" onClick={() => openBooking()} className={cn(btn.primary, "min-h-14 px-6 py-2 leading-tight sm:whitespace-nowrap sm:px-7")}>
-                {t({ de: "Speedboat-Tag anfragen", en: "Request a speedboat day" })} <ArrowRight className="size-5" />
+                {t({ de: "Katamaran-Tag anfragen", en: "Request a catamaran day" })} <ArrowRight className="size-5" />
               </button>
               <a
-                href={waLink(tOp({ de: "Hallo! Ich habe eine Frage zum Speedboat vs. Longtail.", en: "Hi! I have a question about speedboat vs. longtail." }))}
-                onClick={() => trackWhatsAppInquiry(tOp({ de: "Hallo! Ich habe eine Frage zum Speedboat vs. Longtail.", en: "Hi! I have a question about speedboat vs. longtail." }), lang, "Longtail-FAQ")}
+                href={waLink(tOp({ de: "Hallo! Ich habe eine Frage zum privaten Katamaran.", en: "Hi! I have a question about the private catamaran." }))}
+                onClick={() => trackWhatsAppInquiry(tOp({ de: "Hallo! Ich habe eine Frage zum privaten Katamaran.", en: "Hi! I have a question about the private catamaran." }), lang, "Longtail-FAQ")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cn(btn.whatsapp, "h-14")}
@@ -537,7 +537,7 @@ export function FinalCta() {
     { icon: BadgeCheck, label: t({ de: "TAT-Lizenz", en: "TAT licence" }), tone: "text-si-gold" },
     { icon: ShieldCheck, label: t({ de: "Marine Department geprüft", en: "Marine Department certified" }), tone: "text-cyan-200" },
     { icon: RefreshCcw, label: t({ de: "Kostenlose Umbuchung", en: "Free rebooking" }), tone: "text-emerald-300" },
-    { icon: Waves, label: t({ de: "Schnorchel-Ausrüstung kostenlos", en: "Snorkel gear free" }), tone: "text-sky-300" },
+    { icon: Waves, label: t({ de: "Schnorchel-Ausrüstung inklusive", en: "Snorkel gear included" }), tone: "text-sky-300" },
     { icon: Zap, label: t({ de: "Antwort < 30 Min.", en: "Reply < 30 min" }), tone: "text-amber-200" },
   ];
   return (
@@ -570,8 +570,8 @@ export function FinalCta() {
                 </button>
               </Magnetic>
               <Magnetic className="sm:w-auto">
-                <button type="button" onClick={() => openBooking({ custom: true })} className={cn(btn.gold, "min-h-14 w-full px-5 py-2 leading-tight sm:whitespace-nowrap sm:px-7")}>
-                  <Wand2 className="size-5" /> {t({ de: "Eigene Tour bauen", en: "Build your own tour" })}
+                <button type="button" onClick={() => scrollToId("touren")} className={cn(btn.gold, "min-h-14 w-full px-5 py-2 leading-tight sm:whitespace-nowrap sm:px-7")}>
+                  <Wand2 className="size-5" /> {t({ de: "Touren & Preise", en: "Tours & prices" })}
                 </button>
               </Magnetic>
             </div>
@@ -598,7 +598,7 @@ export function FinalCta() {
 export function Footer() {
   const { t, tOp, lang } = useTx();
   const openTour = useSI((s) => s.openTour);
-  const footerTours = [...TOURS.filter((x) => x.kind === "island").slice(0, 4), ...TOURS.filter((x) => x.kind === "fishing").slice(0, 1)];
+  const footerTours = TOURS.filter((x) => x.categories.includes("single") || x.categories.includes("sunset"));
 
   return (
     <footer className="relative mt-8 overflow-hidden border-t border-white/10 bg-gradient-to-b from-si-navy/40 to-si-navy/90 pb-28 pt-16 text-slate-300 backdrop-blur-xl md:pb-10">
@@ -630,7 +630,6 @@ export function Footer() {
                   onClick={() => openTour(tour.id)}
                   className="flex min-h-11 items-center gap-1.5 py-1.5 text-left leading-snug transition hover:text-white"
                 >
-                  {tour.kind === "fishing" ? "🎣 " : ""}
                   {t(tour.title)}
                 </button>
               </li>

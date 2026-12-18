@@ -195,7 +195,7 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
       },
     ],
     related: ["krabi-island-hopping-planner", "best-time-to-visit-krabi", "hong-island-krabi", "koh-roi-hidden-lagoon"],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phang-nga-uncharted"],
+    tourIds: ["4-islands", "hong-island", "james-bond-hong"],
     image: IMG.hongAerial,
   },
 
@@ -363,7 +363,7 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
       },
     ],
     related: ["krabi-islands-insider-guide", "krabi-island-hopping-planner", "avoid-crowds-krabi-timing", "krabi-tides-guide"],
-    tourIds: ["phang-nga-uncharted", "4islands-sunset", "phi-phi-early-bird"],
+    tourIds: ["james-bond-hong", "4-islands", "phi-phi"],
     image: IMG.droneAerial,
   },
 
@@ -543,7 +543,7 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
       },
     ],
     related: ["krabi-islands-insider-guide", "avoid-crowds-krabi-timing", "krabi-tides-guide", "boat-day-packing-list-etiquette"],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phang-nga-uncharted"],
+    tourIds: ["4-islands", "hong-island", "james-bond-hong"],
     image: IMG.snorkelCouple,
   },
 ];

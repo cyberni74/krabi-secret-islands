@@ -57,8 +57,8 @@ function Imprint({ lang }: { lang: "de" | "en" }) {
     <div className="mt-8 space-y-6 text-base leading-relaxed text-slate-200">
       <p>
         {lang === "de"
-          ? "Krabi Secret Islands betreibt private Speedboat-Touren ab Ao Nang und Krabi Town. Die folgenden Angaben sind die Kontaktdaten, die auf dieser Website genannt werden."
-          : "Krabi Secret Islands runs private speedboat tours from Ao Nang and Krabi Town. The details below are the contact facts published on this website."}
+          ? "Krabi Secret Islands betreibt private Katamaran-Touren ab Ao Nang. Die folgenden Angaben sind die Kontaktdaten, die auf dieser Website genannt werden."
+          : "Krabi Secret Islands runs private catamaran tours from Ao Nang. The details below are the contact facts published on this website."}
       </p>
       <dl className="space-y-3">
         {rows.map(([value, label]) => (

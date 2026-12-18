@@ -18,7 +18,7 @@ export function ParkFeeNotice({ className }: { draft?: Draft; className?: string
 /** Seasonal closure hint (Koh Rok & Koh Haa). */
 export function SeasonNotice({ draft, className }: { draft: Draft; className?: string }) {
   const { t } = useTx();
-  const hint = seasonHintFor(draft.mode === "preset" ? draft.tourId : null);
+  const hint = seasonHintFor(draft.tourId);
   if (!hint) return null;
   return (
     <p className={cn("rounded-2xl border border-si-cyan/25 bg-si-cyan/[0.07] p-3.5 text-xs leading-relaxed text-slate-200", className)} role="note">

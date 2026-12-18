@@ -1,6 +1,6 @@
 import { seoImage } from "./image-map";
 export type Lang = "de" | "en" | "zh" | "ko" | "ja";
-/** Source strings: German + English. zh/ko/ja are looked up by the German text in ./i18n. */
+/** Source strings: German + English. The site renders English only (`en`); `de` is kept for internal use. */
 export type L = { de: string; en: string };
 
 export const LANGS: { id: Lang; label: string; flag: string; html: string }[] = [
@@ -37,25 +37,34 @@ export const LONGTAIL_CROWD_IMG = {
 
 /** Higgsfield: our speedboat alone in a turquoise lagoon, couple relaxing with champagne. Move to /public/images/ for production. */
 export const ROMANCE_IMGS = [
-  seoImage("private-speedboat-tour-krabi.webp"),
-  seoImage("ao-nang-boat-tour-privates-speedboat-krabi-paar-champagner-bucht.webp"),
-].map((src) => ({
-  src,
-  alt: {
-    de: "Privates Speedboat in türkiser Lagune bei Krabi: Paar stößt auf dem Heck mit Champagner an",
-    en: "Private speedboat tour in Krabi: a couple toasting with champagne on the stern in a turquoise lagoon",
+  {
+    src: "/images/private-catamaran-krabi-couple-bow.webp",
+    alt: {
+      de: "Paar sitzt auf dem Bug des privaten Katamarans vor einer Kalksteinwand mit Dschungel bei Krabi",
+      en: "Couple sitting on the bow of the private catamaran in front of a jungle-covered limestone cliff near Krabi",
+    },
   },
-}));
+  {
+    src: "/images/sunset-tour-krabi-private-catamaran-phra-nang.webp",
+    alt: {
+      de: "Privater Katamaran bei Sonnenuntergang in der Phra-Nang-Bucht vor Kalksteinfelsen, Krabi",
+      en: "Private catamaran at sunset in Phra Nang Bay in front of limestone cliffs, Krabi",
+    },
+  },
+];
 
 /** Scene photos generated with Higgsfield (GPT Image 2.5, 2K), SEO-named via /bilder/ (see image-map.ts). */
 
 export const IMG = {
-  // Our real speedboat (owner photo, /public/images). Never use stock photos showing longtail boats.
-  // Hero: private speedboat among limestone islands (Higgsfield GPT Image 2.5, 2K; variant chosen by the owner).
-  hero: "/images/private-speedboat-krabi.webp",
-  // Aerial of Koh Hong (owner-supplied photo, /public/images) – former hero, now the aerial-shots / pillar image.
+  // Our boat: white power catamaran (owner photos, /public/images). The old speedboat is gone – never show it again.
+  hero: "/images/private-catamaran-krabi.webp",
+  boat: "/images/private-catamaran-krabi.webp",
+  boatCliff: "/images/power-catamaran-krabi-limestone-cliff.webp",
+  boatFamily: "/images/private-catamaran-krabi-family.webp",
+  boatCouple: "/images/private-catamaran-krabi-couple-bow.webp",
+  boatLounge: "/images/private-catamaran-krabi-lounge-fruit.webp",
+  // Aerial of Koh Hong (owner-supplied photo, /public/images) – aerial-shots / pillar image.
   hongAerial: "/images/koh-hong-island-private-tour.webp",
-  boat: "/images/private-speedboat-krabi.webp",
   ebbeFlut: "/images/ao-nang-boat-tour-gezeiten-ebbe-flut-vergleich-bucht-krabi.webp",
   krabiTown: "/images/ao-nang-boat-tour-krabi-town-uferpromenade-sonnenuntergang.webp",
   karstAerial: "/images/ao-nang-boat-tour-karstinseln-luftaufnahme-speedboat-andamanensee-krabi.webp",
@@ -66,24 +75,30 @@ export const IMG = {
   longtailExhaust: "/images/book-krabi-boat-longtail-boote-dieselabgase-rauchfahne-kanal.webp",
   karstAerialBoats: "/images/book-krabi-boat-karstinseln-luftaufnahme-boote-andamanensee.webp",
   emeraldLagoon: "/images/ao-nang-boat-tour-smaragdgruene-lagune-kalksteinwaende-krabi.webp",
-  poda: seoImage("koh-poda-private-boat-krabi.webp"),
-  tup: seoImage("tup-island-sandbar-private-tour.webp"),
-  hong: seoImage("koh-hong-lagoon-private-boat.webp"),
+  // Tour scenes with our catamaran (Higgsfield, generated from the owner's boat photos, /public/images).
+  poda: "/images/4-islands-tour-krabi-private-catamaran-koh-poda.webp",
+  tup: "/images/tup-sandbar-krabi-private-catamaran.webp",
+  sunsetCat: "/images/sunset-tour-krabi-private-catamaran-phra-nang.webp",
+  hong: "/images/hong-island-tour-krabi-private-catamaran-lagoon.webp",
+  maya: "/images/phi-phi-tour-krabi-private-catamaran-maya-bay.webp",
+  pileh: "/images/pileh-lagoon-phi-phi-private-catamaran.webp",
+  bamboo: "/images/bamboo-island-phi-phi-private-catamaran.webp",
+  jamesBond: "/images/james-bond-island-tour-private-catamaran-phang-nga.webp",
+  kohRok: "/images/koh-rok-koh-ha-snorkel-tour-private-catamaran.webp",
+  // Older scene photos without our boat in focus (Higgsfield CDN via /bilder/).
   roi: seoImage("koh-roi-lagoon-private-boat.webp"),
   kudu: seoImage("koh-kudu-private-boat-tour.webp"),
-  maya: seoImage("maya-bay-private-boat-phi-phi.webp"),
   reef: seoImage("snorkeling-turtle-private-boat-krabi.webp"),
-  snorkelCouple: seoImage("private-speedboat-snorkeling-krabi.webp"),
   plankton: seoImage("bioluminescent-plankton-private-boat-krabi.webp"),
   fishReef: seoImage("reef-fishing-private-boat-krabi.webp"),
   deepSea: seoImage("private-fishing-boat-krabi.webp"),
   squid: seoImage("night-fishing-private-speedboat-krabi.webp"),
   bbq: seoImage("ao-nang-boat-tour-catch-and-cook-strand-bbq-krabi.webp"),
-  dinner: seoImage("private-speedboat-dinner-krabi.webp"),
-  jamesBond: seoImage("james-bond-island-private-speedboat.webp"),
   railay: seoImage("railay-beach-private-boat-krabi.webp"),
-  droneAerial: seoImage("private-speedboat-charter-krabi.webp"),
-  family: seoImage("private-boat-family-tour-krabi.webp"),
+  snorkelCouple: "",
+  droneAerial: "",
+  dinner: "",
+  family: "",
   // Generic aliases used across guide articles and gallery.
   sandbar: "",
   lagoon: "",
@@ -96,12 +111,16 @@ export const IMG = {
   cliffs: "",
   bay: "",
 };
+IMG.snorkelCouple = IMG.kohRok;
+IMG.droneAerial = IMG.boatCliff;
+IMG.dinner = IMG.sunsetCat;
+IMG.family = IMG.boatFamily;
 IMG.sandbar = IMG.tup;
 IMG.lagoon = IMG.hong;
 IMG.beach = IMG.poda;
 IMG.island = IMG.jamesBond;
 IMG.aerial = IMG.droneAerial;
-IMG.sunset = IMG.railay;
+IMG.sunset = IMG.sunsetCat;
 IMG.snorkel = IMG.reef;
 IMG.snorkel2 = IMG.snorkelCouple;
 IMG.cliffs = IMG.roi;
@@ -164,20 +183,60 @@ export const IMAGE_ALT: Record<string, L> = {
     en: "Koh Hong island private tour from Ao Nang: aerial view of the beach, lagoon and limestone cliffs",
   },
   [IMG.boat]: {
-    de: "Privates Speedboat von Krabi Secret Islands mit Kajüte und zwei Außenbordmotoren in Fahrt vor Kalksteinfelsen bei Krabi",
-    en: "Private speedboat in Krabi: a cabin boat with twin outboards cruising past limestone cliffs near Ao Nang",
+    de: "Weißer Power-Katamaran mit Sonnendach und zwei Außenbordmotoren vor Kalksteininseln bei Krabi",
+    en: "White power catamaran with sun roof and twin outboard engines in front of limestone islands near Krabi",
+  },
+  [IMG.boatCliff]: {
+    de: "Privater Katamaran in türkisem Wasser vor einer orangefarbenen Kalksteinwand mit Dschungel bei Krabi",
+    en: "Private catamaran in turquoise water in front of an orange limestone cliff with jungle near Krabi",
+  },
+  [IMG.boatFamily]: {
+    de: "Familie mit zwei Kindern auf dem privaten Katamaran vor Kalksteinfelsen in Krabi",
+    en: "Family with two children on the private catamaran in front of limestone cliffs in Krabi",
+  },
+  [IMG.boatCouple]: {
+    de: "Paar sitzt auf dem Bug des privaten Katamarans vor einer Kalksteinwand mit Dschungel bei Krabi",
+    en: "Couple sitting on the bow of the private catamaran in front of a jungle-covered limestone cliff near Krabi",
+  },
+  [IMG.boatLounge]: {
+    de: "Sitzbänke und Tisch mit Obstkorb im Heck des Katamarans, dahinter Lagune und Kalksteinfelsen",
+    en: "Bench seats and a table with a fruit basket in the catamaran's rear lounge, lagoon and limestone cliffs behind",
   },
   [IMG.poda]: {
-    de: "Weißer Sandstrand von Koh Poda bei Krabi mit Kalksteinfelsen und türkisem Wasser",
-    en: "Koh Poda private boat tour from Ao Nang: white sand beach and limestone rocks in turquoise water",
+    de: "Privater Katamaran ankert vor dem weißen Strand von Koh Poda, Gäste schwimmen im türkisen Wasser",
+    en: "Private catamaran anchored off Koh Poda's white beach, guests swimming in turquoise water",
   },
   [IMG.tup]: {
-    de: "Tup-Sandbank bei Ebbe von oben: weißer Sandweg durch türkises Wasser zwischen den Inseln bei Krabi",
-    en: "Tup Island sandbar private tour from Ao Nang: the white sandbar at low tide between Krabi's islands",
+    de: "Tup-Sandbank bei Ebbe von oben, daneben der private Katamaran, Gäste laufen über den Sandweg",
+    en: "Tup sandbar at low tide from above, the private catamaran alongside, guests walking the sand path",
+  },
+  [IMG.sunsetCat]: {
+    de: "Privater Katamaran bei Sonnenuntergang in der Phra-Nang-Bucht vor Kalksteinfelsen, Krabi",
+    en: "Private catamaran at sunset in Phra Nang Bay in front of limestone cliffs, Krabi",
   },
   [IMG.hong]: {
-    de: "Smaragdgrüne Lagune von Hong Island bei Krabi, umgeben von steilen Kalksteinwänden",
-    en: "Koh Hong lagoon private boat tour from Ao Nang: emerald water enclosed by limestone cliffs",
+    de: "Privater Katamaran in der smaragdgrünen Lagune von Koh Hong, umgeben von Kalksteinwänden",
+    en: "Private catamaran in Koh Hong's emerald lagoon, surrounded by limestone walls",
+  },
+  [IMG.maya]: {
+    de: "Privater Katamaran mit Gästen vor den Kalksteinfelsen bei Maya Bay, Phi Phi Leh",
+    en: "Private catamaran with guests in front of the limestone cliffs near Maya Bay, Phi Phi Leh",
+  },
+  [IMG.pileh]: {
+    de: "Gäste springen vom privaten Katamaran in das türkise Wasser der Pileh-Lagune auf Phi Phi",
+    en: "Guests jumping from the private catamaran into the turquoise water of Pileh Lagoon, Phi Phi",
+  },
+  [IMG.bamboo]: {
+    de: "Privater Katamaran vor dem weißen Strand von Bamboo Island, Gäste schnorcheln neben dem Boot",
+    en: "Private catamaran off Bamboo Island's white beach, guests snorkelling next to the boat",
+  },
+  [IMG.jamesBond]: {
+    de: "Privater Katamaran in der Phang-Nga-Bucht vor James Bond Island mit der Felsnadel Koh Tapu",
+    en: "Private catamaran in Phang Nga Bay in front of James Bond Island and the Koh Tapu rock needle",
+  },
+  [IMG.kohRok]: {
+    de: "Gäste schnorcheln über dem Riff neben dem privaten Katamaran bei Koh Rok",
+    en: "Guests snorkelling over the reef next to the private catamaran at Koh Rok",
   },
   [IMG.roi]: {
     de: "Versteckte Lagune von Koh Roi in der Phang-Nga-Bucht, umschlossen von Kalksteinfelsen",
@@ -187,17 +246,9 @@ export const IMAGE_ALT: Record<string, L> = {
     de: "Zum Himmel offene Höhle auf Koh Kudu in der Phang-Nga-Bucht mit grünem Wasser",
     en: "Koh Kudu private boat tour in Phang Nga Bay: an open-roof cave with green water, reached from Ao Nang",
   },
-  [IMG.maya]: {
-    de: "Maya Bay auf Koh Phi Phi Leh bei Sonnenaufgang, menschenleerer Strand zwischen hohen Kalksteinfelsen",
-    en: "Maya Bay private boat tour to Phi Phi at sunrise: an empty beach between limestone cliffs",
-  },
   [IMG.reef]: {
     de: "Schnorcheln über einem Korallenriff bei Krabi: Meeresschildkröte zwischen bunten Rifffischen",
     en: "Snorkeling with a sea turtle on a private boat tour in Krabi, over a coral reef near Ao Nang",
-  },
-  [IMG.snorkelCouple]: {
-    de: "Paar schnorchelt im klaren Wasser neben dem privaten Speedboat bei Krabi",
-    en: "Private speedboat snorkeling in Krabi: a couple over a coral reef beside the boat near Ao Nang",
   },
   [IMG.plankton]: {
     de: "Leuchtendes Plankton bei Nacht: blaue Biolumineszenz im Wasser neben dem privaten Speedboat in Krabi",
@@ -219,37 +270,29 @@ export const IMAGE_ALT: Record<string, L> = {
     de: "Catch & Cook: fangfrischer Fisch auf dem Grill beim Strand-BBQ im Sonnenuntergang bei Krabi",
     en: "Catch & cook: freshly caught fish on the grill at a sunset beach BBQ near Krabi",
   },
-  [IMG.dinner]: {
-    de: "Candlelight-Dinner an Bord des privaten Speedboats im Sonnenuntergang vor Krabi",
-    en: "Candlelight dinner on a private speedboat tour in Krabi, served on the stern at sunset off Ao Nang",
-  },
-  [IMG.family]: {
-    de: "Familie mit Kindern beim Schnorcheln an einer Sandbank bei Krabi",
-    en: "Family boat tour in Krabi: parents and children snorkeling at a sandbar on a private boat from Ao Nang",
-  },
-  [IMG.jamesBond]: {
-    de: "James Bond Island (Koh Tapu): Kalksteinnadel im Wasser der Phang-Nga-Bucht",
-    en: "James Bond Island private speedboat tour from Ao Nang: the limestone pinnacle in Phang Nga Bay",
-  },
   [IMG.railay]: {
     de: "Railay Beach bei Krabi in der goldenen Stunde, gerahmt von Kalksteinfelsen",
     en: "Railay Beach private boat tour from Ao Nang: golden-hour sand and limestone cliffs in Krabi",
   },
-  [IMG.droneAerial]: {
-    de: "Drohnenaufnahme: Speedboat in türkisem Wasser zwischen Kalksteininseln bei Krabi",
-    en: "Private speedboat charter in Krabi: drone view of the boat among limestone islands off Ao Nang",
-  },
   [LONGTAIL_CROWD_IMG.src]: LONGTAIL_CROWD_IMG.alt,
-  [ROMANCE_IMGS[0].src]: ROMANCE_IMGS[0].alt,
 };
 
 /**
  * Aerial photos for the hero "aerial shots" button and the drone section (photos only – the former Pexels stock
  * clips were removed because they were presented as our own footage). Add own drone clips here once they exist.
  */
+/** Owner photos of the catamaran (boat section + lightbox). */
+export const BOAT_PHOTOS: { src: string; title: L }[] = [
+  { src: IMG.boat, title: { de: "Unser Power-Katamaran", en: "Our power catamaran" } },
+  { src: IMG.boatFamily, title: { de: "Platz für die ganze Familie", en: "Room for the whole family" } },
+  { src: IMG.boatLounge, title: { de: "Lounge mit Tisch im Heck", en: "Rear lounge with table" } },
+  { src: IMG.boatCouple, title: { de: "Bugdeck vor den Felsen", en: "Bow deck by the cliffs" } },
+  { src: IMG.boatCliff, title: { de: "Ankern vor der Kalksteinwand", en: "Anchored by the limestone cliff" } },
+];
+
 export const AERIAL_SHOTS: { src: string; title: L }[] = [
   { src: IMG.hongAerial, title: { de: "Koh Hong von oben", en: "Koh Hong from above" } },
-  { src: IMG.droneAerial, title: { de: "Private Bucht von oben", en: "Private bay from above" } },
+  { src: IMG.poda, title: { de: "Koh Poda von oben", en: "Koh Poda from above" } },
   { src: IMG.tup, title: { de: "Tup-Sandbank bei Ebbe", en: "Tup sandbar at low tide" } },
 ];
 
@@ -259,7 +302,7 @@ export const altFor = (src: string): L => IMAGE_ALT[src] ?? NO_ALT;
 
 export const UI = {
   navTours: { de: "Touren", en: "Tours" },
-  navDrone: { de: "Drohne", en: "Drone" },
+  navBoat: { de: "Das Boot", en: "The boat" },
   navGallery: { de: "Galerie", en: "Gallery" },
   navGuide: { de: "Guide", en: "Guide" },
   navFaq: { de: "FAQ", en: "FAQ" },
@@ -267,28 +310,28 @@ export const UI = {
   ctaTour: { de: "Tour anfragen", en: "Request tour" },
   ctaWhatsapp: { de: "WhatsApp Direkt", en: "WhatsApp Direct" },
   heroBadge: {
-    de: "Max. 5 Personen • Absolute Privatsphäre • Geheime Spots",
-    en: "Max. 5 guests • Total privacy • Secret spots",
+    de: "Privater Katamaran • Bis 12 Gäste • Preis pro Boot",
+    en: "Private catamaran • Up to 12 guests • Price per boat",
   },
   heroTitleA: { de: "Krabi Secret Islands –", en: "Krabi Secret Islands –" },
-  heroTitleB: { de: "Ihr privates Speedboat-Abenteuer", en: "your private speedboat adventure" },
+  heroTitleB: { de: "Ihr privater Katamaran ab Ao Nang", en: "your private catamaran from Ao Nang" },
   heroSub: {
-    de: "Kein Massentourismus. Keine lauten Longtail-Boote. Nur Sie, kristallklares Wasser und unberührte Inselparadiese – ein privates Speedboat-Abenteuer zum Schnorcheln, Schwimmen und Entspannen.",
-    en: "No mass tourism. No noisy longtail boats. Just you, crystal-clear water and untouched island paradises – a private speedboat adventure to snorkel, swim and unwind.",
+    de: "4 Islands, Hong Island, Phi Phi, James Bond Island und Koh Rok – mit dem eigenen Power-Katamaran statt im vollen Gruppenboot. Ruhig im Wasser, viel Platz und Schatten, Ihr Tempo.",
+    en: "4 Islands, Hong Island, Phi Phi, James Bond Island and Koh Rok – on your own power catamaran instead of a packed group boat. Steady in the water, plenty of space and shade, your pace.",
   },
   heroPrimary: { de: "Jetzt Verfügbarkeit prüfen", en: "Check availability" },
   heroSecondary: { de: "Luftaufnahmen ansehen", en: "View aerial shots" },
   pills: [
-    { de: "Max. 5 Gäste", en: "Max. 5 guests" },
-    { de: "4K Drohnen-Paket", en: "4K drone package" },
-    { de: "Flexible Abfahrtszeiten", en: "Flexible departures" },
-    { de: "Inkl. Drinks & Snacks", en: "Drinks & snacks incl." },
-    { de: "Schnorcheln, Schwimmen & Relaxen", en: "Snorkel, swim & relax" },
+    { de: "Bis 12 Gäste", en: "Up to 12 guests" },
+    { de: "Ganztags 09:00–17:00", en: "Full day 09:00–17:00" },
+    { de: "Sunset-Verlängerung bis 19:00", en: "Sunset extension until 19:00" },
+    { de: "Inkl. Getränke & Obst", en: "Drinks & fruit incl." },
+    { de: "Schnorchelausrüstung inklusive", en: "Snorkel gear included" },
   ],
   stats: [
     { v: "100 %", l: { de: "Privat – nur Ihre Gruppe", en: "Private – just your group" } },
-    { v: "2 × 300", l: { de: "PS Doppelmotor", en: "HP twin engines" } },
-    { v: "5", l: { de: "Gäste max.", en: "Guests max." } },
+    { v: "2", l: { de: "Rümpfe – ruhig im Wasser", en: "Hulls – steady in the water" } },
+    { v: "12", l: { de: "Gäste max.", en: "Guests max." } },
   ],
   compareEyebrow: { de: "Der Unterschied", en: "The difference" },
   compareTitle: { de: "Warum Krabi Secret Islands vs. Andere", en: "Why Krabi Secret Islands vs. the rest" },
@@ -299,8 +342,8 @@ export const UI = {
   toursEyebrow: { de: "Exklusive Touren", en: "Exclusive tours" },
   toursTitle: { de: "Ihre private Route. Ihr Tempo.", en: "Your private route. Your pace." },
   toursSub: {
-    de: "Alle Touren ganztägig oder halbtägig buchbar – Preis gilt pro Boot, nicht pro Person.",
-    en: "All tours available as full or half day – price is per boat, not per person.",
+    de: "Ganztags 09:00–17:00 oder Sunset 17:00–20:00. Endpreis pro Boot für bis zu 12 Gäste, nicht pro Person.",
+    en: "Full day 09:00–17:00 or sunset 17:00–20:00. Final price per boat for up to 12 guests, not per person.",
   },
   perBoat: { de: "pro Boot", en: "per boat" },
   from: { de: "ab", en: "from" },
@@ -308,19 +351,12 @@ export const UI = {
   stops: { de: "Stopps", en: "Stops" },
   included: { de: "Inklusive", en: "Included" },
   duration: { de: "Dauer", en: "Duration" },
-  droneEyebrow: { de: "Highlight", en: "Highlight" },
-  droneTitle: { de: "4K Drohnen- & Content-Package", en: "4K drone & content package" },
-  droneText: {
-    de: "Halten Sie Ihre unvergesslichen Momente fest! Inklusive professioneller 4K Luftaufnahmen vom Boot, den Traumstränden und Lagunen. Fertig geschnitten für Instagram/TikTok oder als Rohmaterial am selben Tag direkt auf Ihr Smartphone.",
-    en: "Capture your unforgettable moments! Professional 4K aerial footage of your boat, dream beaches and lagoons. Edited and ready for Instagram/TikTok, or as raw files delivered to your phone the same day.",
+  boatEyebrow: { de: "Ihr Boot", en: "Your boat" },
+  boatTitle: { de: "Der private Power-Katamaran", en: "The private power catamaran" },
+  boatText: {
+    de: "Zwei Rümpfe, zwei Motoren, viel Platz: Unser weißer Katamaran liegt ruhiger im Wasser als ein klassisches Speedboot, hat ein großes Sonnendach, gepolsterte Sitzbänke und ein offenes Bugdeck. Für bis zu 12 Gäste – und immer nur für Ihre Gruppe.",
+    en: "Two hulls, two engines, plenty of space: our white catamaran sits steadier in the water than a classic speedboat, with a large sun roof, cushioned bench seats and an open bow deck. For up to 12 guests – and always just your group.",
   },
-  droneButton: { de: "Drohnen-Beispiele ansehen", en: "View drone samples" },
-  droneFeatures: [
-    { de: "Lizenzierter Pilot (CAAT/NBTC)", en: "Licensed pilot (CAAT/NBTC)" },
-    { de: "30–60 Sek. Reel, vertikal geschnitten", en: "30–60 sec reel, vertical edit" },
-    { de: "40+ bearbeitete Luftbilder", en: "40+ edited aerial photos" },
-    { de: "Lieferung am selben Abend", en: "Same-evening delivery" },
-  ],
   galleryEyebrow: { de: "Galerie", en: "Gallery" },
   galleryTitle: { de: "Sehen, was andere nie sehen", en: "See what others never see" },
   guideEyebrow: { de: "Insider Blog & Reiseführer", en: "Insider blog & travel guide" },
@@ -344,8 +380,8 @@ export const UI = {
     en: "Usually answered within 30 minutes. Free, no-obligation request.",
   },
   footerTagline: {
-    de: "Private Speedboat-Charter für max. 5 Gäste. Abseits der Massen.",
-    en: "Private speedboat charter for max. 5 guests. Away from the crowds.",
+    de: "Privater Katamaran-Charter für bis zu 12 Gäste. Abseits der Massen.",
+    en: "Private catamaran charter for up to 12 guests. Away from the crowds.",
   },
   imprint: { de: "Impressum", en: "Imprint" },
   privacy: { de: "Datenschutz", en: "Privacy policy" },
@@ -377,11 +413,11 @@ export const COMPARISON: {
     tag: { de: "Privat-Charter", en: "Private charter" },
     good: true,
     points: [
-      { de: "Max. 5 Gäste – nur Ihre Gruppe", en: "Max. 5 guests – only your group" },
-      { de: "Leise, saubere 4-Takt-Motoren", en: "Quiet, clean 4-stroke engines" },
-      { de: "Hardtop-Kabine mit Schatten", en: "Hardtop cabin with shade" },
-      { de: "Optionale 4K Drohnenfotos", en: "Optional 4K drone photos" },
-      { de: "Flexible Routen & geheime Spots", en: "Flexible routes & secret spots" },
+      { de: "Bis 12 Gäste – nur Ihre Gruppe", en: "Up to 12 guests – only your group" },
+      { de: "Katamaran: zwei Rümpfe, liegt ruhig im Wasser", en: "Catamaran: two hulls, steady in the water" },
+      { de: "Großes Sonnendach und gepolsterte Sitzbänke", en: "Large sun roof and cushioned bench seats" },
+      { de: "Bugdeck zum Sonnen und Fotografieren", en: "Bow deck for sunbathing and photos" },
+      { de: "Endpreis pro Boot – keine versteckten Kosten", en: "Final price per boat – no hidden costs" },
       { de: "Viel Zeit zum Schnorcheln, Schwimmen & Entspannen", en: "Plenty of time to snorkel, swim & relax" },
     ],
   },
@@ -414,386 +450,262 @@ export const COMPARISON: {
   },
 ];
 
-export type TourCategory = "classic" | "secret" | "sunset" | "fishing" | "family";
+export type TourCategory = "single" | "combo" | "sunset";
 export const TOUR_FILTERS: { id: "all" | TourCategory; label: L }[] = [
   { id: "all", label: { de: "Alle", en: "All" } },
-  { id: "classic", label: { de: "Klassiker Neu Entdeckt", en: "Classics rediscovered" } },
-  { id: "secret", label: { de: "Geheimtipps", en: "Hidden gems" } },
-  { id: "sunset", label: { de: "Sunset & Romantik", en: "Sunset & romance" } },
-  { id: "fishing", label: { de: "Angeltouren", en: "Fishing trips" } },
-  { id: "family", label: { de: "Familie", en: "Family" } },
+  { id: "single", label: { de: "Tagestouren", en: "Day trips" } },
+  { id: "combo", label: { de: "Kombi-Touren", en: "Combo trips" } },
+  { id: "sunset", label: { de: "Sunset", en: "Sunset" } },
 ];
 
-/** Departure slots used by tours and the booking calendar. */
-export type SlotId = "morning" | "midday" | "sunset" | "night";
+/** Departure slots used by tours and the booking calendar. Full-day trips 09:00–17:00, sunset trip 17:00–20:00. */
+export type SlotId = "morning" | "sunset";
 export const SLOTS: { id: SlotId; time: string; label: L }[] = [
-  { id: "morning", time: "08:00", label: { de: "Früh", en: "Early" } },
-  { id: "midday", time: "12:30", label: { de: "Mittag", en: "Midday" } },
-  { id: "sunset", time: "14:30", label: { de: "Sunset", en: "Sunset" } },
-  { id: "night", time: "18:00", label: { de: "Abend", en: "Evening" } },
+  { id: "morning", time: "09:00", label: { de: "Ganztags", en: "Full day" } },
+  { id: "sunset", time: "17:00", label: { de: "Sunset", en: "Sunset" } },
 ];
+
+/** Maximum guests on the catamaran (private charter, price per boat). */
+export const MAX_GUESTS = 12;
+
+/**
+ * Optional sunset extension of a full-day trip: back at 19:00 instead of 17:00.
+ * All prices on the website are final customer prices (THB per boat). Internal net prices are not part of the code.
+ */
+export const SUNSET_EXTENSION = {
+  price: 4800,
+  label: { de: "Sunset-Verlängerung bis 19:00", en: "Sunset extension until 19:00" } as L,
+  desc: {
+    de: "Statt um 17:00 sind Sie erst um 19:00 zurück – Sonnenuntergang auf dem Meer inklusive.",
+    en: "Back at 7 pm instead of 5 pm – sunset on the sea included.",
+  } as L,
+};
 
 export type Tour = {
   id: string;
-  kind: "island" | "fishing";
   title: L;
   short: L;
   categories: TourCategory[];
   image: string;
-  /** Price per boat (THB) for up to 5 guests. */
+  /** Final price per boat (THB) for up to MAX_GUESTS guests. */
   price: number;
   hours: number;
   duration: L;
   slots: SlotId[];
-  /** Tour-specific departure time per slot (overrides the generic SLOTS time). */
-  departures?: Partial<Record<SlotId, string>>;
-  /** Tour already includes a meal → no catering upsell. */
-  includesMeal?: boolean;
-  /** Tour already includes sparkling wine/champagne → no Sekt upsell. */
-  includesBubbly?: boolean;
+  /** Full-day trip that can be extended to 19:00 (SUNSET_EXTENSION). */
+  sunsetExtension: boolean;
   badge?: L;
   stops: string[];
   description: L;
   includes: L[];
 };
 
-const INC_BOAT: L = { de: "Privates Speedboat & Kapitän", en: "Private speedboat & captain" };
-const INC_DRINKS: L = { de: "Wasser, Softdrinks & eine Auswahl vorbereiteter Früchte", en: "Water, soft drinks & fruit" };
-const INC_SNORKEL: L = { de: "Schnorchel-Equipment gratis (bei Buchung auswählen)", en: "Snorkel gear free (select when booking)" };
+const INC_BOAT: L = { de: "Privater Power-Katamaran mit Kapitän – nur Ihre Gruppe", en: "Private power catamaran with captain – your group only" };
+const INC_DRINKS: L = { de: "Trinkwasser, Softdrinks & frisches Obst", en: "Drinking water, soft drinks & fresh fruit" };
+const INC_SNORKEL: L = { de: "Schnorchelausrüstung & Schwimmwesten", en: "Snorkel gear & life jackets" };
 const INC_RELAX: L = { de: "Zeit zum Schnorcheln, Schwimmen & Entspannen", en: "Time to snorkel, swim & relax" };
-const INC_SWIM_FISH: L = { de: "Badestopp zum Schwimmen & Abkühlen", en: "Swim stop to cool off" };
-const INC_RODS: L = { de: "Angelruten, Köder & Guide", en: "Rods, bait & fishing guide" };
-const INC_COOK: L = { de: "Fang wird für Sie zubereitet", en: "Your catch cooked for you" };
+const FULL_DAY: L = { de: "Ganztags · 09:00–17:00", en: "Full day · 09:00–17:00" };
 
 export const TOURS: Tour[] = [
   {
-    id: "4islands-sunset",
-    kind: "island",
-    title: { de: "4-Islands VIP & Sunset Special", en: "4-Islands VIP & Sunset Special" },
+    id: "4-islands",
+    title: { de: "4 Islands Tour mit dem privaten Katamaran", en: "4 Islands Tour by Private Catamaran" },
     short: {
-      de: "Die berühmten Inseln – aber dann, wenn die Massen weg sind.",
-      en: "The famous islands – but when the crowds are gone.",
+      de: "Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang – der Krabi-Klassiker ohne Gruppenboot.",
+      en: "Koh Poda, Chicken Island, Tup sandbar and Phra Nang – Krabi's classic without a group boat.",
     },
-    categories: ["classic", "sunset"],
-    image: IMG.tup,
-    price: 18500,
-    hours: 6,
-    duration: { de: "6 Std. · ab 13:00", en: "6 hrs · from 1 pm" },
-    slots: ["midday"],
-    departures: { midday: "13:00" },
-    includesBubbly: true,
+    categories: ["single"],
+    image: IMG.poda,
+    price: 16800,
+    hours: 8,
+    duration: FULL_DAY,
+    slots: ["morning"],
+    sunsetExtension: true,
     badge: { de: "Bestseller", en: "Bestseller" },
     stops: ["Koh Poda", "Chicken Island", "Tup Sandbank", "Phra Nang Cave"],
     description: {
-      de: "Wir starten, wenn die Gruppenboote zurückfahren. Sie laufen bei Ebbe über die Tup-Sandbank, schnorcheln an Chicken Island und genießen den Sonnenuntergang vor den Kalksteinfelsen von Phra Nang – mit gekühltem Prosecco an Bord.",
-      en: "We depart as the group boats head home. Walk the Tup sandbar at low tide, snorkel at Chicken Island and watch the sunset in front of Phra Nang's limestone cliffs – with chilled prosecco on board.",
-    },
-    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, { de: "Sunset-Prosecco", en: "Sunset prosecco" }, INC_SNORKEL],
-  },
-  {
-    id: "plankton-night",
-    kind: "island",
-    title: { de: "Night Glow – Leuchtendes Plankton per Speedboat", en: "Night Glow – Bioluminescent Plankton by Speedboat" },
-    short: {
-      de: "Nachts im leuchtenden Meer schwimmen – jede Bewegung funkelt blau.",
-      en: "Swim in the glowing sea at night – every movement sparkles blue.",
-    },
-    categories: ["sunset", "secret", "family"],
-    image: IMG.plankton,
-    price: 14500,
-    hours: 4,
-    duration: { de: "4 Std. · ab 18:00", en: "4 hrs · from 6 pm" },
-    slots: ["night"],
-    departures: { night: "18:00" },
-    badge: { de: "Magisch", en: "Magical" },
-    stops: ["Ao Nang Bay", "Dunkle Bucht bei Koh Poda", "Koh Hong (Krabi)"],
-    description: {
-      de: "Nach Einbruch der Dunkelheit bringt Sie unser privates Speedboat in eine abgelegene Bucht ohne Lichtverschmutzung. Wir schalten Motor und Lichter aus – und sobald Sie vom Boot ins warme Wasser gleiten, leuchtet biolumineszentes Plankton bei jeder Bewegung blau auf. Über Ihnen der Sternenhimmel, um Sie herum das funkelnde Meer. Am intensivsten rund um Neumond.",
-      en: "After dark, our private speedboat takes you to a secluded bay free of light pollution. We switch off engine and lights – and as soon as you slip from the boat into the warm water, bioluminescent plankton glows blue with every movement. Stars above, a sparkling sea around you. Most intense around new moon.",
-    },
-    includes: [
-      INC_BOAT,
-      INC_RELAX,
-      { de: "Schwimm- & Schnorchelstopp im leuchtenden Plankton", en: "Swim & snorkel stop in the glowing plankton" },
-      { de: "Rettungswesten mit Licht & Badeleiter", en: "Life vests with lights & boarding ladder" },
-      { de: "Handtücher, Snacks & Getränke", en: "Towels, snacks & drinks" },
-    ],
-  },
-  {
-    id: "sunset-glow-combo",
-    kind: "island",
-    title: { de: "Sunset & Night Glow Kombi", en: "Sunset & Night Glow Combo" },
-    short: {
-      de: "Erst Sonnenuntergang vor Phra Nang, dann Schwimmen im leuchtenden Plankton.",
-      en: "First sunset at Phra Nang, then a swim in glowing plankton.",
-    },
-    categories: ["sunset", "secret"],
-    image: IMG.railay,
-    price: 19500,
-    hours: 6,
-    duration: { de: "6 Std. · ab 15:30", en: "6 hrs · from 3:30 pm" },
-    slots: ["sunset"],
-    departures: { sunset: "15:30" },
-    includesBubbly: true,
-    badge: { de: "Neu", en: "New" },
-    stops: ["Koh Poda", "Phra Nang Bay", "Dunkle Bucht · Plankton"],
-    description: {
-      de: "Das Beste aus Tag und Nacht: Baden an Koh Poda am späten Nachmittag, Sonnenuntergang mit Prosecco vor den Felsen von Phra Nang und nach Einbruch der Dunkelheit der Höhepunkt – Schwimmen im leuchtenden Plankton, nur Sie und Ihre Gruppe.",
-      en: "The best of day and night: a late-afternoon swim at Koh Poda, sunset with prosecco off the Phra Nang cliffs and after dark the highlight – swimming in glowing plankton, just you and your group.",
-    },
-    includes: [INC_BOAT, INC_RELAX, { de: "Sunset-Prosecco", en: "Sunset prosecco" }, { de: "Schwimm- & Schnorchelstopp im leuchtenden Plankton", en: "Swim & snorkel stop in the glowing plankton" }, INC_DRINKS],
-  },
-  {
-    id: "hong-lagoons",
-    kind: "island",
-    title: { de: "Hong Island Secret Lagoons & Hidden Bays", en: "Hong Island Secret Lagoons & Hidden Bays" },
-    short: {
-      de: "Smaragdgrüne Lagunen und Buchten, die kein Gruppenboot anfährt.",
-      en: "Emerald lagoons and bays no group boat visits.",
-    },
-    categories: ["secret", "classic"],
-    image: IMG.hong,
-    price: 21500,
-    hours: 7,
-    duration: { de: "7 Std. · ab 08:00", en: "7 hrs · from 8 am" },
-    slots: ["morning"],
-    stops: ["Koh Hong", "Koh Lao Lading", "Koh Pakbia"],
-    description: {
-      de: "Früh am Morgen gehört die Hong-Lagune Ihnen. Danach geht's zur winzigen Bucht von Koh Lao Lading und zu den Doppelstränden von Koh Pakbia – ideal für ein langes Schwimm- und Schnorchelpicknick.",
-      en: "Early in the morning, Hong Lagoon belongs to you. Then on to the tiny cove of Koh Lao Lading and the twin beaches of Koh Pakbia – perfect for a long swim and snorkel picnic.",
+      de: "Die berühmtesten Inseln vor Ao Nang, aber in Ihrem Tempo: Baden am weißen Strand von Koh Poda, Schnorcheln am Riff von Chicken Island, bei Ebbe zu Fuß über die Tup-Sandbank und zum Abschluss die Höhle und der Strand von Phra Nang. Kurze Wege, viel Zeit im Wasser.",
+      en: "The most famous islands off Ao Nang, at your own pace: swim at Koh Poda's white beach, snorkel the reef at Chicken Island, walk the Tup sandbar at low tide and finish at Phra Nang's cave and beach. Short hops, lots of time in the water.",
     },
     includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
   },
   {
-    id: "phang-nga-uncharted",
-    kind: "island",
-    title: { de: "Uncharted Phang Nga & Secret Islands", en: "Uncharted Phang Nga & Secret Islands" },
+    id: "4-islands-sunset",
+    title: { de: "4 Islands Sunset Tour", en: "4 Islands Sunset Tour" },
     short: {
-      de: "Koh Roi, Koh Kudu, Koh Nok – 100 % abseits der Massen.",
-      en: "Koh Roi, Koh Kudu, Koh Nok – 100% off the beaten path.",
-    },
-    categories: ["secret"],
-    image: IMG.roi,
-    price: 26000,
-    hours: 8.5,
-    duration: { de: "8,5 Std. · ab 08:00", en: "8.5 hrs · from 8 am" },
-    slots: ["morning"],
-    badge: { de: "100 % Geheimtipp", en: "100% hidden gem" },
-    stops: ["Koh Roi", "Koh Kudu", "Koh Nok"],
-    description: {
-      de: "Unsere Expedition in die nördliche Phang-Nga-Bucht: Schwimmen Sie bei Flut durch den Felstunnel in die versteckte Lagune von Koh Roi, entdecken Sie das Kudu-Hong und picknicken Sie allein am Strand von Koh Nok.",
-      en: "Our expedition into northern Phang Nga Bay: swim through the rock tunnel into Koh Roi's hidden lagoon at high tide, explore the Kudu hong and picnic alone on Koh Nok's beach.",
-    },
-    includes: [INC_BOAT, INC_RELAX, INC_DRINKS],
-  },
-  {
-    id: "phi-phi-early-bird",
-    kind: "island",
-    title: { de: "Phi Phi Early Bird – vor allen anderen", en: "Phi Phi Early Bird – before everyone else" },
-    short: {
-      de: "Maya Bay, Pileh-Lagune und Bamboo Island im ersten Morgenlicht.",
-      en: "Maya Bay, Pileh Lagoon and Bamboo Island in the first morning light.",
-    },
-    categories: ["classic"],
-    image: IMG.maya,
-    price: 28500,
-    hours: 8,
-    duration: { de: "8 Std. · ab 07:00", en: "8 hrs · from 7 am" },
-    slots: ["morning"],
-    departures: { morning: "07:00" },
-    badge: { de: "Neu", en: "New" },
-    stops: ["Maya Bay", "Pileh Lagoon", "Viking Cave", "Bamboo Island"],
-    description: {
-      de: "Abfahrt um 07:00 – wir erreichen Maya Bay, bevor die Fähren ankommen. Schwimmen in der türkisen Pileh-Lagune, vorbei an der Viking Cave und Mittagspause am weißen Strand von Bamboo Island.",
-      en: "Departing at 7 am, we reach Maya Bay before the ferries arrive. Swim in turquoise Pileh Lagoon, pass Viking Cave and take a lunch break on Bamboo Island's white beach.",
-    },
-    includes: [INC_BOAT, INC_RELAX, INC_SNORKEL, INC_DRINKS],
-  },
-  {
-    id: "koh-rok-safari",
-    kind: "island",
-    title: { de: "Koh Rok & Koh Haa Schnorchel-Safari", en: "Koh Rok & Koh Haa Snorkel Safari" },
-    short: {
-      de: "Die klarsten Riffe der Andamanensee – Sichtweiten bis 25 m.",
-      en: "The clearest reefs of the Andaman Sea – visibility up to 25 m.",
-    },
-    categories: ["secret", "family"],
-    image: IMG.reef,
-    price: 32000,
-    hours: 9,
-    duration: { de: "9 Std. · ab 07:30", en: "9 hrs · from 7:30 am" },
-    slots: ["morning"],
-    departures: { morning: "07:30" },
-    includesMeal: true,
-    stops: ["Koh Haa", "Koh Rok Nai", "Koh Rok Nok"],
-    description: {
-      de: "Die lange Fahrt lohnt sich: Schildkröten, Clownfische und Korallengärten an den Zwillingsinseln Koh Rok, dazu die Kalksteintürme von Koh Haa mit ihrer Unterwasser-Lagune.",
-      en: "The long ride pays off: turtles, clownfish and coral gardens at the twin Koh Rok islands, plus the limestone towers of Koh Haa with their underwater lagoon.",
-    },
-    includes: [INC_BOAT, INC_RELAX, INC_SNORKEL, { de: "Thai-Lunch an Bord", en: "Thai lunch on board" }],
-  },
-  {
-    id: "james-bond-bay",
-    kind: "island",
-    title: { de: "James Bond Island & Phang Nga Bay Privat", en: "James Bond Island & Phang Nga Bay Private" },
-    short: {
-      de: "Die Ikone der Bucht – ohne Touristenschlange.",
-      en: "The bay's icon – without the tourist queues.",
-    },
-    categories: ["classic", "family"],
-    image: IMG.jamesBond,
-    price: 24000,
-    hours: 8,
-    duration: { de: "8 Std. · ab 08:00", en: "8 hrs · from 8 am" },
-    slots: ["morning"],
-    stops: ["Khao Phing Kan", "Koh Panyee", "Mangroven"],
-    description: {
-      de: "Wir fahren entgegen der Gruppenroute: zuerst die Mangrovenküste, dann das schwimmende Dorf Koh Panyee und James Bond Island am Nachmittag, wenn es ruhig wird.",
-      en: "We run the route in reverse: first the mangrove coast, then the floating village of Koh Panyee and James Bond Island in the afternoon when it gets quiet.",
-    },
-    includes: [INC_BOAT, INC_RELAX, INC_DRINKS],
-  },
-  {
-    id: "railay-escape",
-    kind: "island",
-    title: { de: "Railay & Phra Nang Half-Day Escape", en: "Railay & Phra Nang Half-Day Escape" },
-    short: {
-      de: "Kurz, intensiv, perfekt für den Anreisetag.",
-      en: "Short, intense, perfect for your arrival day.",
-    },
-    categories: ["classic", "family"],
-    image: IMG.railay,
-    price: 11500,
-    hours: 4,
-    duration: { de: "4 Std. · flexibel", en: "4 hrs · flexible" },
-    slots: ["morning", "midday", "sunset"],
-    stops: ["Railay West", "Phra Nang Cave", "Koh Poda"],
-    description: {
-      de: "Vier Stunden voller Highlights: die Kletterfelsen von Railay, die Höhle von Phra Nang und ein Badestopp an Koh Poda – ideal mit Kindern oder als Einstieg.",
-      en: "Four hours packed with highlights: Railay's climbing cliffs, Phra Nang cave and a swim stop at Koh Poda – ideal with kids or as a first taste.",
-    },
-    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
-  },
-  {
-    id: "sunset-dinner",
-    kind: "island",
-    title: { de: "Sunset Romance & Dinner an Bord", en: "Sunset Romance & Dinner on Board" },
-    short: {
-      de: "Champagner, Sonnenuntergang und ein Candle-Light-Dinner auf dem Meer.",
-      en: "Champagne, sunset and a candle-light dinner at sea.",
+      de: "Drei Stunden am späten Nachmittag – Baden, dann Sonnenuntergang vor den Kalksteinfelsen.",
+      en: "Three late-afternoon hours – a swim, then sunset in front of the limestone cliffs.",
     },
     categories: ["sunset"],
-    image: IMG.dinner,
-    price: 16500,
-    hours: 4,
-    duration: { de: "4 Std. · ab 15:30", en: "4 hrs · from 3:30 pm" },
+    image: IMG.sunsetCat,
+    price: 8400,
+    hours: 3,
+    duration: { de: "3 Std. · 17:00–20:00", en: "3 hrs · 17:00–20:00" },
     slots: ["sunset"],
-    departures: { sunset: "15:30" },
-    includesMeal: true,
-    includesBubbly: true,
-    badge: { de: "Für Paare", en: "For couples" },
-    stops: ["Koh Poda", "Phra Nang Bay"],
+    sunsetExtension: false,
+    badge: { de: "Kurz & günstig", en: "Short & great value" },
+    stops: ["Koh Poda", "Chicken Island", "Phra Nang Bay"],
     description: {
-      de: "Die romantischste Art, Krabi zu erleben: Ankern vor Phra Nang, Champagner zum Sonnenuntergang und ein Dinner an Bord unter Sternen. Perfekt für Anträge und Jahrestage.",
-      en: "The most romantic way to experience Krabi: anchor off Phra Nang, champagne at sunset and a dinner on board under the stars. Perfect for proposals and anniversaries.",
+      de: "Wenn die Gruppenboote zurück sind, fahren wir los: ein Badestopp bei Koh Poda, vorbei an Chicken Island und den Sonnenuntergang erleben Sie vor den Felsen von Phra Nang. Ideal für den Anreisetag oder als romantischer Abend zu zweit.",
+      en: "We set off when the group boats are back: a swim stop at Koh Poda, past Chicken Island and the sunset in front of Phra Nang's cliffs. Ideal on arrival day or as a romantic evening for two.",
     },
-    includes: [INC_BOAT, INC_RELAX, { de: "Flasche Champagner", en: "Bottle of champagne" }, { de: "Dinner an Bord", en: "dinner on board" }],
+    includes: [INC_BOAT, INC_DRINKS, INC_SNORKEL],
   },
   {
-    id: "family-sandbars",
-    kind: "island",
-    title: { de: "Family Fun Day – Sandbänke & Schildkröten", en: "Family Fun Day – Sandbars & Turtles" },
+    id: "hong-island",
+    title: { de: "Hong Island Tour mit dem privaten Katamaran", en: "Hong Island Tour by Private Catamaran" },
     short: {
-      de: "Kurze Fahrten, flache Buchten, viel Schatten – für kleine Entdecker.",
-      en: "Short rides, shallow bays, lots of shade – for little explorers.",
+      de: "Die smaragdgrüne Lagune von Koh Hong und die stillen Buchten ringsum.",
+      en: "Koh Hong's emerald lagoon and the quiet bays around it.",
     },
-    categories: ["family"],
-    image: IMG.family,
-    price: 15500,
-    hours: 6,
-    duration: { de: "6 Std. · ab 09:00", en: "6 hrs · from 9 am" },
-    slots: ["morning", "midday"],
-    departures: { morning: "09:00" },
-    stops: ["Tup Sandbank", "Chicken Island", "Koh Poda"],
-    description: {
-      de: "Die vorgeschriebenen Schwimmwesten sind an Bord, Schnorchelmasken stellen wir kostenlos zur Verfügung – bitte bei der Buchung ankreuzen. Wir wählen Buchten mit flachem Einstieg und planen Pausen nach Ihrem Rhythmus.",
-      en: "The mandatory life jackets are on board, and we provide snorkel masks free of charge – please tick them when booking. We choose bays with shallow entry and plan breaks to your rhythm.",
-    },
-    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, { de: "Schwimmwesten an Bord", en: "Life jackets on board" }, INC_SNORKEL],
-  },
-  {
-    id: "fishing-reef-half",
-    kind: "fishing",
-    title: { de: "Riff-Angeln Halbtags", en: "Half-Day Reef Fishing" },
-    short: {
-      de: "Zackenbarsch, Snapper & Makrele an den Riffen vor Krabi.",
-      en: "Grouper, snapper & mackerel on the reefs off Krabi.",
-    },
-    categories: ["fishing", "family"],
-    image: IMG.fishReef,
-    price: 13500,
-    hours: 4,
-    duration: { de: "4 Std. · flexibel", en: "4 hrs · flexible" },
-    slots: ["morning", "midday"],
-    stops: ["Koh Yawasam", "Koh Dam Riff"],
-    description: {
-      de: "Ideal für Einsteiger und Familien: Bottom-Fishing und leichtes Jiggen an fischreichen Riffen, keine 30 Minuten vom Hafen. Unser Guide zeigt Ihnen jeden Handgriff.",
-      en: "Ideal for beginners and families: bottom fishing and light jigging on rich reefs, less than 30 minutes from the pier. Our guide shows you every move.",
-    },
-    includes: [INC_BOAT, INC_SWIM_FISH, INC_RODS, INC_DRINKS],
-  },
-  {
-    id: "fishing-deep-sea",
-    kind: "fishing",
-    title: { de: "Deep Sea & Trolling Ganztags", en: "Full-Day Deep Sea & Trolling" },
-    short: {
-      de: "Königsmakrele, Barrakuda & Thun – Big-Game in der Andamanensee.",
-      en: "King mackerel, barracuda & tuna – big game in the Andaman Sea.",
-    },
-    categories: ["fishing"],
-    image: IMG.deepSea,
-    price: 29500,
-    hours: 9,
-    duration: { de: "9 Std. · ab 07:00", en: "9 hrs · from 7 am" },
+    categories: ["single"],
+    image: IMG.hong,
+    price: 20400,
+    hours: 8,
+    duration: FULL_DAY,
     slots: ["morning"],
-    departures: { morning: "07:00" },
-    includesMeal: true,
-    badge: { de: "Big Game", en: "Big game" },
-    stops: ["Koh Phi Phi Außenriffe", "Hin Klang", "Trolling-Route"],
+    sunsetExtension: true,
+    stops: ["Koh Hong Lagoon", "Hong Beach", "Koh Lao Lading", "Koh Pakbia"],
     description: {
-      de: "Mit Trolling-Ausrüstung und Popping-Ruten fahren wir zu den Außenriffen von Phi Phi. Catch & Release oder Sie nehmen Ihren Fang mit – Ihr Hotelkoch freut sich.",
-      en: "With trolling gear and popping rods we head to the outer reefs of Phi Phi. Catch & release, or take your catch home – your hotel chef will be delighted.",
+      de: "Mit dem Katamaran in die Hong-Lagune, umringt von senkrechten Felswänden. Danach Schnorcheln am Hong Beach, die winzige Bucht von Koh Lao Lading und die Doppelstrände von Koh Pakbia – mit Pausen, so lange Sie möchten.",
+      en: "By catamaran into Hong Lagoon, ringed by sheer rock walls. Then snorkelling at Hong Beach, the tiny cove of Koh Lao Lading and the twin beaches of Koh Pakbia – with breaks as long as you like.",
     },
-    includes: [INC_BOAT, INC_SWIM_FISH, { de: "Profi-Trolling-Ausrüstung", en: "Pro trolling gear" }, INC_RODS, { de: "Thai-Lunch an Bord", en: "Thai lunch on board" }],
+    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
   },
   {
-    id: "fishing-night-squid",
-    kind: "fishing",
-    title: { de: "Nacht-Tintenfischangeln", en: "Night Squid Fishing" },
+    id: "phi-phi",
+    title: { de: "Phi Phi Island Tour mit dem privaten Katamaran", en: "Phi Phi Island Tour by Private Catamaran" },
     short: {
-      de: "Unter Lampen auf dem Meer – Thai-Tradition zum Mitmachen.",
-      en: "Under lamps at sea – a Thai tradition to join in.",
+      de: "Maya Bay, Pileh-Lagune und Bamboo Island – ab Ao Nang, privat für bis zu 12 Gäste.",
+      en: "Maya Bay, Pileh Lagoon and Bamboo Island – from Ao Nang, private for up to 12 guests.",
     },
-    categories: ["fishing", "family"],
-    image: IMG.squid,
-    price: 12500,
-    hours: 4,
-    duration: { de: "4 Std. · ab 18:00", en: "4 hrs · from 6 pm" },
-    slots: ["night"],
-    includesMeal: true,
-    stops: ["Ao Nang Bay"],
+    categories: ["single"],
+    image: IMG.maya,
+    price: 22800,
+    hours: 8,
+    duration: FULL_DAY,
+    slots: ["morning"],
+    sunsetExtension: true,
+    stops: ["Maya Bay", "Pileh Lagoon", "Viking Cave", "Bamboo Island"],
     description: {
-      de: "Wenn es dunkel wird, locken grüne Lampen die Tintenfische an. Mit einfachen Handleinen fangen Sie Ihr Abendessen – das wir direkt an Bord für Sie grillen.",
-      en: "When it gets dark, green lamps attract the squid. With simple hand lines you catch your dinner – which we grill for you right on board.",
+      de: "Über die offene Andamanensee nach Phi Phi: Maya Bay, Schwimmen in der türkisen Pileh-Lagune, vorbei an der Viking Cave und Strandpause am weißen Sand von Bamboo Island. Der Katamaran liegt ruhig im Wasser – angenehm auch bei längerer Überfahrt.",
+      en: "Across the open Andaman Sea to Phi Phi: Maya Bay, a swim in turquoise Pileh Lagoon, past Viking Cave and a beach break on Bamboo Island's white sand. The catamaran sits steady in the water – comfortable on the longer crossing too.",
     },
-    includes: [INC_BOAT, INC_RODS, INC_COOK, INC_DRINKS],
+    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
+  },
+  {
+    id: "4-islands-hong",
+    title: { de: "Kombi: 4 Islands + Hong Island", en: "Combo: 4 Islands + Hong Island" },
+    short: {
+      de: "Die zwei beliebtesten Touren Krabis an einem Tag.",
+      en: "Krabi's two most popular trips in one day.",
+    },
+    categories: ["combo"],
+    image: IMG.tup,
+    price: 24000,
+    hours: 8,
+    duration: FULL_DAY,
+    slots: ["morning"],
+    sunsetExtension: true,
+    badge: { de: "Beliebte Kombi", en: "Popular combo" },
+    stops: ["Koh Hong Lagoon", "Koh Pakbia", "Tup Sandbank", "Chicken Island", "Koh Poda", "Phra Nang Cave"],
+    description: {
+      de: "Vormittags die Hong-Lagune und Koh Pakbia, nachmittags die 4 Islands: Tup-Sandbank, Chicken Island, Koh Poda und Phra Nang. Möglich, weil ein privater Katamaran nicht auf andere Gäste wartet.",
+      en: "Hong Lagoon and Koh Pakbia in the morning, the 4 Islands in the afternoon: Tup sandbar, Chicken Island, Koh Poda and Phra Nang. Possible because a private catamaran waits for no one else.",
+    },
+    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
+  },
+  {
+    id: "4-islands-phi-phi",
+    title: { de: "Kombi: 4 Islands + Phi Phi", en: "Combo: 4 Islands + Phi Phi" },
+    short: {
+      de: "Phi Phi am Vormittag, die Inseln vor Ao Nang auf dem Rückweg.",
+      en: "Phi Phi in the morning, the islands off Ao Nang on the way back.",
+    },
+    categories: ["combo"],
+    image: IMG.bamboo,
+    price: 26400,
+    hours: 8,
+    duration: FULL_DAY,
+    slots: ["morning"],
+    sunsetExtension: true,
+    stops: ["Maya Bay", "Pileh Lagoon", "Bamboo Island", "Chicken Island", "Koh Poda", "Phra Nang Cave"],
+    description: {
+      de: "Erst nach Phi Phi zu Maya Bay, Pileh-Lagune und Bamboo Island, auf dem Rückweg Badestopps an Chicken Island, Koh Poda und Phra Nang. Zwei Tagestouren an einem Tag, ohne Hotelwechsel und ohne Gruppenboot.",
+      en: "First to Phi Phi for Maya Bay, Pileh Lagoon and Bamboo Island, then swim stops at Chicken Island, Koh Poda and Phra Nang on the way back. Two day trips in one, no group boat.",
+    },
+    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
+  },
+  {
+    id: "phi-phi-hong",
+    title: { de: "Kombi: Phi Phi + Hong Island", en: "Combo: Phi Phi + Hong Island" },
+    short: {
+      de: "Zwei Lagunen-Highlights: Pileh auf Phi Phi und die Hong-Lagune.",
+      en: "Two lagoon highlights: Pileh on Phi Phi and Hong Lagoon.",
+    },
+    categories: ["combo"],
+    image: IMG.pileh,
+    price: 33600,
+    hours: 8,
+    duration: FULL_DAY,
+    slots: ["morning"],
+    sunsetExtension: true,
+    stops: ["Maya Bay", "Pileh Lagoon", "Bamboo Island", "Koh Hong Lagoon", "Hong Beach"],
+    description: {
+      de: "Die große Inselrunde: Maya Bay, Pileh-Lagune und Bamboo Island im Süden, danach quer zur Hong-Lagune im Norden. Viel Strecke, die der Katamaran ruhig und zügig zurücklegt.",
+      en: "The grand island loop: Maya Bay, Pileh Lagoon and Bamboo Island in the south, then across to Hong Lagoon in the north. A lot of distance, covered smoothly and quickly by the catamaran.",
+    },
+    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
+  },
+  {
+    id: "james-bond-hong",
+    title: { de: "Kombi: James Bond Island + Hong Island", en: "Combo: James Bond Island + Hong Island" },
+    short: {
+      de: "Die Felsnadel aus dem Bond-Film und die Hong-Lagune an einem Tag.",
+      en: "The rock needle from the Bond film and Hong Lagoon in one day.",
+    },
+    categories: ["combo"],
+    image: IMG.jamesBond,
+    price: 33600,
+    hours: 8,
+    duration: FULL_DAY,
+    slots: ["morning"],
+    sunsetExtension: true,
+    stops: ["James Bond Island (Khao Phing Kan)", "Phang Nga Bay", "Koh Hong Lagoon", "Hong Beach"],
+    description: {
+      de: "In die Phang-Nga-Bucht zu James Bond Island mit der berühmten Felsnadel Koh Tapu, durch die Kalksteinlandschaft der Bucht und danach zur Hong-Lagune zum Schwimmen und Schnorcheln.",
+      en: "Into Phang Nga Bay to James Bond Island and its famous rock needle Koh Tapu, through the bay's limestone landscape and then to Hong Lagoon for a swim and snorkel.",
+    },
+    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
+  },
+  {
+    id: "koh-rok-koh-ha",
+    title: { de: "Koh Rok + Koh Ha Schnorcheltour", en: "Koh Rok + Koh Ha Snorkel Trip" },
+    short: {
+      de: "Die klarsten Riffe der Andamanensee – nur in der Saison (16. Nov bis 15. Mai).",
+      en: "The clearest reefs of the Andaman Sea – in season only (16 Nov to 15 May).",
+    },
+    categories: ["single"],
+    image: IMG.kohRok,
+    price: 46800,
+    hours: 8,
+    duration: FULL_DAY,
+    slots: ["morning"],
+    sunsetExtension: true,
+    badge: { de: "Premium", en: "Premium" },
+    stops: ["Koh Ha", "Koh Rok Nai", "Koh Rok Nok"],
+    description: {
+      de: "Die weiteste Tour: zu den Kalksteintürmen von Koh Ha und den Zwillingsinseln Koh Rok im Mu Ko Lanta Nationalpark. Korallengärten, Schildkröten mit Glück und Wasser, so klar wie sonst kaum vor Krabi.",
+      en: "Our longest trip: to the limestone towers of Koh Ha and the twin islands of Koh Rok in Mu Ko Lanta National Park. Coral gardens, turtles if you're lucky and water clearer than almost anywhere off Krabi.",
+    },
+    includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
   },
 ];
 
 export type GalleryCat = "drone" | "secret" | "underwater";
 export const GALLERY_TABS: { id: "all" | GalleryCat; label: L }[] = [
   { id: "all", label: { de: "Alle", en: "All" } },
-  { id: "drone", label: { de: "Drohnen-Aufnahmen", en: "Drone shots" } },
+  { id: "drone", label: { de: "Von oben", en: "From above" } },
   { id: "secret", label: { de: "Geheime Inseln", en: "Secret islands" } },
   { id: "underwater", label: { de: "Unterwasser/Schnorcheln", en: "Underwater/snorkeling" } },
 ];
@@ -808,16 +720,16 @@ export type GalleryItem = {
 };
 
 export const GALLERY: GalleryItem[] = [
-  { id: "g1", cat: "drone", src: IMG.sandbar, title: { de: "Tup-Sandbank bei Ebbe", en: "Tup sandbar at low tide" }, tall: true },
-  { id: "g2", cat: "secret", src: IMG.cliffs, title: { de: "Koh Roi – versteckte Lagune", en: "Koh Roi – hidden lagoon" } },
-  { id: "g3", cat: "secret", src: IMG.kudu, title: { de: "Koh Kudu – zum Himmel offene Höhle", en: "Koh Kudu – sky-open cave" }, tall: true },
-  { id: "g4", cat: "underwater", src: IMG.snorkel, title: { de: "Riff-Schnorcheln mit Meeresschildkröte", en: "Reef snorkeling with a sea turtle" } },
-  { id: "g5", cat: "drone", src: IMG.droneAerial, title: { de: "Private Bucht von oben", en: "Private bay from above" } },
-  { id: "g6", cat: "secret", src: IMG.maya, title: { de: "Maya Bay – vor allen anderen", en: "Maya Bay – before everyone else" }, tall: true },
-  { id: "g7", cat: "underwater", src: IMG.snorkel2, title: { de: "Schnorcheln direkt vom privaten Boot", en: "Snorkeling straight from the private boat" } },
-  { id: "g8", cat: "secret", src: IMG.hong, title: { de: "Hong-Lagune", en: "Hong Lagoon" } },
-  { id: "g9", cat: "drone", src: IMG.boat, title: { de: "Ihr privates Boot-Setup", en: "Your private boat setup" } },
-  { id: "g10", cat: "secret", src: IMG.poda, title: { de: "Koh Poda – Traumstrand", en: "Koh Poda – dream beach" } },
+  { id: "g1", cat: "drone", src: IMG.tup, title: { de: "Tup-Sandbank bei Ebbe", en: "Tup sandbar at low tide" }, tall: true },
+  { id: "g2", cat: "secret", src: IMG.hong, title: { de: "Mit dem Katamaran in die Hong-Lagune", en: "By catamaran into Hong Lagoon" } },
+  { id: "g3", cat: "secret", src: IMG.jamesBond, title: { de: "James Bond Island", en: "James Bond Island" }, tall: true },
+  { id: "g4", cat: "underwater", src: IMG.kohRok, title: { de: "Schnorcheln bei Koh Rok", en: "Snorkelling at Koh Rok" } },
+  { id: "g5", cat: "drone", src: IMG.poda, title: { de: "Koh Poda – Traumstrand", en: "Koh Poda – dream beach" } },
+  { id: "g6", cat: "secret", src: IMG.maya, title: { de: "Maya Bay auf Phi Phi", en: "Maya Bay on Phi Phi" }, tall: true },
+  { id: "g7", cat: "underwater", src: IMG.pileh, title: { de: "Sprung in die Pileh-Lagune", en: "Jumping into Pileh Lagoon" } },
+  { id: "g8", cat: "secret", src: IMG.sunsetCat, title: { de: "Sonnenuntergang vor Phra Nang", en: "Sunset at Phra Nang" } },
+  { id: "g9", cat: "drone", src: IMG.boatLounge, title: { de: "Lounge im Heck des Katamarans", en: "Rear lounge of the catamaran" } },
+  { id: "g10", cat: "secret", src: IMG.bamboo, title: { de: "Bamboo Island", en: "Bamboo Island" } },
 ];
 
 export type Article = {
@@ -1015,24 +927,31 @@ export const FAQ: { q: L; a: L }[] = [
     },
   },
   {
-    q: { de: "Warum maximal 5 Gäste?", en: "Why a maximum of 5 guests?" },
+    q: { de: "Wie viele Gäste passen auf den Katamaran?", en: "How many guests fit on the catamaran?" },
     a: {
-      de: "Weil echte Privatsphäre und Komfort nur mit wenigen Gästen funktionieren. Jeder hat genug Platz an Bord, das Boot bleibt ruhig und wir erreichen flache Buchten, in die große Boote nicht fahren können.",
-      en: "Because real privacy and comfort only work with few guests. Everyone has plenty of room on board, the boat stays calm and we reach shallow bays big boats can't enter.",
+      de: "Bis zu 12 Gäste. Der Preis gilt pro Boot, nicht pro Person – mit Familie oder Freunden wird es pro Kopf also deutlich günstiger. Es fährt immer nur Ihre Gruppe mit.",
+      en: "Up to 12 guests. The price is per boat, not per person – with family or friends it gets much cheaper per head. Only your group is on board.",
     },
   },
   {
-    q: { de: "Ist das Drohnenfliegen legal und genehmigt?", en: "Is drone flying legal and permitted?" },
+    q: { de: "Wie lange dauern die Touren?", en: "How long are the tours?" },
     a: {
-      de: "Ja. Unser Pilot ist bei CAAT und NBTC registriert, versichert und kennt die Nationalpark-Regeln. Sie müssen sich um nichts kümmern – eigene Drohnen bitte vorher mit uns abstimmen.",
-      en: "Yes. Our pilot is registered with CAAT and NBTC, insured and knows the national park rules. You don't need to arrange anything – please check with us before bringing your own drone.",
+      de: "Alle Tagestouren und Kombi-Touren dauern von 09:00 bis 17:00. Gegen Aufpreis von 4.800 THB verlängern Sie bis 19:00 und erleben den Sonnenuntergang auf dem Meer. Die 4 Islands Sunset Tour läuft von 17:00 bis 20:00.",
+      en: "All day trips and combo trips run from 9 am to 5 pm. For 4,800 THB extra you can extend until 7 pm and watch the sunset at sea. The 4 Islands Sunset Tour runs from 5 pm to 8 pm.",
+    },
+  },
+  {
+    q: { de: "Was ist im Preis enthalten?", en: "What is included in the price?" },
+    a: {
+      de: "Der private Katamaran mit Kapitän für Ihre Gruppe, Trinkwasser, Softdrinks und frisches Obst, Schnorchelausrüstung und Schwimmwesten. Nicht enthalten sind die Eintrittsgebühren der Nationalparks, die vor Ort direkt bei den Rangern bezahlt werden.",
+      en: "The private catamaran with captain for your group, drinking water, soft drinks and fresh fruit, snorkel gear and life jackets. National park entrance fees are not included; they are paid on site directly to the rangers.",
     },
   },
   {
     q: { de: "Wie sicher sind die Touren?", en: "How safe are the tours?" },
     a: {
-      de: "Unsere Boote sind vom Marine Department zugelassen, mit zwei Motoren, Rettungswesten (auch für Kinder), Erste-Hilfe-Set, GPS und Marinefunk ausgestattet. Unsere Kapitäne kennen die Andamanensee und ihre Gezeiten genau.",
-      en: "Our boats are Marine Department licensed, with twin engines, life jackets (incl. kids' sizes), first-aid kit, GPS and marine radio. Our captains know the Andaman Sea and its tides inside out.",
+      de: "Unser Katamaran ist vom Marine Department zugelassen, hat zwei Motoren, Rettungswesten (auch für Kinder), Erste-Hilfe-Set, GPS und Marinefunk an Bord. Durch die zwei Rümpfe liegt er ruhiger im Wasser als ein Einrumpfboot. Unsere Kapitäne kennen die Andamanensee und ihre Gezeiten genau.",
+      en: "Our catamaran is Marine Department licensed, with twin engines, life jackets (incl. kids' sizes), first-aid kit, GPS and marine radio on board. With two hulls it sits steadier in the water than a monohull. Our captains know the Andaman Sea and its tides inside out.",
     },
   },
   {
@@ -1052,23 +971,22 @@ export const FAQ: { q: L; a: L }[] = [
   {
     q: { de: "Sind die Touren für Kinder und Senioren geeignet?", en: "Are the tours suitable for kids and seniors?" },
     a: {
-      de: "Absolut. Das Boot hat eine stabile Einstiegsleiter, Sitzbank, bequeme Bootssessel und Schatten. Tempo und Wellengang passen wir an Ihre Gruppe an.",
-      en: "Absolutely. The boat has a sturdy boarding ladder, a bench seat, comfortable boat chairs and shade. We adjust speed and route to your group.",
+      de: "Absolut. Der Katamaran liegt stabil im Wasser, hat gepolsterte Sitzbänke, einen Tisch im Heck und viel Schatten unter dem großen Sonnendach. Tempo und Route passen wir an Ihre Gruppe an.",
+      en: "Absolutely. The catamaran is stable in the water, with cushioned bench seats, a table in the rear and lots of shade under the large sun roof. We adjust speed and route to your group.",
     },
   },
 ];
 
 /**
  * <title> + meta description of /secret-islands (Google shows ~50–60 / ~150–160 characters).
- * zh/ko/ja are looked up in the i18n dictionaries by the German text like every other string.
  */
 export const SEO_META = {
   title: {
-    de: "Privates Speedboot Krabi | Private Bootstour ab Ao Nang",
-    en: "Private Speedboat in Krabi, Ao Nang | Krabi Secret Islands",
+    de: "Privater Katamaran Krabi | Private Bootstour ab Ao Nang",
+    en: "Private Catamaran Tours Krabi from Ao Nang | Secret Islands",
   },
   description: {
-    de: "Private Bootstour Krabi mit privatem Speedboot ab Ao Nang. Hong Island, Phi Phi und James Bond Island, max. 5 Gäste, Preis pro Boot. Jetzt Termin anfragen.",
-    en: "Private boat tour Krabi by private speedboat from Ao Nang. Hong Island, Phi Phi and James Bond Island, max. 5 guests, price per boat. Check your date.",
+    de: "Private Bootstour Krabi im eigenen Katamaran ab Ao Nang: 4 Islands, Hong Island, Phi Phi, James Bond Island. Bis 12 Gäste, Preis pro Boot ab 8.400 THB.",
+    en: "Private boat tour Krabi on your own catamaran from Ao Nang: 4 Islands, Hong Island, Phi Phi, James Bond Island. Max 12 guests, price per boat from 8,400 THB.",
   },
 };

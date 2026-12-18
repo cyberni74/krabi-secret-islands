@@ -1,70 +1,24 @@
 import { AnimatePresence, motion } from "framer-motion";
-import {
-  ArrowDown,
-  ArrowUp,
-  CalendarDays,
-  ChevronLeft,
-  ChevronRight,
-  Clock,
-  Compass,
-  Fish,
-  Lock,
-  Mail,
-  MapPin,
-  Sailboat,
-  Sparkles,
-  Users,
-  X,
-} from "lucide-react";
+import { CalendarDays, ChevronLeft, ChevronRight, Clock, Mail, Sailboat, Sun, Sunset, Users } from "lucide-react";
 import { useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
 import { ParkFeeNotice, SeasonNotice } from "./park-fee-notice";
 import { nextOpenDate, tourClosedOn } from "./park-fees";
-import { BRAND, TOUR_FILTERS, TOURS, altFor, type TourCategory } from "./content";
-import {
-  BOOKING_EXTRAS,
-  CATERING_PACKAGE,
-  DRINKS,
-  DURATIONS,
-  FOOD,
-  ISLANDS,
-  ZONE_LABEL,
-  ZONE_SURCHARGE,
-  addOnTotal,
-  dayStatus,
-  islandAllowed,
-  slotStatus,
-  toISODate,
-  type AddOn,
-  type DurationId,
-  type SlotStatus,
-  type Zone,
-} from "./booking-data";
-import {
-  AddOnCard,
-  AnimatedPrice,
-  CheckDot,
-  Chip,
-  IncludedStrip,
-  Field,
-  SectionHead,
-  Stepper,
-  inputCls,
-} from "./booking-ui";
+import { BRAND, SUNSET_EXTENSION, TOUR_FILTERS, TOURS, altFor, type TourCategory } from "./content";
+import { dayStatus, slotStatus, toISODate, type SlotStatus } from "./booking-data";
+import { AnimatedPrice, CheckDot, Chip, IncludedStrip, Field, SectionHead, Stepper, inputCls } from "./booking-ui";
 import {
   MAX_GUESTS,
   OCCASIONS,
   contactErrors,
   currentSlots,
   currentTour,
-  durationOf,
+  hasExtension,
   htmlLang,
-  itemAmount,
   priceBreakdown,
-  recommendation,
-  routeNames,
-  sortByRecommendation,
+  selectTour,
   slotInfo,
+  timeWindow,
   type Draft,
 } from "./booking-model";
 import { SmartImage, WhatsAppIcon } from "./ui";
@@ -81,64 +35,6 @@ export type StepProps = {
 
 export function TourStep({ draft, patch }: StepProps) {
   const { t } = useTx();
-  return (
-    <div>
-      <div
-        role="tablist"
-        aria-label={t({ de: "Tour-Art", en: "Tour type" })}
-        className="relative mb-6 grid grid-cols-2 rounded-2xl border border-white/10 bg-black/20 p-1"
-      >
-        {(
-          [
-            { id: "preset", icon: Sailboat, label: { de: "Fertige Touren", en: "Ready-made tours" } },
-            { id: "custom", icon: Compass, label: { de: "Eigene Tour bauen", en: "Build your own" } },
-          ] as const
-        ).map((m) => {
-          const active = draft.mode === m.id;
-          const Icon = m.icon;
-          return (
-            <button
-              key={m.id}
-              type="button"
-              role="tab"
-              aria-selected={active}
-              onClick={() => patch({ mode: m.id })}
-              className={cn(
-                "relative z-10 flex min-h-12 items-center justify-center gap-2 rounded-xl px-2 text-sm font-bold transition sm:text-base",
-                active ? "text-si-navy" : "text-slate-300 hover:text-white",
-              )}
-            >
-              {active ? (
-                <motion.span
-                  layoutId="si-mode-pill"
-                  className="absolute inset-0 -z-10 rounded-xl bg-gradient-to-r from-si-cyan to-cyan-300 shadow-[0_8px_30px_-10px_rgb(6_182_212/0.9)]"
-                  transition={{ type: "spring", stiffness: 420, damping: 34 }}
-                />
-              ) : null}
-              <Icon className="size-4" />
-              {t(m.label)}
-            </button>
-          );
-        })}
-      </div>
-      <AnimatePresence mode="wait" initial={false}>
-        <motion.div
-          key={draft.mode}
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -8 }}
-          transition={{ duration: 0.25 }}
-        >
-          {draft.mode === "preset" ? <PresetPicker draft={draft} patch={patch} /> : <CustomBuilder draft={draft} patch={patch} />}
-          <ParkFeeNotice draft={draft} className="mt-5" />
-        </motion.div>
-      </AnimatePresence>
-    </div>
-  );
-}
-
-function PresetPicker({ draft, patch }: Omit<StepProps, "todayISO">) {
-  const { t } = useTx();
   const [filter, setFilter] = useState<"all" | TourCategory>("all");
   const list = filter === "all" ? TOURS : TOURS.filter((x) => x.categories.includes(filter));
   return (
@@ -146,12 +42,12 @@ function PresetPicker({ draft, patch }: Omit<StepProps, "todayISO">) {
       <div className="hide-scroll -mx-4 mb-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
         {TOUR_FILTERS.map((f) => (
           <Chip key={f.id} active={filter === f.id} onClick={() => setFilter(f.id)}>
-            {f.id === "fishing" ? <span aria-hidden>🎣</span> : f.id === "family" ? <span aria-hidden>👨‍👩‍👧</span> : null}
+            {f.id === "sunset" ? <span aria-hidden>🌅</span> : null}
             {t(f.label)}
           </Chip>
         ))}
       </div>
-      {filter !== "fishing" && currentTour(draft)?.kind !== "fishing" ? <IncludedStrip className="mb-4" /> : null}
+      <IncludedStrip className="mb-4" />
       <motion.div layout className="grid gap-3 md:grid-cols-2">
         <AnimatePresence initial={false}>
           {list.map((tour) => {
@@ -164,7 +60,7 @@ function PresetPicker({ draft, patch }: Omit<StepProps, "todayISO">) {
                 initial={{ opacity: 0, scale: 0.96 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.96 }}
-                onClick={() => patch((d) => ({ tourId: tour.id, slot: d.slot && tour.slots.includes(d.slot) ? d.slot : null }))}
+                onClick={() => patch((d) => selectTour(d, tour))}
                 aria-pressed={on}
                 className={cn(
                   "group relative flex items-stretch gap-3 overflow-hidden rounded-2xl border p-2 pr-3 text-left transition",
@@ -175,11 +71,6 @@ function PresetPicker({ draft, patch }: Omit<StepProps, "todayISO">) {
               >
                 <div className="relative w-24 shrink-0 overflow-hidden rounded-xl sm:w-28">
                   <SmartImage src={tour.image} alt={t(altFor(tour.image))} className="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-110" />
-                  {tour.kind === "fishing" ? (
-                    <span className="absolute left-1.5 top-1.5 grid size-7 place-items-center rounded-full bg-black/50 text-sm backdrop-blur" aria-label={t({ de: "Angeltour", en: "Fishing trip" })}>
-                      🎣
-                    </span>
-                  ) : null}
                 </div>
                 <div className="min-w-0 flex-1 py-1">
                   {tour.badge ? (
@@ -203,230 +94,12 @@ function PresetPicker({ draft, patch }: Omit<StepProps, "todayISO">) {
           })}
         </AnimatePresence>
       </motion.div>
+      <ParkFeeNotice draft={draft} className="mt-5" />
     </div>
   );
 }
 
-const ZONES: Zone[] = ["near", "mid", "far"];
-
-function CustomBuilder({ draft, patch }: Omit<StepProps, "todayISO">) {
-  const { t } = useTx();
-  const dur = durationOf(draft.duration);
-  const full = draft.islands.length >= dur.maxStops;
-  const names = routeNames(draft);
-
-  const setDuration = (id: DurationId) =>
-    patch((d) => {
-      const nd = durationOf(id);
-      const islands = d.islands
-        .filter((iid) => {
-          const isl = ISLANDS.find((x) => x.id === iid);
-          return isl ? islandAllowed(isl, id) : false;
-        })
-        .slice(0, nd.maxStops);
-      return { duration: id, islands, slot: d.slot && nd.slots.includes(d.slot) ? d.slot : null };
-    });
-
-  const toggle = (id: string) =>
-    patch((d) => {
-      if (d.islands.includes(id)) return { islands: d.islands.filter((x) => x !== id) };
-      if (d.islands.length >= durationOf(d.duration).maxStops) return {};
-      return { islands: [...d.islands, id] };
-    });
-
-  const move = (i: number, dir: -1 | 1) =>
-    patch((d) => {
-      const arr = [...d.islands];
-      const j = i + dir;
-      if (j < 0 || j >= arr.length) return {};
-      [arr[i], arr[j]] = [arr[j], arr[i]];
-      return { islands: arr };
-    });
-
-  return (
-    <div className="space-y-7">
-      <section>
-        <SectionHead title={t({ de: "1 · Dauer wählen", en: "1 · Choose duration" })} />
-        <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
-          {DURATIONS.map((d) => {
-            const on = draft.duration === d.id;
-            return (
-              <button
-                key={d.id}
-                type="button"
-                onClick={() => setDuration(d.id)}
-                aria-pressed={on}
-                className={cn(
-                  "relative rounded-2xl border p-3.5 text-left transition",
-                  on
-                    ? "border-si-cyan/70 bg-gradient-to-br from-si-cyan/25 to-si-cyan/5 shadow-[0_12px_40px_-18px_rgb(6_182_212/1)]"
-                    : "border-white/10 bg-white/[0.04] hover:border-white/25",
-                )}
-              >
-                <span className="flex items-center justify-between gap-2">
-                  <span className="font-extrabold text-white">{t(d.label)}</span>
-                  <CheckDot on={on} className="size-5" />
-                </span>
-                <span className="mt-1 block text-xs leading-snug text-slate-400">{t(d.desc)}</span>
-                <span className="mt-2 block text-sm font-bold text-cyan-300">
-                  {t({ de: "ab", en: "from" })} {formatTHB(d.base)}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      </section>
-
-      <section>
-        <SectionHead
-          title={t({ de: "2 · Inseln wählen", en: "2 · Pick your islands" })}
-          sub={t({ de: "Reihenfolge = Ihre Route. Der Kapitän optimiert nach Gezeiten.", en: "Order = your route. The captain optimises for the tides." })}
-          right={
-            <motion.span
-              key={draft.islands.length}
-              initial={{ scale: 1.3 }}
-              animate={{ scale: 1 }}
-              className={cn(
-                "shrink-0 rounded-full px-3 py-1 text-sm font-bold tabular-nums",
-                full ? "bg-si-gold/20 text-amber-300" : "bg-si-cyan/15 text-cyan-300",
-              )}
-              aria-live="polite"
-            >
-              {draft.islands.length}/{dur.maxStops} {t({ de: "Stopps", en: "stops" })}
-            </motion.span>
-          }
-        />
-        <div className="space-y-5">
-          {ZONES.map((zone) => {
-            const isles = ISLANDS.filter((i) => i.zone === zone);
-            const locked = !islandAllowed(isles[0], draft.duration);
-            return (
-              <div key={zone}>
-                <div className="mb-2 flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-400">
-                  <span>{t(ZONE_LABEL[zone])}</span>
-                  {ZONE_SURCHARGE[zone] ? (
-                    <span className="rounded-full bg-white/5 px-2 py-0.5 normal-case tracking-normal text-slate-300">
-                      +{formatTHB(ZONE_SURCHARGE[zone])}
-                    </span>
-                  ) : null}
-                  {locked ? (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-si-gold/15 px-2 py-0.5 normal-case tracking-normal text-amber-300">
-                      <Lock className="size-3" />
-                      {t({ de: "Nur bei Ganztags oder Expedition erreichbar", en: "Only reachable on full day or expedition" })}
-                    </span>
-                  ) : null}
-                </div>
-                <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-4">
-                  {isles.map((isl) => {
-                    const idx = draft.islands.indexOf(isl.id);
-                    const on = idx >= 0;
-                    const disabled = locked || (!on && full);
-                    return (
-                      <button
-                        key={isl.id}
-                        type="button"
-                        onClick={() => toggle(isl.id)}
-                        disabled={disabled}
-                        aria-pressed={on}
-                        title={locked ? t({ de: "Nur bei Ganztags oder Expedition erreichbar", en: "Only reachable on full day or expedition" }) : undefined}
-                        className={cn(
-                          "group relative h-28 overflow-hidden rounded-2xl border text-left transition",
-                          on ? "border-si-cyan ring-2 ring-si-cyan/60" : "border-white/10 hover:border-white/30",
-                          disabled && "cursor-not-allowed opacity-40 grayscale",
-                        )}
-                      >
-                        <SmartImage src={isl.image} alt={t(altFor(isl.image))} className="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-110" />
-                        <span className="absolute inset-0 bg-gradient-to-t from-si-navy via-si-navy/40 to-transparent" />
-                        <span className="absolute inset-x-2.5 bottom-2 block">
-                          <span className="block text-sm font-bold leading-tight text-white">{isl.name}</span>
-                          <span className="mt-0.5 block text-[11px] leading-tight text-slate-300">
-                            {t(isl.tag)} · {isl.minutes} {t({ de: "Min.", en: "min" })}
-                          </span>
-                        </span>
-                        {on ? (
-                          <motion.span
-                            initial={{ scale: 0 }}
-                            animate={{ scale: 1 }}
-                            className="absolute right-2 top-2 grid size-7 place-items-center rounded-full bg-si-cyan text-sm font-extrabold text-si-navy shadow-lg"
-                          >
-                            {idx + 1}
-                          </motion.span>
-                        ) : locked ? (
-                          <span className="absolute right-2 top-2 grid size-7 place-items-center rounded-full bg-black/50 text-white">
-                            <Lock className="size-3.5" />
-                          </span>
-                        ) : null}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-            );
-          })}
-        </div>
-        {full ? (
-          <p className="mt-3 text-xs text-amber-300">
-            {t({ de: "Maximale Stopps erreicht – für mehr Inseln eine längere Dauer wählen.", en: "Max stops reached – choose a longer duration for more islands." })}
-          </p>
-        ) : null}
-      </section>
-
-      <section className="rounded-2xl border border-white/10 bg-black/20 p-4">
-        <SectionHead title={t({ de: "Ihre Route", en: "Your route" })} />
-        <p className="-mt-1 mb-3 text-xs text-emerald-200">
-          <span aria-hidden>🤿🏊🌴 </span>
-          {t({ de: "An jedem Stopp: Schnorcheln, Schwimmen & Entspannen so lange Sie möchten", en: "At every stop: snorkel, swim & relax as long as you like" })}
-        </p>
-        {names.length === 0 ? (
-          <p className="text-sm text-slate-400">{t({ de: "Noch keine Insel gewählt – tippen Sie oben auf eine Insel.", en: "No island yet – tap an island above." })}</p>
-        ) : (
-          <ol className="relative space-y-1.5">
-            <RouteNode label="Ao Nang" sub={t({ de: "Start", en: "Start" })} />
-            <AnimatePresence initial={false}>
-              {draft.islands.map((id, i) => (
-                <motion.li
-                  key={id}
-                  layout
-                  initial={{ opacity: 0, x: -12 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  exit={{ opacity: 0, x: 12 }}
-                  className="flex items-center gap-2 rounded-xl bg-white/[0.05] py-1 pl-2 pr-1"
-                >
-                  <span className="grid size-7 shrink-0 place-items-center rounded-full bg-si-cyan text-xs font-extrabold text-si-navy">{i + 1}</span>
-                  <span className="min-w-0 flex-1 text-sm font-semibold leading-snug text-white [overflow-wrap:anywhere]">{names[i]}</span>
-                  <button type="button" onClick={() => move(i, -1)} disabled={i === 0} aria-label={t({ de: "Nach oben", en: "Move up" })} className="grid size-10 place-items-center rounded-lg text-slate-300 hover:bg-white/10 disabled:opacity-25">
-                    <ArrowUp className="size-4" />
-                  </button>
-                  <button type="button" onClick={() => move(i, 1)} disabled={i === draft.islands.length - 1} aria-label={t({ de: "Nach unten", en: "Move down" })} className="grid size-10 place-items-center rounded-lg text-slate-300 hover:bg-white/10 disabled:opacity-25">
-                    <ArrowDown className="size-4" />
-                  </button>
-                  <button type="button" onClick={() => toggle(id)} aria-label={t({ de: "Entfernen", en: "Remove" })} className="grid size-10 place-items-center rounded-lg text-slate-300 hover:bg-rose-500/20 hover:text-rose-200">
-                    <X className="size-4" />
-                  </button>
-                </motion.li>
-              ))}
-            </AnimatePresence>
-            <RouteNode label="Ao Nang" sub={t({ de: "Rückkehr", en: "Return" })} />
-          </ol>
-        )}
-      </section>
-    </div>
-  );
-}
-
-function RouteNode({ label, sub }: { label: string; sub: string }) {
-  return (
-    <li className="flex items-center gap-2 px-2 py-1">
-      <span className="grid size-7 shrink-0 place-items-center rounded-full border border-si-gold/50 bg-si-gold/15 text-amber-300">
-        <MapPin className="size-3.5" />
-      </span>
-      <span className="text-sm font-semibold text-white">{label}</span>
-      <span className="text-xs text-slate-400">· {sub}</span>
-    </li>
-  );
-}
-
-/* ═════════════════ Step 2 · Date & time ═════════════════ */
+/* ═════════════════ Step 2 · Date (time fixed by the tour) ═════════════════ */
 
 const STATUS_DOT: Record<SlotStatus, string> = {
   free: "bg-si-cyan",
@@ -438,7 +111,8 @@ export function DateStep({ draft, patch, todayISO }: StepProps) {
   const { t, lang } = useTx();
   const locale = htmlLang(lang);
   const slots = currentSlots(draft);
-  const tourId = draft.mode === "preset" ? draft.tourId : null;
+  const tourId = draft.tourId;
+  const tour = currentTour(draft);
   const today = useMemo(() => new Date(`${todayISO}T12:00:00`), [todayISO]);
   const [view, setView] = useState(() => {
     const start = nextOpenDate(tourId, draft.date ?? todayISO);
@@ -469,12 +143,8 @@ export function DateStep({ draft, patch, todayISO }: StepProps) {
     setView({ y: Math.floor(idx / 12), m: idx % 12 });
   };
 
-  const pickDate = (iso: string) =>
-    patch((d) => {
-      const open = currentSlots(d).filter((s) => slotStatus(iso, s, todayISO, d.mode === "preset" ? d.tourId : null) !== "booked");
-      const keep = d.slot && open.includes(d.slot) ? d.slot : open.length === 1 ? open[0] : null;
-      return { date: iso, slot: keep };
-    });
+  // The slot is fixed by the tour: picking a date selects the tour's only slot.
+  const pickDate = (iso: string) => patch((d) => ({ date: iso, slot: currentSlots(d)[0] ?? null }));
 
   const longDate = draft.date
     ? new Intl.DateTimeFormat(locale, { weekday: "long", day: "numeric", month: "long" }).format(new Date(`${draft.date}T12:00:00`))
@@ -575,70 +245,63 @@ export function DateStep({ draft, patch, todayISO }: StepProps) {
         </p>
         <SeasonNotice draft={draft} className="mt-3" />
       </section>
-
       <section>
         <SectionHead
-          title={t({ de: "Abfahrtszeit", en: "Departure time" })}
+          title={t({ de: "Uhrzeit", en: "Time" })}
           sub={longDate ?? t({ de: "Wählen Sie zuerst ein Datum im Kalender.", en: "Pick a date in the calendar first." })}
         />
-        {draft.date ? (
-          <div className="grid gap-2.5">
-            {slots.map((sid, i) => {
-              const s = slotInfo(sid, draft);
-              const st = slotStatus(draft.date!, sid, todayISO, tourId);
-              const on = draft.slot === sid;
-              const disabled = st === "booked";
-              return (
-                <motion.button
-                  key={sid}
-                  type="button"
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: i * 0.06 }}
-                  disabled={disabled}
-                  onClick={() => patch({ slot: sid })}
-                  aria-pressed={on}
-                  className={cn(
-                    "flex min-h-16 items-center gap-3 rounded-2xl border px-4 text-left transition",
-                    on
-                      ? "border-si-cyan/70 bg-si-cyan/15 shadow-[0_10px_30px_-14px_rgb(6_182_212/1)]"
-                      : "border-white/10 bg-white/[0.04] hover:border-white/25",
-                    disabled && "cursor-not-allowed opacity-40",
-                  )}
-                >
-                  <span className="text-2xl font-extrabold tabular-nums text-white">{s.time}</span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block font-semibold text-white">{t(s.label)}</span>
-                    <span
-                      className={cn(
-                        "flex items-center gap-1.5 text-xs",
-                        st === "free" ? "text-cyan-300" : st === "limited" ? "text-amber-300" : "text-slate-500",
-                      )}
-                    >
-                      <span className={cn("size-1.5 rounded-full", STATUS_DOT[st])} />
-                      {st === "free"
-                        ? t({ de: "Verfügbar", en: "Available" })
-                        : st === "limited"
-                          ? t({ de: "Wenige Plätze", en: "Few spots" })
-                          : t({ de: "Ausgebucht", en: "Booked out" })}
-                    </span>
-                  </span>
-                  <CheckDot on={on} />
-                </motion.button>
-              );
-            })}
-          </div>
-        ) : (
-          <div className="grid place-items-center rounded-2xl border border-dashed border-white/15 px-4 py-10 text-center text-slate-500">
+        {tour ? (
+          <TimeCard draft={draft} todayISO={todayISO} />
+        ) : null}
+        {!draft.date ? (
+          <div className="mt-3 grid place-items-center rounded-2xl border border-dashed border-white/15 px-4 py-8 text-center text-slate-500">
             <CalendarDays className="mb-2 size-8" />
             <p className="text-sm">{t({ de: "Freie Tage sind mit einem Punkt markiert.", en: "Available days are marked with a dot." })}</p>
           </div>
-        )}
+        ) : null}
         <p className="mt-4 text-xs text-slate-400">
           {t({ de: "Privat-Charter – nur Ihre Gruppe an Bord, Start in Ao Nang oder Krabi Town, Treffpunkt und Zeit stimmen wir mit Ihnen ab.", en: "Private charter – only your group on board, start in Ao Nang or Krabi Town, we agree meeting point and time with you." })}
         </p>
       </section>
     </div>
+  );
+}
+
+/** The tour's fixed time window (no choice) with the availability of the picked date. */
+function TimeCard({ draft, todayISO }: { draft: Draft; todayISO: string }) {
+  const { t } = useTx();
+  const tour = currentTour(draft);
+  if (!tour) return null;
+  const sid = draft.slot ?? tour.slots[0];
+  const s = sid ? slotInfo(sid) : null;
+  const st: SlotStatus | null = draft.date && sid ? slotStatus(draft.date, sid, todayISO, draft.tourId) : null;
+  const Icon = sid === "sunset" ? Sunset : Sun;
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
+      className="flex min-h-16 items-center gap-3 rounded-2xl border border-si-cyan/50 bg-si-cyan/10 px-4 py-3"
+    >
+      <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-si-cyan/20 text-cyan-200">
+        <Icon className="size-5" />
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-xl font-extrabold tabular-nums text-white">{timeWindow(draft)}</span>
+        <span className="block text-sm font-semibold text-slate-200">{s ? t(s.label) : null}</span>
+        {st ? (
+          <span className={cn("mt-0.5 flex items-center gap-1.5 text-xs", st === "free" ? "text-cyan-300" : st === "limited" ? "text-amber-300" : "text-slate-500")}>
+            <span className={cn("size-1.5 rounded-full", STATUS_DOT[st])} />
+            {st === "free"
+              ? t({ de: "Verfügbar", en: "Available" })
+              : st === "limited"
+                ? t({ de: "Wenige Plätze", en: "Few spots" })
+                : t({ de: "Ausgebucht", en: "Booked out" })}
+          </span>
+        ) : (
+          <span className="mt-0.5 block text-xs text-slate-400">{t({ de: "Die Uhrzeit ist durch die Tour festgelegt.", en: "The time is set by the tour." })}</span>
+        )}
+      </span>
+    </motion.div>
   );
 }
 
@@ -650,55 +313,11 @@ function Legend({ dot, label }: { dot: string; label: string }) {
     </span>
   );
 }
-
-/* ═════════════════ Step 3 · Guests & catering ═════════════════ */
-
-function AddOnGrid({
-  items,
-  selected,
-  draft,
-  onToggle,
-}: {
-  items: AddOn[];
-  selected: string[];
-  draft: Draft;
-  onToggle: (id: string) => void;
-}) {
-  const { t } = useTx();
-  return (
-    <div className="grid gap-2.5 md:grid-cols-2">
-      {sortByRecommendation(items, draft).map((item) => {
-        const rec = recommendation(item, draft);
-        return (
-          <AddOnCard
-            key={item.id}
-            item={item}
-            guests={draft.guests}
-            kids={draft.kids}
-            on={selected.includes(item.id)}
-            onToggle={() => onToggle(item.id)}
-            recommended={rec ? t(rec) : null}
-          />
-        );
-      })}
-    </div>
-  );
-}
-
-function Subtotal({ value }: { value: number }) {
-  const { t } = useTx();
-  return (
-    <span className="shrink-0 text-right">
-      <span className="block text-[10px] font-bold uppercase tracking-wider text-slate-500">{t({ de: "Zwischensumme", en: "Subtotal" })}</span>
-      <AnimatedPrice value={value} className="font-extrabold text-cyan-300" />
-    </span>
-  );
-}
-
-const toggleIn = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
+/* ═════════════════ Step 3 · Guests & sunset extension ═════════════════ */
 
 export function GuestsStep({ draft, patch }: StepProps) {
   const { t } = useTx();
+  const tour = currentTour(draft);
   return (
     <div className="space-y-8">
       <section className="grid gap-3 sm:grid-cols-2">
@@ -709,7 +328,7 @@ export function GuestsStep({ draft, patch }: StepProps) {
                 <Users className="size-5 text-cyan-300" />
                 {t({ de: "Gäste", en: "Guests" })}
               </p>
-              <p className="mt-1 text-xs font-semibold text-amber-300">{t({ de: "max. 5 Gäste – nur Ihre Gruppe", en: "max. 5 guests – just your group" })}</p>
+              <p className="mt-1 text-xs font-semibold text-amber-300">{t({ de: "max. 12 Gäste – nur Ihre Gruppe", en: "max. 12 guests – just your group" })}</p>
             </div>
             <Stepper
               value={draft.guests}
@@ -719,12 +338,12 @@ export function GuestsStep({ draft, patch }: StepProps) {
               onChange={(v) => patch((d) => ({ guests: v, kids: Math.min(d.kids, v) }))}
             />
           </div>
-          <div className="mt-3 flex gap-1" aria-hidden>
+          <div className="mt-3 flex flex-wrap gap-0.5" aria-hidden>
             {Array.from({ length: MAX_GUESTS }, (_, i) => (
               <motion.span
                 key={i}
                 animate={{ opacity: i < draft.guests ? 1 : 0.2, scale: i < draft.guests ? 1 : 0.85 }}
-                className="text-xl"
+                className="text-lg"
               >
                 {i < draft.guests - draft.kids ? "🧑" : i < draft.guests ? "🧒" : "👤"}
               </motion.span>
@@ -742,6 +361,13 @@ export function GuestsStep({ draft, patch }: StepProps) {
         </div>
       </section>
 
+      {tour?.sunsetExtension ? <ExtensionToggle draft={draft} patch={patch} /> : null}
+
+      <div className="flex items-start gap-3 rounded-2xl border border-emerald-400/20 bg-emerald-400/10 p-3 text-sm text-emerald-100">
+        <span aria-hidden className="text-lg">💧</span>
+        <p>{t({ de: "Immer inklusive: Wasser, Softdrinks & eine Auswahl vorbereiteter Früchte.", en: "Always included: water, soft drinks & a selection of prepared fruit." })}</p>
+      </div>
+
       <section>
         <p className="mb-2 text-sm font-semibold text-slate-200">{t({ de: "Anlass? (optional)", en: "Occasion? (optional)" })}</p>
         <div className="hide-scroll -mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
@@ -753,85 +379,43 @@ export function GuestsStep({ draft, patch }: StepProps) {
           ))}
         </div>
       </section>
-
-      <section>
-        <SectionHead
-          title={t({ de: "Verpflegung", en: "Food" })}
-          sub={t({ de: "Mit einem Klick dazubuchen", en: "Add with one click" })}
-          right={<Subtotal value={addOnTotal(FOOD, draft.food, draft.guests, draft.kids)} />}
-        />
-        <CateringHero draft={draft} patch={patch} />
-        <div className="mt-3 flex items-start gap-3 rounded-2xl border border-emerald-400/20 bg-emerald-400/10 p-3 text-sm text-emerald-100">
-          <span aria-hidden className="text-lg">💧</span>
-          <p>{t({ de: "Immer inklusive: Wasser, Softdrinks & eine Auswahl vorbereiteter Früchte.", en: "Always included: water, soft drinks & a selection of prepared fruit." })}</p>
-        </div>
-        <p className="mb-2.5 mt-6 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-amber-300">
-          <Sparkles className="size-3.5" />
-          {t({ de: "Premium-Upgrades", en: "Premium upgrades" })}
-        </p>
-        <AddOnGrid
-          items={FOOD.filter((f) => f.id !== CATERING_PACKAGE.id)}
-          selected={draft.food}
-          draft={draft}
-          onToggle={(id) => patch((d) => ({ food: toggleIn(d.food, id) }))}
-        />
-      </section>
-
-      <section>
-        <SectionHead
-          title={t({ de: "Getränke", en: "Drinks" })}
-          sub={t({ de: "Mehrfachauswahl möglich", en: "Choose as many as you like" })}
-          right={<Subtotal value={addOnTotal(DRINKS, draft.drinks, draft.guests, draft.kids)} />}
-        />
-        <AddOnGrid items={DRINKS} selected={draft.drinks} draft={draft} onToggle={(id) => patch((d) => ({ drinks: toggleIn(d.drinks, id) }))} />
-      </section>
     </div>
   );
 }
 
-function CateringHero({ draft, patch }: Pick<StepProps, "draft" | "patch">) {
+function ExtensionToggle({ draft, patch }: Pick<StepProps, "draft" | "patch">) {
   const { t } = useTx();
-  const c = CATERING_PACKAGE;
-  const on = draft.food.includes(c.id);
+  const on = hasExtension(draft);
   return (
     <motion.button
       type="button"
       role="switch"
       aria-checked={on}
-      onClick={() => patch((d) => ({ food: toggleIn(d.food, c.id) }))}
+      onClick={() => patch((d) => ({ sunsetExtension: !d.sunsetExtension }))}
       whileTap={{ scale: 0.985 }}
       className={cn(
         "si-glow-border relative flex w-full flex-col gap-3 overflow-hidden rounded-3xl p-4 text-left transition sm:flex-row sm:items-center sm:p-5",
-        on ? "bg-gradient-to-br from-si-cyan/30 to-si-cyan/5" : "bg-gradient-to-br from-white/[0.09] to-white/[0.02] hover:from-white/[0.12]",
+        on ? "bg-gradient-to-br from-si-gold/30 to-si-gold/5" : "bg-gradient-to-br from-white/[0.09] to-white/[0.02] hover:from-white/[0.12]",
       )}
     >
-      <span aria-hidden className="pointer-events-none absolute -right-10 -top-10 size-36 rounded-full bg-si-cyan/25 blur-3xl" />
+      <span aria-hidden className="pointer-events-none absolute -right-10 -top-10 size-36 rounded-full bg-si-gold/25 blur-3xl" />
       <span className="flex items-center gap-3 sm:flex-1">
-        <span aria-hidden className={cn("grid size-14 shrink-0 place-items-center rounded-2xl text-3xl", on ? "bg-si-cyan/30" : "bg-white/10")}>
-          {c.emoji}
+        <span aria-hidden className={cn("grid size-14 shrink-0 place-items-center rounded-2xl text-3xl", on ? "bg-si-gold/30" : "bg-white/10")}>
+          🌅
         </span>
         <span className="min-w-0">
-          <span className="flex flex-wrap items-center gap-2">
-            <span className="text-lg font-extrabold text-white">{t(c.label)}</span>
-            {c.tag ? (
-              <span className="rounded-full bg-si-cyan/25 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-cyan-200">{t(c.tag)}</span>
-            ) : null}
-          </span>
-          <span className="mt-0.5 block text-sm leading-snug text-slate-300">{t(c.desc)}</span>
+          <span className="block text-lg font-extrabold text-white">{t(SUNSET_EXTENSION.label)}</span>
+          <span className="mt-0.5 block text-sm leading-snug text-slate-300">{t(SUNSET_EXTENSION.desc)}</span>
         </span>
       </span>
       <span className="flex items-center justify-between gap-4 border-t border-white/10 pt-3 sm:border-0 sm:pt-0">
         <span className="text-right leading-tight">
-          <span className="block font-extrabold text-cyan-300">
-            +{formatTHB(c.price)} {t({ de: "p. P.", en: "p.p." })}
-          </span>
-          <span className="block text-xs text-slate-400">
-            {draft.guests} × {formatTHB(c.price)} = {formatTHB(itemAmount(c, draft.guests, draft.kids))}
-          </span>
+          <span className="block font-extrabold text-amber-300">+{formatTHB(SUNSET_EXTENSION.price)}</span>
+          <span className="block text-xs text-slate-400">{t({ de: "pro Boot", en: "per boat" })}</span>
         </span>
         <span
           aria-hidden
-          className={cn("relative inline-flex h-8 w-14 shrink-0 items-center rounded-full p-1 transition-colors", on ? "bg-si-cyan" : "bg-white/15")}
+          className={cn("relative inline-flex h-8 w-14 shrink-0 items-center rounded-full p-1 transition-colors", on ? "bg-si-gold" : "bg-white/15")}
         >
           <motion.span layout transition={{ type: "spring", stiffness: 500, damping: 32 }} className={cn("size-6 rounded-full bg-white shadow", on && "ml-auto")} />
         </span>
@@ -840,27 +424,8 @@ function CateringHero({ draft, patch }: Pick<StepProps, "draft" | "patch">) {
   );
 }
 
-/* ═════════════════ Step 4 · Extras ═════════════════ */
+/* ═════════════════ Step 4 · Contact & summary ═════════════════ */
 
-export function ExtrasStep({ draft, patch }: StepProps) {
-  const { t } = useTx();
-  return (
-    <section>
-      <SectionHead
-        title={t({ de: "Machen Sie den Tag unvergesslich", en: "Make the day unforgettable" })}
-        sub={t({ de: "Alle Extras sind optional und pro Boot berechnet.", en: "All extras are optional and priced per boat." })}
-        right={<Subtotal value={addOnTotal(BOOKING_EXTRAS, draft.extras, draft.guests, draft.kids)} />}
-      />
-      <AddOnGrid items={BOOKING_EXTRAS} selected={draft.extras} draft={draft} onToggle={(id) => patch((d) => ({ extras: toggleIn(d.extras, id) }))} />
-      <div className="mt-5 flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-sm text-slate-300">
-        <Sparkles className="mt-0.5 size-5 shrink-0 text-amber-300" />
-        <p>{t({ de: "Etwas anderes im Sinn? Schreiben Sie es im nächsten Schritt in Ihre Wünsche – wir machen fast alles möglich.", en: "Something else in mind? Add it to your wishes in the next step – we make almost anything happen." })}</p>
-      </div>
-    </section>
-  );
-}
-
-/* ═════════════════ Step 5 · Contact & summary ═════════════════ */
 
 export function ContactStep({
   draft,
@@ -945,39 +510,16 @@ export function ContactStep({
     </div>
   );
 }
-
 export function Receipt({ draft }: { draft: Draft }) {
   const { t, lang } = useTx();
   const tour = currentTour(draft);
   const price = priceBreakdown(draft);
-  const dur = durationOf(draft.duration);
   const locale = htmlLang(lang);
-  const slot = draft.slot ? slotInfo(draft.slot, draft) : null;
+  const slot = draft.slot ? slotInfo(draft.slot) : null;
+  const win = timeWindow(draft);
   const dateStr = draft.date
     ? new Intl.DateTimeFormat(locale, { weekday: "short", day: "numeric", month: "long", year: "numeric" }).format(new Date(`${draft.date}T12:00:00`))
     : null;
-
-  const lines = (items: AddOn[], selected: string[]) =>
-    items
-      .filter((i) => selected.includes(i.id))
-      .map((i) => (
-        <li key={i.id} className="flex items-start justify-between gap-3 py-1.5 text-sm">
-          <span className="min-w-0 text-slate-300">
-            <span aria-hidden>{i.emoji} </span>
-            {t(i.label)}
-            {i.per !== "boat" ? (
-              <span className="block text-xs text-slate-500">
-                {i.per === "child" ? draft.kids : draft.guests} × {formatTHB(i.price)}
-              </span>
-            ) : null}
-          </span>
-          <span className="shrink-0 font-semibold tabular-nums text-white">
-            {i.price === 0 ? t({ de: "Kostenlos", en: "Free" }) : formatTHB(itemAmount(i, draft.guests, draft.kids))}
-          </span>
-        </li>
-      ));
-
-  const addons = [...lines(FOOD, draft.food), ...lines(DRINKS, draft.drinks), ...lines(BOOKING_EXTRAS, draft.extras)];
 
   return (
     <div className="relative overflow-hidden rounded-3xl border border-white/12 bg-gradient-to-b from-white/[0.08] to-white/[0.02] p-5">
@@ -985,13 +527,11 @@ export function Receipt({ draft }: { draft: Draft }) {
       <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">{t({ de: "Ihre Übersicht", en: "Your summary" })}</p>
       <div className="mt-3 flex items-start gap-3">
         <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-si-cyan/15 text-cyan-300">
-          {tour?.kind === "fishing" ? <Fish className="size-5" /> : <Sailboat className="size-5" />}
+          <Sailboat className="size-5" />
         </span>
         <div className="min-w-0 flex-1">
-          <p className="font-bold leading-snug text-white">{tour ? t(tour.title) : `${t({ de: "Eigene Tour", en: "Custom tour" })} · ${t(dur.label)}`}</p>
-          <p className="mt-0.5 text-xs text-slate-400">
-            {tour ? t(tour.duration) : `Ao Nang → ${routeNames(draft).join(" → ") || "…"} → Ao Nang`}
-          </p>
+          <p className="font-bold leading-snug text-white">{tour ? t(tour.title) : t({ de: "Noch keine Tour gewählt", en: "No tour chosen yet" })}</p>
+          {tour ? <p className="mt-0.5 text-xs text-slate-400">{hasExtension(draft) ? `${slot ? `${t(slot.label)} · ` : ""}${win}` : t(tour.duration)}</p> : null}
         </div>
         <span className="shrink-0 font-semibold tabular-nums text-white">{formatTHB(price.base)}</span>
       </div>
@@ -1001,8 +541,8 @@ export function Receipt({ draft }: { draft: Draft }) {
           <dd className="font-semibold text-white">{dateStr ?? "—"}</dd>
         </div>
         <div className="rounded-xl bg-black/20 p-2.5">
-          <dt className="text-[11px] text-slate-500">{t({ de: "Abfahrt", en: "Departure" })}</dt>
-          <dd className="font-semibold text-white">{slot ? `${slot.time} · ${t(slot.label)}` : "—"}</dd>
+          <dt className="text-[11px] text-slate-500">{t({ de: "Uhrzeit", en: "Time" })}</dt>
+          <dd className="font-semibold tabular-nums text-white">{win ? `${win}${slot ? ` · ${t(slot.label)}` : ""}` : "—"}</dd>
         </div>
         <div className="col-span-2 rounded-xl bg-black/20 p-2.5">
           <dt className="text-[11px] text-slate-500">{t({ de: "Gäste", en: "Guests" })}</dt>
@@ -1012,14 +552,24 @@ export function Receipt({ draft }: { draft: Draft }) {
           </dd>
         </div>
       </dl>
-      {addons.length ? <ul className="mt-3 divide-y divide-white/5 border-t border-dashed border-white/15 pt-2">{addons}</ul> : null}
+      {price.extension ? (
+        <ul className="mt-3 border-t border-dashed border-white/15 pt-2">
+          <li className="flex items-start justify-between gap-3 py-1.5 text-sm">
+            <span className="min-w-0 text-slate-300">
+              <span aria-hidden>🌅 </span>
+              {t(SUNSET_EXTENSION.label)}
+            </span>
+            <span className="shrink-0 font-semibold tabular-nums text-white">+{formatTHB(price.extension)}</span>
+          </li>
+        </ul>
+      ) : null}
       <div className="mt-3 flex items-end justify-between gap-3 border-t border-dashed border-white/15 pt-4">
         <span className="text-sm font-semibold text-slate-300">{t({ de: "Gesamt", en: "Total" })}</span>
         <AnimatedPrice value={price.total} className="si-text-gradient text-3xl font-extrabold sm:text-4xl" />
       </div>
       <ParkFeeNotice draft={draft} className="mt-3" />
       <p className="mt-2 text-[11px] leading-relaxed text-slate-400">
-        {t({ de: "Richtpreis · 30 % Anzahlung nach Bestätigung · kostenlose Umbuchung bei Schlechtwetter", en: "Estimate · 30% deposit after confirmation · free rebooking in bad weather" })}
+        {t({ de: "Endpreis pro Boot · 30 % Anzahlung nach Bestätigung · kostenlose Umbuchung bei Schlechtwetter", en: "Final price per boat · 30% deposit after confirmation · free rebooking in bad weather" })}
       </p>
     </div>
   );

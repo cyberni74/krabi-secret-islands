@@ -23,6 +23,8 @@ import { Route as KrabiGuideSlugRouteImport } from './routes/krabi-guide.$slug'
 import { Route as SecretIslandsSplatRouteImport } from './routes/secret-islands.$'
 import { Route as TourenIndexRouteImport } from './routes/touren.index'
 import { Route as TourenSlugRouteImport } from './routes/touren.$slug'
+import { Route as ToursIndexRouteImport } from './routes/tours.index'
+import { Route as ToursSlugRouteImport } from './routes/tours.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -94,6 +96,16 @@ const TourenSlugRoute = TourenSlugRouteImport.update({
   path: '/touren/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ToursIndexRoute = ToursIndexRouteImport.update({
+  id: '/tours/',
+  path: '/tours/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToursSlugRoute = ToursSlugRouteImport.update({
+  id: '/tours/$slug',
+  path: '/tours/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -108,8 +120,10 @@ export interface FileRoutesByFullPath {
   '/krabi-guide/$slug': typeof KrabiGuideSlugRoute
   '/secret-islands/$': typeof SecretIslandsSplatRoute
   '/touren/$slug': typeof TourenSlugRoute
+  '/tours/$slug': typeof ToursSlugRoute
   '/krabi-guide/': typeof KrabiGuideIndexRoute
   '/touren/': typeof TourenIndexRoute
+  '/tours/': typeof ToursIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -124,8 +138,10 @@ export interface FileRoutesByTo {
   '/krabi-guide/$slug': typeof KrabiGuideSlugRoute
   '/secret-islands/$': typeof SecretIslandsSplatRoute
   '/touren/$slug': typeof TourenSlugRoute
+  '/tours/$slug': typeof ToursSlugRoute
   '/krabi-guide': typeof KrabiGuideIndexRoute
   '/touren': typeof TourenIndexRoute
+  '/tours': typeof ToursIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -141,8 +157,10 @@ export interface FileRoutesById {
   '/krabi-guide/$slug': typeof KrabiGuideSlugRoute
   '/secret-islands/$': typeof SecretIslandsSplatRoute
   '/touren/$slug': typeof TourenSlugRoute
+  '/tours/$slug': typeof ToursSlugRoute
   '/krabi-guide/': typeof KrabiGuideIndexRoute
   '/touren/': typeof TourenIndexRoute
+  '/tours/': typeof ToursIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -159,8 +177,10 @@ export interface FileRouteTypes {
     | '/krabi-guide/$slug'
     | '/secret-islands/$'
     | '/touren/$slug'
+    | '/tours/$slug'
     | '/krabi-guide/'
     | '/touren/'
+    | '/tours/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -175,8 +195,10 @@ export interface FileRouteTypes {
     | '/krabi-guide/$slug'
     | '/secret-islands/$'
     | '/touren/$slug'
+    | '/tours/$slug'
     | '/krabi-guide'
     | '/touren'
+    | '/tours'
   id:
     | '__root__'
     | '/'
@@ -191,8 +213,10 @@ export interface FileRouteTypes {
     | '/krabi-guide/$slug'
     | '/secret-islands/$'
     | '/touren/$slug'
+    | '/tours/$slug'
     | '/krabi-guide/'
     | '/touren/'
+    | '/tours/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -208,8 +232,10 @@ export interface RootRouteChildren {
   KrabiGuideSlugRoute: typeof KrabiGuideSlugRoute
   SecretIslandsSplatRoute: typeof SecretIslandsSplatRoute
   TourenSlugRoute: typeof TourenSlugRoute
+  ToursSlugRoute: typeof ToursSlugRoute
   KrabiGuideIndexRoute: typeof KrabiGuideIndexRoute
   TourenIndexRoute: typeof TourenIndexRoute
+  ToursIndexRoute: typeof ToursIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -312,6 +338,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TourenSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tours/': {
+      id: '/tours/'
+      path: '/tours'
+      fullPath: '/tours/'
+      preLoaderRoute: typeof ToursIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tours/$slug': {
+      id: '/tours/$slug'
+      path: '/tours/$slug'
+      fullPath: '/tours/$slug'
+      preLoaderRoute: typeof ToursSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -328,8 +368,10 @@ const rootRouteChildren: RootRouteChildren = {
   KrabiGuideSlugRoute: KrabiGuideSlugRoute,
   SecretIslandsSplatRoute: SecretIslandsSplatRoute,
   TourenSlugRoute: TourenSlugRoute,
+  ToursSlugRoute: ToursSlugRoute,
   KrabiGuideIndexRoute: KrabiGuideIndexRoute,
   TourenIndexRoute: TourenIndexRoute,
+  ToursIndexRoute: ToursIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

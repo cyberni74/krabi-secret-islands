@@ -204,7 +204,7 @@ export function TourCard({ tour }: { tour: Tour }) {
         <p className="mt-3 text-sm text-slate-300">
           {t({ de: "ab", en: "from" })}{" "}
           <span className="si-text-gradient text-xl font-extrabold">{formatTHB(tour.price)}</span>{" "}
-          {t({ de: "pro Boot · max. 5 Gäste", en: "per boat · max. 5 guests" })}
+          {t({ de: "pro Boot · bis zu 12 Gäste", en: "per boat · up to 12 guests" })}
         </p>
         <div className="mt-auto flex flex-col gap-2 pt-4">
           <button type="button" onClick={() => openBooking({ tourId: tour.id })} className={cn(btn.primary, "px-4 text-sm")}>
@@ -251,8 +251,8 @@ function GuideFooter() {
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-300">
               {t({
-                de: "Private Speedboat-Touren ab Ao Nang für max. 5 Gäste – geheime Inseln, Angeltouren und 4K-Drohnen-Paket.",
-                en: "Private speedboat tours from Ao Nang for max. 5 guests – secret islands, fishing trips and a 4K drone package.",
+                de: "Private Katamaran-Touren ab Ao Nang für bis zu 12 Gäste – 4 Islands, Hong Island, Phi Phi und Sunset, Preis pro Boot.",
+                en: "Private catamaran tours from Ao Nang for up to 12 guests – 4 Islands, Hong Island, Phi Phi and sunset, price per boat.",
               })}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">

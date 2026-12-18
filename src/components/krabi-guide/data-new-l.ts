@@ -503,7 +503,7 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
       "krabi-island-hopping-planner",
       "krabi-islands-insider-guide",
     ],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phi-phi-early-bird"],
+    tourIds: ["4-islands", "hong-island", "phi-phi"],
     image: IMG.longtailExhaust,
   },
 ];

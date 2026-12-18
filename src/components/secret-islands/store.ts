@@ -1,13 +1,10 @@
-import { useContext } from "react";
 import { create } from "zustand";
-import { LangOverrideContext } from "./lang-context";
-import { BRAND, LANGS, type L, type Lang } from "./content";
-import { DICTS } from "./i18n";
+import { BRAND, LANGS, MAX_GUESTS, type L, type Lang } from "./content";
 
 type State = {
   lang: Lang;
   setLang: (lang: Lang) => void;
-  /** Booking wizard. `custom` starts in the build-your-own-tour builder. */
+  /** Booking wizard. `custom` is a leftover of the removed tour builder: accepted for old call sites, ignored. */
   booking: { open: boolean; tourId: string | null; custom: boolean };
   openBooking: (opts?: { tourId?: string | null; custom?: boolean }) => void;
   closeBooking: () => void;
@@ -28,7 +25,7 @@ type State = {
 const LANG_KEY = "ksi-lang";
 
 export const useSI = create<State>((set) => ({
-  lang: "de",
+  lang: "en",
   setLang: (lang) => {
     try {
       localStorage.setItem(LANG_KEY, lang);
@@ -40,7 +37,7 @@ export const useSI = create<State>((set) => ({
   booking: { open: false, tourId: null, custom: false },
   openBooking: (opts) =>
     set({
-      booking: { open: true, tourId: opts?.tourId ?? null, custom: !!opts?.custom },
+      booking: { open: true, tourId: opts?.tourId ?? null, custom: false },
       tourId: null,
       articleId: null,
       lightbox: null,
@@ -111,10 +108,9 @@ export function suggestLang(): Lang | null {
   return null;
 }
 
-/** Translate a source string. zh/ko/ja are keyed by the German text and fall back to English. */
+/** Text of a source string. The site renders English; other languages come from the Google Translate widget. */
 export function translate(l: L, lang: Lang): string {
-  if (lang === "de" || lang === "en") return l[lang];
-  return DICTS[lang][l.de] ?? l.en;
+  return lang === "de" ? l.de : l.en;
 }
 
 export function translateList(list: { de: string[]; en: string[] }, lang: Lang): string[] {
@@ -125,10 +121,9 @@ export function translateList(list: { de: string[]; en: string[] }, lang: Lang):
  * Active UI language. During SSR / hydration the route's URL language (context) wins, afterwards the store.
  * Never read `useSI((s) => s.lang)` directly in render code – it ignores the per-request SSR language.
  */
+/** The site is English only (visitors can use the Google Translate widget). */
 export function useLang(): Lang {
-  const override = useContext(LangOverrideContext);
-  const stored = useSI((s) => s.lang);
-  return override ?? stored;
+  return "en";
 }
 
 export function useTx() {
@@ -154,7 +149,7 @@ export function waRequestText(lang: string, tour?: string) {
       "",
       `Tour: ${tour ?? "…"}`,
       "Wunschdatum: …",
-      "Personen (max. 5) / davon Kinder: …",
+      `Personen (max. ${MAX_GUESTS}) / davon Kinder: …`,
       "Startort (Ao Nang oder Krabi Town): …",
       "Name: …",
     ].join("\n");
@@ -164,7 +159,7 @@ export function waRequestText(lang: string, tour?: string) {
     "",
     `Tour: ${tour ?? "…"}`,
     "Preferred date: …",
-    "Guests (max. 5) / of which children: …",
+    `Guests (max. ${MAX_GUESTS}) / of which children: …`,
     "Start point (Ao Nang or Krabi Town): …",
     "Name: …",
   ].join("\n");

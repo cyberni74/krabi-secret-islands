@@ -1,17 +1,19 @@
 /**
- * Content layer of the tour landing pages (/touren/<slug>).
+ * Content layer of the tour landing pages (/tours/<slug>). The site is English only: `en` is rendered and indexed,
+ * `de` is kept in the L objects for type compatibility.
  *
  * Unique copy per tour (SEO title, meta description, H1, intro, audience, FAQ) lives in ./tour-pages-a.ts and ./tour-pages-b.ts.
- * Everything else on a page – price, duration, start times, stops/itinerary, inclusions, the "price" FAQ – is derived from TOURS
- * (content.ts), so a price or inclusion change in one place updates the landing page, the schema.org Offer and the FAQ together.
+ * Everything else on a page – price, duration, start time, stops/itinerary, inclusions, the sunset extension, the "price" FAQ –
+ * is derived from TOURS / SUNSET_EXTENSION / MAX_GUESTS (content.ts), so a price or inclusion change in one place updates the
+ * landing page, the schema.org Offer and the FAQ together.
  * No fact may be added here that is not in TOURS, the Insider Guide or the fixed boat facts (BOAT_FACTS).
  */
-import { SLOTS, TOURS, type L, type Tour } from "./content";
+import { MAX_GUESTS, SLOTS, SUNSET_EXTENSION, TOURS, type L, type Tour, type TourCategory } from "./content";
 import { TOUR_PAGES_A } from "./tour-pages-a";
 import { TOUR_PAGES_B } from "./tour-pages-b";
-import { TOUR_SLUGS, TOURS_PATH, tourIdForSlug } from "./tour-slugs";
+import { TOUR_GROUPS, TOUR_SLUGS, TOURS_PATH, legacyTourLocation, tourIdForSlug } from "./tour-slugs";
 
-export { TOUR_SLUGS, TOURS_PATH, tourIdForSlug };
+export { MAX_GUESTS, SUNSET_EXTENSION, TOUR_GROUPS, TOUR_SLUGS, TOURS_PATH, legacyTourLocation, tourIdForSlug };
 export type TourLang = "de" | "en";
 
 export type TourPageContent = {
@@ -24,7 +26,7 @@ export type TourPageContent = {
   intro: L;
   /** "Who is it for" – 2–3 sentences. */
   audience: L;
-  /** Tour-specific questions (the price/inclusions question is added by tourFaq()). */
+  /** Tour-specific questions (start point and price/inclusions are added by tourFaq()). */
   faq: { q: L; a: L }[];
   /** Tour ids of the three related tours. */
   related: string[];
@@ -43,32 +45,32 @@ export function getTourPage(slug: string): { tour: Tour; page: TourPageContent; 
 
 export const tourPath = (tourId: string) => `${TOURS_PATH}/${TOUR_SLUGS[tourId]}`;
 
-/** Fixed boat facts shown on every tour page (same wording as the booking flow / FAQ on the landing page). */
+/** Fixed boat facts shown on every tour page – only what the owner's photos show (no engine power, length or cabin claims). */
 export const BOAT_FACTS = {
-  title: { de: "Ihr Boot", en: "Your boat" } as L,
+  title: { de: "Ihr Boot: privater Power-Katamaran", en: "Your boat: a private power catamaran" } as L,
   items: [
-    { de: "Weißes Hardtop-Kabinenboot mit zwei Motoren à 300 PS", en: "White hardtop cabin boat with twin 300 hp engines" },
-    { de: "Sitzbank und bequeme Bootssessel, Heck-Cockpit", en: "Bench seat and comfortable boat chairs, rear cockpit" },
-    { de: "Schatten durch das Hardtop der Kabine", en: "Shade from the cabin hardtop" },
-    { de: "Maximal 5 Gäste: privat, ohne fremde Gruppe", en: "Maximum 5 guests: private, no other groups" },
+    { de: "Weißer Power-Katamaran mit zwei Rümpfen und zwei Außenbordmotoren", en: "White power catamaran with two hulls and twin outboard engines" },
+    { de: "Großes Hardtop-Sonnendach über gepolsterten Sitzbänken", en: "Large hardtop sun roof over cushioned bench seats" },
+    { de: "Lounge im Heck mit Tisch, offenes Vorschiff mit Reling", en: "Rear lounge with a table, open bow deck with railings" },
+    { de: "Zwei Rümpfe: ruhige, stabile Lage im Wasser", en: "Two hulls: calm and stable in the water" },
+    { de: `Maximal ${MAX_GUESTS} Gäste – privat, ohne fremde Gruppe`, en: `Maximum ${MAX_GUESTS} guests – private, no other groups` },
   ] as L[],
 };
 
 /* ───────── Derived pieces ───────── */
 
-/** Stops that are stored as German free text in TOURS; everything else is a place name used as is. */
-const STOP_EN: Record<string, string> = {
-  "Dunkle Bucht bei Koh Poda": "Dark bay near Koh Poda",
-  "Dunkle Bucht · Plankton": "Dark bay · plankton",
-  Mangroven: "Mangroves",
-  "Koh Phi Phi Außenriffe": "Koh Phi Phi outer reefs",
-  "Trolling-Route": "Trolling route",
-  "Koh Dam Riff": "Koh Dam reef",
-  "Privater Strand": "Private beach",
+/** Stop names stored in TOURS (content.ts) → display name per language. Anything not listed is a place name used as is. */
+const STOP_NAMES: Record<string, L> = {
+  "Tup Sandbank": { de: "Tup-Sandbank", en: "Tup sandbar" },
+  "Phra Nang Cave": { de: "Phra Nang Cave Beach", en: "Phra Nang Cave Beach" },
+  "Phra Nang Bay": { de: "Phra-Nang-Bucht", en: "Phra Nang Bay" },
+  "Koh Hong Lagoon": { de: "Lagune von Koh Hong", en: "Koh Hong Lagoon" },
+  "Pileh Lagoon": { de: "Pileh-Lagune", en: "Pileh Lagoon" },
+  "Phang Nga Bay": { de: "Phang-Nga-Bucht", en: "Phang Nga Bay" },
 };
 
 export function stopName(stop: string, lang: TourLang): string {
-  return lang === "en" ? STOP_EN[stop] ?? stop : stop;
+  return STOP_NAMES[stop]?.[lang] ?? stop;
 }
 
 export function formatTime(time: string, lang: TourLang): string {
@@ -77,11 +79,11 @@ export function formatTime(time: string, lang: TourLang): string {
   return `${h % 12 === 0 ? 12 : h % 12}:${String(m).padStart(2, "0")} ${h >= 12 ? "pm" : "am"}`;
 }
 
-/** Start times offered for the tour: the tour-specific departure, otherwise the generic slot time. */
+/** Start times of the tour (slot times from SLOTS: full day 09:00, sunset 17:00). */
 export function tourStarts(tour: Tour): { label: L; time: string }[] {
-  return tour.slots.map((id) => {
-    const slot = SLOTS.find((s) => s.id === id)!;
-    return { label: slot.label, time: tour.departures?.[id] ?? slot.time };
+  return tour.slots.flatMap((id) => {
+    const slot = SLOTS.find((s) => s.id === id);
+    return slot ? [{ label: slot.label, time: slot.time }] : [];
   });
 }
 
@@ -90,44 +92,52 @@ export function formatHours(hours: number, lang: TourLang): string {
   return lang === "de" ? `${n} Std.` : `${n} hrs`;
 }
 
-/** Plain-text price for running text: "18.500 THB" (de) / "THB 18,500" (en). */
+/** Plain-text price for running text: "16.800 THB" (de) / "THB 16,800" (en). */
 export function priceText(price: number, lang: TourLang): string {
   const grouped = String(price).replace(/\B(?=(\d{3})+(?!\d))/g, lang === "de" ? "." : ",");
   return lang === "de" ? `${grouped} THB` : `THB ${grouped}`;
 }
 
-export const MAX_GUESTS = 5;
+/** One sentence on the optional sunset extension (only for tours with `sunsetExtension`). */
+export function sunsetExtensionText(lang: TourLang): string {
+  const p = priceText(SUNSET_EXTENSION.price, lang);
+  return lang === "de"
+    ? `Optional verlängern Sie die Tour mit der Sunset-Verlängerung bis 19:00 Uhr für ${p} pro Boot – Sonnenuntergang auf dem Meer inklusive.`
+    : `Optionally, extend the trip until 7 pm with the sunset extension for ${p} per boat – sunset on the sea included.`;
+}
 
-/** Tour-specific FAQ + one data-derived question about price and inclusions (answer built only from TOURS). */
+/** General park-fee sentence: no amounts (they are set by the parks and paid on site). */
+export function parkFeeText(lang: TourLang): string {
+  return lang === "de"
+    ? "Eintrittsgebühren der Nationalparks sind nicht im Preis enthalten und werden vor Ort bezahlt."
+    : "National park entrance fees are not included in the price and are paid on site.";
+}
+
+/** Tour-specific FAQ + data-derived questions about start point and price/inclusions (answers built only from TOURS). */
 export function tourFaq(tour: Tour, page: TourPageContent, lang: TourLang): { q: string; a: string }[] {
   const items = page.faq.map((f) => ({ q: f.q[lang], a: f.a[lang] }));
-  const included = tour.includes.map((i) => i[lang]).join(lang === "de" ? "; " : "; ");
-  const park =
-    lang === "de"
-      ? "Details zu eventuellen Nationalparkgebühren erhalten Sie bei der Buchung."
-      : "Details on any national park fees are provided when you book.";
+  const included = tour.includes.map((i) => i[lang]).join("; ");
+  const ext = tour.sunsetExtension ? ` ${sunsetExtensionText(lang)}` : "";
   const q = lang === "de" ? "Was kostet die Tour und was ist enthalten?" : "How much does the tour cost and what is included?";
   const a =
     lang === "de"
-      ? `Die Tour kostet ab ${priceText(tour.price, lang)} pro Boot für bis zu ${MAX_GUESTS} Gäste, nicht pro Person. Enthalten sind: ${included}. ${park}`
-      : `The tour costs from ${priceText(tour.price, lang)} per boat for up to ${MAX_GUESTS} guests, not per person. Included: ${included}. ${park}`;
+      ? `Die Tour kostet ${priceText(tour.price, lang)} pro Boot für bis zu ${MAX_GUESTS} Gäste, nicht pro Person (${tour.duration.de}). Enthalten sind: ${included}. ${parkFeeText(lang)}${ext}`
+      : `The tour costs ${priceText(tour.price, lang)} per boat for up to ${MAX_GUESTS} guests, not per person (${tour.duration.en}). Included: ${included}. ${parkFeeText(lang)}${ext}`;
   const times = tourStarts(tour).map((x) => formatTime(x.time, lang)).join(" / ");
-  const startQ = lang === "de" ? "Wo startet die Tour und wie komme ich dorthin?" : "Where does the tour start and how do I get there?";
+  const startQ = lang === "de" ? "Wo startet die Tour und wann geht es los?" : "Where does the tour start and at what time?";
   const startA =
     lang === "de"
-      ? `Die Tour startet wahlweise in Ao Nang oder in Krabi Town (Startzeit ${times}). Vor Ort sind Taxis günstig; den genauen Treffpunkt bestätigen wir Ihnen nach der Anfrage.`
-      : `The tour starts either in Ao Nang or in Krabi Town (start time ${times}). Taxis are cheap locally; we confirm the exact meeting point after your inquiry.`;
+      ? `Abfahrt ist in Ao Nang bzw. Krabi um ${times}. Den genauen Treffpunkt bestätigen wir Ihnen nach der Anfrage; vor Ort kommen Sie bequem per Taxi hin.`
+      : `Departure is from Ao Nang / Krabi at ${times}. We confirm the exact meeting point after your inquiry; a taxi gets you there easily.`;
   return [...items, { q: startQ, a: startA }, { q, a }];
 }
 
 /** Short audience labels for schema.org `touristType`, derived from the tour's categories. */
-const TOURIST_TYPE: Record<string, L> = {
-  classic: { de: "Inselhopping-Interessierte", en: "Island-hopping travellers" },
-  secret: { de: "Entdecker abseits der Massen", en: "Explorers off the beaten path" },
+const TOURIST_TYPE: Record<TourCategory, L> = {
+  single: { de: "Inselhopping-Interessierte", en: "Island-hopping travellers" },
+  combo: { de: "Reisende, die zwei Touren an einem Tag verbinden", en: "Travellers combining two trips in one day" },
   sunset: { de: "Paare und Sonnenuntergangs-Fans", en: "Couples and sunset lovers" },
-  fishing: { de: "Angler und Angel-Einsteiger", en: "Anglers and fishing beginners" },
-  family: { de: "Familien mit Kindern", en: "Families with children" },
 };
 export function touristTypes(tour: Tour, lang: TourLang): string[] {
-  return tour.categories.map((c) => TOURIST_TYPE[c][lang]);
+  return [...tour.categories.map((c) => TOURIST_TYPE[c][lang]), lang === "de" ? `Familien und Gruppen bis ${MAX_GUESTS} Personen` : `Families and groups of up to ${MAX_GUESTS}`];
 }

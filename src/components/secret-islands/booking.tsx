@@ -1,34 +1,36 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowLeft, ArrowRight, CalendarDays, Check, Clock, Gift, Send, Ship, UserRound, Users, UtensilsCrossed, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarDays, Check, Clock, Send, Ship, UserRound, Users, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
-import { ISLANDS, toISODate } from "./booking-data";
+import { toISODate } from "./booking-data";
 import {
+  LAST_STEP,
+  MAX_GUESTS,
+  STEP_COUNT,
   STEP_LABELS,
   buildMessage,
   newBookingRef,
   currentTour,
-  durationOf,
   firstBlocked,
   htmlLang,
   initialDraft,
   mailHref,
   priceBreakdown,
-  routeNames,
   slotInfo,
   stepBlocker,
+  timeWindow,
   type Draft,
 } from "./booking-model";
-import { ContactStep, DateStep, ExtrasStep, GuestsStep, TourStep } from "./booking-steps";
+import { ContactStep, DateStep, GuestsStep, TourStep } from "./booking-steps";
 import { AnimatedPrice, IncludedStrip } from "./booking-ui";
-import { QuickAddChips, QuickAddPanel } from "./booking-quick";
+import { SUNSET_EXTENSION } from "./content";
 import { ParkFeeNotice, SeasonNotice } from "./park-fee-notice";
 import { btn } from "./fx";
 import { SmartImage, WhatsAppIcon, useLockBody } from "./ui";
 import { useSI, useTx, waLink } from "./store";
 import { submitBookingRequest } from "@/lib/server/booking-requests";
 
-const STEP_ICONS = [Ship, CalendarDays, UtensilsCrossed, Gift, UserRound];
+const STEP_ICONS = [Ship, CalendarDays, Users, UserRound];
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 type Session = {
@@ -42,9 +44,9 @@ type Session = {
   saved: "idle" | "saving" | "saved" | "failed";
 };
 
-function newSession(tourId: string | null, custom: boolean): Session {
-  const draft = initialDraft(tourId, custom);
-  return { key: `${tourId}|${custom}`, draft, step: draft.tourId ? 1 : 0, sent: false, showErrors: false, ref: newBookingRef(), saved: "idle" };
+function newSession(tourId: string | null): Session {
+  const draft = initialDraft(tourId);
+  return { key: `${tourId}`, draft, step: draft.tourId ? 1 : 0, sent: false, showErrors: false, ref: newBookingRef(), saved: "idle" };
 }
 
 export function BookingModal() {
@@ -57,8 +59,9 @@ export function BookingModal() {
   if (booking.open !== wasOpen) {
     setWasOpen(booking.open);
     if (booking.open) {
-      const key = `${booking.tourId}|${booking.custom}`;
-      if (!session || session.sent || session.key !== key) setSession(newSession(booking.tourId, booking.custom));
+      // `booking.custom` (old tour builder) is ignored.
+      const key = `${booking.tourId}`;
+      if (!session || session.sent || session.key !== key) setSession(newSession(booking.tourId));
     }
   }
 
@@ -119,7 +122,7 @@ function Wizard({
   const mailtoHref = mailHref(draft, lang, tOp, ref);
 
   const goTo = (i: number) => {
-    if (i === step || i < 0 || i > 4) return;
+    if (i === step || i < 0 || i > LAST_STEP) return;
     if (i > step && i > reachable) return;
     setDir(i > step ? 1 : -1);
     setSession((s) => (s ? { ...s, step: i } : s));
@@ -129,7 +132,7 @@ function Wizard({
   const markErrors = () => setSession((s) => (s ? { ...s, showErrors: true } : s));
 
   const onSend = (via: "wa" | "mail") => {
-    if (stepBlocker(draft, 4, todayISO) || reachable < 4) {
+    if (stepBlocker(draft, LAST_STEP, todayISO) || reachable < LAST_STEP) {
       markErrors();
       return false;
     }
@@ -144,7 +147,7 @@ function Wizard({
   };
 
   const next = () => {
-    if (step < 4) {
+    if (step < LAST_STEP) {
       if (!blocker) goTo(step + 1);
       return;
     }
@@ -152,8 +155,8 @@ function Wizard({
   };
 
   const stepProps = { draft, patch, todayISO };
-  const nextLabel = step === 4 ? t({ de: "Anfrage senden", en: "Send request" }) : t({ de: "Weiter", en: "Next" });
-  const nextDisabled = step < 4 && !!blocker;
+  const nextLabel = step === LAST_STEP ? t({ de: "Anfrage senden", en: "Send request" }) : t({ de: "Weiter", en: "Next" });
+  const nextDisabled = step < LAST_STEP && !!blocker;
 
   return (
     <motion.div
@@ -193,7 +196,7 @@ function Wizard({
               <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-cyan-300">
                 {sent
                   ? t({ de: "Fertig", en: "Done" })
-                  : `${step + 1} / 5`}
+                  : `${step + 1} / ${STEP_COUNT}`}
               </p>
               <h2 className="text-balance text-xl font-extrabold leading-tight sm:text-2xl">
                 {sent ? t({ de: "Anfrage vorbereitet", en: "Request prepared" }) : t(STEP_LABELS[step])}
@@ -229,8 +232,7 @@ function Wizard({
                   {step === 0 ? <TourStep {...stepProps} /> : null}
                   {step === 1 ? <DateStep {...stepProps} /> : null}
                   {step === 2 ? <GuestsStep {...stepProps} /> : null}
-                  {step === 3 ? <ExtrasStep {...stepProps} /> : null}
-                  {step === 4 ? (
+                  {step === 3 ? (
                     <ContactStep {...stepProps} showErrors={showErrors} onSend={onSend} waHref={waHref} mailtoHref={mailtoHref} />
                   ) : null}
                 </motion.div>
@@ -241,13 +243,11 @@ function Wizard({
           {!sent ? (
             <aside className="hidden w-[330px] shrink-0 flex-col border-l border-white/10 bg-black/15 lg:flex">
               <div className="min-h-0 flex-1 overflow-y-auto p-5">
-                <p className="mb-2 text-xs font-bold uppercase tracking-[0.18em] text-amber-300">{t({ de: "Mit 1 Klick dazu", en: "Add with 1 click" })}</p>
-                <QuickAddPanel draft={draft} patch={patch} className="mb-5" />
                 <SummaryPanel draft={draft} />
               </div>
               <div className="border-t border-white/10 p-5">
                 <div className="flex items-end justify-between">
-                  <span className="text-sm text-slate-400">{t({ de: "Richtpreis", en: "Estimate" })}</span>
+                  <span className="text-sm text-slate-400">{t({ de: "Gesamt", en: "Total" })}</span>
                   {price.base ? (
                     <AnimatedPrice value={price.total} className="si-text-gradient text-3xl font-extrabold" />
                   ) : (
@@ -260,9 +260,9 @@ function Wizard({
                       <ArrowLeft className="size-5" />
                     </button>
                   ) : null}
-                  <NextButton label={nextLabel} disabled={nextDisabled} onClick={next} last={step === 4} className="min-w-0 flex-1" />
+                  <NextButton label={nextLabel} disabled={nextDisabled} onClick={next} last={step === LAST_STEP} className="min-w-0 flex-1" />
                 </div>
-                <BlockerNote blocker={blocker && (step < 4 || showErrors) ? t(blocker) : null} />
+                <BlockerNote blocker={blocker && (step < LAST_STEP || showErrors) ? t(blocker) : null} />
               </div>
             </aside>
           ) : null}
@@ -271,8 +271,7 @@ function Wizard({
         {/* Mobile / tablet bottom bar */}
         {!sent ? (
           <div className="relative z-10 shrink-0 border-t border-white/10 bg-si-navy/80 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur-xl lg:hidden">
-            <QuickAddChips draft={draft} patch={patch} />
-            <BlockerNote blocker={blocker && (step < 4 || showErrors) ? t(blocker) : null} compact />
+            <BlockerNote blocker={blocker && (step < LAST_STEP || showErrors) ? t(blocker) : null} compact />
             <div className="flex items-center gap-2">
               {step > 0 ? (
                 <button type="button" onClick={() => goTo(step - 1)} className="si-glass grid size-12 shrink-0 place-items-center rounded-2xl" aria-label={t({ de: "Zurück", en: "Back" })}>
@@ -280,14 +279,14 @@ function Wizard({
                 </button>
               ) : null}
               <div className="min-w-0 flex-1 leading-tight">
-                <span className="block text-[11px] text-slate-400">{t({ de: "Richtpreis", en: "Estimate" })}</span>
+                <span className="block text-[11px] text-slate-400">{t({ de: "Gesamt", en: "Total" })}</span>
                 {price.base ? (
                   <AnimatedPrice value={price.total} className="si-text-gradient text-xl font-extrabold" />
                 ) : (
                   <span className="block text-sm font-semibold text-slate-400">{t({ de: "Tour wählen", en: "Choose a tour" })}</span>
                 )}
               </div>
-              <NextButton label={nextLabel} disabled={nextDisabled} onClick={next} last={step === 4} />
+              <NextButton label={nextLabel} disabled={nextDisabled} onClick={next} last={step === LAST_STEP} />
             </div>
           </div>
         ) : null}
@@ -352,7 +351,7 @@ function Progress({ step, reachable, onJump }: { step: number; reachable: number
           aria-hidden
           className="absolute left-5 top-1/2 h-0.5 -translate-y-1/2 rounded-full bg-gradient-to-r from-si-cyan to-si-gold"
           initial={false}
-          animate={{ width: `calc((100% - 2.5rem) * ${step / 4})` }}
+          animate={{ width: `calc((100% - 2.5rem) * ${step / LAST_STEP})` }}
           transition={{ duration: 0.5, ease: EASE }}
         />
         {STEP_LABELS.map((label, i) => {
@@ -414,49 +413,39 @@ function SummaryPanel({ draft }: { draft: Draft }) {
   const { t, lang } = useTx();
   const tour = currentTour(draft);
   const price = priceBreakdown(draft);
-  const dur = durationOf(draft.duration);
-  const route = routeNames(draft);
-  const slot = draft.slot ? slotInfo(draft.slot, draft) : null;
+  const slot = draft.slot ? slotInfo(draft.slot) : null;
+  const win = timeWindow(draft);
   const dateStr = draft.date
     ? new Intl.DateTimeFormat(htmlLang(lang), { weekday: "short", day: "numeric", month: "short" }).format(new Date(`${draft.date}T12:00:00`))
     : null;
 
-  const rows: { label: string; value: number }[] = [
-    { label: t({ de: "Boot & Crew", en: "Boat & crew" }), value: price.base },
-    { label: t({ de: "Verpflegung", en: "Food" }), value: price.food },
-    { label: t({ de: "Getränke", en: "Drinks" }), value: price.drinks },
-    { label: t({ de: "Extras", en: "Extras" }), value: price.extras },
-  ];
+  const rows: { label: string; value: number }[] = [{ label: t({ de: "Boot & Crew", en: "Boat & crew" }), value: price.base }];
+  if (tour?.sunsetExtension) rows.push({ label: t(SUNSET_EXTENSION.label), value: price.extension });
 
   return (
     <div>
       <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">{t({ de: "Live-Preis", en: "Live price" })}</p>
       <AnimatePresence mode="wait" initial={false}>
         <motion.div
-          key={tour?.id ?? `custom-${draft.mode}`}
+          key={tour?.id ?? "none"}
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
           className="mt-3 overflow-hidden rounded-2xl border border-white/10"
         >
           <div className="flex items-center gap-3 p-2">
-            <SmartImage src={tour?.image ?? ISLANDS[0].image} alt="" className="size-12 shrink-0 rounded-xl object-cover" />
+            {tour ? <SmartImage src={tour.image} alt="" className="size-12 shrink-0 rounded-xl object-cover" /> : null}
             <p className="text-sm font-bold leading-snug text-white [overflow-wrap:anywhere]">
-              {tour ? t(tour.title) : draft.mode === "custom" ? `${t({ de: "Eigene Tour", en: "Custom tour" })} · ${t(dur.label)}` : t({ de: "Noch keine Tour gewählt", en: "No tour chosen yet" })}
+              {tour ? t(tour.title) : t({ de: "Noch keine Tour gewählt", en: "No tour chosen yet" })}
             </p>
           </div>
-          {draft.mode === "custom" && !tour ? (
-            <p className="bg-black/20 px-3 py-2 text-xs text-slate-300">
-              Ao Nang → {route.length ? route.join(" → ") : "…"} → Ao Nang
-            </p>
-          ) : null}
         </motion.div>
       </AnimatePresence>
 
-      {tour?.kind !== "fishing" && (tour || draft.mode === "custom") ? <IncludedStrip className="mt-3" /> : null}
+      {tour ? <IncludedStrip className="mt-3" /> : null}
       <ul className="mt-3 space-y-1.5 text-sm">
         <Info icon={CalendarDays} text={dateStr ?? t({ de: "Datum offen", en: "Date open" })} muted={!dateStr} />
-        <Info icon={Clock} text={slot ? `${slot.time} · ${t(slot.label)}` : t({ de: "Uhrzeit offen", en: "Time open" })} muted={!slot} />
+        <Info icon={Clock} text={win ? `${win}${slot ? ` · ${t(slot.label)}` : ""}` : t({ de: "Uhrzeit offen", en: "Time open" })} muted={!win} />
         <Info
           icon={Users}
           text={`${draft.guests} ${t({ de: "Gäste", en: "guests" })}${draft.kids ? ` · ${draft.kids} ${t({ de: "Kinder", en: "children" })}` : ""}`}
@@ -473,7 +462,10 @@ function SummaryPanel({ draft }: { draft: Draft }) {
       </ul>
       <ParkFeeNotice draft={draft} className="mt-4" />
       <p className="mt-4 text-[11px] leading-relaxed text-slate-500">
-        {t({ de: "Preis pro Boot für bis zu 5 Gäste. Wasser, Softdrinks & eine Auswahl vorbereiteter Früchte inklusive.", en: "Price per boat for up to 5 guests. Water, soft drinks & fruit included." })}
+        {t({
+          de: `Endpreis pro Boot für bis zu ${MAX_GUESTS} Gäste. Wasser, Softdrinks & frisches Obst inklusive.`,
+          en: `Final price per boat for up to ${MAX_GUESTS} guests. Water, soft drinks & fresh fruit included.`,
+        })}
       </p>
     </div>
   );

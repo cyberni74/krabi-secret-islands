@@ -86,7 +86,7 @@ export const NEW_ARTICLES_F: GuideArticleInput[] = [
     },
     intro: {
       de: `Wann geht die Sonne unter Krabi? Das ganze Jahr über zwischen ${MIN} und ${MAX} Uhr Ortszeit – Krabi liegt nah am Äquator, die Tage sind also fast immer gleich lang. Diese Seite zeigt den Sonnenuntergang in Ao Nang für jeden Monat, berechnet statt geschätzt, und erklärt, was die Zahlen für Ihren Abend auf dem Boot bedeuten: wann die Golden Hour beginnt, wie lange es danach hell bleibt und ab wann das Plankton leuchtet.`,
-      en: `What time is sunset in Krabi? All year round between ${to12(MIN)} and ${to12(MAX)} local time – Krabi sits close to the equator, so day length hardly changes. This page shows the sunset time in Ao Nang for every month, calculated rather than guessed, and explains what the numbers mean for your evening on the boat: when golden hour starts, how long it stays light afterwards and when the plankton glows.`,
+      en: `What time is sunset in Krabi? All year round between ${to12(MIN)} and ${to12(MAX)} local time – Krabi sits close to the equator, so day length hardly changes. This page shows the sunset time in Ao Nang for every month, calculated rather than guessed, and explains what the numbers mean for your evening on the boat: when golden hour starts, how long it stays light afterwards and when it gets dark enough for glowing plankton.`,
     },
     sections: [
       {
@@ -183,12 +183,12 @@ export const NEW_ARTICLES_F: GuideArticleInput[] = [
         body: {
           de: [
             "Faustregel: Seien Sie etwa 30 bis 45 Minuten vor Sonnenuntergang am Aussichtspunkt oder am Ankerplatz. So haben Sie Zeit, anzukommen, ein Getränk in die Hand zu nehmen und den Platz am Boot zu wählen, ohne zu hetzen. Ziehen Sie diese Zeit vom Wert aus der Tabelle ab.",
-            `Beispiel: Geht die Sonne um ${R_NOV15.sunset} Uhr unter (Mitte November), sollten Sie ab etwa 17:15 bis 17:30 Uhr am Ziel sein. Im Juli (${R_JUL15.sunset} Uhr) verschiebt sich das um rund 45 Minuten nach hinten. Unsere Sunset-Touren starten in der Regel ab 15:30 Uhr, damit vorher noch Zeit zum Baden oder für einen Stopp bleibt; die genaue Route stimmen wir mit Ihnen ab.`,
+            `Beispiel: Geht die Sonne um ${R_NOV15.sunset} Uhr unter (Mitte November), sollten Sie ab etwa 17:15 bis 17:30 Uhr am Ziel sein. Im Juli (${R_JUL15.sunset} Uhr) verschiebt sich das um rund 45 Minuten nach hinten. Unsere 4 Islands Sunset Tour startet um 17:00 Uhr mit einem Badestopp bei Koh Poda und erreicht die Felsen von Phra Nang rechtzeitig zum Sonnenuntergang.`,
             "Bei Gezeiten und Seegang entscheidet der Kapitän vor Ort. Wie Ebbe und Flut die Auswahl der Strände und Lagunen beeinflussen, erklärt unser Gezeiten-Guide. Unser Beitrag zum privaten Sunset-Boot beschreibt den Ablauf eines Abends an Bord im Detail.",
           ],
           en: [
             "Rule of thumb: be at the viewpoint or anchorage about 30 to 45 minutes before sunset. That gives you time to arrive, pick up a drink and choose your spot on deck without rushing. Subtract this time from the value in the table.",
-            `Example: if the sun sets at ${to12(R_NOV15.sunset)} (mid-November), you want to be at your spot from about 5:15 to 5:30 pm. In July (${to12(R_JUL15.sunset)}) that shifts back by roughly 45 minutes. Our sunset tours usually start from 3:30 pm, which leaves time for a swim or a stop beforehand; we agree the exact route with you.`,
+            `Example: if the sun sets at ${to12(R_NOV15.sunset)} (mid-November), you want to be at your spot from about 5:15 to 5:30 pm. In July (${to12(R_JUL15.sunset)}) that shifts back by roughly 45 minutes. Our 4 Islands Sunset Tour leaves at 5 pm with a swim stop at Koh Poda and reaches the Phra Nang cliffs in time for sunset.`,
             "For tides and sea conditions the captain decides on the day. How ebb and flood affect the choice of beaches and lagoons is explained in our tides guide. Our article on the private sunset boat describes an evening on board in detail.",
           ],
         },
@@ -210,29 +210,27 @@ export const NEW_ARTICLES_F: GuideArticleInput[] = [
       {
         id: "sunset-and-plankton-night",
         h2: {
-          de: "Nach dem Sonnenuntergang: wann das Plankton leuchtet",
-          en: "After sunset: when the plankton glows",
+          de: "Unsere Sunset-Optionen: Abendtour oder Verlängerung",
+          en: "Our sunset options: evening tour or extension",
         },
         body: {
           de: [
-            `Leuchtendes Plankton sieht man erst, wenn es richtig dunkel ist, also nach dem Ende der bürgerlichen Dämmerung aus der Tabelle (je nach Monat zwischen ${DUSK_MIN} und ${DUSK_MAX} Uhr). Mondlicht und Wetter beeinflussen, wie gut das Leuchten sichtbar ist; mehr dazu in unserem Plankton-Guide.`,
-            "Wer beides erleben will, bucht die Kombi: erst Sonnenuntergang, dann Schwimmen im leuchtenden Meer. Alle drei Touren können Sie unverbindlich anfragen. Preise gelten pro Boot für bis zu 5 Gäste.",
+            `Weil die Sonne in Krabi das ganze Jahr zwischen ${MIN} und ${MAX} Uhr untergeht, passen unsere beiden Sunset-Optionen in jedem Monat: Die 4 Islands Sunset Tour läuft von 17:00 bis 20:00 Uhr, und jede Ganztagestour lässt sich bis 19:00 Uhr verlängern. Preise gelten pro Boot für bis zu 12 Gäste.`,
+            `Leuchtendes Plankton sieht man erst, wenn es richtig dunkel ist, also nach dem Ende der bürgerlichen Dämmerung aus der Tabelle (je nach Monat zwischen ${DUSK_MIN} und ${DUSK_MAX} Uhr). Eine eigene Plankton-Tour bieten wir nicht an; Hintergründe stehen in unserem Plankton-Guide.`,
           ],
           en: [
-            `Glowing plankton is only visible when it is properly dark, that is after the end of civil twilight in the table (between ${to12(DUSK_MIN)} and ${to12(DUSK_MAX)} depending on the month). Moonlight and weather affect how well the glow shows; more in our plankton guide.`,
-            "If you want both, book the combo: sunset first, then a swim in the glowing sea. You can request all three tours without obligation. Prices are per boat for up to 5 guests.",
+            `Because the sun sets in Krabi between ${to12(MIN)} and ${to12(MAX)} all year, both of our sunset options work in every month: the 4 Islands Sunset Tour runs from 5 pm to 8 pm, and any full-day trip can be extended until 7 pm. Prices are per boat for up to 12 guests.`,
+            `Glowing plankton is only visible when it is properly dark, that is after the end of civil twilight in the table (between ${to12(DUSK_MIN)} and ${to12(DUSK_MAX)} depending on the month). We do not run a plankton tour ourselves; background is in our plankton guide.`,
           ],
         },
         list: {
           de: [
-            "Sunset Romance & Dinner an Bord (sunset-dinner): 16.500 THB pro Boot, 4 Std. ab 15:30",
-            "Sunset & Night Glow Kombi (sunset-glow-combo): 19.500 THB pro Boot, 6 Std. ab 15:30",
-            "Night Glow – Leuchtendes Plankton (plankton-night): 14.500 THB pro Boot, 4 Std. ab 18:00",
+            "4 Islands Sunset Tour: 8.400 THB pro Boot, 17:00–20:00, Koh Poda, Chicken Island, Sonnenuntergang vor Phra Nang",
+            "Sunset-Verlängerung einer Ganztagestour: 4.800 THB pro Boot, Rückkehr 19:00 statt 17:00",
           ],
           en: [
-            "Sunset Romance & Dinner on Board (sunset-dinner): 16,500 THB per boat, 4 hrs from 3:30 pm",
-            "Sunset & Night Glow Combo (sunset-glow-combo): 19,500 THB per boat, 6 hrs from 3:30 pm",
-            "Night Glow – Bioluminescent Plankton (plankton-night): 14,500 THB per boat, 4 hrs from 6 pm",
+            "4 Islands Sunset Tour: 8,400 THB per boat, 5 pm–8 pm, Koh Poda, Chicken Island, sunset off Phra Nang",
+            "Sunset extension of a full-day trip: 4,800 THB per boat, back at 7 pm instead of 5 pm",
           ],
         },
       },
@@ -301,8 +299,8 @@ export const NEW_ARTICLES_F: GuideArticleInput[] = [
           en: "Can I request a private sunset tour in Krabi?",
         },
         a: {
-          de: "Ja. Sunset Romance & Dinner, die Sunset & Night Glow Kombi und die Plankton-Tour sind private Touren für bis zu 5 Gäste und können unverbindlich angefragt werden. Wir stimmen Startzeit und Route auf den Sonnenuntergang Ihres Reisemonats ab.",
-          en: "Yes. Sunset Romance & Dinner, the Sunset & Night Glow Combo and the plankton tour are private tours for up to 5 guests and can be requested without obligation. We tune start time and route to the sunset of your travel month.",
+          de: "Ja. Die 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.400 THB pro Boot) ist eine private Tour für bis zu 12 Gäste; alternativ verlängern Sie eine Ganztagestour für 4.800 THB bis 19:00 Uhr. Die Anfrage ist unverbindlich.",
+          en: "Yes. The 4 Islands Sunset Tour (5 pm–8 pm, 8,400 THB per boat) is a private tour for up to 12 guests; alternatively, extend a full-day trip until 7 pm for 4,800 THB. The enquiry is non-binding.",
         },
       },
     ],
@@ -314,7 +312,7 @@ export const NEW_ARTICLES_F: GuideArticleInput[] = [
       "krabi-photo-drone-spots",
       "best-time-to-visit-krabi",
     ],
-    tourIds: ["sunset-dinner", "sunset-glow-combo", "plankton-night"],
-    image: IMG.dinner,
+    tourIds: ["4-islands-sunset", "4-islands"],
+    image: IMG.sunsetCat,
   },
 ];

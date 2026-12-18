@@ -32,16 +32,16 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
       en: "Movies Filmed in Krabi: James Bond, The Beach & More",
     },
     metaDescription: {
-      de: "Welche Filme wurden in Krabi und der Phang Nga Bucht gedreht? James Bond Island, Maya Bay (The Beach) und mehr – Drehorte, Regeln und Routen per Speedboat.",
-      en: "Which movies were filmed in Krabi and Phang Nga Bay? James Bond Island, Maya Bay (The Beach) and more – locations, park rules and speedboat routes.",
+      de: "Welche Filme wurden in Krabi und der Phang Nga Bucht gedreht? James Bond Island, Maya Bay (The Beach) und mehr – Drehorte, Regeln und Routen per Boot ab Ao Nang.",
+      en: "Which movies were filmed in Krabi and Phang Nga Bay? James Bond Island, Maya Bay (The Beach) and more – locations, park rules and boat routes from Ao Nang.",
     },
     h1: {
-      de: "Filme in Krabi gedreht: Die Drehorte von James Bond, The Beach & Co. per Speedboat entdecken",
-      en: "Movies filmed in Krabi: visiting the James Bond and The Beach locations by speedboat",
+      de: "Filme in Krabi gedreht: Die Drehorte von James Bond, The Beach & Co. per Boot entdecken",
+      en: "Movies filmed in Krabi: visiting the James Bond and The Beach locations by boat",
     },
     intro: {
-      de: "Kaum eine Küste der Welt hat so viele Leinwand-Momente geliefert wie die Andamanensee rund um Krabi und die Phang Nga Bucht. Filme gedreht in Krabi und der Nachbarschaft – das sind Der Mann mit dem goldenen Colt, The Beach, Der Morgen stirbt nie und neuere Produktionen. Die Drehorte selbst sind keine Kulissen, sondern echte Orte, die Sie heute besuchen können: Felsnadeln, Kalksteinwände, Lagunen und Stelzendörfer. Dieser Guide ordnet ein, was wo gedreht wurde, was Sie dort heute sehen, welche Regeln gelten und wie Sie die Drehorte mit einem privaten Speedboat ohne Menschenmassen erleben.",
-      en: "Few coastlines have given the big screen as many memorable backdrops as the Andaman Sea around Krabi and Phang Nga Bay. Movies filmed in Krabi and its neighbourhood include The Man with the Golden Gun, The Beach, Tomorrow Never Dies and several newer productions. The locations are not sets but real places you can visit today: rock needles, limestone walls, lagoons and stilt villages. This guide sorts out what was filmed where, what you can see there now, which rules apply and how to experience the locations by private speedboat without the crowds.",
+      de: "Kaum eine Küste der Welt hat so viele Leinwand-Momente geliefert wie die Andamanensee rund um Krabi und die Phang Nga Bucht. Filme gedreht in Krabi und der Nachbarschaft – das sind Der Mann mit dem goldenen Colt, The Beach, Der Morgen stirbt nie und neuere Produktionen. Die Drehorte selbst sind keine Kulissen, sondern echte Orte, die Sie heute besuchen können: Felsnadeln, Kalksteinwände, Lagunen und Stelzendörfer. Dieser Guide ordnet ein, was wo gedreht wurde, was Sie dort heute sehen, welche Regeln gelten und wie Sie die Drehorte mit einem privaten Katamaran entspannter erleben.",
+      en: "Few coastlines have given the big screen as many memorable backdrops as the Andaman Sea around Krabi and Phang Nga Bay. Movies filmed in Krabi and its neighbourhood include The Man with the Golden Gun, The Beach, Tomorrow Never Dies and several newer productions. The locations are not sets but real places you can visit today: rock needles, limestone walls, lagoons and stilt villages. This guide sorts out what was filmed where, what you can see there now, which rules apply and how to experience the locations more relaxed on a private catamaran.",
     },
     sections: [
       {
@@ -104,14 +104,14 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
         list: {
           de: [
             "Lage: Phang Nga Bucht, Ao Phang Nga Nationalpark",
-            "Anreise: per Boot; ein Tagesausflug mit dem Speedboat ab Ao Nang ist gut machbar",
+            "Anreise: per Boot; ein Tagesausflug ab Ao Nang ist gut machbar",
             "Beste Zeit: früh am Morgen oder später Nachmittag – mittags ist es am vollsten",
             "Regel: Koh Tapu nicht anfahren, Abstand halten",
             "Eintritt: Nationalparkgebühr, in der Regel pro Person; Ob und in welcher Höhe an Ihrem Ziel eine Eintrittsgebühr anfällt, erfahren Sie bei der Buchung.",
           ],
           en: [
             "Location: Phang Nga Bay, Ao Phang Nga National Park",
-            "Getting there: by boat; a day trip by speedboat from Ao Nang is quite doable",
+            "Getting there: by boat; a day trip from Ao Nang is quite doable",
             "Best time: early in the morning or late afternoon – midday is busiest",
             "Rule: do not approach Koh Tapu, keep your distance",
             "Entry: national park fee, usually per person; Whether and how much of an entrance fee applies at your destination, you will learn when booking.",
@@ -131,12 +131,12 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
           de: [
             "Mit Pierce Brosnan als Bond kehrte die Reihe 1997 nach Südthailand zurück, in dem Film unter der Regie von Roger Spottiswoode. Interessant daran: Die Handlung spielt unter anderem an der Ha-Long-Bucht in Vietnam. Gedreht wurde dort jedoch nicht – nach verbreiteten Berichten gab es Probleme mit den Drehgenehmigungen –, stattdessen sprang die Phang Nga Bucht ein. Die Karstlandschaft der beiden Buchten ähnelt sich tatsächlich verblüffend: Kalksteintürme, die steil aus grünem Wasser ragen.",
             "Welche Felsen im Detail für den Film genutzt wurden, ist in den Quellen weniger eindeutig dokumentiert als bei dem Film von 1974. Wir nennen deshalb bewusst keine einzelne Insel, sondern verweisen auf die Bucht als Ganzes. Für Besucher ist das ohnehin die bessere Lehre: Der Reiz der Phang Nga Bucht liegt nicht in einem einzigen Fotostopp, sondern in der Landschaft zwischen den Stopps.",
-            "Für Ihren Ausflug bedeutet das: Wer die Bucht mit dem Speedboat durchquert, erlebt genau diese Kulisse – die Felsen wachsen aus dem Wasser, Mangroven säumen die Kanäle, und bei Morgennebel wirkt die Szenerie fast unwirklich.",
+            "Für Ihren Ausflug bedeutet das: Wer die Bucht mit dem Boot durchquert, erlebt genau diese Kulisse – die Felsen wachsen aus dem Wasser, Mangroven säumen die Kanäle, und bei Morgennebel wirkt die Szenerie fast unwirklich.",
           ],
           en: [
             "With Pierce Brosnan as Bond, the series returned to southern Thailand in 1997, in the film directed by Roger Spottiswoode. The interesting part: the story is set, among other places, at Ha Long Bay in Vietnam. It was not shot there, though – according to widespread reports there were problems with filming permits – and Phang Nga Bay stepped in instead. The karst landscapes of the two bays really are strikingly similar: limestone towers rising steeply from green water.",
             "Which rocks exactly were used for the film is less clearly documented in the sources than for the 1974 film. We therefore deliberately name no single island but refer to the bay as a whole. For visitors that is the better lesson anyway: the appeal of Phang Nga Bay lies not in one photo stop but in the landscape between the stops.",
-            "For your trip this means: crossing the bay by speedboat gives you exactly this backdrop – the rocks grow out of the water, mangroves line the channels, and in morning mist the scenery looks almost unreal.",
+            "For your trip this means: crossing the bay by boat gives you exactly this backdrop – the rocks grow out of the water, mangroves line the channels, and in morning mist the scenery looks almost unreal.",
           ],
         },
       },
@@ -160,13 +160,13 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
         list: {
           de: [
             "Lage: Koh Phi Phi Leh, Provinz Krabi; Teil der Phi-Phi-Inselgruppe",
-            "Anreise: nur per Boot – ab Ao Nang mit dem Speedboat in einem Tagesausflug machbar",
+            "Anreise: nur per Boot – ab Ao Nang in einem Tagesausflug machbar",
             "Wichtig: Boote legen nicht mehr in der Bucht an, sondern an einem Steg auf der Rückseite der Insel",
             "Ergänzende Stopps: Pileh-Lagune, Viking Cave, Bamboo Island",
           ],
           en: [
             "Location: Koh Phi Phi Leh, Krabi province; part of the Phi Phi island group",
-            "Getting there: by boat only – a day trip by speedboat from Ao Nang is doable",
+            "Getting there: by boat only – a day trip from Ao Nang is doable",
             "Important: boats no longer dock in the bay itself but at a jetty on the back of the island",
             "Add-on stops: Pileh Lagoon, Viking Cave, Bamboo Island",
           ],
@@ -222,47 +222,47 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
         body: {
           de: [
             "Südthailand ist bei internationalen Produktionen weiter beliebt. Nach Berichten der thailändischen Tourismusbehörde und von Medien wurden für Jurassic World: Rebirth (2025, Regie Gareth Edwards) Szenen in Südthailand gedreht, darunter in der Provinz Krabi (genannt werden etwa Railay Beach und der Wasserfall Huai To im Khao Phanom Bencha Nationalpark), in der Phang Nga Bucht und in Trang. Für die Serie Alien: Earth (2025) werden in Berichten ebenfalls Orte in Krabi und Phang Nga genannt, darunter Railay und bekannte Felsformationen; was davon im Bild genau zu sehen ist, geben die Berichte jedoch unterschiedlich an.",
-            "Auch The Hangover Part II (2011) hat eine Verbindung nach Krabi: Dort soll nach Berichten ein Luxushotel als Kulisse gedient haben. Das ist eine Hotel-, keine Bootsgeschichte – und deshalb für Ihren Speedboat-Ausflug nicht relevant.",
-            "Warum wir diese Titel nur kurz erwähnen: Bei neueren Produktionen ändern sich Angaben schnell, und viele Berichte stammen aus Tourismuswerbung. Wir zählen daher nur, was mehrfach genannt wird, und lassen offen, welche Szene wo entstand. Wenn Sie wissen, dass Sie einen bestimmten Drehort sehen möchten, nennen Sie ihn uns bei der Anfrage; wir prüfen dann, ob er sich sinnvoll in Ihre Route einfügen lässt.",
+            "Auch The Hangover Part II (2011) hat eine Verbindung nach Krabi: Dort soll nach Berichten ein Luxushotel als Kulisse gedient haben. Das ist eine Hotel-, keine Bootsgeschichte – und deshalb für Ihren Bootsausflug nicht relevant.",
+            "Warum wir diese Titel nur kurz erwähnen: Bei neueren Produktionen ändern sich Angaben schnell, und viele Berichte stammen aus Tourismuswerbung. Wir zählen daher nur, was mehrfach genannt wird, und lassen offen, welche Szene wo entstand. Unsere Touren folgen festen Routen; welcher Drehort auf welcher Tour liegt, sehen Sie in den Routenvorschlägen unten.",
           ],
           en: [
             "Southern Thailand remains popular with international productions. According to reports from the Thai tourism authority and the media, scenes for Jurassic World: Rebirth (2025, directed by Gareth Edwards) were shot in southern Thailand, including in Krabi province (Railay Beach and the Huai To waterfall in Khao Phanom Bencha National Park are mentioned), in Phang Nga Bay and in Trang. For the series Alien: Earth (2025), reports likewise name places in Krabi and Phang Nga, including Railay and well-known rock formations; what exactly appears on screen, however, is stated differently in different reports.",
-            "The Hangover Part II (2011) also has a link to Krabi: according to reports a luxury hotel served as a set there. That is a hotel story, not a boat story – and therefore not relevant to your speedboat trip.",
-            "Why we mention these titles only briefly: for newer productions the details change quickly, and many reports come from tourism marketing. We therefore count only what is mentioned repeatedly and leave open which scene was shot where. If you know you want to see a particular location, tell us when you enquire; we will then check whether it fits sensibly into your route.",
+            "The Hangover Part II (2011) also has a link to Krabi: according to reports a luxury hotel served as a set there. That is a hotel story, not a boat story – and therefore not relevant to your boat trip.",
+            "Why we mention these titles only briefly: for newer productions the details change quickly, and many reports come from tourism marketing. We therefore count only what is mentioned repeatedly and leave open which scene was shot where. Our tours follow fixed routes; which location lies on which tour is shown in the route suggestions below.",
           ],
         },
       },
       {
         h2: {
-          de: "Drehorte per Speedboat besuchen: Routenvorschlag",
-          en: "Visiting the locations by speedboat: route suggestions",
+          de: "Drehorte per Boot besuchen: Routenvorschlag",
+          en: "Visiting the locations by boat: route suggestions",
         },
         body: {
           de: [
-            "Die beiden großen Film-Landschaften liegen in entgegengesetzten Richtungen: Phang Nga Bucht im Norden und Osten, Phi Phi im Süden. Beides an einem Tag zu kombinieren, ist unrealistisch und würde den Reiz nehmen. Besser sind zwei getrennte Tage – oder Sie wählen einen davon. Die Vorschläge unten sind Orientierungen, keine festen Fahrpläne; Wetter, Gezeiten und Besucherandrang bestimmen am Ende die Reihenfolge.",
-            "Route A – Phang Nga Bucht (Bond-Landschaft): Aus der Perspektive des Boots beginnt der Tag früh, damit Sie die Karstfelsen im Morgenlicht sehen und die bekannten Stopps vor dem Mittagsandrang erreichen. Unsere Phang-Nga-Tour führt zu Koh Roi, Koh Kudu und Koh Nok – Orte, an denen Sie Felsen, Lagune und Strand für sich haben. Wenn James Bond Island oder das Stelzendorf Koh Panyee für Sie dazugehören, sprechen Sie das bei der Anfrage an; wir besprechen, ob und wie sich das zeitlich einfügen lässt.",
-            "Route B – Phi Phi (The-Beach-Landschaft): Hier zählt Pünktlichkeit mehr als überall sonst. Unsere Phi-Phi-Early-Bird-Tour startet um 07:00 Uhr und führt zu Maya Bay, in die Pileh-Lagune, vorbei an der Viking Cave und zur Mittagspause nach Bamboo Island. Der Gedanke dahinter: Maya Bay erreichen, bevor die Fähren und großen Ausflugsboote ankommen.",
+            "Die beiden großen Film-Landschaften liegen in entgegengesetzten Richtungen: Phang Nga Bucht im Norden und Osten, Phi Phi im Süden. Beides an einem Tag zu kombinieren, ist unrealistisch und würde den Reiz nehmen. Besser sind zwei getrennte Tage – oder Sie wählen einen davon und kombinieren ihn mit der Hong-Lagune. Die Vorschläge unten sind Orientierungen, keine festen Fahrpläne; Wetter, Gezeiten und Besucherandrang bestimmen am Ende die Reihenfolge.",
+            "Route A – Phang Nga Bucht (Bond-Landschaft): Unsere Kombi James Bond Island + Hong Island startet um 09:00 Uhr in Ao Nang, führt durch die Kalksteinlandschaft der Phang Nga Bucht zur Felsnadel Koh Tapu vor Khao Phing Kan und danach zum Schwimmen und Schnorcheln in die Hong-Lagune. Zurück sind Sie um 17:00 Uhr; der Preis liegt bei 33.600 THB pro Boot für bis zu 12 Gäste. Das Stelzendorf Koh Panyee ist kein fester Stopp dieser Route.",
+            "Route B – Phi Phi (The-Beach-Landschaft): Unsere Phi Phi Island Tour mit dem privaten Katamaran läuft von 09:00 bis 17:00 Uhr und führt zu Maya Bay, in die Pileh-Lagune, vorbei an der Viking Cave und zur Strandpause nach Bamboo Island (22.800 THB pro Boot, bis zu 12 Gäste). Weil der Kapitän die Reihenfolge der Stopps an den Andrang des Tages anpassen kann, umgehen Sie die vollsten Zeitfenster oft besser als mit einem Gruppenboot.",
             "Route C – zwei Tage, zwei Filmwelten: Wer eine Woche in Ao Nang bleibt, kann Phang Nga und Phi Phi auf zwei Tage verteilen. Legen Sie Phi Phi auf die ruhigere Wochenzeit und planen Sie einen Reservepuffer für Wetter ein.",
           ],
           en: [
-            "The two big movie landscapes lie in opposite directions: Phang Nga Bay to the north and east, Phi Phi to the south. Combining both in one day is unrealistic and would take away the charm. Two separate days are better – or you pick one. The suggestions below are guidelines, not fixed timetables; weather, tides and crowds decide the final order.",
-            "Route A – Phang Nga Bay (the Bond landscape): From the boat’s point of view the day starts early, so you see the karst towers in morning light and reach the well-known stops before the midday rush. Our Phang Nga tour goes to Koh Roi, Koh Kudu and Koh Nok – places where you have rock, lagoon and beach to yourselves. If James Bond Island or the stilt village of Koh Panyee is a must for you, mention it when you enquire; we will discuss whether and how it fits into the schedule.",
-            "Route B – Phi Phi (the Beach landscape): Here punctuality counts more than anywhere else. Our Phi Phi Early Bird tour leaves at 7 am and takes you to Maya Bay, into Pileh Lagoon, past Viking Cave and to Bamboo Island for a lunch break. The idea behind it: reach Maya Bay before the ferries and big excursion boats arrive.",
+            "The two big movie landscapes lie in opposite directions: Phang Nga Bay to the north and east, Phi Phi to the south. Combining both in one day is unrealistic and would take away the charm. Two separate days are better – or you pick one and combine it with Hong Lagoon. The suggestions below are guidelines, not fixed timetables; weather, tides and crowds decide the final order.",
+            "Route A – Phang Nga Bay (the Bond landscape): Our James Bond Island + Hong Island combo leaves Ao Nang at 9 am, crosses the limestone landscape of Phang Nga Bay to the Koh Tapu needle off Khao Phing Kan and then heads to Hong Lagoon for a swim and snorkel. You are back at 5 pm; the price is 33,600 THB per boat for up to 12 guests. The stilt village of Koh Panyee is not a fixed stop on this route.",
+            "Route B – Phi Phi (the Beach landscape): Our Phi Phi Island Tour by private catamaran runs from 9 am to 5 pm and takes you to Maya Bay, into Pileh Lagoon, past Viking Cave and to Bamboo Island for a beach break (22,800 THB per boat, up to 12 guests). Because the captain can adapt the order of the stops to the day’s crowds, you often avoid the busiest windows better than on a group boat.",
             "Route C – two days, two movie worlds: if you stay a week in Ao Nang you can spread Phang Nga and Phi Phi over two days. Put Phi Phi on a quieter day of the week and plan a weather buffer.",
           ],
         },
         list: {
           de: [
-            "Phang Nga Bucht: Khao Phing Kan & Koh Tapu, Koh Panyee, Mangrovenkanäle, Koh Roi, Koh Kudu",
+            "Phang Nga Bucht: Khao Phing Kan & Koh Tapu, Kalksteinlandschaft, auf unserer Kombi danach die Hong-Lagune",
             "Phi Phi Leh: Maya Bay (Steg auf der Rückseite), Pileh-Lagune, Viking Cave",
-            "Frühstart ist der wichtigste Hebel gegen Menschenmassen",
-            "Schnorchel-Ausrüstung ist bei uns kostenlos – bei der Buchung einfach ankreuzen",
+            "Timing und Reihenfolge der Stopps sind der wichtigste Hebel gegen Menschenmassen",
+            "Schnorchelausrüstung und Schwimmwesten sind bei uns im Preis enthalten",
           ],
           en: [
-            "Phang Nga Bay: Khao Phing Kan & Koh Tapu, Koh Panyee, mangrove channels, Koh Roi, Koh Kudu",
+            "Phang Nga Bay: Khao Phing Kan & Koh Tapu, the limestone landscape, then Hong Lagoon on our combo",
             "Phi Phi Leh: Maya Bay (jetty on the back side), Pileh Lagoon, Viking Cave",
-            "An early start is the most important lever against crowds",
-            "Snorkel gear is free with us – just tick it when booking",
+            "Timing and the order of stops are the most important lever against crowds",
+            "Snorkel gear and life jackets are included in our price",
           ],
         },
       },
@@ -281,8 +281,8 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
           ],
         },
         tip: {
-          de: "Fragen Sie bei der Anfrage nach den Gezeiten Ihres Wunschtages. Wir planen die Route danach: Lagunen bei passendem Wasserstand, Fotostopps bei gutem Licht.",
-          en: "When you enquire, ask about the tides on your preferred day. We plan the route around them: lagoons at the right water level, photo stops in good light.",
+          de: "Fragen Sie bei der Anfrage nach den Gezeiten Ihres Wunschtages. Innerhalb der Tour passt der Kapitän die Reihenfolge der Stopps daran an: Lagunen bei passendem Wasserstand, Fotostopps bei gutem Licht.",
+          en: "When you enquire, ask about the tides on your preferred day. Within the tour the captain adapts the order of stops to them: lagoons at the right water level, photo stops in good light.",
         },
       },
       {
@@ -359,14 +359,14 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Wir sind ein privater Speedboat-Charter ab Ao Nang für maximal fünf Gäste. Das hilft bei Drehorten besonders: Sie zahlen nicht für einen Fahrplan, sondern können Zeitpunkt, Tempo und Stopps mit uns abstimmen. Schnorcheln, Schwimmen, Baden und Entspannen sind Teil der Touren; Schnorchel-Ausrüstung ist kostenlos und wird bei der Buchung angekreuzt.",
-            "Wer die Phi-Phi-Landschaft von The Beach sehen möchte, ist mit der Phi Phi Early Bird Tour gut aufgehoben. Wer die Karstlandschaft der Phang Nga Bucht erleben möchte, findet sie auf der Tour Uncharted Phang Nga & Secret Islands. Beide Touren sind Ausgangspunkte; Details zu Wunschzielen besprechen wir gern bei Ihrer Anfrage.",
-            "Eine ehrliche Anmerkung: Wir versprechen keine Filmszenen und keine Garantie auf leere Strände. Berühmte Orte bleiben berühmt. Aber mit frühem Start, guter Planung und einem kleinen Boot sehen Sie sie anders als die meisten Besucher.",
+            "Wir sind ein privater Katamaran-Charter ab Ao Nang für bis zu 12 Gäste, mit einem Preis pro Boot. Das hilft bei Drehorten besonders: Sie teilen das Boot mit niemandem und stimmen Tempo und Aufenthaltsdauer an den Stopps mit dem Kapitän ab. Schnorcheln, Schwimmen und Entspannen sind Teil der Touren; Schnorchelausrüstung, Schwimmwesten, Wasser, Softdrinks und Obst sind enthalten.",
+            "Wer die Phi-Phi-Landschaft von The Beach sehen möchte, ist mit der Phi Phi Island Tour (22.800 THB pro Boot) gut aufgehoben. Wer die Bond-Landschaft der Phang Nga Bucht erleben möchte, bucht die Kombi James Bond Island + Hong Island (33.600 THB pro Boot). Beide sind Ganztagestouren von 09:00 bis 17:00 Uhr, auf Wunsch mit Sunset-Verlängerung bis 19:00 Uhr.",
+            "Eine ehrliche Anmerkung: Wir versprechen keine Filmszenen und keine Garantie auf leere Strände. Berühmte Orte bleiben berühmt. Aber mit guter Planung und einem privaten Boot sehen Sie sie anders als die meisten Besucher.",
           ],
           en: [
-            "We are a private speedboat charter from Ao Nang for a maximum of five guests. That helps especially at film locations: you do not pay for a timetable but can agree the timing, pace and stops with us. Snorkelling, swimming, bathing and relaxing are part of the tours; snorkel gear is free and ticked when you book.",
-            "If you want to see the Phi Phi landscape of The Beach, the Phi Phi Early Bird tour is a good fit. If you want to experience the karst landscape of Phang Nga Bay, you will find it on the Uncharted Phang Nga & Secret Islands tour. Both tours are starting points; we are happy to discuss specific wishes when you enquire.",
-            "One honest note: we do not promise film scenes or a guarantee of empty beaches. Famous places stay famous. But with an early start, good planning and a small boat you will see them differently from most visitors.",
+            "We are a private catamaran charter from Ao Nang for up to 12 guests, priced per boat. That helps especially at film locations: you share the boat with no one and agree the pace and time at each stop with the captain. Snorkelling, swimming and relaxing are part of the tours; snorkel gear, life jackets, water, soft drinks and fruit are included.",
+            "If you want to see the Phi Phi landscape of The Beach, the Phi Phi Island Tour (22,800 THB per boat) is a good fit. If you want to experience the Bond landscape of Phang Nga Bay, book the James Bond Island + Hong Island combo (33,600 THB per boat). Both are full-day trips from 9 am to 5 pm, optionally extended to 7 pm for the sunset.",
+            "One honest note: we do not promise film scenes or a guarantee of empty beaches. Famous places stay famous. But with good planning and a private boat you will see them differently from most visitors.",
           ],
         },
       },
@@ -382,8 +382,8 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
       {
         q: { de: "Wo wurde The Beach gedreht?", en: "Where was The Beach filmed?" },
         a: {
-          de: "Der Film wurde unter anderem an der Maya Bay auf Koh Phi Phi Leh gedreht, einer unbewohnten Insel der Phi-Phi-Gruppe in der Provinz Krabi. Sie erreichen die Bucht nur per Boot, zum Beispiel mit dem Speedboat ab Ao Nang.",
-          en: "The film was shot, among other places, at Maya Bay on Koh Phi Phi Leh, an uninhabited island of the Phi Phi group in Krabi province. You can only reach the bay by boat, for example by speedboat from Ao Nang.",
+          de: "Der Film wurde unter anderem an der Maya Bay auf Koh Phi Phi Leh gedreht, einer unbewohnten Insel der Phi-Phi-Gruppe in der Provinz Krabi. Sie erreichen die Bucht nur per Boot, zum Beispiel ab Ao Nang.",
+          en: "The film was shot, among other places, at Maya Bay on Koh Phi Phi Leh, an uninhabited island of the Phi Phi group in Krabi province. You can only reach the bay by boat, for example from Ao Nang.",
         },
       },
       {
@@ -435,8 +435,8 @@ export const MOVIE_ARTICLES: GuideArticleInput[] = [
       "koh-kudu-koh-nok",
       "krabi-tides-guide",
     ],
-    tourIds: ["phang-nga-uncharted", "phi-phi-early-bird"],
-    image: "/bilder/book-krabi-boat-phang-nga-bucht-karstfelsen-morgennebel-speedboat.webp",
+    tourIds: ["james-bond-hong", "phi-phi"],
+    image: "/images/james-bond-island-tour-private-catamaran-phang-nga.webp",
     images: [
       {
         src: "/bilder/book-krabi-boat-khao-phing-kan-strand-phang-nga-bucht-drehort.webp",

@@ -153,23 +153,23 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Ja, Maya Bay lässt sich ab Krabi besuchen, und zwar als Tagestour ab Ao Nang. Mit dem Speedboat dauert die Überfahrt bei ruhiger See etwa 45 bis 60 Minuten, mit Fähren oder langsameren Booten länger. Maya Bay gehört zur Provinz Krabi, die Fahrt führt also nicht über Phuket.",
-            "Der große Hebel ist die Uhrzeit. Die großen Ausflugsboote und Fähren aus Phuket, Krabi und Koh Lanta treffen meist ab dem späten Vormittag ein. Unsere Phi Phi Early Bird Tour startet um 07:00 Uhr, damit wir am Steg sind, bevor es voll wird: Das Licht ist weich, die Bucht ruhig, und Sie haben mehr von Ihrer begrenzten Aufenthaltszeit. Danach folgen die Pileh Lagoon, die Viking Cave (von außen) und eine Mittagspause auf Bamboo Island.",
+            "Der große Hebel ist die Uhrzeit. Die großen Ausflugsboote und Fähren aus Phuket, Krabi und Koh Lanta treffen meist ab dem späten Vormittag ein. Unsere Phi Phi Island Tour mit dem privaten Katamaran läuft von 09:00 bis 17:00 Uhr. Weil wir an keinen Gruppenfahrplan gebunden sind, legt der Kapitän die Reihenfolge von Maya Bay, Pileh Lagoon, Viking Cave (von außen) und Bamboo Island so, dass Sie die vollsten Zeitfenster möglichst umgehen – ganz leer ist Maya Bay tagsüber allerdings selten.",
             "Einen ausführlichen Ablauf, mehr zur Reihenfolge der Stopps und zur Wetterabhängigkeit der Überfahrt finden Sie in unserem Guide Phi Phi und Maya Bay früh morgens.",
           ],
           en: [
             "Yes, Maya Bay can be visited from Krabi, as a day trip from Ao Nang. By speedboat the crossing takes roughly 45 to 60 minutes in calm seas, longer by ferry or slower boats. Maya Bay belongs to Krabi province, so the trip does not run via Phuket.",
-            "The big lever is the time of day. The large excursion boats and ferries from Phuket, Krabi and Koh Lanta mostly arrive from late morning. Our Phi Phi Early Bird tour leaves at 7 am so that we are at the jetty before it gets busy: the light is soft, the bay quiet, and you get more out of your limited stay. Pileh Lagoon, Viking Cave (from outside) and a lunch break on Bamboo Island follow.",
+            "The big lever is the time of day. The large excursion boats and ferries from Phuket, Krabi and Koh Lanta mostly arrive from late morning. Our Phi Phi Island Tour by private catamaran runs from 9 am to 5 pm. Because we are not tied to a group timetable, the captain orders Maya Bay, Pileh Lagoon, Viking Cave (from outside) and Bamboo Island so that you avoid the busiest windows where possible – although Maya Bay is rarely empty during the day.",
             "For a detailed schedule, more on the order of stops and on how weather affects the crossing, see our guide Phi Phi and Maya Bay early in the morning.",
           ],
         },
         list: {
           de: [
-            "Phi Phi Early Bird: ab 07:00 Uhr, rund 8 Stunden, 28.500 THB pro Boot (max. 5 Gäste)",
-            "Optional: Catering an Bord für 500 THB pro Person",
+            "Phi Phi Island Tour: 09:00–17:00 Uhr, 22.800 THB pro Boot (bis zu 12 Gäste)",
+            "Kombi 4 Islands + Phi Phi: 26.400 THB, Kombi Phi Phi + Hong Island: 33.600 THB pro Boot",
           ],
           en: [
-            "Phi Phi Early Bird: from 7 am, about 8 hours, 28,500 THB per boat (max. 5 guests)",
-            "Optional: catering on board for 500 THB per person",
+            "Phi Phi Island Tour: 9 am–5 pm, 22,800 THB per boat (up to 12 guests)",
+            "Combo 4 Islands + Phi Phi: 26,400 THB, combo Phi Phi + Hong Island: 33,600 THB per boat",
           ],
         },
       },
@@ -181,27 +181,27 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Eine geschlossene Maya Bay muss Ihren Urlaub nicht ruinieren. Rund um Phi Phi Leh gibt es genug zu sehen: Die Pileh Lagoon, ein smaragdgrünes Becken zwischen Felswänden, die Viking Cave als Anblick von außen und Bamboo Island mit weißem Strand. Die Bucht selbst lässt sich in der Regel aus der Entfernung vom Wasser sehen. Ob und wo Baden erlaubt ist, hängt vom Stand des Tages ab.",
-            "Wenn Sie lieber ganz auf Phi Phi verzichten, bietet Krabi in den Monaten August und September viele Alternativen, die weniger stark von Sperrungen betroffen sind: Die Hong-Lagunen mit Koh Lao Lading und Koh Pakbia, die Inseln vor Ao Nang mit Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang oder die Phang Nga Bucht mit Koh Roi und Koh Kudu. Gerade die geschützte Bucht im Norden eignet sich in der Nebensaison oft gut, je nach Tag und Wind.",
+            "Wenn Sie lieber ganz auf Phi Phi verzichten, bietet Krabi in den Monaten August und September viele Alternativen, die weniger stark von Sperrungen betroffen sind: Die Hong-Lagunen mit Koh Lao Lading und Koh Pakbia, die Inseln vor Ao Nang mit Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang oder die Phang Nga Bucht mit James Bond Island. Gerade die geschützte Bucht im Norden eignet sich in der Nebensaison oft gut, je nach Tag und Wind.",
             "Ob und wie wir die Phi-Phi-Tour während der Sperrzeit anpassen, klären wir bei der Anfrage mit Ihnen. Wir sagen Ihnen offen, was an Ihrem Datum möglich ist, statt Ihnen eine Bucht zu versprechen, die gerade nicht zugänglich ist.",
           ],
           en: [
             "A closed Maya Bay does not have to ruin your holiday. Around Phi Phi Leh there is plenty to see: Pileh Lagoon, an emerald basin between cliffs, Viking Cave as a view from outside and Bamboo Island with its white beach. The bay itself can usually be seen from the water at a distance. Whether and where swimming is allowed depends on the status of the day.",
-            "If you would rather skip Phi Phi altogether, Krabi offers many alternatives in August and September that are less affected by closures: the Hong lagoons with Koh Lao Lading and Koh Pakbia, the islands off Ao Nang with Koh Poda, Chicken Island, Tup sandbar and Phra Nang, or Phang Nga Bay with Koh Roi and Koh Kudu. The sheltered bay in the north in particular often works well in the low season, depending on the day and the wind.",
+            "If you would rather skip Phi Phi altogether, Krabi offers many alternatives in August and September that are less affected by closures: the Hong lagoons with Koh Lao Lading and Koh Pakbia, the islands off Ao Nang with Koh Poda, Chicken Island, Tup sandbar and Phra Nang, or Phang Nga Bay with James Bond Island. The sheltered bay in the north in particular often works well in the low season, depending on the day and the wind.",
             "Whether and how we adapt the Phi Phi tour during the closure, we clarify with you when you enquire. We tell you openly what is possible on your date instead of promising a bay that is currently not accessible.",
           ],
         },
         list: {
           de: [
             "Pileh Lagoon, Viking Cave (von außen) und Bamboo Island rund um Phi Phi Leh",
-            "Hong-Lagunen: Koh Hong, Koh Lao Lading, Koh Pakbia (Tour Hong Island Secret Lagoons)",
-            "Poda, Chicken Island, Tup-Sandbank, Phra Nang (Tour 4-Islands VIP & Sunset)",
-            "Phang Nga Bucht: Koh Roi, Koh Kudu, Koh Nok (Tour Uncharted Phang Nga)",
+            "Hong-Lagunen: Koh Hong, Koh Lao Lading, Koh Pakbia (Hong Island Tour, 20.400 THB pro Boot)",
+            "Poda, Chicken Island, Tup-Sandbank, Phra Nang (4 Islands Tour, 16.800 THB pro Boot)",
+            "Phang Nga Bucht: James Bond Island und Hong-Lagune (Kombi, 33.600 THB pro Boot)",
           ],
           en: [
             "Pileh Lagoon, Viking Cave (from outside) and Bamboo Island around Phi Phi Leh",
-            "Hong lagoons: Koh Hong, Koh Lao Lading, Koh Pakbia (Hong Island Secret Lagoons tour)",
-            "Poda, Chicken Island, Tup sandbar, Phra Nang (4-Islands VIP & Sunset tour)",
-            "Phang Nga Bay: Koh Roi, Koh Kudu, Koh Nok (Uncharted Phang Nga tour)",
+            "Hong lagoons: Koh Hong, Koh Lao Lading, Koh Pakbia (Hong Island Tour, 20,400 THB per boat)",
+            "Poda, Chicken Island, Tup sandbar, Phra Nang (4 Islands Tour, 16,800 THB per boat)",
+            "Phang Nga Bay: James Bond Island and Hong Lagoon (combo, 33,600 THB per boat)",
           ],
         },
       },
@@ -280,8 +280,8 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       {
         q: { de: "Kann man Maya Bay ab Krabi besuchen?", en: "Can you visit Maya Bay from Krabi?" },
         a: {
-          de: "Ja, als Tagestour ab Ao Nang. Mit dem Speedboat dauert die Überfahrt bei ruhiger See etwa 45 bis 60 Minuten. Unsere Phi Phi Early Bird Tour startet um 07:00 Uhr, damit Sie vor den großen Booten ankommen.",
-          en: "Yes, as a day trip from Ao Nang. By speedboat the crossing takes about 45 to 60 minutes in calm seas. Our Phi Phi Early Bird tour leaves at 7 am so you arrive before the big boats.",
+          de: "Ja, als Tagestour ab Ao Nang. Mit dem Speedboat dauert die Überfahrt bei ruhiger See etwa 45 bis 60 Minuten. Unsere private Phi Phi Island Tour mit dem Katamaran läuft von 09:00 bis 17:00 Uhr und kostet 22.800 THB pro Boot.",
+          en: "Yes, as a day trip from Ao Nang. By speedboat the crossing takes about 45 to 60 minutes in calm seas. Our private Phi Phi Island Tour by catamaran runs from 9 am to 5 pm and costs 22,800 THB per boat.",
         },
       },
       {
@@ -294,15 +294,15 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       {
         q: { de: "Wann ist die beste Zeit für einen Besuch in Maya Bay?", en: "What is the best time to visit Maya Bay?" },
         a: {
-          de: "Am besten früh am Morgen, bevor die großen Ausflugsboote eintreffen. Unsere Phi Phi Early Bird Tour startet deshalb um 07:00 Uhr. Außerhalb der jährlichen Schließzeit (zuletzt 1. August bis 30. September) ist die Bucht in der Regel zugänglich.",
-          en: "Early in the morning, before the big excursion boats arrive. That is why our Phi Phi Early Bird tour leaves at 7 am. Outside the annual closure period (most recently 1 August to 30 September) the bay is usually accessible.",
+          de: "Am besten früh am Morgen, bevor die großen Ausflugsboote eintreffen. Auf einer privaten Tour kann der Kapitän die Reihenfolge der Stopps danach ausrichten. Außerhalb der jährlichen Schließzeit (zuletzt 1. August bis 30. September) ist die Bucht in der Regel zugänglich.",
+          en: "Early in the morning, before the big excursion boats arrive. On a private tour the captain can order the stops accordingly. Outside the annual closure period (most recently 1 August to 30 September) the bay is usually accessible.",
         },
       },
       {
         q: { de: "Kann man Maya Bay mit einem Privatboot besuchen?", en: "Can you visit Maya Bay by private boat?" },
         a: {
-          de: "Ja, ab Ao Nang als privater Speedboat-Ausflug mit flexibler Startzeit. Es gelten dieselben Regeln wie für alle Boote: Termine und Zugangsregeln legt die Nationalparkbehörde fest und kann sie ändern, und Schwimmen in der Bucht ist nicht erlaubt.",
-          en: "Yes, from Ao Nang as a private speedboat trip with a flexible start time. The same rules apply as for all boats: dates and access rules are set by the national park authority and can change, and swimming in the bay is not allowed.",
+          de: "Ja, zum Beispiel ab Ao Nang mit unserem privaten Katamaran für bis zu 12 Gäste (09:00–17:00 Uhr). Es gelten dieselben Regeln wie für alle Boote: Termine und Zugangsregeln legt die Nationalparkbehörde fest und kann sie ändern, und Schwimmen in der Bucht ist nicht erlaubt.",
+          en: "Yes, for example from Ao Nang on our private catamaran for up to 12 guests (9 am–5 pm). The same rules apply as for all boats: dates and access rules are set by the national park authority and can change, and swimming in the bay is not allowed.",
         },
       },
     ],
@@ -312,7 +312,7 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       "avoid-crowds-krabi-timing",
       "best-time-to-visit-krabi",
     ],
-    tourIds: ["phi-phi-early-bird"],
+    tourIds: ["phi-phi"],
     image: IMG.maya,
   },
   /* ───────────────────────── Boat tours in the rainy season ───────────────────────── */
@@ -412,25 +412,25 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
           de: [
             "In der Regenzeit sind einige Ziele ganz oder teilweise nicht zugänglich. Das hat nichts mit unserer Tour zu tun, sondern mit dem Schutzkonzept der Nationalparks. Wichtig sind zwei Fälle, die Sie vor der Buchung kennen sollten.",
             "Maya Bay auf Phi Phi Leh war in den letzten Jahren jeweils vom 1. August bis 30. September geschlossen und öffnete am 1. Oktober wieder. Details finden Sie in unserem Guide Ist Maya Bay offen? Die Termine legt die Nationalparkbehörde fest.",
-            "Koh Rok und Koh Haa im Mu-Ko-Lanta-Nationalpark sind nach Angaben mehrerer Quellen in der Monsunzeit zeitweise gesperrt, offiziell vom 16. Mai bis 15. November (manche Quellen nennen Ende Oktober). Die Hauptsaison liegt etwa zwischen Mitte November und Mitte Mai. Die Zeiträume können sich ändern. Deshalb ist unsere Tour Koh Rok & Koh Haa Schnorchel-Safari saisonal: Sie ist vor allem in der Trockenzeit sinnvoll, und wir klären den Stand für Ihr Datum bei der Anfrage.",
+            "Koh Rok und Koh Haa im Mu-Ko-Lanta-Nationalpark sind nach Angaben mehrerer Quellen in der Monsunzeit zeitweise gesperrt, offiziell vom 16. Mai bis 15. November (manche Quellen nennen Ende Oktober). Die Hauptsaison liegt etwa zwischen Mitte November und Mitte Mai. Die Zeiträume können sich ändern. Deshalb fährt unsere Tour Koh Rok + Koh Ha nur vom 16. November bis 15. Mai: Sie ist vor allem in der Trockenzeit sinnvoll, und wir klären den Stand für Ihr Datum bei der Anfrage.",
           ],
           en: [
             "In the rainy season some destinations are fully or partly inaccessible. This has nothing to do with our tours but with the protection concept of the national parks. Two cases are important to know before you book.",
             "Maya Bay on Phi Phi Leh was closed from 1 August to 30 September in recent years and reopened on 1 October. You can find details in our guide Is Maya Bay open? The dates are set by the national park authority.",
-            "According to several sources, Koh Rok and Koh Haa in Mu Ko Lanta National Park are temporarily closed during the monsoon, officially from 16 May to 15 November (some sources say until the end of October). The open season runs roughly from mid-November to mid-May. The periods can change. That is why our Koh Rok & Koh Haa Snorkel Safari is seasonal: it makes most sense in the dry season, and we clarify the status for your date when you enquire.",
+            "According to several sources, Koh Rok and Koh Haa in Mu Ko Lanta National Park are temporarily closed during the monsoon, officially from 16 May to 15 November (some sources say until the end of October). The open season runs roughly from mid-November to mid-May. The periods can change. That is why our Koh Rok + Koh Ha trip runs only from 16 November to 15 May: it makes most sense in the dry season, and we clarify the status for your date when you enquire.",
           ],
         },
         list: {
           de: [
             "Maya Bay: zuletzt 1. August bis 30. September geschlossen, Wiedereröffnung 1. Oktober",
             "Koh Rok und Koh Haa: offiziell 16. Mai bis 15. November gesperrt (manche Quellen: bis Ende Oktober); geöffnet etwa Mitte November bis Mitte Mai",
-            "Die Tour Koh Rok & Koh Haa Schnorchel-Safari (32.000 THB pro Boot) ist saisonal",
+            "Unsere Tour Koh Rok + Koh Ha (46.800 THB pro Boot) fährt nur vom 16. November bis 15. Mai",
             "Alle Termine gelten als Orientierung, die Nationalparkbehörde kann sie ändern",
           ],
           en: [
             "Maya Bay: most recently closed 1 August to 30 September, reopening 1 October",
             "Koh Rok and Koh Haa: officially closed 16 May to 15 November (some sources: until the end of October); open roughly mid-November to mid-May",
-            "The Koh Rok & Koh Haa Snorkel Safari tour (32,000 THB per boat) is seasonal",
+            "Our Koh Rok + Koh Ha trip (46,800 THB per boat) runs only from 16 November to 15 May",
             "All dates are orientation only, the national park authority can change them",
           ],
         },
@@ -444,26 +444,26 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
           de: [
             "Die Faustregel: Je geschützter ein Ziel liegt, desto eher ist es auch bei Monsunwetter erreichbar. Besonders die Phang Nga Bucht im Norden liegt hinter Inseln und Festland und bietet oft ruhigere Verhältnisse als das offene Meer Richtung Phi Phi oder Koh Rok. Ob es an Ihrem Tag klappt, hängt trotzdem von Wind und Welle ab.",
             "Auch die Buchten vor Ao Nang können gut gehen, etwa die Hong-Lagunen oder die Inseln der Poda-Gruppe. Je nach Windrichtung finden sich dort geschützte Seiten, und die Kapitäne wählen die Route nach dem Tag. Das ist der Vorteil kurzer Wege: Sie verlieren wenig Zeit auf dem Wasser, und ein Wechsel der Route ist leichter.",
-            "Offene Gewässer sind dagegen am stärksten wetterabhängig. Phi Phi, Koh Rok und Tiefseeangeln auf den Außenriffen sind an ruhigen Tagen ein Genuss und an bewegten Tagen keine gute Idee. Wer seinen Urlaub rund um genau diese Ziele plant, sollte Puffertage einplanen oder in die Hauptsaison ausweichen.",
+            "Offene Gewässer sind dagegen am stärksten wetterabhängig. Phi Phi und Koh Rok sind an ruhigen Tagen ein Genuss und an bewegten Tagen keine gute Idee. Wer seinen Urlaub rund um genau diese Ziele plant, sollte Puffertage einplanen oder in die Hauptsaison ausweichen.",
           ],
           en: [
             "The rule of thumb: the more sheltered a destination, the more likely it is reachable even in monsoon weather. Phang Nga Bay in the north in particular lies behind islands and mainland and often offers calmer conditions than the open sea towards Phi Phi or Koh Rok. Whether it works on your day still depends on wind and waves.",
             "The bays off Ao Nang can also work well, such as the Hong lagoons or the islands of the Poda group. Depending on the wind direction there are sheltered sides, and captains choose the route according to the day. That is the advantage of short distances: you lose little time on the water, and changing the route is easier.",
-            "Open waters, on the other hand, are the most weather-dependent. Phi Phi, Koh Rok and deep-sea fishing on the outer reefs are a pleasure on calm days and a poor idea on rough days. If you plan your holiday around exactly these destinations, build in buffer days or move to the high season.",
+            "Open waters, on the other hand, are the most weather-dependent. Phi Phi and Koh Rok are a pleasure on calm days and a poor idea on rough days. If you plan your holiday around exactly these destinations, build in buffer days or move to the high season.",
           ],
         },
         list: {
           de: [
-            "Hong-Lagunen (Koh Hong, Koh Lao Lading, Koh Pakbia): Tour Hong Island Secret Lagoons, 21.500 THB pro Boot, 7 Std. ab 08:00",
-            "Poda, Chicken Island, Tup-Sandbank, Phra Nang: 4-Islands VIP & Sunset, 18.500 THB pro Boot, 6 Std. ab 13:00",
-            "Flache Buchten mit kurzen Wegen: Family Fun Day, 15.500 THB pro Boot, 6 Std. ab 09:00",
-            "Phang Nga Bucht: Uncharted Phang Nga (26.000 THB) oder James Bond Island & Phang Nga Bay Privat (24.000 THB), je nach Tag",
+            "Hong-Lagunen (Koh Hong, Koh Lao Lading, Koh Pakbia): Hong Island Tour, 20.400 THB pro Boot, 09:00–17:00",
+            "Poda, Chicken Island, Tup-Sandbank, Phra Nang: 4 Islands Tour, 16.800 THB pro Boot, 09:00–17:00",
+            "Kurzer Abend bei den nahen Inseln: 4 Islands Sunset Tour, 8.400 THB pro Boot, 17:00–20:00",
+            "Phang Nga Bucht: Kombi James Bond Island + Hong Island, 33.600 THB pro Boot, je nach Tag",
           ],
           en: [
-            "Hong lagoons (Koh Hong, Koh Lao Lading, Koh Pakbia): Hong Island Secret Lagoons tour, 21,500 THB per boat, 7 hrs from 8 am",
-            "Poda, Chicken Island, Tup sandbar, Phra Nang: 4-Islands VIP & Sunset, 18,500 THB per boat, 6 hrs from 1 pm",
-            "Shallow bays with short distances: Family Fun Day, 15,500 THB per boat, 6 hrs from 9 am",
-            "Phang Nga Bay: Uncharted Phang Nga (26,000 THB) or James Bond Island & Phang Nga Bay Private (24,000 THB), depending on the day",
+            "Hong lagoons (Koh Hong, Koh Lao Lading, Koh Pakbia): Hong Island Tour, 20,400 THB per boat, 9 am–5 pm",
+            "Poda, Chicken Island, Tup sandbar, Phra Nang: 4 Islands Tour, 16,800 THB per boat, 9 am–5 pm",
+            "A short evening at the nearby islands: 4 Islands Sunset Tour, 8,400 THB per boat, 5 pm–8 pm",
+            "Phang Nga Bay: combo James Bond Island + Hong Island, 33,600 THB per boat, depending on the day",
           ],
         },
         tip: {
@@ -478,13 +478,13 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "In der Regenzeit zeigt ein privates Boot seine Stärken. Anders als bei Gruppentouren mit festem Fahrplan richten wir uns nach Ihnen und nach dem Wetter. Der Kapitän prüft morgens Wind und Wellen und entscheidet, ob und wohin es geht. Wenn der Vormittag ruhig ist, aber Schauer für den Nachmittag in Sicht sind, fahren wir früher los.",
-            "Maximal fünf Gäste auf einem weißen Hardtop-Kabinenboot mit zwei 300-PS-Motoren, Sitzbank und bequemen Bootssesseln: Das Hardtop spendet Schatten und bietet bei einem Schauer Schutz. Eine ganze Gruppe muss nicht mitentscheiden, es geht nur um Ihre Pläne.",
+            "In der Regenzeit zeigt ein privates Boot seine Stärken. Anders als bei Gruppentouren mit festem Fahrplan richten wir uns nach Ihnen und nach dem Wetter. Der Kapitän prüft morgens Wind und Wellen und entscheidet, ob und wohin es geht. Wenn die Bedingungen für ein Ziel nicht passen, besprechen wir mit Ihnen eine geschütztere Tour oder einen anderen Tag.",
+            "Höchstens 12 Gäste aus Ihrer eigenen Gruppe auf einem weißen Power-Katamaran: Das Dach spendet Schatten und bietet bei einem Schauer Schutz, und ein Katamaran liegt ruhiger im Wasser als ein schmales Boot. Eine fremde Gruppe muss nicht mitentscheiden, es geht nur um Ihre Pläne.",
             "Praktisch heißt das auch: Sie können Ihren Tag flexibel verschieben, wenn Vorhersage und Realität am Morgen nicht zusammenpassen. Wie die Verschiebung genau abläuft, klären Sie mit uns bei der Buchung. Bei Sturmwarnung gilt unsere kostenlose Umbuchung bzw. Rückerstattung.",
           ],
           en: [
-            "In the rainy season a private boat shows its strengths. Unlike group tours with fixed timetables, we follow you and the weather. The captain checks wind and waves in the morning and decides whether and where to go. If the morning is calm but showers are expected in the afternoon, we leave earlier.",
-            "A maximum of five guests on a white hardtop cabin boat with two 300 hp engines, a bench and comfortable boat seats: the hardtop provides shade and cover during a shower. A whole group does not have to take part in the decision, it is only about your plans.",
+            "In the rainy season a private boat shows its strengths. Unlike group tours with fixed timetables, we follow you and the weather. The captain checks wind and waves in the morning and decides whether and where to go. If conditions do not suit a destination, we discuss a more sheltered tour or another day with you.",
+            "No more than 12 guests from your own group on a white power catamaran: the roof provides shade and cover during a shower, and a catamaran sits steadier in the water than a narrow boat. No group of strangers has to take part in the decision, it is only about your plans.",
             "In practice this also means: you can move your day flexibly if forecast and reality do not match in the morning. How the rescheduling works exactly, you clarify with us when booking. In case of a storm warning our free rescheduling or refund applies.",
           ],
         },
@@ -496,11 +496,11 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Wer in der Nebensaison aufs Wasser geht, packt anders. Eine leichte, wasserdichte Jacke gehört dazu, denn auch bei Sonne kann die schnelle Fahrt kühl und nass sein. Handy, Kamera und Papiere schützen Sie in einer wasserdichten Tasche oder einem Dry Bag. Badesachen, ein Handtuch und riffschonende Sonnencreme sind sowieso Pflicht, und selbst bei bedecktem Himmel kann die Sonne stark sein.",
+            "Wer in der Nebensaison aufs Wasser geht, packt anders. Eine leichte, wasserdichte Jacke gehört dazu, denn auch bei Sonne kann der Fahrtwind kühl und Gischt nass sein. Handy, Kamera und Papiere schützen Sie in einer wasserdichten Tasche oder einem Dry Bag. Badesachen, ein Handtuch und riffschonende Sonnencreme sind sowieso Pflicht, und selbst bei bedecktem Himmel kann die Sonne stark sein.",
             "Der Plan B ist wichtig: Legen Sie Boottage nicht auf die letzten Tage, lassen Sie einen Puffer, und haben Sie eine Alternative an Land parat, zum Beispiel ein Café, ein Spa oder einen Tempelbesuch. Eine ausführliche Liste, was auf einen Bootstag gehört, finden Sie in unserer Packliste und Etikette für Bootstage.",
           ],
           en: [
-            "If you go out on the water in the low season, you pack differently. A light waterproof jacket is part of it, because even in sunshine the fast ride can be cool and wet. Protect your phone, camera and documents in a waterproof bag or dry bag. Swimwear, a towel and reef-safe sunscreen are mandatory anyway, and even under an overcast sky the sun can be strong.",
+            "If you go out on the water in the low season, you pack differently. A light waterproof jacket is part of it, because even in sunshine the wind of the ride can be cool and the spray wet. Protect your phone, camera and documents in a waterproof bag or dry bag. Swimwear, a towel and reef-safe sunscreen are mandatory anyway, and even under an overcast sky the sun can be strong.",
             "Plan B matters: do not place boat days on your last days, leave a buffer and have an alternative on land ready, for example a café, a spa or a temple visit. A detailed list of what belongs on a boat day can be found in our packing list and etiquette guide.",
           ],
         },
@@ -509,33 +509,33 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
             "Leichte wasserdichte Jacke und Wechselshirt",
             "Dry Bag für Handy, Kamera und Papiere",
             "Riffschonende Sonnencreme, Hut, Sonnenbrille",
-            "Schnorchelausrüstung stellen wir kostenlos, bitte bei der Buchung ankreuzen",
+            "Schnorchelausrüstung und Schwimmwesten sind bei uns an Bord",
             "Einen Puffertag im Reiseplan",
           ],
           en: [
             "Light waterproof jacket and a spare shirt",
             "Dry bag for phone, camera and documents",
             "Reef-safe sunscreen, hat, sunglasses",
-            "We provide snorkel gear free of charge, please tick it when booking",
+            "Snorkel gear and life jackets are on board with us",
             "A buffer day in your itinerary",
           ],
         },
       },
       {
         h2: {
-          de: "Plankton und Sunset in der Nebensaison",
-          en: "Plankton and sunset in the low season",
+          de: "Sunset-Touren in der Nebensaison",
+          en: "Sunset tours in the low season",
         },
         body: {
           de: [
             "Abendtouren sind in der Nebensaison eine Frage der Wolken. Ein Sonnenuntergang vor Phra Nang oder Koh Poda lebt von freiem Horizont. Bei dichter Bewölkung fehlt das Farbspektakel, bei aufgelockertem Himmel kann es besonders dramatisch werden. Planen Sie deshalb nicht mit einer Garantie, sondern mit einem Versuch, und buchen Sie, wenn möglich, mit einem Ausweichtermin.",
-            "Bei der Plankton-Tour sind vor allem dunkle Nächte wichtig, am intensivsten rund um Neumond. Bewölkung stört weniger als Mondlicht, allerdings muss die See ruhig genug sein, damit wir sicher in die Bucht fahren und schwimmen können. Ob das in der Regenzeit klappt, entscheidet der Abend; wir sprechen mit Ihnen vorher offen darüber, was realistisch ist.",
-            "Wenn Sie Tag und Nacht kombinieren möchten, ist die Sunset & Night Glow Kombi (19.500 THB pro Boot, ab 15:30 Uhr) eine gute Wahl. Sie ist als Doppelchance konzipiert: Wenn der Sonnenuntergang flach ausfällt, bleibt das Plankton, und umgekehrt.",
+            "Unsere 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.400 THB pro Boot) bleibt bei den nahen Inseln vor Ao Nang und ist deshalb auch in der Nebensaison oft machbar, wenn das Meer ruhig genug ist. Auch ohne sichtbare Sonnenscheibe bleiben Badestopp und Abendlicht vor den Felsen.",
+            "Wer den Sonnenuntergang an einen Inseltag anhängen möchte, verlängert eine Ganztagestour für 4.800 THB pro Boot bis 19:00 Uhr – in der Regenzeit am besten erst kurzfristig, wenn die Vorhersage stimmt.",
           ],
           en: [
             "Evening tours in the low season are a matter of clouds. A sunset off Phra Nang or Koh Poda depends on a clear horizon. With dense cloud the colour show is missing; with broken cloud it can be especially dramatic. Do not plan with a guarantee but with an attempt, and book with a fallback date if possible.",
-            "For the plankton tour, dark nights matter most, with the strongest effect around new moon. Cloud cover disturbs less than moonlight, but the sea has to be calm enough for us to enter the bay and swim safely. Whether that works in the rainy season is decided by the evening; we talk openly with you beforehand about what is realistic.",
-            "If you want to combine day and night, the Sunset & Night Glow Combo (19,500 THB per boat, from 3:30 pm) is a good choice. It is designed as a double chance: if the sunset turns out flat, the plankton remains, and vice versa.",
+            "Our 4 Islands Sunset Tour (5 pm–8 pm, 8,400 THB per boat) stays at the nearby islands off Ao Nang and is therefore often doable in the low season too, as long as the sea is calm enough. Even without a visible sun disc you still get the swim stop and the evening light on the cliffs.",
+            "If you want to add the sunset to an island day, extend a full-day trip until 7 pm for 4,800 THB per boat – in the rainy season ideally at short notice, once the forecast looks right.",
           ],
         },
       },
@@ -627,7 +627,7 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       "boat-day-packing-list-etiquette",
       "maya-bay-open-closed-dates",
     ],
-    tourIds: ["hong-lagoons", "4islands-sunset", "family-sandbars"],
+    tourIds: ["hong-island", "4-islands"],
     image: IMG.hong,
   },
   /* ───────────────────────── Itinerary 3 / 5 / 7 days ───────────────────────── */
@@ -691,12 +691,12 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Planen Sie die Boottage nicht fest nach Kalender, sondern flexibel. Zwei Faktoren geben den Takt vor: das Wetter und die Gezeiten. Das Meer ist morgens oft am ruhigsten, nachmittags frischt der Wind häufiger auf. Offene Ziele wie Phi Phi sind wetterabhängiger als geschützte Buchten.",
-            "Bei den Gezeiten zählt vor allem die Tup-Sandbank, die nur bei Niedrigwasser sichtbar wird. Wer sie sehen will, legt den Boottag auf einen Tag mit passender Ebbe. Unser Gezeiten-Guide erklärt, wie Sie das herausfinden. Für Abendtouren mit Plankton spielt die Mondphase eine Rolle: Rund um Neumond ist das Leuchten am intensivsten.",
+            "Bei den Gezeiten zählt vor allem die Tup-Sandbank, die nur bei Niedrigwasser sichtbar wird. Wer sie sehen will, legt den Boottag auf einen Tag mit passender Ebbe. Unser Gezeiten-Guide erklärt, wie Sie das herausfinden.",
             "Praktischer Tipp: Legen Sie den wichtigsten und wetterabhängigsten Boottag früh in Ihren Aufenthalt. Fällt er aus, bleibt noch Zeit für einen Ersatztermin. Das gilt besonders für Phi Phi und Koh Rok.",
           ],
           en: [
             "Do not fix boat days by calendar but plan them flexibly. Two factors set the rhythm: weather and tides. The sea is often calmest in the morning, and the wind picks up more often in the afternoon. Open destinations like Phi Phi are more weather-dependent than sheltered bays.",
-            "For tides, the Tup sandbar matters most, as it is only visible at low water. If you want to see it, put the boat day on a day with suitable low tide. Our tide guide explains how to find out. For evening tours with plankton the moon phase plays a role: around new moon the glow is most intense.",
+            "For tides, the Tup sandbar matters most, as it is only visible at low water. If you want to see it, put the boat day on a day with suitable low tide. Our tide guide explains how to find out.",
             "Practical tip: place the most important and most weather-dependent boat day early in your stay. If it is cancelled, there is still time for a replacement date. This applies especially to Phi Phi and Koh Rok.",
           ],
         },
@@ -707,21 +707,21 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       },
       {
         h2: {
-          de: "3 Tage Krabi: Ankommen, Railay und ein Boots-Highlight",
-          en: "3 days in Krabi: arrive, Railay and one boat highlight",
+          de: "3 Tage Krabi: Ankommen, Sunset und ein Boots-Highlight",
+          en: "3 days in Krabi: arrive, sunset and one boat highlight",
         },
         body: {
           de: [
             "Mit drei Tagen konzentrieren Sie sich auf das Wesentliche. Der Plan setzt auf einen sanften Start, einen freien Tag und einen großen Boottag.",
-            "Tag 1, Ankunft und Railay: Wenn Sie vormittags oder mittags ankommen, ist die Railay & Phra Nang Half-Day Escape (4 Std., flexibel, 11.500 THB pro Boot) ideal. Sie ist kurz und intensiv: Kletterfelsen von Railay, Höhle von Phra Nang und ein Badestopp an Koh Poda. Auch am Nachmittag oder zum Sonnenuntergang lässt sie sich einplanen. Ein Boottag am Anreisetag ist ein guter Weg, um den Jetlag in der frischen Luft abzuschütteln.",
+            "Tag 1, Ankunft und Sunset: Wenn Sie bis zum Nachmittag ankommen, ist die 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.400 THB pro Boot) ideal. Sie ist kurz und entspannt: Badestopp an Koh Poda, vorbei an Chicken Island und Sonnenuntergang vor den Felsen von Phra Nang. Ein Abend auf dem Wasser ist ein guter Weg, um den Jetlag in der frischen Luft abzuschütteln.",
             "Tag 2, Strand und Land: Ein bewusst ruhiger Tag. Bummeln Sie durch Ao Nang, gönnen Sie sich Strand, Massage oder ein Café. Wer Landprogramm sucht, findet rund um Krabi Tempel, Dschungelpfade und Thermalquellen; Öffnungszeiten und Preise prüfen Sie bitte vor Ort, wir nennen sie hier nicht.",
-            "Tag 3, großer Boottag: Je nach Geschmack entweder die Hong-Lagunen (7 Std., ab 08:00, 21.500 THB pro Boot) mit smaragdgrüner Lagune und Buchten oder die 4-Islands VIP & Sunset Tour (6 Std., ab 13:00, 18.500 THB pro Boot) mit Koh Poda, Chicken Island, Tup-Sandbank und Sonnenuntergang vor Phra Nang.",
+            "Tag 3, großer Boottag: Je nach Geschmack die Hong Island Tour (09:00–17:00, 20.400 THB pro Boot) mit smaragdgrüner Lagune und Buchten oder – wer beides will – die Kombi 4 Islands + Hong Island (24.000 THB pro Boot) mit Hong-Lagune, Tup-Sandbank, Chicken Island, Koh Poda und Phra Nang an einem Tag.",
           ],
           en: [
             "With three days you concentrate on the essentials. The plan relies on a gentle start, a free day and one big boat day.",
-            "Day 1, arrival and Railay: if you arrive in the morning or at midday, the Railay & Phra Nang Half-Day Escape (4 hrs, flexible, 11,500 THB per boat) is ideal. It is short and intense: Railay’s climbing cliffs, Phra Nang cave and a swim stop at Koh Poda. It can also be scheduled for the afternoon or sunset. A boat day on arrival day is a good way to shake off jet lag in the fresh air.",
+            "Day 1, arrival and sunset: if you arrive by the afternoon, the 4 Islands Sunset Tour (5 pm–8 pm, 8,400 THB per boat) is ideal. It is short and relaxed: a swim stop at Koh Poda, past Chicken Island and the sunset in front of the Phra Nang cliffs. An evening on the water is a good way to shake off jet lag in the fresh air.",
             "Day 2, beach and land: a deliberately quiet day. Stroll through Ao Nang, treat yourself to a beach, a massage or a café. If you want land activities, you will find temples, jungle trails and hot springs around Krabi; please check opening hours and prices locally, we do not list them here.",
-            "Day 3, big boat day: depending on taste, either the Hong lagoons (7 hrs, from 8 am, 21,500 THB per boat) with an emerald lagoon and bays, or the 4-Islands VIP & Sunset tour (6 hrs, from 1 pm, 18,500 THB per boat) with Koh Poda, Chicken Island, Tup sandbar and a sunset off Phra Nang.",
+            "Day 3, big boat day: depending on taste, the Hong Island Tour (9 am–5 pm, 20,400 THB per boat) with an emerald lagoon and bays or – if you want both – the 4 Islands + Hong Island combo (24,000 THB per boat) with Hong Lagoon, the Tup sandbar, Chicken Island, Koh Poda and Phra Nang in one day.",
           ],
         },
       },
@@ -733,43 +733,43 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Für einen Krabi Reiseplan über 5 Tage empfehlen wir diesen Rhythmus: eine kurze Tour zum Ankommen, einen Landtag, einen Boottag in der Nähe, einen Pausentag und einen Boottag in der Ferne. So haben Sie Wetterreserven und genügend Zeit zum Erholen.",
-            "Tag 1, Railay-Halbtagestour: kurz, schön und ohne Stress (11.500 THB pro Boot, 4 Std.).",
+            "Tag 1, Ankommen: die 4 Islands Sunset Tour am Abend, kurz und ohne Stress (8.400 THB pro Boot, 17:00–20:00).",
             "Tag 2, Landtag: Tempel, Dschungel oder Thermalquellen im Umland, mit Mietwagen oder Fahrer. Planen Sie realistische Strecken ein. Und sparen Sie sich Programm, das Sie nicht interessiert: Ein halber Tag am Strand ist keine verlorene Zeit.",
-            "Tag 3, naher Boottag: die 4-Islands VIP & Sunset Tour (6 Std., ab 13:00, 18.500 THB pro Boot) oder der Family Fun Day mit Sandbänken und flachen Buchten (6 Std., ab 09:00, 15.500 THB pro Boot), wenn Kinder dabei sind.",
-            "Tag 4, Pausentag: Schlafen, Strand, Massage, Reserve für einen Wettertausch. Abends passt ein Sunset Romance & Dinner an Bord (4 Std., ab 15:30, 16.500 THB pro Boot), wenn Sie zu zweit reisen.",
-            "Tag 5, ferner Boottag: entweder Phi Phi Early Bird (8 Std., ab 07:00, 28.500 THB pro Boot) für Maya Bay, Pileh Lagoon und Bamboo Island, oder Uncharted Phang Nga (8,5 Std., ab 08:00, 26.000 THB pro Boot) für Koh Roi, Koh Kudu und Koh Nok. Fällt der Wunschtag aus, schieben Sie ihn auf Tag 4.",
+            "Tag 3, naher Boottag: die 4 Islands Tour (09:00–17:00, 16.800 THB pro Boot) mit Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang – kurze Wege, flache Buchten, gut auch mit Kindern.",
+            "Tag 4, Pausentag: Schlafen, Strand, Massage, Reserve für einen Wettertausch.",
+            "Tag 5, ferner Boottag: entweder die Phi Phi Island Tour (09:00–17:00, 22.800 THB pro Boot) für Maya Bay, Pileh Lagoon und Bamboo Island oder die Kombi James Bond Island + Hong Island (33.600 THB pro Boot) für die Phang Nga Bucht. Fällt der Wunschtag aus, schieben Sie ihn auf Tag 4.",
           ],
           en: [
             "For a Krabi itinerary over 5 days we recommend this rhythm: a short tour to arrive, a land day, a nearby boat day, a rest day and a far boat day. That gives you weather reserves and enough time to recover.",
-            "Day 1, Railay half-day tour: short, beautiful and stress-free (11,500 THB per boat, 4 hrs).",
+            "Day 1, arrival: the 4 Islands Sunset Tour in the evening, short and stress-free (8,400 THB per boat, 5 pm–8 pm).",
             "Day 2, land day: temples, jungle or hot springs in the surroundings, by rental car or with a driver. Plan realistic distances. And skip programme that does not interest you: half a day on the beach is not wasted time.",
-            "Day 3, nearby boat day: the 4-Islands VIP & Sunset tour (6 hrs, from 1 pm, 18,500 THB per boat) or the Family Fun Day with sandbars and shallow bays (6 hrs, from 9 am, 15,500 THB per boat) if children are along.",
-            "Day 4, rest day: sleep, beach, massage, reserve for a weather swap. In the evening a Sunset Romance & Dinner on Board (4 hrs, from 3:30 pm, 16,500 THB per boat) suits you if you travel as a couple.",
-            "Day 5, far boat day: either Phi Phi Early Bird (8 hrs, from 7 am, 28,500 THB per boat) for Maya Bay, Pileh Lagoon and Bamboo Island, or Uncharted Phang Nga (8.5 hrs, from 8 am, 26,000 THB per boat) for Koh Roi, Koh Kudu and Koh Nok. If the preferred day is cancelled, shift it to day 4.",
+            "Day 3, nearby boat day: the 4 Islands Tour (9 am–5 pm, 16,800 THB per boat) with Koh Poda, Chicken Island, the Tup sandbar and Phra Nang – short rides and shallow bays, good with children too.",
+            "Day 4, rest day: sleep, beach, massage, reserve for a weather swap.",
+            "Day 5, far boat day: either the Phi Phi Island Tour (9 am–5 pm, 22,800 THB per boat) for Maya Bay, Pileh Lagoon and Bamboo Island, or the James Bond Island + Hong Island combo (33,600 THB per boat) for Phang Nga Bay. If the preferred day is cancelled, shift it to day 4.",
           ],
         },
         tip: {
-          de: "Wenn Sie nur einen großen Boottag möchten, wählen Sie ihn nach Interesse: Film-Landschaften und Phi Phi (Phi Phi Early Bird), Lagunen und Stille (Phang Nga) oder berühmte Felsen (James Bond Island).",
-          en: "If you only want one big boat day, choose by interest: film landscapes and Phi Phi (Phi Phi Early Bird), lagoons and quiet (Phang Nga) or famous rocks (James Bond Island).",
+          de: "Wenn Sie nur einen großen Boottag möchten, wählen Sie ihn nach Interesse: Film-Landschaften und Maya Bay (Phi Phi), Lagunen (Hong Island) oder berühmte Felsen (James Bond Island + Hong Island).",
+          en: "If you only want one big boat day, choose by interest: film landscapes and Maya Bay (Phi Phi), lagoons (Hong Island) or famous rocks (James Bond Island + Hong Island).",
         },
       },
       {
         h2: {
-          de: "7 Tage Krabi: Phang Nga, Phi Phi früh und ein Abend auf dem Wasser",
-          en: "7 days in Krabi: Phang Nga, early Phi Phi and an evening on the water",
+          de: "7 Tage Krabi: Phang Nga, Phi Phi und ein Abend auf dem Wasser",
+          en: "7 days in Krabi: Phang Nga, Phi Phi and an evening on the water",
         },
         body: {
           de: [
             "Mit sieben Tagen können Sie die drei großen Welten rund um Krabi verbinden: die Inseln vor Ao Nang, die Phang Nga Bucht und Phi Phi. Dazu bleiben Abendprogramme und zwei Ruhetage. Der Plan ist locker gesetzt und lässt sich je nach Wetter tauschen.",
-            "Tag 1: Ankunft und Railay & Phra Nang Half-Day Escape. Tag 2: Pause oder Landtag. Tag 3: 4-Islands VIP & Sunset oder Hong-Lagunen. Tag 4: Phang Nga mit Koh Roi, Koh Kudu und Koh Nok (Uncharted Phang Nga) oder James Bond Island & Phang Nga Bay Privat. Tag 5: Pausentag und Reserve. Tag 6: Phi Phi Early Bird. Tag 7: ein Abend auf dem Wasser, bevor es nach Hause geht.",
-            "Für den Abend haben Sie die Wahl: Sunset Romance & Dinner an Bord, Sunset & Night Glow Kombi (6 Std., ab 15:30, 19.500 THB pro Boot) oder die reine Night-Glow-Tour mit Plankton (4 Std., ab 18:00, 14.500 THB pro Boot). Wer gern angelt, findet bei den Angeltouren (Halbtags-Riff-Angeln, Catch & Cook Sunset BBQ oder Nacht-Tintenfischangeln) schöne Alternativen zu klassischen Island-Touren.",
-            "In der Trockenzeit können Sie auch die Koh Rok & Koh Haa Schnorchel-Safari einbauen. Sie ist saisonal und in der Monsunzeit meist nicht möglich.",
+            "Tag 1: Ankunft und 4 Islands Sunset Tour am Abend. Tag 2: Pause oder Landtag. Tag 3: 4 Islands Tour oder Hong Island Tour. Tag 4: Kombi James Bond Island + Hong Island für die Phang Nga Bucht. Tag 5: Pausentag und Reserve. Tag 6: Phi Phi Island Tour. Tag 7: Strand und Packen, bevor es nach Hause geht.",
+            "Für einen zweiten Abend auf dem Wasser hängen Sie an einen der Ganztage die Sunset-Verlängerung bis 19:00 Uhr an (4.800 THB pro Boot). Wer weniger Boottage möchte, fasst zwei Ziele zusammen: Die Kombis 4 Islands + Hong Island (24.000 THB), 4 Islands + Phi Phi (26.400 THB) und Phi Phi + Hong Island (33.600 THB) verbinden je zwei Inselgruppen an einem Tag.",
+            "In der Trockenzeit können Sie auch Koh Rok + Koh Ha einbauen (46.800 THB pro Boot). Die Tour fährt nur vom 16. November bis 15. Mai.",
           ],
           en: [
             "With seven days you can combine the three big worlds around Krabi: the islands off Ao Nang, Phang Nga Bay and Phi Phi. Evening programmes and two rest days remain. The plan is loosely set and can be swapped depending on the weather.",
-            "Day 1: arrival and Railay & Phra Nang Half-Day Escape. Day 2: rest or land day. Day 3: 4-Islands VIP & Sunset or Hong lagoons. Day 4: Phang Nga with Koh Roi, Koh Kudu and Koh Nok (Uncharted Phang Nga) or James Bond Island & Phang Nga Bay Private. Day 5: rest day and reserve. Day 6: Phi Phi Early Bird. Day 7: an evening on the water before you fly home.",
-            "For the evening you can choose: Sunset Romance & Dinner on Board, Sunset & Night Glow Combo (6 hrs, from 3:30 pm, 19,500 THB per boat) or the pure Night Glow tour with plankton (4 hrs, from 6 pm, 14,500 THB per boat). If you like fishing, our fishing tours (half-day reef fishing, Catch & Cook Sunset BBQ or night squid fishing) are nice alternatives to classic island tours.",
-            "In the dry season you can also add the Koh Rok & Koh Haa Snorkel Safari. It is seasonal and usually not possible during the monsoon.",
+            "Day 1: arrival and the 4 Islands Sunset Tour in the evening. Day 2: rest or land day. Day 3: 4 Islands Tour or Hong Island Tour. Day 4: the James Bond Island + Hong Island combo for Phang Nga Bay. Day 5: rest day and reserve. Day 6: Phi Phi Island Tour. Day 7: beach and packing before you fly home.",
+            "For a second evening on the water, add the sunset extension until 7 pm to one of the full days (4,800 THB per boat). If you prefer fewer boat days, combine two destinations: the 4 Islands + Hong Island (24,000 THB), 4 Islands + Phi Phi (26,400 THB) and Phi Phi + Hong Island (33,600 THB) combos each cover two island groups in one day.",
+            "In the dry season you can also add Koh Rok + Koh Ha (46,800 THB per boat). The trip runs only from 16 November to 15 May.",
           ],
         },
       },
@@ -780,32 +780,30 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Diese Übersicht ordnet unsere Touren den Plänen zu. Preise gelten pro Boot für bis zu 5 Gäste; Catering an Bord ist für 500 THB pro Person buchbar, das 4K-Drohnenpaket kostet extra.",
+            "Diese Übersicht ordnet unsere Touren den Plänen zu. Preise gelten pro Boot für bis zu 12 Gäste; Ganztagestouren laufen von 09:00 bis 17:00 Uhr und lassen sich für 4.800 THB bis 19:00 Uhr verlängern.",
           ],
           en: [
-            "This overview assigns our tours to the plans. Prices are per boat for up to 5 guests; Catering on board can be booked for 500 THB per person, the 4K drone package costs extra.",
+            "This overview assigns our tours to the plans. Prices are per boat for up to 12 guests; full-day trips run from 9 am to 5 pm and can be extended to 7 pm for 4,800 THB.",
           ],
         },
         list: {
           de: [
-            "Anreise- oder Halbtag: Railay & Phra Nang Half-Day Escape (railay-escape), 4 Std., 11.500 THB",
-            "Nahe Inseln: 4-Islands VIP & Sunset (4islands-sunset), 6 Std. ab 13:00, 18.500 THB",
-            "Lagunen früh am Morgen: Hong Island Secret Lagoons (hong-lagoons), 7 Std. ab 08:00, 21.500 THB",
-            "Phang Nga Bucht: Uncharted Phang Nga (phang-nga-uncharted), 26.000 THB, oder James Bond Island & Phang Nga Bay Privat (james-bond-bay), 24.000 THB",
-            "Phi Phi: Phi Phi Early Bird (phi-phi-early-bird), 8 Std. ab 07:00, 28.500 THB",
-            "Familien: Family Fun Day (family-sandbars), 6 Std. ab 09:00, 15.500 THB",
-            "Abend: Sunset Romance & Dinner (sunset-dinner) 16.500 THB, Night Glow (plankton-night) 14.500 THB, Sunset & Night Glow Kombi (sunset-glow-combo) 19.500 THB",
-            "Saisonal: Koh Rok & Koh Haa Schnorchel-Safari (koh-rok-safari), 9 Std. ab 07:30, 32.000 THB",
+            "Anreise-Abend: 4 Islands Sunset Tour, 17:00–20:00, 8.400 THB",
+            "Nahe Inseln: 4 Islands Tour, ganztags, 16.800 THB",
+            "Lagunen: Hong Island Tour, ganztags, 20.400 THB",
+            "Phi Phi: Phi Phi Island Tour, ganztags, 22.800 THB",
+            "Zwei Inselgruppen: 4 Islands + Hong 24.000 THB, 4 Islands + Phi Phi 26.400 THB, Phi Phi + Hong 33.600 THB",
+            "Phang Nga Bucht: James Bond Island + Hong Island, ganztags, 33.600 THB",
+            "Saisonal (16. Nov. bis 15. Mai): Koh Rok + Koh Ha, ganztags, 46.800 THB",
           ],
           en: [
-            "Arrival or half day: Railay & Phra Nang Half-Day Escape (railay-escape), 4 hrs, 11,500 THB",
-            "Nearby islands: 4-Islands VIP & Sunset (4islands-sunset), 6 hrs from 1 pm, 18,500 THB",
-            "Lagoons early in the morning: Hong Island Secret Lagoons (hong-lagoons), 7 hrs from 8 am, 21,500 THB",
-            "Phang Nga Bay: Uncharted Phang Nga (phang-nga-uncharted), 26,000 THB, or James Bond Island & Phang Nga Bay Private (james-bond-bay), 24,000 THB",
-            "Phi Phi: Phi Phi Early Bird (phi-phi-early-bird), 8 hrs from 7 am, 28,500 THB",
-            "Families: Family Fun Day (family-sandbars), 6 hrs from 9 am, 15,500 THB",
-            "Evening: Sunset Romance & Dinner (sunset-dinner) 16,500 THB, Night Glow (plankton-night) 14,500 THB, Sunset & Night Glow Combo (sunset-glow-combo) 19,500 THB",
-            "Seasonal: Koh Rok & Koh Haa Snorkel Safari (koh-rok-safari), 9 hrs from 7:30 am, 32,000 THB",
+            "Arrival evening: 4 Islands Sunset Tour, 5 pm–8 pm, 8,400 THB",
+            "Nearby islands: 4 Islands Tour, full day, 16,800 THB",
+            "Lagoons: Hong Island Tour, full day, 20,400 THB",
+            "Phi Phi: Phi Phi Island Tour, full day, 22,800 THB",
+            "Two island groups: 4 Islands + Hong 24,000 THB, 4 Islands + Phi Phi 26,400 THB, Phi Phi + Hong 33,600 THB",
+            "Phang Nga Bay: James Bond Island + Hong Island, full day, 33,600 THB",
+            "Seasonal (16 Nov to 15 May): Koh Rok + Koh Ha, full day, 46,800 THB",
           ],
         },
       },
@@ -817,12 +815,12 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Für die meisten Reisenden ist Ao Nang die praktische Basis: viele Unterkünfte, Restaurants, Läden und kurze Wege zu den Abfahrtsorten der Boote. Railay ist ruhiger und landschaftlich beeindruckend, mit Kletterfelsen und Stränden, aber nur per Boot erreichbar, was die Logistik etwas komplizierter macht.",
-            "Aus Boot-Sicht hat beides Vorteile. Von Ao Nang aus erreichen Sie fast alle unsere Ziele ohne Umweg. Railay-Gäste starten bequem in Richtung Phra Nang und Poda. Entscheiden Sie nach Ihrem Reisetyp: Wer abends Auswahl sucht, wählt Ao Nang; wer Ruhe mag, Railay.",
+            "Aus Boot-Sicht hat beides Vorteile. Unsere Touren starten in Ao Nang. Railay-Gäste kommen per Longtail in wenigen Minuten dorthin. Entscheiden Sie nach Ihrem Reisetyp: Wer abends Auswahl sucht, wählt Ao Nang; wer Ruhe mag, Railay.",
             "Eine eigene Gegenüberstellung der beiden Orte planen wir als separaten Guide. Wenn Sie Fragen zur Lage haben, beraten wir Sie gern bei der Buchung.",
           ],
           en: [
             "For most travellers Ao Nang is the practical base: plenty of accommodation, restaurants, shops and short distances to the boat departure points. Railay is quieter and scenically impressive, with climbing cliffs and beaches, but reachable only by boat, which makes logistics a little more complicated.",
-            "From a boat perspective both have advantages. From Ao Nang you reach almost all our destinations without a detour. Railay guests start conveniently towards Phra Nang and Poda. Decide by your travel type: if you want choice in the evening, pick Ao Nang; if you like quiet, Railay.",
+            "From a boat perspective both have advantages. Our tours start in Ao Nang. Railay guests get there by longtail in a few minutes. Decide by your travel type: if you want choice in the evening, pick Ao Nang; if you like quiet, Railay.",
             "We plan a dedicated comparison of the two places as a separate guide. If you have questions about the location, we are happy to advise you when booking.",
           ],
         },
@@ -852,14 +850,14 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Mit Kindern lohnen sich kürzere Boottage und flache Buchten. Der Family Fun Day und die Railay-Halbtagestour sind dafür gemacht; die vorgeschriebenen Schwimmwesten sind an Bord, Schnorchelmasken stellen wir kostenlos zur Verfügung (bei der Buchung ankreuzen). Planen Sie Pausen nach dem Rhythmus der Kinder und Schattenplätze ein. Das Hardtop-Kabinenboot bietet Schatten und Sitzbank bzw. bequeme Bootssessel.",
-            "Als Paar passen Sunset Romance & Dinner, die Sunset & Night Glow Kombi und die Plankton-Tour. Ein längerer Phi-Phi-Tag oder der Phang-Nga-Tag lassen sich mit einem ruhigen Abend kombinieren. Wenn Sie Erinnerungen von oben möchten, gibt es das 4K-Drohnenpaket gegen Aufpreis.",
-            "Für Senioren oder Gäste mit weniger Ausdauer sind kürzere, nahe Touren und feste Pausen entscheidend. Lassen Sie lange Tage mit früher Abfahrt aus und setzen Sie auf Halbtags-Touren. Sprechen Sie uns bei der Buchung auf Mobilitätswünsche an, damit wir das Boot und die Route darauf abstimmen können.",
+            "Mit Kindern lohnen sich kurze Wege und flache Buchten. Die 4 Islands Tour und die kurze 4 Islands Sunset Tour passen dafür gut; Schwimmwesten und Schnorchelausrüstung sind an Bord. Planen Sie Pausen nach dem Rhythmus der Kinder ein. Der Katamaran bietet Schatten und viel Platz an Deck – und mit bis zu 12 Gästen passt auch eine Großfamilie an Bord.",
+            "Als Paar passt die 4 Islands Sunset Tour am Abend. Ein längerer Phi-Phi- oder Hong-Tag lässt sich mit der Sunset-Verlängerung bis 19:00 Uhr zu einem ruhigen Abend auf dem Wasser ausbauen.",
+            "Für Senioren oder Gäste mit weniger Ausdauer sind nahe Ziele und feste Pausen entscheidend. Die drei Stunden der 4 Islands Sunset Tour sind der kürzeste Ausflug. Sprechen Sie uns bei der Buchung auf Mobilitätswünsche an, damit wir klären können, was an Bord gut machbar ist.",
           ],
           en: [
-            "With children, shorter boat days and shallow bays are worthwhile. The Family Fun Day and the Railay half-day tour are made for this; the mandatory life jackets are on board, and we provide snorkel masks free of charge (tick them when booking). Plan breaks to the children’s rhythm and shaded spots. The hardtop cabin boat offers shade as well as a bench and comfortable boat seats.",
-            "As a couple, Sunset Romance & Dinner, the Sunset & Night Glow Combo and the plankton tour fit. A longer Phi Phi day or the Phang Nga day can be combined with a quiet evening. If you want memories from above, the 4K drone package is available for an extra fee.",
-            "For seniors or guests with less stamina, shorter, nearby tours and set breaks are decisive. Skip long days with an early departure and rely on half-day tours. Tell us about mobility wishes when booking so we can adapt the boat and route.",
+            "With children, short rides and shallow bays are worthwhile. The 4 Islands Tour and the short 4 Islands Sunset Tour suit this well; life jackets and snorkel gear are on board. Plan breaks to the children’s rhythm. The catamaran offers shade and plenty of deck space – and with up to 12 guests even an extended family fits on board.",
+            "As a couple, the 4 Islands Sunset Tour in the evening fits well. A longer Phi Phi or Hong day can be turned into a quiet evening on the water with the sunset extension until 7 pm.",
+            "For seniors or guests with less stamina, nearby destinations and set breaks are decisive. The three hours of the 4 Islands Sunset Tour are the shortest outing. Tell us about mobility wishes when booking so we can clarify what works well on board.",
           ],
         },
       },
@@ -869,14 +867,14 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         q: { de: "Wie viele Tage braucht man in Krabi?", en: "How many days do you need in Krabi?" },
         a: {
           de: "Für einen ersten Eindruck reichen drei Tage, für ein entspanntes Programm mit Inselhopping fünf, und sieben Tage geben Raum für Phang Nga, Phi Phi und Abendtouren. Wichtig ist, Puffertage für Wetter einzuplanen.",
-          en: "Three days are enough for a first impression, five for a relaxed programme with island hopping, and seven give room for Phang Nga, Phi Phi and evening tours. What matters is to include buffer days for weather.",
+          en: "Three days are enough for a first impression, five for a relaxed programme with island hopping, and seven give room for Phang Nga, Phi Phi and an evening on the water. What matters is to include buffer days for weather.",
         },
       },
       {
         q: { de: "Reichen 3 Tage in Krabi?", en: "Is 3 days in Krabi enough?" },
         a: {
-          de: "Ja, wenn Sie Ihre Erwartungen anpassen: ein Ankunftstag mit Railay, ein Strand- oder Landtag und ein großer Boottag mit den Highlights. Mehr als einen Boottag sollten Sie in drei Tagen nicht erzwingen.",
-          en: "Yes, if you adjust your expectations: an arrival day with Railay, a beach or land day and one big boat day with the highlights. You should not force more than one boat day into three days.",
+          de: "Ja, wenn Sie Ihre Erwartungen anpassen: ein Ankunftstag mit einer Sunset-Tour, ein Strand- oder Landtag und ein großer Boottag mit den Highlights. Mehr als einen Boottag sollten Sie in drei Tagen nicht erzwingen.",
+          en: "Yes, if you adjust your expectations: an arrival day with a sunset tour, a beach or land day and one big boat day with the highlights. You should not force more than one boat day into three days.",
         },
       },
       {
@@ -908,7 +906,7 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       "krabi-with-kids",
       "krabi-boat-tours-rainy-season",
     ],
-    tourIds: ["4islands-sunset", "phang-nga-uncharted", "phi-phi-early-bird"],
+    tourIds: ["4-islands", "james-bond-hong", "phi-phi"],
     image: IMG.railay,
   },
 ];

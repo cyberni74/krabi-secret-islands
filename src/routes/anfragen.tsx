@@ -219,7 +219,8 @@ function RequestCard({ row: r }: { row: Row }) {
           <p className="font-mono text-sm font-bold text-cyan-200">{r.ref}</p>
           <p className="mt-1 text-lg font-extrabold leading-snug">{r.tour_title}</p>
           <p className="mt-1 text-sm text-slate-300">
-            {r.tour_date ?? "–"} {r.slot ? `· ${r.slot}` : ""} · {r.guests} Pers.{r.kids ? ` (${r.kids} Kinder)` : ""} ·{" "}
+            {r.tour_date ?? "–"} {r.time_window ? `· ${r.time_window}` : r.slot ? `· ${r.slot}` : ""} · {r.guests} Pers.{r.kids ? ` (${r.kids} Kinder)` : ""}
+            {r.sunset_extension ? " · 🌅 Sunset-Verlängerung bis 19:00" : ""} ·{" "}
             <b className="text-white">฿{r.total_thb.toLocaleString("de-DE")}</b>
           </p>
           <p className="mt-1 text-xs text-slate-400">

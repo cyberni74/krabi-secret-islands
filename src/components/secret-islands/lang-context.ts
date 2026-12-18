@@ -19,11 +19,11 @@ export function parseLang(v: unknown): Lang | undefined {
 }
 
 /** Search schema shared by /secret-islands and the Insider Guide routes. German (default) has no parameter. */
-export function validateLangSearch(search: Record<string, unknown>): { lang?: Lang } {
-  const lang = parseLang(search.lang);
-  // Explicit `undefined`: the router merges the raw (root) search under the validated one, so omitting the key
-  // would let an invalid raw value like `?lang=xx` leak into `match.search`.
-  return { lang: lang && lang !== "de" ? lang : undefined };
+export function validateLangSearch(_search: Record<string, unknown>): { lang?: Lang } {
+  // English only: every page renders in English. `?lang=` URLs are 301-redirected by the server middleware,
+  // and rewriteLocaleOutput strips the parameter from generated links.
+  void _search;
+  return { lang: "en" };
 }
 
 /**
@@ -31,8 +31,7 @@ export function validateLangSearch(search: Record<string, unknown>): { lang?: La
  * version of these pages, so `?lang=zh|ko|ja` is folded into `?lang=en`: same content, English canonical, no extra language URL.
  */
 export function validateDetailLangSearch(search: Record<string, unknown>): { lang?: Lang } {
-  const lang = parseLang(search.lang);
-  return { lang: lang && lang !== "de" ? "en" : undefined };
+  return validateLangSearch(search);
 }
 
 /** Like `keepLang`, for links that lead to a German/English-only page (zh/ko/ja visitors are sent to the English page). */

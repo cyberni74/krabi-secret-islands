@@ -90,7 +90,6 @@ export function CostCalculator() {
           {field("Verbrauch (L/Std.)", "fuel_l_per_hour", "0.5")}
           {field("Verpflegung (THB/Gast)", "food_thb_per_guest")}
           {field("Parkgebühren (THB/Gast)", "park_fees_thb_per_guest")}
-          {field("Drohnenpilot (THB/Tour)", "drone_pilot_thb")}
           {field("Wartung (THB/Std.)", "maintenance_thb_per_hour")}
           {field("Versicherung (THB/Tour)", "insurance_thb_per_tour")}
           {field("Provision (%)", "commission_pct", "0.5")}

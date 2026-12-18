@@ -1,6 +1,6 @@
 /**
- * Storytelling FAQ "Why our speedboat instead of a longtail boat?"
- * Rendered by <LongtailFaq /> (sections-bottom.tsx, anchor #longtail-vs-speedboat).
+ * Storytelling FAQ "Why our private catamaran instead of a longtail boat?"
+ * Rendered by <LongtailFaq /> (sections-bottom.tsx, anchor #longtail-vs-speedboat – kept for existing links).
  * Exported as plain data so FAQPage JSON-LD can be generated from the same source
  * (see `longtailAnswerText`).
  */
@@ -17,10 +17,10 @@ export const LONGTAIL_INTRO: {
   them: { label: L; steps: LongtailStep[] };
   us: { label: L; steps: LongtailStep[] };
 } = {
-  eyebrow: { de: "Longtail vs. Speedboat", en: "Longtail vs. speedboat" },
+  eyebrow: { de: "Longtail vs. Katamaran", en: "Longtail vs. catamaran" },
   title: {
-    de: "Warum unser Speedboat statt Longtail-Boot?",
-    en: "Why our speedboat instead of a longtail boat?",
+    de: "Warum unser Katamaran statt Longtail-Boot?",
+    en: "Why our catamaran instead of a longtail boat?",
   },
   sub: {
     de: "Ehrliche Antworten auf die Fragen, die uns Gäste vor der Buchung am häufigsten stellen – erzählt so, wie sich der Tag auf dem Wasser wirklich anfühlt.",
@@ -105,8 +105,8 @@ export const LONGTAIL_INTRO: {
       {
         time: "∞",
         text: {
-          de: "Schnorcheln, Schwimmen & Entspannen, so lange Sie möchten. Nur Ihre Gruppe, max. 5 Gäste.",
-          en: "Snorkel, swim & relax as long as you like. Only your group, max. 5 guests.",
+          de: "Schnorcheln, Schwimmen & Entspannen, so lange Sie möchten. Nur Ihre Gruppe, bis 12 Gäste.",
+          en: "Snorkel, swim & relax as long as you like. Only your group, up to 12 guests.",
         },
       },
     ],
@@ -131,17 +131,17 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
       en: "How comfortable is it compared to a longtail boat?",
     },
     story: {
-      de: "Auf einem Longtail sitzen Sie auf schmalen Holzbrettern – nach einer halben Stunde spüren Sie jede Welle im Rücken. Bei uns sitzen Sie bequem auf einem modernen Speedboat, die Hardtop-Kabine hält die Mittagshitze fern. Sie kommen am Strand an und fühlen sich ausgeruht statt durchgeschüttelt.",
-      en: "On a longtail you sit on narrow wooden planks – after half an hour you feel every wave in your back. With us you sit comfortably on a modern speedboat while the hardtop cabin keeps the midday heat away. You arrive at the beach feeling rested instead of rattled.",
+      de: "Auf einem Longtail sitzen Sie auf schmalen Holzbrettern – nach einer halben Stunde spüren Sie jede Welle im Rücken. Bei uns sitzen Sie auf gepolsterten Bänken eines modernen Katamarans, das große Sonnendach hält die Mittagshitze fern, und die zwei Rümpfe dämpfen das Schaukeln. Sie kommen am Strand an und fühlen sich ausgeruht statt durchgeschüttelt.",
+      en: "On a longtail you sit on narrow wooden planks – after half an hour you feel every wave in your back. With us you sit on the cushioned benches of a modern catamaran, the large sun roof keeps the midday heat away and the two hulls soften the rocking. You arrive at the beach feeling rested instead of rattled.",
     },
     rows: [
       {
         them: { de: "Harte Holzbänke ohne Lehne", en: "Hard wooden benches without backrest" },
-        us: { de: "Sitzbank & bequeme Bootssessel", en: "Bench seat & comfortable boat chairs" },
+        us: { de: "Gepolsterte Sitzbänke mit Lehne", en: "Cushioned bench seats with backrests" },
       },
       {
         them: { de: "Oft kaum Schatten in der Mittagssonne", en: "Often barely any shade in the midday sun" },
-        us: { de: "Hardtop-Kabine – Schatten, wann immer Sie möchten", en: "Hardtop cabin – shade whenever you want it" },
+        us: { de: "Großes Sonnendach – Schatten, wann immer Sie möchten", en: "Large sun roof – shade whenever you want it" },
       },
       {
         them: { de: "Jeder Wellenschlag geht direkt in den Rücken", en: "Every wave goes straight into your back" },
@@ -161,13 +161,13 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
       en: "Will I share the boat with strangers?",
     },
     story: {
-      de: "Nein. Auf Gruppentouren sitzen Sie mit Menschen zusammen, die Sie nie zuvor gesehen haben – deren Musik, deren Zeitplan, deren Wünsche. Bei uns ist das Boot für den ganzen Tag nur für Ihre Gruppe reserviert, mit maximal 5 Gästen. Sie können lachen, schweigen, feiern oder einfach aufs Wasser schauen.",
-      en: "No. On group tours you sit with people you've never met – their music, their schedule, their wishes. With us the boat is reserved for your group for the whole day, with a maximum of 5 guests. You can laugh, stay quiet, celebrate or just gaze at the water.",
+      de: "Nein. Auf Gruppentouren sitzen Sie mit Menschen zusammen, die Sie nie zuvor gesehen haben – deren Musik, deren Zeitplan, deren Wünsche. Bei uns ist das Boot für den ganzen Tag nur für Ihre Gruppe reserviert, mit bis zu 12 Gästen. Sie können lachen, schweigen, feiern oder einfach aufs Wasser schauen.",
+      en: "No. On group tours you sit with people you've never met – their music, their schedule, their wishes. With us the boat is reserved for your group for the whole day, with up to 12 guests. You can laugh, stay quiet, celebrate or just gaze at the water.",
     },
     rows: [
       {
         them: { de: "Volles Boot mit Fremden", en: "A full boat of strangers" },
-        us: { de: "Nur Ihre Gruppe – max. 5 Gäste", en: "Only your group – max. 5 guests" },
+        us: { de: "Nur Ihre Gruppe – bis 12 Gäste", en: "Only your group – up to 12 guests" },
       },
       {
         them: { de: "Der Guide muss es allen recht machen", en: "The guide has to please everyone" },
@@ -187,17 +187,17 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
     id: "noise",
     emoji: "🔇",
     q: {
-      de: "Ist ein Speedboat nicht genauso laut wie ein Longtail?",
-      en: "Isn't a speedboat just as loud as a longtail?",
+      de: "Ist ein Motorkatamaran nicht genauso laut wie ein Longtail?",
+      en: "Isn't a power catamaran just as loud as a longtail?",
     },
     story: {
-      de: "Der typische Longtail-Motor ist ein offener Dieselmotor am langen Schaft – laut, vibrierend, mit Abgasen, die direkt über das Boot ziehen. Unsere Boote fahren mit modernen, sauberen Viertakt-Außenbordern. Sie können sich in normaler Lautstärke unterhalten und riechen das Meer statt Diesel.",
-      en: "The typical longtail engine is an open diesel motor on a long shaft – loud, vibrating, with fumes drifting straight across the boat. Our boats run on modern, clean four-stroke outboards. You can talk at normal volume and smell the sea instead of diesel.",
+      de: "Der typische Longtail-Motor ist ein offener Dieselmotor am langen Schaft – laut, vibrierend, mit Abgasen, die direkt über das Boot ziehen. Unser Katamaran fährt mit zwei modernen Außenbordmotoren am Heck. Sie können sich in normaler Lautstärke unterhalten und riechen das Meer statt Diesel.",
+      en: "The typical longtail engine is an open diesel motor on a long shaft – loud, vibrating, with fumes drifting straight across the boat. Our catamaran runs on two modern outboard engines at the stern. You can talk at normal volume and smell the sea instead of diesel.",
     },
     rows: [
       {
         them: { de: "Röhrender, offener Dieselmotor", en: "Roaring open diesel engine" },
-        us: { de: "Leise, moderne Viertaktmotoren", en: "Quiet, modern four-stroke engines" },
+        us: { de: "Moderne Außenbordmotoren am Heck", en: "Modern outboard engines at the stern" },
       },
       {
         them: { de: "Abgase & Dieselgeruch an Bord", en: "Exhaust fumes & diesel smell on board" },
@@ -321,8 +321,8 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
       en: "Will I get holiday photos without strangers in them?",
     },
     story: {
-      de: "Das berühmte Foto auf der Sandbank – auf Gruppentouren ist es meist voller fremder Rücken, Selfiesticks und Boote. Weil wir zu anderen Zeiten und an andere Orte fahren, gehören Ihre Fotos wirklich Ihnen. Auf Wunsch filmt unser Drohnenpilot Ihre Gruppe aus der Luft – ohne fremde Gäste im Bild.",
-      en: "The famous sandbar photo – on group tours it's usually full of strangers' backs, selfie sticks and boats. Because we go at different times and to different places, your photos truly belong to you. On request our drone pilot films your group from above – with no strangers in the frame.",
+      de: "Das berühmte Foto auf der Sandbank – auf Gruppentouren ist es meist voller fremder Rücken, Selfiesticks und Boote. Weil wir zu anderen Zeiten und an andere Orte fahren, gehören Ihre Fotos wirklich Ihnen. Und auf dem Bugdeck des Katamarans haben Sie Platz für Gruppenfotos vor den Felsen.",
+      en: "The famous sandbar photo – on group tours it's usually full of strangers' backs, selfie sticks and boats. Because we go at different times and to different places, your photos truly belong to you. And the catamaran's bow deck gives you room for group photos in front of the cliffs.",
     },
     rows: [
       {
@@ -334,8 +334,8 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
         us: { de: "Wir warten auf das goldene Licht für Sie", en: "We wait for the golden light for you" },
       },
       {
-        them: { de: "Drohnen auf Gruppentouren meist nicht möglich", en: "Drones usually not possible on group tours" },
-        us: { de: "Optionales 4K-Drohnen-Paket nur von Ihrer Gruppe", en: "Optional 4K drone package of just your group" },
+        them: { de: "Kaum Platz für ein ruhiges Gruppenfoto", en: "Hardly room for a calm group photo" },
+        us: { de: "Bugdeck mit Reling als Fotospot", en: "Bow deck with railing as a photo spot" },
       },
     ],
   },
@@ -433,8 +433,8 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
       en: "What about food and drinks on board?",
     },
     story: {
-      de: "Auf Gruppentouren gibt es oft ein Buffet zur festen Zeit, an dem sich alle gleichzeitig anstellen. Bei uns stehen Wasser, Softdrinks und eine Auswahl vorbereiteter Früchte gekühlt an Bord bereit. Und mit einem Klick bei der Buchung kommt unsere Verpflegung dazu: zwei Mahlzeiten mit typisch thailändischen Speisen (nicht an Bord gekocht) plus Getränke für ฿500 pro Person – gegessen wird, wann und wo Sie Hunger haben.",
-      en: "Group tours often have a buffet at a fixed time where everyone queues at once. With us, water, soft drinks and a selection of prepared fruit wait chilled on board. And with one click when booking you can add our catering: two meals of typical Thai dishes (not cooked on board) plus drinks for ฿500 per person – eaten whenever and wherever you're hungry.",
+      de: "Auf Gruppentouren gibt es oft ein Buffet zur festen Zeit, an dem sich alle gleichzeitig anstellen. Bei uns stehen Wasser, Softdrinks und eine Auswahl vorbereiteter Früchte gekühlt an Bord bereit. Am Tisch im Heck machen Sie Pause, wann Sie möchten – nicht, wann der Fahrplan es sagt.",
+      en: "Group tours often have a buffet at a fixed time where everyone queues at once. With us, water, soft drinks and a selection of prepared fruit wait chilled on board. You take a break at the table in the rear whenever you like – not when a timetable says so.",
     },
     rows: [
       {
@@ -447,7 +447,7 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
       },
       {
         them: { de: "Kaum Auswahl", en: "Little choice" },
-        us: { de: "1-Klick-Verpflegung für ฿500 p. P. – typisch thailändische Speisen", en: "1-click catering for ฿500 p.p. – typical Thai dishes" },
+        us: { de: "Tisch mit Sitzbänken im Heck", en: "Table with bench seats in the rear" },
       },
     ],
   },
@@ -459,13 +459,13 @@ export const LONGTAIL_FAQ: LongtailFaqItem[] = [
       en: "Isn't it much more expensive?",
     },
     story: {
-      de: "Auf den ersten Blick ja – auf den zweiten oft weniger, als Sie denken. Unser Preis gilt pro Boot für bis zu 5 Gäste, nicht pro Person. Teilen Sie ihn durch Ihre Gruppe und rechnen Sie ehrlich mit, was Sie dafür bekommen: Zeit statt Warten, Komfort statt Holzbank, leere Buchten statt Gedränge. Viele Gäste sagen uns hinterher, es war der Tag, an den sie sich vom ganzen Urlaub am meisten erinnern.",
-      en: "At first glance, yes – at second glance often less than you'd think. Our price is per boat for up to 5 guests, not per person. Divide it by your group and honestly count what you get: time instead of waiting, comfort instead of wooden benches, empty bays instead of crowds. Many guests tell us afterwards it was the day they remember most from their whole holiday.",
+      de: "Auf den ersten Blick ja – auf den zweiten oft weniger, als Sie denken. Unser Preis gilt pro Boot für bis zu 12 Gäste, nicht pro Person. Teilen Sie ihn durch Ihre Gruppe und rechnen Sie ehrlich mit, was Sie dafür bekommen: Zeit statt Warten, Komfort statt Holzbank, leere Buchten statt Gedränge. Viele Gäste sagen uns hinterher, es war der Tag, an den sie sich vom ganzen Urlaub am meisten erinnern.",
+      en: "At first glance, yes – at second glance often less than you'd think. Our price is per boat for up to 12 guests, not per person. Divide it by your group and honestly count what you get: time instead of waiting, comfort instead of wooden benches, empty bays instead of crowds. Many guests tell us afterwards it was the day they remember most from their whole holiday.",
     },
     rows: [
       {
         them: { de: "Preis pro Person – günstig, aber geteilt mit Fremden", en: "Price per person – cheap, but shared with strangers" },
-        us: { de: "Preis pro Boot für bis zu 5 Gäste", en: "Price per boat for up to 5 guests" },
+        us: { de: "Preis pro Boot für bis zu 12 Gäste", en: "Price per boat for up to 12 guests" },
       },
       {
         them: { de: "Viel Zeit verbringen Sie mit Warten", en: "Much of your time is spent waiting" },

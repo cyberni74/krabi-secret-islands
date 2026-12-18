@@ -1,296 +1,223 @@
 import type { TourPageContent } from "./tour-pages";
 
 /**
- * Landing-page copy for the tours, part 2 (half-day, sunset, family and fishing tours).
- * Same fact discipline as part 1: only what TOURS (content.ts) and the Insider Guide articles state.
+ * Landing-page copy for the tours, part 2 (combo trips: two destinations in one full day, 09:00–17:00).
+ * Same fact discipline as part 1: only TOURS (content.ts), the boat photos (BOAT_FACTS) and general place knowledge.
  */
 export const TOUR_PAGES_B: Record<string, TourPageContent> = {
-  "railay-escape": {
-    title: { de: "Private Bootstour Ao Nang: Railay | Krabi Secret Islands", en: "Ao Nang Private Boat Tour: Railay | Krabi Secret Islands" },
+  "4-islands-hong": {
+    title: { de: "4 Islands + Hong Island: Kombi-Tour Krabi", en: "4 Islands + Hong Island Combo Tour Krabi, Private Boat" },
     description: {
-      de: "Railay und Phra Nang privat per Speedboat ab Ao Nang: 4 Stunden mit Höhle, Kletterfelsen und Badestopp an Koh Poda. Flexible Startzeit, max. fünf Gäste.",
-      en: "Railay and Phra Nang privately by speedboat from Ao Nang: 4 hours with the cave, climbing cliffs and a swim stop at Koh Poda. Flexible start, 5 guests.",
+      de: "4 Islands und Hong Island an einem Tag: private Katamaran-Tour ab Ao Nang mit Hong-Lagune, Tup-Sandbank, Koh Poda und Phra Nang. Bis 12 Gäste, pro Boot.",
+      en: "4 Islands and Hong Island in one day: a private catamaran tour from Ao Nang with Hong Lagoon, Tup sandbar, Koh Poda and Phra Nang. Up to 12 guests, per boat.",
     },
-    h1: { de: "Railay & Phra Nang Half-Day Escape: Halbtagestour privat", en: "Railay & Phra Nang Half-Day Escape: Private Half-Day Boat Tour" },
+    h1: { de: "Kombi-Tour Krabi: 4 Islands und Hong Island an einem Tag", en: "Krabi Combo Tour: 4 Islands and Hong Island in One Day" },
     intro: {
-      de: "Railay ist keine Insel, sondern eine Halbtagsfahrt wert: Weil Felswände die Halbinsel von der Straße trennen, erreichen Sie Railay nur per Boot. Unsere Halbtagestour packt in vier Stunden die Highlights: die Kletterfelsen von Railay West, die Höhle von Phra Nang und einen Badestopp an Koh Poda. Die Startzeit ist flexibel; Sie können am Vormittag, am Mittag oder zum Sonnenuntergang starten. Das macht die Tour zum idealen Einstieg oder zur Lösung für den Anreisetag.\n\nPhra Nang ist am leersten früh am Morgen und am späten Nachmittag, zwischen späterem Vormittag und frühem Nachmittag kommen die meisten Tourboote. Mit einem privaten Boot legen Sie Ihren Start selbst nach diesem Rhythmus. Der Weg zur Phra Nang Lagoon ist steil, teils an Seilen und bei Nässe rutschig; er ist für kleine Kinder und nach Regen nicht empfehlenswert. Am Strand genügt es dagegen, einfach anzukommen und zu baden. Im Preis enthalten sind Wasser, Softdrinks und eine Auswahl vorbereiteter Früchte, kostenloses Schnorchel-Equipment (bei der Buchung ankreuzen), Zeit zum Schnorcheln, Schwimmen und Entspannen. Das Boot ist ein weißes Hardtop-Kabinenboot für höchstens fünf Gäste, der Preis gilt pro Boot.",
-      en: "Railay is not an island, but it is worth a half-day trip: because rock walls separate the peninsula from the road, you can only reach Railay by boat. Our half-day tour packs the highlights into four hours: Railay's climbing cliffs, the Phra Nang cave and a swim stop at Koh Poda. The start time is flexible; you can leave in the morning, at midday or for the sunset. That makes the tour an ideal first taste or the answer for your arrival day.\n\nPhra Nang is emptiest early in the morning and in the late afternoon, and most tour boats arrive between late morning and early afternoon. With a private boat you set your start time around that rhythm. The trail to Phra Nang Lagoon is steep, partly on ropes and slippery when wet; it is not recommended for small children or after rain. On the beach, by contrast, you simply arrive and swim. Included are water, soft drinks and a selection of prepared fruit, free snorkel gear (tick it when booking), time to snorkel, swim and relax. The boat is a white hardtop cabin boat for a maximum of five guests, and the price is per boat.",
+      de: "Die 4 Islands und Hong Island sind die zwei beliebtesten Bootstouren ab Ao Nang – normalerweise zwei getrennte Ausflüge. Mit dem privaten Katamaran verbinden Sie beide an einem Tag, weil das Boot nur nach Ihrem Plan fährt und nicht auf andere Gäste wartet.\n\nVormittags geht es nach Norden zur Lagune von Koh Hong mit ihren senkrechten Kalksteinwänden und weiter nach Koh Pakbia mit zwei kleinen Sandstränden. Am Nachmittag folgen die 4 Islands: die Tup-Sandbank, Chicken Island zum Schnorcheln, der weiße Strand von Koh Poda und zum Schluss Phra Nang Cave Beach. Wie lange wir an welchem Stopp bleiben, richten wir nach den Gezeiten des Tages – die Hong-Lagune ist bei Flut am schönsten, die Sandbank bei Ebbe. Sechs Stopps an einem Tag bedeuten etwas weniger Zeit pro Strand als bei den Einzeltouren; dafür sehen Sie die Highlights beider Touren ohne zweiten Ausflugstag.\n\nZwischen den Stopps sitzen Sie im Schatten des Hardtop-Dachs, der Katamaran liegt dank zwei Rümpfen ruhig im Wasser. Wasser, Softdrinks, frisches Obst, Schnorchelausrüstung und Schwimmwesten sind inklusive. Abfahrt 9 Uhr, zurück 17 Uhr.",
+      en: "The 4 Islands and Hong Island are the two most popular boat trips from Ao Nang – normally two separate outings. On a private catamaran you can do both in one day, because the boat follows only your plan and waits for no other guests.\n\nIn the morning we head north to Koh Hong's lagoon with its sheer limestone walls and on to Koh Pakbia with two small sandy beaches. The afternoon belongs to the 4 Islands: the Tup sandbar, Chicken Island for snorkelling, Koh Poda's white beach and finally Phra Nang Cave Beach. How long we stay at each stop depends on the day's tides – Hong Lagoon is best at high tide, the sandbar at low tide. Six stops in one day mean a little less time per beach than on the single trips; in return you see the highlights of both without a second day out.\n\nBetween stops you sit in the shade of the hardtop roof, and the catamaran sits calmly thanks to its two hulls. Water, soft drinks, fresh fruit, snorkel gear and life jackets are included. Departure 9 am, back 5 pm.",
     },
     audience: {
-      de: "Für Familien mit Kindern, Paare und alle, die nur einen halben Tag Zeit haben oder die Tour zum Einstieg in einen Krabi-Urlaub nutzen. Wer zusätzlich zur Bootstour klettern oder wandern will, plant dafür einen eigenen Tag ein.",
-      en: "For families with children, couples and anyone who only has half a day or wants to use the tour as an introduction to a Krabi holiday. If you also want to climb or hike, plan a separate day for that.",
+      de: "Für Reisende mit wenigen Tagen in Krabi, die die bekanntesten Inseln und die Hong-Lagune sehen möchten, und für Familien und Gruppen bis 12 Personen, die einen Ausflugstag statt zwei planen.",
+      en: "For travellers with only a few days in Krabi who want to see the best-known islands and Hong Lagoon, and for families and groups of up to 12 who would rather plan one day out than two.",
     },
     faq: [
       {
-        q: { de: "Ist Railay eine Insel?", en: "Is Railay an island?" },
+        q: { de: "Ist die Kombi nicht zu viel für einen Tag?", en: "Isn't the combo too much for one day?" },
         a: {
-          de: "Nein, Railay ist eine Halbinsel. Wegen der Felswände gibt es aber keine Straßenverbindung, daher erreichen Sie Railay nur per Boot.",
-          en: "No, Railay is a peninsula. Because of the rock walls there is no road connection, so you can only reach Railay by boat.",
+          de: "Die Stopps liegen alle in der Bucht vor Ao Nang und Krabi, die Wege sind überschaubar. Sie haben etwas weniger Zeit pro Stopp als bei den Einzeltouren. Wer lieber lange an einem Strand bleibt, wählt die 4 Islands Tour oder die Hong Island Tour einzeln.",
+          en: "All stops lie in the bay off Ao Nang and Krabi, so the distances are manageable. You have a little less time per stop than on the single trips. If you prefer long stays on one beach, choose the 4 Islands Tour or the Hong Island Tour on its own.",
         },
       },
       {
-        q: { de: "Wann ist Phra Nang Beach am leersten?", en: "When is Phra Nang Beach least crowded?" },
+        q: { de: "In welcher Reihenfolge fahren wir?", en: "In which order do we go?" },
         a: {
-          de: "Früh am Morgen und am späten Nachmittag. Zwischen späterem Vormittag und frühem Nachmittag kommen die meisten Tourboote. Bei dieser Tour wählen Sie die Startzeit flexibel.",
-          en: "Early in the morning and in the late afternoon. Most tour boats arrive between late morning and early afternoon. On this tour you choose the start time flexibly.",
+          de: "Meist vormittags Hong, nachmittags die 4 Islands. Je nach Gezeiten tauschen wir: Die Hong-Lagune ist bei Flut am schönsten, die Tup-Sandbank bei Ebbe.",
+          en: "Usually Hong in the morning and the 4 Islands in the afternoon. Depending on the tides we swap: Hong Lagoon is best at high tide, the Tup sandbar at low tide.",
         },
       },
       {
-        q: { de: "Ist der Weg zur Phra Nang Lagoon gefährlich?", en: "Is the trail to Phra Nang Lagoon dangerous?" },
+        q: { de: "Kann ich die Kombi bis zum Sonnenuntergang verlängern?", en: "Can I extend the combo until sunset?" },
         a: {
-          de: "Er ist steil, teils an Seilen und bei Nässe rutschig. Für geübte, trittsichere Wanderer ist er machbar, für kleine Kinder und nach Regen nicht empfehlenswert.",
-          en: "It is steep, partly on ropes and slippery when wet. It is doable for experienced, sure-footed hikers, but not recommended for small children or after rain.",
-        },
-      },
-      {
-        q: { de: "Zu welchen Zeiten kann die Halbtagestour starten?", en: "At what times can the half-day tour start?" },
-        a: {
-          de: "Möglich sind ein früher Start, ein Start am Mittag oder zum Sonnenuntergang; die Startzeiten finden Sie im Abschnitt „Ablauf“. Nennen Sie Ihren Wunsch in der Anfrage.",
-          en: "An early start, a midday start or a sunset start are possible; you find the start times in the “Itinerary” section. Tell us your wish in the inquiry.",
+          de: "Ja, mit der Sunset-Verlängerung sind Sie um 19 statt um 17 Uhr zurück und erleben den Sonnenuntergang auf dem Meer. Den Aufpreis finden Sie in der Preisübersicht dieser Seite.",
+          en: "Yes, with the sunset extension you are back at 7 pm instead of 5 pm and see the sunset at sea. The surcharge is shown in the price box on this page.",
         },
       },
     ],
-    related: ["family-sandbars", "4islands-sunset", "sunset-dinner"],
+    related: ["4-islands", "hong-island", "4-islands-phi-phi"],
+    figure: {
+      src: "/images/ao-nang-boat-tour-tup-sandbank-chicken-island-krabi-luftblick.webp",
+      width: 1400,
+      height: 788,
+      alt: {
+        de: "Tup-Sandbank mit Chicken Island im Hintergrund: weißer Sandstreifen durch türkises Wasser bei Krabi",
+        en: "Tup sandbar with Chicken Island in the background: white sand strip through turquoise water near Krabi",
+      },
+      caption: {
+        de: "Die Tup-Sandbank taucht bei Ebbe auf – deshalb planen wir die Kombi nach den Gezeiten.",
+        en: "The Tup sandbar appears at low tide – which is why we plan the combo around the tides.",
+      },
+    },
   },
 
-  "sunset-dinner": {
-    title: { de: "Privates Speedboot: Sunset Dinner | Krabi Secret Islands", en: "Private Speedboat Dinner in Krabi | Krabi Secret Islands" },
+  "4-islands-phi-phi": {
+    title: { de: "4 Islands + Phi Phi: Kombi-Tour ab Krabi", en: "4 Islands + Phi Phi Combo Tour from Krabi, Private Boat" },
     description: {
-      de: "Sunset Dinner an Bord in Krabi: Champagner zum Sonnenuntergang, Dinner an Bord vor Phra Nang. Private Bootstour für Paare ab Ao Nang, 4 Stunden ab 15:30.",
-      en: "Sunset dinner on board in Krabi: champagne at sunset and a dinner on board off Phra Nang. Private boat tour for couples from Ao Nang, 4 hours from 3:30 pm.",
+      de: "Phi Phi und die 4 Islands an einem Tag: private Katamaran-Tour ab Ao Nang mit Maya Bay, Pileh-Lagune, Bamboo Island und Koh Poda. Bis 12 Gäste, pro Boot.",
+      en: "Phi Phi and the 4 Islands in one day: private catamaran tour from Ao Nang with Maya Bay, Pileh Lagoon, Bamboo Island and Koh Poda. Up to 12 guests, per boat.",
     },
-    h1: { de: "Sunset Romance & Dinner an Bord: Candle-Light-Dinner auf dem Meer", en: "Sunset Romance & Dinner on Board: Candle-Light Dinner at Sea" },
+    h1: { de: "Kombi-Tour ab Krabi: Phi Phi und 4 Islands an einem Tag", en: "Combo Tour from Krabi: Phi Phi and the 4 Islands in One Day" },
     intro: {
-      de: "Das ist die romantischste Art, Krabi zu erleben, und sie ist bewusst klein gehalten: ein privates Boot, zwei oder bis zu fünf Gäste, kein Gedränge. Wir starten um 15:30 Uhr ab Ao Nang und fahren nach Koh Poda und in die Phra Nang Bay. Dort ankern wir vor den Kalksteinfelsen, die zum Sonnenuntergang als Silhouetten stehen, öffnen die im Preis enthaltene Flasche Champagner und servieren ein Dinner an Bord. Der Sonnenuntergang liegt grob zwischen 18 und 19 Uhr, danach wird es in den Tropen schnell dunkel, das Dinner findet unter Sternen statt.\n\nDie Tour ist laut Beschreibung perfekt für Anträge und Jahrestage. Schreiben Sie uns den Anlass in der Anfrage, damit wir den Ablauf mit Ihnen abstimmen. Das Boot ist ein weißes Hardtop-Kabinenboot mit zwei Motoren à 300 PS; Sitzbank, bequeme Bootssessel und das Heck-Cockpit bieten den Rahmen für den Abend, das Hardtop spendet am Nachmittag Schatten. Im Preis enthalten ist außerdem Zeit zum Schwimmen und Entspannen. Der Preis gilt pro Boot, nicht pro Person, die Tour dauert vier Stunden.",
-      en: "This is the most romantic way to experience Krabi, and it is deliberately kept small: a private boat, two or up to five guests, no crowds. We leave Ao Nang at 3:30 pm and head for Koh Poda and Phra Nang Bay. There we anchor in front of the limestone cliffs that stand as silhouettes at sunset, open the bottle of champagne included in the price and serve a dinner on board. Sunset falls roughly between 6 and 7 pm, and after that it gets dark quickly in the tropics, so dinner is served under the stars.\n\nAccording to the description the tour is perfect for proposals and anniversaries. Tell us the occasion in the inquiry so that we can agree the details with you. The boat is a white hardtop cabin boat with twin 300 hp engines; the bench seat, comfortable boat chairs and the rear cockpit set the scene for the evening, and the hardtop gives shade in the afternoon. Also included is time to swim and relax. The price is per boat, not per person, and the tour takes four hours.",
+      de: "Phi Phi und die 4 Islands liegen auf einer Linie: Die Phi-Phi-Inseln weit draußen in der Andamanensee, die 4 Islands direkt vor Ao Nang. Mit dem privaten Katamaran verbinden Sie beides zu einem Tag – erst die lange Überfahrt am Morgen, dann die kurzen Badestopps auf dem Rückweg.\n\nAuf Phi Phi besuchen wir Maya Bay, schwimmen in der türkisen Pileh-Lagune und machen Strandpause auf Bamboo Island. In Maya Bay selbst ist Baden nicht erlaubt, und die Bucht wird in der Regel jedes Jahr für einige Wochen geschlossen; in dieser Zeit ersetzen wir sie durch andere Stopps rund um Phi Phi. Auf dem Weg zurück nach Ao Nang folgen Chicken Island zum Schnorcheln, Koh Poda mit seinem weißen Strand und Phra Nang Cave Beach. So sehen Sie die bekanntesten Strände der Region, ohne zwei Ausflugstage einzuplanen.\n\nFür die Strecke über offenes Meer ist der Katamaran gut geeignet: Zwei Rümpfe liegen ruhig im Wasser, das große Hardtop-Dach spendet Schatten. Abfahrt ist um 9 Uhr, zurück sind Sie um 17 Uhr – oder um 19 Uhr mit der Sunset-Verlängerung, dann mit Sonnenuntergang vor den Felsen von Phra Nang.",
+      en: "Phi Phi and the 4 Islands lie on one line: the Phi Phi islands far out in the Andaman Sea, the 4 Islands right off Ao Nang. On a private catamaran you can join both into one day – the long crossing in the morning, then short swim stops on the way back.\n\nOn Phi Phi we visit Maya Bay, swim in turquoise Pileh Lagoon and take a beach break on Bamboo Island. Swimming is not allowed in Maya Bay itself, and the bay is usually closed for a few weeks each year; during that time we replace it with other stops around Phi Phi. On the way back to Ao Nang come Chicken Island for snorkelling, Koh Poda's white beach and Phra Nang Cave Beach. That way you see the region's best-known beaches without planning two days out.\n\nThe catamaran suits the run across open sea: two hulls sit calmly in the water and the large hardtop roof gives shade. Departure is at 9 am and you are back at 5 pm – or at 7 pm with the sunset extension, with the sunset in front of Phra Nang's cliffs.",
     },
     audience: {
-      de: "Für Paare, Flitterwöchler und alle, die einen Jahrestag oder Antrag feiern. Auch kleine Gruppen bis fünf Gäste können den Abend teilen, der Preis bleibt pro Boot.",
-      en: "For couples, honeymooners and anyone celebrating an anniversary or proposal. Small groups of up to five guests can also share the evening, and the price stays per boat.",
+      de: "Für Reisende, die Phi Phi und die Inseln vor Ao Nang sehen möchten, aber nur einen Tag auf dem Meer einplanen. Ideal für Freundesgruppen und Familien bis 12 Personen, die sich ein Boot teilen.",
+      en: "For travellers who want to see Phi Phi and the islands off Ao Nang but only have one day at sea. Ideal for groups of friends and families of up to 12 sharing one boat.",
     },
     faq: [
       {
-        q: { de: "Kann ich auf dem Boot einen Heiratsantrag machen?", en: "Can I propose to my partner on the boat?" },
+        q: { de: "Warum erst Phi Phi und dann die 4 Islands?", en: "Why Phi Phi first and then the 4 Islands?" },
         a: {
-          de: "Die Tour ist laut Beschreibung für Anträge und Jahrestage gedacht. Schreiben Sie uns den Anlass in der Anfrage, dann stimmen wir den Ablauf mit Ihnen ab.",
-          en: "According to the description the tour is meant for proposals and anniversaries. Tell us the occasion in the inquiry and we will agree the details with you.",
+          de: "Die lange Überfahrt liegt so am Morgen, wenn das Meer oft ruhiger ist, und die kurzen Badestopps vor Ao Nang am Nachmittag. Je nach Wetter und Andrang können wir die Reihenfolge anpassen.",
+          en: "That way the long crossing falls in the morning, when the sea is often calmer, and the short swim stops off Ao Nang in the afternoon. Depending on weather and crowds we can adjust the order.",
         },
       },
       {
-        q: { de: "Was gehört zum Dinner an Bord?", en: "What does the dinner on board include?" },
+        q: { de: "Fehlt bei dieser Kombi die Tup-Sandbank?", en: "Does this combo leave out the Tup sandbar?" },
         a: {
-          de: "Im Preis enthalten sind eine Flasche Champagner und ein Dinner an Bord. Eine Wunschliste zu Speisen besprechen wir bei der Anfrage.",
-          en: "The price includes a bottle of champagne and a dinner on board. We discuss any wishes about the food when you inquire.",
+          de: "Ja, auf der Route stehen Chicken Island, Koh Poda und Phra Nang. Wer die Sandbank unbedingt sehen möchte, wählt die 4 Islands Tour oder die Kombi 4 Islands + Hong Island.",
+          en: "Yes, the route includes Chicken Island, Koh Poda and Phra Nang. If the sandbar is a must for you, choose the 4 Islands Tour or the 4 Islands + Hong Island combo.",
         },
       },
       {
-        q: { de: "Wann geht die Sonne in Krabi unter?", en: "When does the sun set in Krabi?" },
+        q: { de: "Ist die Tour für Kinder geeignet?", en: "Is the tour suitable for children?" },
         a: {
-          de: "Grob zwischen 18 und 19 Uhr; im Winterhalbjahr eher früher, in den Sommermonaten eher später. Die Tour startet um 15:30 Uhr und dauert vier Stunden.",
-          en: "Roughly between 6 and 7 pm; earlier in the winter months, later in summer. The tour starts at 3:30 pm and takes four hours.",
-        },
-      },
-      {
-        q: { de: "Wo sieht man in Krabi den schönsten Sonnenuntergang?", en: "Where is the best sunset in Krabi?" },
-        a: {
-          de: "Beliebt sind Ao Nang, Railay West und die Bucht vor Phra Nang mit ihren Kalksteinfelsen. Vom Wasser aus sehen Sie die Felsen als Silhouetten und sind vom Strandtrubel getrennt. Welcher Platz am besten ist, hängt von Jahreszeit, Wolken und Gezeiten ab.",
-          en: "Popular spots are Ao Nang, Railay West and the bay off Phra Nang with its limestone cliffs. From the water you see the cliffs as silhouettes, away from the beach bustle. Which spot is best depends on season, clouds and tides.",
+          de: "Ja, wenn Ihre Kinder einen langen Tag auf dem Wasser mögen. Schwimmwesten sind an Bord, Schatten gibt das Hardtop-Dach. Bei kleinen Kindern ist eine der kürzeren Touren vor Ao Nang oft entspannter.",
+          en: "Yes, if your children enjoy a long day on the water. Life jackets are on board and the hardtop roof gives shade. With small children, one of the shorter trips off Ao Nang is often more relaxed.",
         },
       },
     ],
-    related: ["sunset-glow-combo", "plankton-night", "4islands-sunset"],
+    related: ["phi-phi", "4-islands", "phi-phi-hong"],
+    figure: {
+      src: "/images/ao-nang-boat-tour-karte-4-islands-krabi-poda-chicken-tup-phra-nang.webp",
+      width: 1536,
+      height: 1024,
+      alt: {
+        de: "Karte der 4 Islands bei Ao Nang, Krabi: Startpunkt Ao Nang, Chicken Island, Tup Island, Koh Poda und Phra Nang Beach/Railay mit Beispielroute und ungefähren Fahrzeiten",
+        en: "Map of the 4 Islands near Ao Nang, Krabi: starting point Ao Nang, Chicken Island, Tup Island, Koh Poda and Phra Nang Beach/Railay with an example route and approximate travel times",
+      },
+      caption: {
+        de: "Die Inseln vor Ao Nang, die auf dem Rückweg von Phi Phi angefahren werden. Fahrzeiten sind ungefähre Richtwerte.",
+        en: "The islands off Ao Nang visited on the way back from Phi Phi. Travel times are rough guides (map labels in German).",
+      },
+    },
   },
 
-  "family-sandbars": {
-    title: { de: "Private Bootstour Krabi für Familien | Krabi Secret Islands", en: "Private Boat Tour Krabi for Families | Krabi Secret Islands" },
+  "phi-phi-hong": {
+    title: { de: "Phi Phi + Hong Island: private Kombi-Tour", en: "Phi Phi + Hong Island Combo Tour: Private Catamaran Krabi" },
     description: {
-      de: "Familien-Bootstour in Krabi privat ab Ao Nang: Tup-Sandbank, Chicken Island und Koh Poda mit kurzen Fahrten, flachen Buchten und Schatten. Max. 5 Gäste.",
-      en: "Private family boat tour in Krabi from Ao Nang: Tup sandbar, Chicken Island and Koh Poda with short rides, shallow bays and shade. Max. 5 guests, 6 hours.",
+      de: "Phi Phi und Hong Island an einem Tag im privaten Katamaran ab Krabi: Maya Bay, Pileh-Lagune, Bamboo Island und Hong-Lagune. Bis 12 Gäste, Preis pro Boot.",
+      en: "Phi Phi and Hong Island in one day on a private catamaran from Krabi: Maya Bay, Pileh Lagoon, Bamboo Island and Hong Lagoon. Up to 12 guests, price per boat.",
     },
-    h1: { de: "Family Fun Day: Sandbänke und Inseln mit Kindern in Krabi", en: "Family Fun Day: Sandbars and Islands with Kids in Krabi" },
+    h1: { de: "Phi Phi und Hong Island: die große Kombi-Tour ab Krabi", en: "Phi Phi and Hong Island: the Grand Combo Tour from Krabi" },
     intro: {
-      de: "Mit Kindern zählt vor allem, dass der Tag nach Ihrem Rhythmus läuft. Der Family Fun Day verbindet die Tup-Sandbank, Chicken Island und Koh Poda, alles Ziele mit kurzer Anfahrt, flachem Wasser und viel zu entdecken. Die Tour dauert sechs Stunden und startet morgens um 09:00 Uhr oder am Mittag. Wir wählen Buchten mit flachem Einstieg und planen Pausen nach Ihrem Tempo, ohne Gruppenzeitplan.\n\nDie vorgeschriebenen Schwimmwesten sind an Bord, auch in Kindergrößen. Nennen Sie uns bei der Buchung Alter und Größe der Kinder, damit die passenden Westen bereitliegen. Schnorchelmasken stellen wir kostenlos zur Verfügung, bitte ebenfalls bei der Buchung ankreuzen. Die Tup-Sandbank ist bei Ebbe flach und kinderfreundlich; Wasserschuhe, Sonnenschutz und ein Auge auf die steigende Flut sind wichtig. Das Boot ist ein weißes Hardtop-Kabinenboot mit zwei Motoren, Sitzbank, bequemen Bootssesseln und stabiler Einstiegsleiter; das Hardtop spendet Schatten. Wasser, Softdrinks und eine Auswahl vorbereiteter Früchte sind inklusive. Es sind maximal fünf Gäste an Bord, der Preis gilt pro Boot, nicht pro Person.",
-      en: "With children what matters most is that the day runs to your rhythm. The Family Fun Day combines the Tup sandbar, Chicken Island and Koh Poda, all destinations with a short ride, shallow water and plenty to discover. The tour takes six hours and starts at 9 am or at midday. We choose bays with a shallow entry and plan breaks at your pace, with no group schedule.\n\nThe mandatory life jackets are on board, including kids' sizes. Tell us the children's age and size when booking so that the right vests are ready. We provide snorkel masks free of charge, please also tick them when booking. At low tide the Tup sandbar is shallow and child-friendly; water shoes, sun protection and an eye on the rising tide matter. The boat is a white hardtop cabin boat with twin engines, a bench seat, comfortable boat chairs and a sturdy boarding ladder; the hardtop gives shade. Water, soft drinks and a selection of prepared fruit are included. A maximum of five guests are on board, and the price is per boat, not per person.",
+      de: "Pileh-Lagune auf Phi Phi und die Lagune von Koh Hong: Die zwei bekanntesten Lagunen der Region liegen in entgegengesetzten Richtungen – Phi Phi im Süden, Hong im Norden von Ao Nang. Gruppentouren fahren deshalb nie beide an einem Tag. Mit dem privaten Katamaran geht das, wenn Sie Lust auf einen langen Tag auf dem Wasser haben.\n\nWir starten um 9 Uhr Richtung Phi Phi: Maya Bay, Schwimmen in der Pileh-Lagune und Strandpause auf Bamboo Island. In Maya Bay ist Baden nicht erlaubt, und die Bucht wird in der Regel jedes Jahr für einige Wochen geschlossen – dann fahren wir andere Stopps rund um Phi Phi an. Am Nachmittag geht es quer durch die Bucht nach Norden zur Hong-Lagune mit ihren senkrechten Kalksteinwänden und zum Baden an den Hong Beach. Wie weit man in die Lagune fahren kann, hängt vom Wasserstand ab.\n\nDas ist unsere Tour mit der meisten Strecke. Der Katamaran legt sie ruhig zurück, Sie sitzen im Schatten des Hardtop-Dachs, und dank zwei Rümpfen bleibt es an Bord stabil. Wasser, Softdrinks, frisches Obst, Schnorchelausrüstung und Schwimmwesten sind inklusive. Zurück sind Sie um 17 Uhr.",
+      en: "Pileh Lagoon on Phi Phi and the lagoon of Koh Hong: the region's two best-known lagoons lie in opposite directions – Phi Phi to the south, Hong to the north of Ao Nang. Group tours therefore never visit both in one day. On a private catamaran you can, if you are up for a long day on the water.\n\nWe leave at 9 am for Phi Phi: Maya Bay, a swim in Pileh Lagoon and a beach break on Bamboo Island. Swimming is not allowed in Maya Bay, and the bay is usually closed for a few weeks each year – we then visit other stops around Phi Phi. In the afternoon we cross the bay northwards to Hong Lagoon with its sheer limestone walls and to Hong Beach for a swim. How far boats can go into the lagoon depends on the water level.\n\nThis is our trip with the most distance. The catamaran covers it calmly, you sit in the shade of the hardtop roof, and the two hulls keep things steady on board. Water, soft drinks, fresh fruit, snorkel gear and life jackets are included. You are back at 5 pm.",
     },
     audience: {
-      de: "Für Familien mit Kindern, die kurze Fahrten, flaches Wasser und Schatten wollen. Kurze Fahrten in die Poda-Gruppe sind mit passender Schwimmweste schon mit kleinen Kindern machbar; für Koh Rok oder Koh Roi sind Kinder eher älter und sichere Schwimmer.",
-      en: "For families with children who want short rides, shallow water and shade. Short trips to the Poda group are doable with small children when they wear a suitable life jacket; for Koh Rok or Koh Roi, children should be older and confident swimmers.",
+      de: "Für Lagunen-Fans und Reisende mit wenig Zeit, die Phi Phi und Hong Island unbedingt sehen möchten, und für Gruppen bis 12 Personen, bei denen sich der Preis pro Boot gut aufteilt. Sie sollten Freude an längeren Fahrten haben.",
+      en: "For lagoon lovers and travellers short on time who want to see both Phi Phi and Hong Island, and for groups of up to 12 who split the per-boat price. You should enjoy longer rides.",
     },
     faq: [
       {
-        q: { de: "Gibt es Kinderschwimmwesten an Bord?", en: "Are there children's life jackets on board?" },
+        q: { de: "Schafft man Phi Phi und Hong Island wirklich an einem Tag?", en: "Can you really do Phi Phi and Hong Island in one day?" },
         a: {
-          de: "Ja. Teilen Sie uns bei der Buchung Alter und Größe der Kinder mit, damit die passenden Westen bereitliegen.",
-          en: "Yes. Tell us the children's age and size when booking so that the right vests are ready.",
+          de: "Ja, mit einem privaten Boot und einem Start um 9 Uhr. Die Fahrzeit ist allerdings länger als bei jeder anderen Tour, die Zeit an den einzelnen Stopps entsprechend kürzer.",
+          en: "Yes, with a private boat and a 9 am start. The time spent travelling is longer than on any other trip, so the time at each stop is shorter.",
         },
       },
       {
-        q: { de: "Ist die Tup-Sandbank für Kinder geeignet?", en: "Is the Tup sandbar suitable for children?" },
+        q: { de: "Welche Lagune ist schöner, Pileh oder Hong?", en: "Which lagoon is nicer, Pileh or Hong?" },
         a: {
-          de: "Ja, das flache Wasser ist ideal. Wasserschuhe, Sonnenschutz und ein Auge auf die steigende Flut sind aber wichtig. Wann die Sandbank begehbar ist, hängt vom Niedrigwasser ab.",
-          en: "Yes, the shallow water is ideal. Water shoes, sun protection and an eye on the rising tide matter, though. When the sandbar can be walked depends on low water.",
+          de: "Beide sind von hohen Kalksteinwänden umgeben. In der Pileh-Lagune auf Phi Phi wird geschwommen; die Hong-Lagune wirkt geschlossener und ist bei Flut am eindrucksvollsten. Bei dieser Tour müssen Sie sich nicht entscheiden.",
+          en: "Both are ringed by tall limestone walls. Pileh Lagoon on Phi Phi is where you swim; Hong Lagoon feels more enclosed and is most impressive at high tide. On this trip you don't have to choose.",
         },
       },
       {
-        q: { de: "Ab welchem Alter sind Bootstouren sinnvoll?", en: "From what age do boat trips make sense?" },
+        q: { de: "Sind die Nationalparkgebühren im Preis enthalten?", en: "Are national park fees included in the price?" },
         a: {
-          de: "Kurze Fahrten in die Poda-Gruppe sind mit passender Schwimmweste schon mit kleinen Kindern machbar. Lange Fahrten wie nach Koh Rok passen eher für ältere Kinder.",
-          en: "Short trips to the Poda group are doable with small children and a suitable life jacket. Long rides such as to Koh Rok suit older children better.",
-        },
-      },
-      {
-        q: { de: "Gibt es Schatten an Bord?", en: "Is there shade on board?" },
-        a: {
-          de: "Ja, das Hardtop der Kabine spendet Schatten. Sitzbank und bequeme Bootssessel sind unter dem Dach.",
-          en: "Yes, the hardtop of the cabin gives shade. The bench seat and comfortable boat chairs are under the roof.",
+          de: "Nein. Phi Phi und Koh Hong gehören zu verschiedenen Nationalparks; die Eintrittsgebühren werden jeweils vor Ort bezahlt. Die Höhe legen die Parks fest.",
+          en: "No. Phi Phi and Koh Hong belong to different national parks, and the entrance fees are paid on site at each. The amounts are set by the parks.",
         },
       },
     ],
-    related: ["railay-escape", "fishing-reef-half", "4islands-sunset"],
+    related: ["phi-phi", "hong-island", "james-bond-hong"],
+    figure: {
+      src: "/images/private-catamaran-krabi-family.webp",
+      width: 1672,
+      height: 941,
+      alt: {
+        de: "Familie auf dem privaten Power-Katamaran vor Kalksteinfelsen bei Krabi: Kinder mit Schwimmwesten auf dem Vorschiff, Eltern auf der gepolsterten Bank",
+        en: "Family on the private power catamaran in front of limestone cliffs near Krabi: children in life jackets on the bow, parents on the cushioned bench",
+      },
+      caption: {
+        de: "Viel Platz an Bord: Vorschiff, Sitzbänke unter dem Hardtop-Dach und zwei Außenbordmotoren am Heck.",
+        en: "Plenty of room on board: the bow deck, bench seats under the hardtop roof and twin outboards at the stern.",
+      },
+    },
   },
 
-  "fishing-reef-half": {
-    title: { de: "Privates Speedboot Krabi: Riffangeln | Krabi Secret Islands", en: "Private Reef Fishing Speedboat Krabi | Krabi Secret Islands" },
+  "james-bond-hong": {
+    title: { de: "James Bond Island Tour ab Krabi + Hong Island", en: "James Bond Island Tour from Krabi + Hong Island, Private" },
     description: {
-      de: "Angeltour in Krabi halbtags und privat ab Ao Nang: Riff-Angeln auf Zackenbarsch, Snapper und Makrele, inkl. Ruten, Köder und Guide. Max. 5 Gäste, 4 Std.",
-      en: "Private half-day fishing trip in Krabi from Ao Nang: reef fishing for grouper, snapper and mackerel, rods, bait and guide included. Max. 5 guests, 4 hours.",
+      de: "James Bond Island Tour ab Krabi im privaten Katamaran: Phang-Nga-Bucht, Felsnadel Koh Tapu und Hong-Lagune an einem Tag. Bis 12 Gäste, Preis pro Boot.",
+      en: "James Bond Island Tour from Krabi on a private catamaran: Phang Nga Bay, the Koh Tapu rock needle and Hong Lagoon in one day. Up to 12 guests, price per boat.",
     },
-    h1: { de: "Riff-Angeln halbtags: Angeltour ab Ao Nang für Einsteiger und Familien", en: "Half-Day Reef Fishing: Fishing Trip from Ao Nang for Beginners and Families" },
+    h1: { de: "James Bond Island Tour ab Krabi: mit Hong Island, privat", en: "James Bond Island Tour from Krabi: with Hong Island, Private" },
     intro: {
-      de: "Die Riff-Angeltour ist der unkomplizierte Einstieg ins Angeln vor Krabi. Gefischt wird an fischreichen Riffen, laut Tourbeschreibung keine 30 Minuten vom Hafen entfernt, mit Bottom-Fishing und leichtem Jiggen. Typische Fänge sind Zackenbarsch, Snapper und Makrele, garantieren kann einen Fang allerdings niemand. Ihre Stopps sind Koh Yawasam und das Koh-Dam-Riff. Die Tour dauert vier Stunden, die Startzeit ist flexibel (morgens oder mittags), sodass Sie sie in Ihren Urlaubsrhythmus einpassen können.\n\nSie brauchen keine Angelerfahrung: Ausrüstung und Anleitung stellt die Crew, unser Guide zeigt Ihnen jeden Handgriff. Im Preis enthalten sind Angelruten, Köder und Guide, ein Badestopp zum Schwimmen und Abkühlen, Wasser, Softdrinks und eine Auswahl vorbereiteter Früchte. Das Boot ist ein weißes Hardtop-Kabinenboot mit zwei Motoren à 300 PS, Sitzbank und bequemen Bootssesseln für höchstens fünf Gäste; das Hardtop spendet Schatten, das Heck-Cockpit bietet Platz zum Angeln. Der Preis gilt pro Boot, nicht pro Person. Wer lieber eine Mahlzeit aus dem Fang möchte, findet die Catch-&-Cook-Tour unter den verwandten Touren.",
-      en: "The reef fishing trip is the uncomplicated introduction to fishing off Krabi. You fish rich reefs, according to the tour description less than 30 minutes from the pier, with bottom fishing and light jigging. Typical catches are grouper, snapper and mackerel, though nobody can guarantee a catch. Your stops are Koh Yawasam and the Koh Dam reef. The tour takes four hours, and the start time is flexible (morning or midday) so you can fit it into your holiday rhythm.\n\nYou do not need any fishing experience: the crew provides gear and instruction, and our guide shows you every move. Included are fishing rods, bait and guide, a swim stop to cool off, water, soft drinks and a selection of prepared fruit. The boat is a white hardtop cabin boat with twin 300 hp engines, a bench seat and comfortable boat chairs for a maximum of five guests; the hardtop gives shade, and the rear cockpit offers room for fishing. The price is per boat, not per person. If you would rather have a meal from your catch, you find the Catch & Cook tour under the related tours.",
+      de: "James Bond Island ist eigentlich Khao Phing Kan, eine kleine Insel in der Phang-Nga-Bucht. Berühmt ist die schmale Felsnadel Koh Tapu direkt davor, die 1974 im Bond-Film „Der Mann mit dem goldenen Colt“ zu sehen war. Die meisten Ausflüge dorthin starten in Phuket oder Phang Nga – ab Krabi ist die Strecke länger, und genau dafür eignet sich ein privater Katamaran.\n\nWir starten um 9 Uhr und fahren nach Norden in die Phang-Nga-Bucht, vorbei an steilen Kalksteininseln, die wie Säulen aus dem flachen, grünlichen Wasser ragen. Auf Khao Phing Kan gehen Sie an Land und sehen Koh Tapu aus der Nähe; die Insel ist tagsüber gut besucht, die Aussicht lohnt sich trotzdem. Zum Schwimmen eignet sich das Wasser der Bucht weniger, deshalb geht es am Nachmittag zur Hong-Lagune mit ihren senkrechten Felswänden und zum Baden und Schnorcheln an den Hong Beach.\n\nUnterwegs sitzen Sie im Schatten des Hardtop-Dachs oder auf dem offenen Vorschiff, der Katamaran liegt mit zwei Rümpfen ruhig im Wasser. Inklusive sind Trinkwasser, Softdrinks, frisches Obst, Schnorchelausrüstung und Schwimmwesten. Zurück sind Sie um 17 Uhr, mit Sunset-Verlängerung um 19 Uhr.",
+      en: "James Bond Island is really Khao Phing Kan, a small island in Phang Nga Bay. Its fame comes from the slender rock needle Koh Tapu just offshore, which appeared in the 1974 Bond film “The Man with the Golden Gun”. Most trips there start in Phuket or Phang Nga – from Krabi the route is longer, and that is exactly what a private catamaran is good for.\n\nWe leave at 9 am and head north into Phang Nga Bay, past steep limestone islands rising like pillars from the shallow, greenish water. On Khao Phing Kan you go ashore and see Koh Tapu up close; the island is busy during the day, but the view is worth it. The water in the bay is less suited to swimming, so in the afternoon we go to Hong Lagoon with its sheer rock walls and to Hong Beach for a swim and snorkel.\n\nOn the way you sit in the shade of the hardtop roof or out on the open bow deck, and the catamaran runs calmly on its two hulls. Drinking water, soft drinks, fresh fruit, snorkel gear and life jackets are included. You are back at 5 pm, or at 7 pm with the sunset extension.",
     },
     audience: {
-      de: "Für Einsteiger, Familien mit Kindern und alle, die einen kurzen, entspannten Angelvormittag suchen. Riff- und Tintenfischangeln gelten als besonders einsteigerfreundlich, Halbtagestouren passen mit Kindern meist am besten.",
-      en: "For beginners, families with children and anyone looking for a short, relaxed fishing morning. Reef and squid fishing are especially beginner-friendly, and half-day tours usually suit children best.",
+      de: "Für Film-Fans, Fotografen und alle, die die Karstlandschaft der Phang-Nga-Bucht sehen möchten, ohne nach Phuket umzuziehen. Durch den Badestopp an Hong Island auch für Familien und Gruppen bis 12 Personen geeignet.",
+      en: "For film fans, photographers and anyone who wants to see the karst scenery of Phang Nga Bay without moving to Phuket. Thanks to the swim stop at Hong Island it also suits families and groups of up to 12.",
     },
     faq: [
       {
-        q: { de: "Brauche ich Angelerfahrung?", en: "Do I need fishing experience?" },
+        q: { de: "Kann man James Bond Island ab Krabi besuchen?", en: "Can you visit James Bond Island from Krabi?" },
         a: {
-          de: "Nein. Ausrüstung und Anleitung stellt die Crew, unser Guide zeigt Ihnen jeden Handgriff. Riffangeln ist besonders einsteigerfreundlich.",
-          en: "No. The crew provides gear and instruction, and our guide shows you every move. Reef fishing is especially beginner-friendly.",
+          de: "Ja. Die Strecke ab Ao Nang ist länger als ab Phuket, deshalb ist diese Tour eine Ganztagestour von 9 bis 17 Uhr und wird mit Hong Island kombiniert, das auf dem Weg liegt.",
+          en: "Yes. The route from Ao Nang is longer than from Phuket, so this is a full-day trip from 9 am to 5 pm, combined with Hong Island, which lies on the way.",
         },
       },
       {
-        q: { de: "Welche Fische kann man beim Riff-Angeln fangen?", en: "Which fish can you catch when reef fishing?" },
+        q: { de: "Kann man an James Bond Island baden?", en: "Can you swim at James Bond Island?" },
         a: {
-          de: "Laut Tourbeschreibung sind Zackenbarsch, Snapper und Makrele typisch. Ob und was beißt, kann niemand garantieren.",
-          en: "According to the tour description, grouper, snapper and mackerel are typical. Nobody can guarantee whether and what will bite.",
+          de: "Das Wasser in der Phang-Nga-Bucht ist flach und eher trüb, zum Schwimmen eignet es sich wenig. Gebadet und geschnorchelt wird deshalb an Hong Island.",
+          en: "The water in Phang Nga Bay is shallow and rather murky, so it is not great for swimming. That is why we swim and snorkel at Hong Island.",
         },
       },
       {
-        q: { de: "Ist Angeln für Kinder geeignet?", en: "Is fishing suitable for children?" },
+        q: { de: "Ist James Bond Island überlaufen?", en: "Is James Bond Island crowded?" },
         a: {
-          de: "Ja, vor allem Riff- und Tintenfischangeln. Kurze Halbtagestouren wie diese passen mit Kindern meist am besten.",
-          en: "Yes, especially reef and squid fishing. Short half-day tours like this one usually suit children best.",
-        },
-      },
-      {
-        q: { de: "Wie weit ist das Riff vom Hafen entfernt?", en: "How far is the reef from the pier?" },
-        a: {
-          de: "Laut Tourbeschreibung liegen die fischreichen Riffe keine 30 Minuten vom Hafen entfernt. Ihre Stopps sind Koh Yawasam und das Koh-Dam-Riff.",
-          en: "According to the tour description, the rich reefs are less than 30 minutes from the pier. Your stops are Koh Yawasam and the Koh Dam reef.",
+          de: "Tagsüber kommen viele Ausflugsboote, vor allem aus Phuket. Mit dem privaten Katamaran können wir den Zeitpunkt etwas verschieben und die Reihenfolge mit Hong Island tauschen, wenn es sinnvoll ist.",
+          en: "During the day many tour boats arrive, mostly from Phuket. On a private catamaran we can shift the timing a little and swap the order with Hong Island when it makes sense.",
         },
       },
     ],
-    related: ["fishing-night-squid", "family-sandbars"],
+    related: ["hong-island", "phi-phi-hong", "4-islands-hong"],
+    figure: {
+      src: "/images/power-catamaran-krabi-limestone-cliff.webp",
+      width: 1448,
+      height: 1086,
+      alt: {
+        de: "Weißer Power-Katamaran mit Hardtop-Dach und schwarzer Bugreling vor einer bewachsenen Kalksteinwand in türkisem Wasser bei Krabi",
+        en: "White power catamaran with hardtop roof and black bow railing in front of a jungle-covered limestone cliff in turquoise water near Krabi",
+      },
+      caption: {
+        de: "Unser Katamaran: zwei Rümpfe, Hardtop-Dach und offenes Vorschiff.",
+        en: "Our catamaran: two hulls, a hardtop roof and an open bow deck.",
+      },
+    },
   },
-
-  "fishing-deep-sea": {
-    title: { de: "Privates Speedboot Krabi Hochsee | Krabi Secret Islands", en: "Private Speedboat Krabi Deep Sea | Krabi Secret Islands" },
-    description: {
-      de: "Hochseeangeln ab Ao Nang ganztags und privat: Trolling auf Königsmakrele, Barrakuda, Thun an Phi Phis Außenriffen. Thai-Lunch, Profi-Ausrüstung, 5 Gäste.",
-      en: "Private full-day deep sea fishing from Ao Nang: trolling for king mackerel, barracuda and tuna on Phi Phi's outer reefs. Thai lunch, gear, max. 5 guests.",
-    },
-    h1: { de: "Deep Sea & Trolling Ganztags: Big-Game-Angeln in der Andamanensee", en: "Full-Day Deep Sea & Trolling: Big-Game Fishing in the Andaman Sea" },
-    intro: {
-      de: "Diese Ganztagestour ist für alle, die in der Andamanensee auf größere Fische angeln wollen. Mit Trolling-Ausrüstung und Popping-Ruten fahren wir zu den Außenriffen von Phi Phi, zu Hin Klang und entlang der Trolling-Route. Als Zielfische nennt die Tourbeschreibung Königsmakrele, Barrakuda und Thun; ob und was anbeißt, kann niemand garantieren. Wir starten um 07:00 Uhr ab Ao Nang, die Tour dauert neun Stunden, genug Zeit, ohne dass Sie nach der Uhr angeln müssen.\n\nIm Preis enthalten sind Profi-Trolling-Ausrüstung, Angelruten, Köder und Guide, ein Badestopp zum Schwimmen und Abkühlen und ein Thai-Lunch an Bord. Sie entscheiden, ob Sie Catch & Release angeln oder Ihren Fang mitnehmen, dann freut sich Ihr Hotelkoch. Der Tag findet auf offenem Wasser statt, das Boot ist ein weißes Hardtop-Kabinenboot mit zwei Motoren à 300 PS, Sitzbank, bequemen Bootssesseln und Heck-Cockpit für die Ruten; das Hardtop spendet Schatten. Es sind höchstens fünf Gäste an Bord, der Preis gilt pro Boot. Bei Sturmwarnung verschieben wir kostenlos auf einen anderen Tag oder erstatten 100 %.",
-      en: "This full-day tour is for everyone who wants to fish for bigger fish in the Andaman Sea. With trolling gear and popping rods we head to Phi Phi's outer reefs, to Hin Klang and along the trolling route. The tour description names king mackerel, barracuda and tuna as target fish; nobody can guarantee whether and what bites. We leave Ao Nang at 7 am, and the tour takes nine hours, enough time that you do not have to fish by the clock.\n\nIncluded are pro trolling gear, fishing rods, bait and guide, a swim stop to cool off and a Thai lunch on board. You decide whether to catch and release or to take your catch with you, and your hotel chef will be delighted. The day takes place on open water, and the boat is a white hardtop cabin boat with twin 300 hp engines, a bench seat, comfortable boat chairs and a rear cockpit for the rods; the hardtop gives shade. A maximum of five guests are on board, and the price is per boat. With a storm warning we reschedule free of charge or refund 100%.",
-    },
-    audience: {
-      de: "Für Angler und sportlich interessierte Gäste, die einen langen Tag auf offenem Wasser mögen. Mit Erfahrung oder ohne: Ausrüstung und Anleitung stellt die Crew. Für kleine Kinder ist ein neunstündiger Tag auf See eher lang.",
-      en: "For anglers and sporty guests who like a long day on open water. With experience or without: the crew provides gear and instruction. For small children a nine-hour day at sea is rather long.",
-    },
-    faq: [
-      {
-        q: { de: "Welche Fische sind beim Deep-Sea-Angeln das Ziel?", en: "Which fish do you target on the deep sea trip?" },
-        a: {
-          de: "Laut Tourbeschreibung Königsmakrele, Barrakuda und Thun. Einen Fang kann niemand garantieren.",
-          en: "According to the tour description, king mackerel, barracuda and tuna. Nobody can guarantee a catch.",
-        },
-      },
-      {
-        q: { de: "Kann ich meinen Fang mitnehmen?", en: "Can I take my catch home?" },
-        a: {
-          de: "Ja. Sie können Catch & Release angeln oder Ihren Fang mitnehmen, so die Tourbeschreibung.",
-          en: "Yes. You can catch and release or take your catch with you, as the tour description says.",
-        },
-      },
-      {
-        q: { de: "Brauche ich Angelerfahrung?", en: "Do I need fishing experience?" },
-        a: {
-          de: "Nein. Profi-Trolling-Ausrüstung, Ruten, Köder und Guide gehören zur Tour, die Crew zeigt Ihnen, was zu tun ist.",
-          en: "No. Pro trolling gear, rods, bait and guide are part of the tour, and the crew shows you what to do.",
-        },
-      },
-      {
-        q: { de: "Ist Verpflegung an Bord dabei?", en: "Is food provided on board?" },
-        a: {
-          de: "Ja, ein Thai-Lunch an Bord ist im Tourpreis enthalten. Bitte nennen Sie uns Unverträglichkeiten in der Anfrage.",
-          en: "Yes, a Thai lunch on board is included in the tour price. Please tell us about any food intolerances in the inquiry.",
-        },
-      },
-    ],
-    related: ["fishing-reef-half", "fishing-night-squid"],
-  },
-
-  "fishing-night-squid": {
-    title: { de: "Privates Speedboot Krabi Nachtangeln | Krabi Secret Islands", en: "Private Speedboat Krabi Night Squid | Krabi Secret Islands" },
-    description: {
-      de: "Nacht-Tintenfischangeln in Krabi privat ab 18:00 Uhr: Handleinen unter grünen Lampen, Fang wird an Bord gegrillt. Ruten, Köder, Guide inkl., max. 5 Gäste.",
-      en: "Private night squid fishing in Krabi from 6 pm: hand lines under green lamps, catch grilled on board. Rods, bait, guide included, max. 5 guests, 4 hours.",
-    },
-    h1: { de: "Nacht-Tintenfischangeln: Thai-Tradition unter Lampen auf dem Meer", en: "Night Squid Fishing: a Thai Tradition Under Lamps at Sea" },
-    intro: {
-      de: "Tintenfischangeln bei Nacht ist eine Thai-Tradition zum Mitmachen, und sie ist vor allem eines: einfach. Wir starten um 18:00 Uhr ab Ao Nang und fahren in die Ao Nang Bay. Sobald es dunkel wird, locken grüne Lampen die Tintenfische an. Mit einfachen Handleinen fangen Sie Ihr Abendessen, das wir direkt an Bord für Sie grillen. Die Tour dauert vier Stunden und ist damit ein kompakter Abend, der sich gut an einen Strandtag anschließt.\n\nSie brauchen keine Vorkenntnisse; Angelruten, Köder und Guide sind im Preis enthalten, ebenso die Zubereitung Ihres Fangs, Wasser, Softdrinks und eine Auswahl vorbereiteter Früchte. Tintenfisch- und Riffangeln gelten als besonders einsteigerfreundlich und eignen sich auch für Kinder. Einen Fang kann niemand garantieren; die Tour ist deshalb als Abend auf dem Wasser gedacht, bei dem Sie ausprobieren, wie viel das Meer an diesem Tag hergibt. Das Boot ist ein weißes Hardtop-Kabinenboot mit zwei Motoren à 300 PS, Sitzbank, bequemen Bootssesseln und Heck-Cockpit zum Angeln für höchstens fünf Gäste. Der Preis gilt pro Boot, nicht pro Person.",
-      en: "Night squid fishing is a Thai tradition you can join, and above all it is simple. We leave Ao Nang at 6 pm and head into Ao Nang Bay. As soon as it gets dark, green lamps attract the squid. With simple hand lines you catch your dinner, which we grill for you right on board. The tour takes four hours, a compact evening that follows a beach day well.\n\nYou need no prior knowledge; fishing rods, bait and guide are included in the price, as are the preparation of your catch, water, soft drinks and a selection of prepared fruit. Squid and reef fishing are considered especially beginner-friendly and also suit children. Nobody can guarantee a catch, so the tour is meant as an evening on the water where you try out how much the sea gives that day. The boat is a white hardtop cabin boat with twin 300 hp engines, a bench seat, comfortable boat chairs and a rear cockpit for fishing, for a maximum of five guests. The price is per boat, not per person.",
-    },
-    audience: {
-      de: "Für Familien, Paare und neugierige Einsteiger, die abends etwas Besonderes auf dem Wasser erleben möchten. Kinder sind meist begeistert, wenn die Lampen die Tintenfische anlocken.",
-      en: "For families, couples and curious beginners who want to experience something special on the water in the evening. Children are usually thrilled when the lamps attract the squid.",
-    },
-    faq: [
-      {
-        q: { de: "Wie funktioniert das Tintenfischangeln bei Nacht?", en: "How does night squid fishing work?" },
-        a: {
-          de: "Wenn es dunkel wird, locken grüne Lampen die Tintenfische an. Mit einfachen Handleinen fangen Sie sie, Ruten, Köder und Guide gehören zur Tour.",
-          en: "When it gets dark, green lamps attract the squid. You catch them with simple hand lines, and rods, bait and guide are part of the tour.",
-        },
-      },
-      {
-        q: { de: "Wird der Fang zubereitet?", en: "Is the catch cooked?" },
-        a: {
-          de: "Ja, wir grillen Ihren Fang direkt an Bord für Sie. Die Zubereitung ist Teil der Leistung.",
-          en: "Yes, we grill your catch for you right on board. The preparation is part of the package.",
-        },
-      },
-      {
-        q: { de: "Brauche ich Angelerfahrung?", en: "Do I need fishing experience?" },
-        a: {
-          de: "Nein. Ausrüstung und Anleitung stellt die Crew. Tintenfisch- und Riffangeln sind besonders einsteigerfreundlich.",
-          en: "No. The crew provides gear and instruction. Squid and reef fishing are especially beginner-friendly.",
-        },
-      },
-      {
-        q: { de: "Ist Angeln für Kinder geeignet?", en: "Is fishing suitable for children?" },
-        a: {
-          de: "Ja, vor allem Riff- und Tintenfischangeln. Die Tour dauert vier Stunden und startet um 18:00 Uhr.",
-          en: "Yes, especially reef and squid fishing. The tour takes four hours and starts at 6 pm.",
-        },
-      },
-    ],
-    related: ["fishing-reef-half", "plankton-night"],
-  },
-
 };

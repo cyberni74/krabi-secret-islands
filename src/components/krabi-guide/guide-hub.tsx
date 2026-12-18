@@ -226,8 +226,8 @@ function HubCta() {
               </h2>
               <p className="mt-3 text-slate-300">
                 {t({
-                  de: "Privates Speedboat ab Ao Nang, maximal 5 Gäste, Route nach Gezeiten und Ihren Wünschen – Schnorcheln, Lagunen, Sunset oder Angeln.",
-                  en: "Private speedboat from Ao Nang, max. 5 guests, a route planned around the tides and your wishes – snorkelling, lagoons, sunset or fishing.",
+                  de: "Privater Katamaran ab Ao Nang für bis zu 12 Gäste, Preis pro Boot – 4 Islands, Hong-Lagune, Phi Phi, James Bond Island oder Sunset.",
+                  en: "Private catamaran from Ao Nang for up to 12 guests, price per boat – 4 Islands, Hong Lagoon, Phi Phi, James Bond Island or sunset.",
                 })}
               </p>
             </div>

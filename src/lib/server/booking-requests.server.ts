@@ -9,7 +9,7 @@
 import { createHash, randomBytes, randomUUID } from "node:crypto";
 import { get, list, put } from "@vercel/blob";
 import { getRequest } from "@tanstack/react-start/server";
-import { buildMessage, currentTour, durationOf, priceBreakdown, routeNames, type Draft } from "@/components/secret-islands/booking-model";
+import { buildMessage, currentTour, hasExtension, priceBreakdown, timeWindow, type Draft } from "@/components/secret-islands/booking-model";
 import { translate } from "@/components/secret-islands/store";
 import type { Lang } from "@/components/secret-islands/content";
 import type { BookingSubmission } from "./booking-requests";
@@ -30,6 +30,10 @@ export type BookingRow = {
   slot: string | null;
   guests: number;
   kids: number;
+  /** Full-day trip extended to 19:00. Missing on rows stored before the catamaran model. */
+  sunset_extension?: boolean | null;
+  /** e.g. "09:00–19:00". Missing on older rows. */
+  time_window?: string | null;
   total_thb: number;
   name: string;
   email: string | null;
@@ -147,17 +151,13 @@ export async function storeBookingRequest(input: BookingSubmission) {
   const ipHash = clientIpHash();
   if (ipHash && rateLimited(ipHash)) return { ok: false as const, error: "rate-limited" };
 
-  const draft = input.draft as Draft;
+  const draft: Draft = input.draft;
   const lang = input.lang as Lang;
   // Recompute on the server – never trust a client-side total.
   const price = priceBreakdown(draft);
   const tour = currentTour(draft);
-  const tourTitle =
-    draft.mode === "preset"
-      ? tour
-        ? translate(tour.title, "de")
-        : "?"
-      : `Eigene Tour (${translate(durationOf(draft.duration).label, "de")}): ${routeNames(draft).join(", ")}`;
+  if (!tour) return { ok: false as const, error: "unknown-tour" };
+  const tourTitle = translate(tour.title, "de");
   const opT = (l: { de: string; en: string }) => l.de;
   const message = `Anfrage-Nr. ${input.ref}\n\n${buildMessage(draft, lang, opT).replace(/\*/g, "")}`;
 
@@ -173,6 +173,8 @@ export async function storeBookingRequest(input: BookingSubmission) {
     slot: draft.slot,
     guests: draft.guests,
     kids: draft.kids,
+    sunset_extension: hasExtension(draft),
+    time_window: timeWindow(draft),
     total_thb: price.total,
     name: draft.name.trim(),
     email: draft.email.trim() || null,

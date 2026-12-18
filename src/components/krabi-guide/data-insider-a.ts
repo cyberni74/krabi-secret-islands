@@ -111,11 +111,11 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Auch der Kalender spielt eine Rolle. In der Hochsaison rund um Weihnachten, Neujahr und das chinesische Neujahr sind alle Klassiker voller. Thailändische Feiertage und lange Wochenenden bringen viele einheimische Ausflügler. In der Nebensaison und den Übergangsmonaten ist dagegen vieles entspannter.",
-            "Am Ende gilt: Kein Plan garantiert leere Strände. Aber mit Timing, Flexibilität und einem kleinen Boot erhöhen Sie Ihre Chancen enorm.",
+            "Am Ende gilt: Kein Plan garantiert leere Strände. Aber mit Timing, Flexibilität und einem privaten Boot erhöhen Sie Ihre Chancen enorm.",
           ],
           en: [
             "The calendar matters too. In high season around Christmas, New Year and Chinese New Year, all the classics are busier. Thai public holidays and long weekends bring many local visitors. In low season and the shoulder months, things are much more relaxed.",
-            "In the end: no plan guarantees empty beaches. But with timing, flexibility and a small boat, you improve your chances enormously.",
+            "In the end: no plan guarantees empty beaches. But with timing, flexibility and a private boat, you improve your chances enormously.",
           ],
         },
         tip: {
@@ -142,13 +142,13 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Lohnt sich ein privates Boot, um Massen zu vermeiden?", en: "Is a private boat worth it to avoid crowds?" },
         a: {
-          de: "Ja, weil Sie Startzeit und Route frei wählen können. Genau diese Flexibilität ist der Schlüssel, um den Gruppen aus dem Weg zu gehen.",
-          en: "Yes, because you can choose the start time and route freely. That flexibility is exactly the key to avoiding the groups.",
+          de: "Ja, weil Sie nicht an den Fahrplan eines Gruppenboots gebunden sind: Mit dem Kapitän stimmen Sie Reihenfolge und Aufenthaltsdauer der Stopps ab. Genau diese Flexibilität ist der Schlüssel, um den Gruppen aus dem Weg zu gehen.",
+          en: "Yes, because you are not tied to a group boat’s timetable: you agree the order and length of the stops with the captain. That flexibility is exactly the key to avoiding the groups.",
         },
       },
     ],
     related: ["krabi-island-hopping-planner", "phi-phi-maya-bay-early-morning", "koh-kudu-koh-nok", "krabi-tides-guide"],
-    tourIds: ["phi-phi-early-bird", "phang-nga-uncharted", "4islands-sunset"],
+    tourIds: ["phi-phi", "james-bond-hong", "4-islands"],
     image: IMG.poda,
   },
 
@@ -289,32 +289,32 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["chicken-island-tup-sandbar", "hong-island-krabi", "koh-roi-hidden-lagoon", "krabi-island-hopping-planner"],
-    tourIds: ["4islands-sunset", "family-sandbars", "hong-lagoons"],
+    tourIds: ["4-islands", "hong-island"],
     image: IMG.ebbeFlut,
   },
 
-  /* ───────────────────────── Bioluminescent plankton (private speedboat) ───────────────────────── */
+  /* ───────────────────────── Bioluminescent plankton (general info – no own night tour) ───────────────────────── */
   {
     slug: "krabi-bioluminescent-plankton-night-boat-tour",
     category: "insider",
     short: { de: "Leuchtendes Plankton", en: "Glowing plankton" },
     primaryKeyword: "leuchtendes Plankton Krabi",
-    keywords: ["leuchtendes Plankton Krabi", "Krabi bioluminescent plankton", "Biolumineszenz Krabi", "Krabi night boat tour", "Plankton Tour Ao Nang", "glowing plankton Thailand", "leuchtendes Plankton Krabi Saison", "Neumond Plankton", "Plankton Krabi Speedboot privat", "glowing plankton Krabi months", "Krabi plankton tour private"],
+    keywords: ["leuchtendes Plankton Krabi", "Krabi bioluminescent plankton", "Biolumineszenz Krabi", "Krabi night boat tour", "Plankton Tour Ao Nang", "glowing plankton Thailand", "leuchtendes Plankton Krabi Saison", "Neumond Plankton", "glowing plankton Krabi months", "Plankton Krabi Nachtschwimmen"],
     title: {
-      de: "Leuchtendes Plankton Krabi: Nachttour per Speedboat",
-      en: "Krabi Bioluminescent Plankton: Private Night Boat",
+      de: "Leuchtendes Plankton Krabi: wann, wo und wie",
+      en: "Krabi Bioluminescent Plankton: When, Where, How",
     },
     metaDescription: {
-      de: "Leuchtendes Plankton in Krabi erleben: privat per Speedboat (max. 5 Gäste) in eine dunkle Bucht, Schwimmen im Glitzerwasser – beste Zeit um Neumond, Tipps.",
-      en: "See bioluminescent plankton in Krabi by private speedboat (max. 5 guests): a dark bay, swimming in glowing water, best around new moon – tips & what to expect.",
+      de: "Leuchtendes Plankton in Krabi: was Biolumineszenz ist, warum Neumond und dunkle Buchten zählen, wie sicher Nachtschwimmen ist und was Sie mitnehmen sollten.",
+      en: "Bioluminescent plankton in Krabi: what causes the glow, why new moon and dark bays matter, how safe night swimming is and what to bring for an evening out.",
     },
     h1: {
-      de: "Leuchtendes Plankton in Krabi – nachts mit dem privaten Speedboat",
-      en: "Krabi bioluminescent plankton – at night by private speedboat",
+      de: "Leuchtendes Plankton in Krabi – wann, wo und wie man es sieht",
+      en: "Krabi bioluminescent plankton – when, where and how to see it",
     },
     intro: {
-      de: "Es gibt Momente, die man nicht fotografieren kann, aber nie vergisst. Leuchtendes Plankton in Krabi ist so einer: Sie gleiten vom Boot ins warme, dunkle Wasser, bewegen die Hände – und um Sie herum funkeln Tausende winziger blaugrüner Lichtpunkte. Bei uns erleben Sie das nicht in einer großen Gruppe, sondern privat mit dem Speedboat für maximal fünf Gäste: Wir fahren nach Sonnenuntergang in eine dunkle Bucht abseits der Lichter von Ao Nang, und Sie schwimmen oder schnorcheln direkt vom Boot aus im Glitzerwasser.",
-      en: "Some moments can’t be photographed but are never forgotten. Bioluminescent plankton in Krabi is one of them: you slip from the boat into warm, dark water, move your hands – and thousands of tiny blue-green sparks light up around you. With us you experience it not in a big group but privately, by speedboat for a maximum of five guests: after sunset we head to a dark bay away from the lights of Ao Nang, and you swim or snorkel straight from the boat in the glittering water.",
+      de: "Es gibt Momente, die man nicht fotografieren kann, aber nie vergisst. Leuchtendes Plankton in Krabi ist so einer: Man gleitet vom Boot ins warme, dunkle Wasser, bewegt die Hände – und ringsum funkeln Tausende winziger blaugrüner Lichtpunkte. Dieser Guide erklärt, was hinter dem Leuchten steckt, warum Dunkelheit und Mondphase wichtiger sind als jede Jahreszeit und worauf Sie bei einer Nachtfahrt achten sollten. Wichtig vorab: Eigene Nacht- oder Plankton-Touren bieten wir nicht an; unser privater Katamaran fährt Tagestouren und die 4 Islands Sunset Tour bis 20:00 Uhr.",
+      en: "Some moments can’t be photographed but are never forgotten. Bioluminescent plankton in Krabi is one of them: you slip from a boat into warm, dark water, move your hands – and thousands of tiny blue-green sparks light up around you. This guide explains what causes the glow, why darkness and moon phase matter more than any season and what to look out for on a night trip. Note up front: we do not run night or plankton tours ourselves; our private catamaran runs day trips and the 4 Islands Sunset Tour until 8 pm.",
     },
     sections: [
       {
@@ -331,31 +331,29 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
         },
       },
       {
-        h2: { de: "So läuft unsere Nachtfahrt mit dem Speedboat ab", en: "How our night trip by speedboat works" },
+        h2: { de: "Wie eine Plankton-Nachtfahrt typischerweise abläuft", en: "How a plankton night trip typically works" },
         body: {
           de: [
-            "Viele Gäste kombinieren die Nachtfahrt mit dem Sonnenuntergang: Wir starten am späten Nachmittag, genießen das Abendlicht vor den Felsen von Phra Nang oder Koh Poda und warten, bis es richtig dunkel ist. Dann fährt das Speedboat in eine ruhige, dunkle Bucht, weit weg von Strandbars und Hotelbeleuchtung.",
-            "Dort schaltet die Crew die Lichter an Bord aus, Ihre Augen gewöhnen sich an die Dunkelheit, und Sie steigen über die Badeleiter ins Wasser. Mit Maske und Schnorchel sehen Sie das Funkeln sogar unter Wasser. Weil Sie mit maximal fünf Personen an Bord sind, ist es still, entspannt und ganz Ihr Moment.",
+            "Plankton-Ausflüge in der Region starten in der Regel nach Sonnenuntergang oder verbinden den Abend mit dem Sonnenuntergang vor den Felsen von Phra Nang oder Koh Poda. Sobald es richtig dunkel ist, fährt das Boot in eine ruhige Bucht, weit weg von Strandbars und Hotelbeleuchtung.",
+            "Dort werden die Lichter an Bord ausgeschaltet, die Augen gewöhnen sich an die Dunkelheit, und man steigt über die Badeleiter ins Wasser. Mit Maske und Schnorchel sieht man das Funkeln sogar unter Wasser. Je kleiner die Gruppe und je leiser das Boot, desto intensiver wirkt der Moment.",
           ],
           en: [
-            "Many guests combine the night trip with the sunset: we leave in the late afternoon, enjoy the evening light in front of the Phra Nang or Koh Poda cliffs and wait until it is truly dark. Then the speedboat heads to a quiet, dark bay far from beach bars and hotel lights.",
-            "There the crew switches off the lights on board, your eyes adjust to the darkness and you climb down the swim ladder into the water. With mask and snorkel you can even see the sparkle underwater. With no more than five people on board, it is quiet, relaxed and entirely your moment.",
+            "Plankton outings in the region usually start after sunset or combine the evening with the sunset in front of the Phra Nang or Koh Poda cliffs. Once it is truly dark, the boat heads to a quiet bay far from beach bars and hotel lights.",
+            "There the lights on board are switched off, your eyes adjust to the darkness and you climb down the swim ladder into the water. With mask and snorkel you can even see the sparkle underwater. The smaller the group and the quieter the boat, the more intense the moment feels.",
           ],
         },
         list: {
           de: [
-            "Privates Speedboat, maximal 5 Gäste",
-            "Optional: Sonnenuntergang vor den Kalkfelsen",
             "Dunkle Bucht abseits der Lichtverschmutzung",
-            "Schwimmen und Schnorcheln direkt vom Boot, Schwimmwesten an Bord",
-            "Kurze Rückfahrt nach Ao Nang unter dem Sternenhimmel",
+            "Lichter an Bord aus, Augen einige Minuten anpassen lassen",
+            "Schwimmen oder Schnorcheln direkt am Boot, Schwimmweste tragen",
+            "Nur bei ruhiger See – bei Wind oder Wellen fällt der Schwimmstopp aus",
           ],
           en: [
-            "Private speedboat, maximum 5 guests",
-            "Optional: sunset in front of the limestone cliffs",
             "A dark bay away from light pollution",
-            "Swimming and snorkelling straight from the boat, life jackets on board",
-            "Short ride back to Ao Nang under the stars",
+            "Lights off on board, give your eyes a few minutes",
+            "Swim or snorkel right next to the boat, wearing a life jacket",
+            "Calm sea only – in wind or waves the swim stop is cancelled",
           ],
         },
       },
@@ -364,11 +362,11 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Der wichtigste Faktor ist Dunkelheit. Rund um Neumond, wenn der Mond nicht oder erst spät am Himmel steht, ist das Leuchten am eindrucksvollsten. Bei Vollmond ist es zwar oft noch sichtbar, wirkt aber deutlich schwächer.",
-            "Ehrlicherweise gilt: Plankton ist Natur. Wie stark es an einem bestimmten Abend leuchtet, hängt auch von Wassertemperatur, Strömung und Jahreszeit ab und lässt sich nicht garantieren. Wir planen die Termine deshalb gern rund um die dunkelsten Nächte Ihres Aufenthalts.",
+            "Ehrlicherweise gilt: Plankton ist Natur. Wie stark es an einem bestimmten Abend leuchtet, hängt auch von Wassertemperatur, Strömung und Jahreszeit ab und lässt sich nicht garantieren. Wer gezielt danach sucht, plant den Abend am besten rund um die dunkelsten Nächte seines Aufenthalts.",
           ],
           en: [
             "The most important factor is darkness. Around new moon, when the moon is absent or rises late, the glow is most impressive. At full moon it is often still visible but noticeably weaker.",
-            "To be honest: plankton is nature. How strongly it glows on a particular evening also depends on water temperature, currents and season, and cannot be guaranteed. That is why we like to plan dates around the darkest nights of your stay.",
+            "To be honest: plankton is nature. How strongly it glows on a particular evening also depends on water temperature, currents and season, and cannot be guaranteed. If you are looking for it, plan the evening around the darkest nights of your stay.",
           ],
         },
         tip: {
@@ -377,15 +375,17 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
         },
       },
       {
-        h2: { de: "Warum privat per Speedboat?", en: "Why by private speedboat?" },
+        h2: { de: "Worauf Sie bei der Wahl des Boots achten sollten", en: "What to look for when choosing a boat" },
         body: {
           de: [
-            "Das Leuchten lebt von Dunkelheit und Ruhe. Auf einem großen, voll besetzten Boot mit Lichtern, Musik und vielen Menschen im Wasser geht genau das verloren. Mit einem kleinen, privaten Speedboat können wir eine abgelegene Bucht wählen, den Zeitpunkt flexibel anpassen und den Moment so gestalten, wie Sie ihn sich wünschen.",
-            "Ein weiterer Vorteil ist die Sicherheit: Das Boot bleibt immer in Ihrer Nähe, die Crew behält alle Gäste im Blick, und Schwimmwesten sowie Licht für den Notfall sind an Bord.",
+            "Das Leuchten lebt von Dunkelheit und Ruhe. Auf einem großen, voll besetzten Boot mit Lichtern, Musik und vielen Menschen im Wasser geht genau das verloren. Fragen Sie deshalb vorab, wie groß die Gruppe ist, ob eine abgelegene Bucht angefahren wird und ob Schwimmwesten und Notlicht an Bord sind.",
+            "Sicherheit geht vor: Das Boot sollte immer in der Nähe bleiben, die Crew alle Schwimmer im Blick behalten, und bei Wind oder Wellen sollte der Schwimmstopp ausfallen. Seriöse Anbieter sagen das offen.",
+            "Und wenn Sie Krabi lieber bei Tageslicht und Sonnenuntergang vom Wasser aus erleben möchten: Unsere 4 Islands Sunset Tour mit dem privaten Katamaran läuft von 17:00 bis 20:00 Uhr für 8.400 THB pro Boot (bis zu 12 Gäste). Leuchtendes Plankton ist dabei kein Programmpunkt und wird nicht versprochen.",
           ],
           en: [
-            "The glow depends on darkness and calm. On a large, full boat with lights, music and lots of people in the water, that is exactly what gets lost. With a small private speedboat we can choose a secluded bay, adjust the timing flexibly and shape the moment the way you want it.",
-            "Another advantage is safety: the boat always stays close, the crew keeps an eye on every guest, and life jackets and emergency lights are on board.",
+            "The glow depends on darkness and calm. On a large, full boat with lights, music and lots of people in the water, that is exactly what gets lost. So ask in advance how big the group is, whether a secluded bay is visited and whether life jackets and emergency lights are on board.",
+            "Safety first: the boat should always stay close, the crew should keep an eye on every swimmer, and in wind or waves the swim stop should be cancelled. Reputable operators say so openly.",
+            "And if you would rather experience Krabi from the water in daylight and at sunset: our 4 Islands Sunset Tour by private catamaran runs from 5 pm to 8 pm for 8,400 THB per boat (up to 12 guests). Bioluminescent plankton is not part of the programme and is not promised.",
           ],
         },
       },
@@ -414,8 +414,8 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Ist Schwimmen in der Nacht sicher?", en: "Is swimming at night safe?" },
         a: {
-          de: "Bei uns schwimmen Sie in einer ruhigen Bucht direkt am Boot, mit Schwimmweste auf Wunsch und unter Aufsicht der Crew. Bei Wind oder Wellen findet der Schwimmstopp nicht statt.",
-          en: "With us you swim in a calm bay right next to the boat, with a life jacket if you wish and under the crew’s supervision. In wind or waves the swim stop does not take place.",
+          de: "In einer ruhigen Bucht direkt am Boot, mit Schwimmweste und unter Aufsicht der Crew ist es in der Regel gut machbar. Bei Wind oder Wellen sollte der Schwimmstopp ausfallen – fragen Sie den Anbieter vorab, wie er das handhabt.",
+          en: "In a calm bay right next to the boat, wearing a life jacket and under the crew’s supervision, it is usually fine. In wind or waves the swim stop should be cancelled – ask the operator in advance how they handle it.",
         },
       },
       {
@@ -426,10 +426,10 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
         },
       },
       {
-        q: { de: "Lässt sich die Plankton-Tour mit dem Sonnenuntergang kombinieren?", en: "Can the plankton trip be combined with sunset?" },
+        q: { de: "Bieten Sie eine Plankton-Tour an?", en: "Do you offer a plankton tour?" },
         a: {
-          de: "Ja. Unsere Sunset & Night Glow Kombi startet am Nachmittag, zeigt den Sonnenuntergang vor den Kalkfelsen und endet mit dem Schwimmen im leuchtenden Plankton.",
-          en: "Yes. Our Sunset & Night Glow Combo leaves in the afternoon, shows you the sunset in front of the limestone cliffs and ends with a swim in the glowing plankton.",
+          de: "Nein. Unser privater Katamaran fährt Ganztagestouren von 09:00 bis 17:00 Uhr und die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr (8.400 THB pro Boot, bis zu 12 Gäste). Leuchtendes Plankton ist dabei kein Programmpunkt und wird nicht versprochen.",
+          en: "No. Our private catamaran runs full-day trips from 9 am to 5 pm and the 4 Islands Sunset Tour from 5 pm to 8 pm (8,400 THB per boat, up to 12 guests). Bioluminescent plankton is not part of the programme and is not promised.",
         },
       },
       {
@@ -442,8 +442,8 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Wird das Plankton garantiert leuchten?", en: "Is the plankton guaranteed to glow?" },
         a: {
-          de: "Nein. Wie stark das Wasser leuchtet, hängt von der Natur ab und kann von Nacht zu Nacht unterschiedlich sein. Dunklere Nächte um Neumond tendieren zu einem deutlicheren Leuchten, versprechen können wir es aber nicht.",
-          en: "No. How strongly the water glows depends on nature and can differ from night to night. Darker nights around new moon tend to give a stronger glow, but we cannot promise it.",
+          de: "Nein. Wie stark das Wasser leuchtet, hängt von der Natur ab und kann von Nacht zu Nacht unterschiedlich sein. Dunklere Nächte um Neumond tendieren zu einem deutlicheren Leuchten, versprechen kann es niemand.",
+          en: "No. How strongly the water glows depends on nature and can differ from night to night. Darker nights around new moon tend to give a stronger glow, but nobody can promise it.",
         },
       },
       {
@@ -455,24 +455,16 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["koh-poda-guide", "railay-phra-nang-cave", "krabi-with-kids", "boat-day-packing-list-etiquette"],
-    tourIds: ["plankton-night", "sunset-glow-combo"],
+    tourIds: ["4-islands-sunset"],
     image: IMG.plankton,
     images: [
-      {
-        src: GUIDE_IMG("krabi-boat-tour-sonnenuntergang-privates-speedboat-krabi-kalkfelsen"),
-        alt: { de: "Sonnenuntergang vom privaten Speedboat vor den Kalkfelsen bei Krabi", en: "Sunset from the private speedboat in front of Krabi’s limestone cliffs" },
-      },
-      {
-        src: GUIDE_IMG("krabi-boat-tour-privates-speedboat-ao-nang-bucht-abend"),
-        alt: { de: "Privates Speedboat in einer dunklen Bucht bei Ao Nang am Abend", en: "Private speedboat in a dark bay near Ao Nang in the evening" },
-      },
       {
         src: GUIDE_IMG("krabi-boat-tour-leuchtendes-plankton-krabi-nacht-wasser"),
         alt: { de: "Leuchtendes Plankton im Wasser bei Krabi in der Nacht", en: "Bioluminescent plankton glowing in the water near Krabi at night" },
       },
       {
-        src: GUIDE_IMG("krabi-boat-tour-schwimmen-leuchtendes-plankton-speedboat-krabi"),
-        alt: { de: "Gäste schwimmen nachts vom Speedboat im leuchtenden Plankton", en: "Guests swimming from the speedboat among glowing plankton at night" },
+        src: GUIDE_IMG("krabi-boat-tour-schwimmen-leuchtendes-plankton-krabi"),
+        alt: { de: "Schwimmer nachts im leuchtenden Plankton bei Krabi", en: "Swimmers among glowing plankton near Krabi at night" },
       },
     ],
   },
@@ -483,7 +475,7 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
     category: "insider",
     short: { de: "Angeln", en: "Fishing" },
     primaryKeyword: "Krabi fishing trip",
-    keywords: ["Krabi fishing trip", "Angeln Krabi", "Krabi Angeltour", "deep sea fishing Krabi", "squid fishing Krabi", "catch and cook Krabi", "Angeln Krabi Tour privat", "Nachtangeln Tintenfisch Krabi", "fishing charter Krabi", "Krabi trolling"],
+    keywords: ["Krabi fishing trip", "Angeln Krabi", "Krabi Angeltour", "deep sea fishing Krabi", "squid fishing Krabi", "catch and cook Krabi", "Nachtangeln Tintenfisch Krabi", "fishing charter Krabi", "Krabi trolling"],
     title: {
       de: "Angeln in Krabi: Fischarten, Saison, Regeln",
       en: "Krabi Fishing Trip Guide: Species, Season, Cook",
@@ -497,8 +489,8 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       en: "Fishing in Krabi – species, seasons and rules",
     },
     intro: {
-      de: "Krabi ist vor allem für Inseln und Strände bekannt – dabei ist die Andamanensee auch ein spannendes Angelrevier. Ob entspanntes Riffangeln mit der Familie, Trolling auf Raubfische oder Tintenfischangeln unter Lampen bei Nacht: Ein Krabi Fishing Trip bietet für Einsteiger wie Erfahrene etwas. Hier erfahren Sie, welche Fische Sie erwarten können, wann die beste Zeit ist und welche Regeln gelten.",
-      en: "Krabi is best known for its islands and beaches – yet the Andaman Sea is also an exciting fishing ground. Whether relaxed reef fishing with the family, trolling for predators or squid fishing under lamps at night: a Krabi fishing trip has something for beginners and experienced anglers alike. Here is which fish you can expect, when the best time is and which rules apply.",
+      de: "Krabi ist vor allem für Inseln und Strände bekannt – dabei ist die Andamanensee auch ein spannendes Angelrevier. Ob entspanntes Riffangeln mit der Familie, Trolling auf Raubfische oder Tintenfischangeln unter Lampen bei Nacht: Ein Krabi Fishing Trip bietet für Einsteiger wie Erfahrene etwas. Hier erfahren Sie, welche Fische Sie erwarten können, wann die beste Zeit ist und welche Regeln gelten. Zur Einordnung: Wir selbst bieten keine Angeltouren an – unser privater Katamaran fährt Insel- und Schnorcheltouren. Dieser Guide ist reines Hintergrundwissen für Ihre Planung.",
+      en: "Krabi is best known for its islands and beaches – yet the Andaman Sea is also an exciting fishing ground. Whether relaxed reef fishing with the family, trolling for predators or squid fishing under lamps at night: a Krabi fishing trip has something for beginners and experienced anglers alike. Here is which fish you can expect, when the best time is and which rules apply. For context: we do not offer fishing trips ourselves – our private catamaran runs island and snorkel tours. This guide is background knowledge for your planning.",
     },
     sections: [
       {
@@ -559,11 +551,11 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Viele Gewässer rund um Krabi liegen in Meeresnationalparks, in denen Angeln grundsätzlich nicht erlaubt ist. Seriöse Anbieter fischen deshalb außerhalb der Parkgrenzen. Fragen Sie im Zweifel nach, wo genau geangelt wird.",
-            "Wir setzen auf verantwortungsvolles Angeln: Untermaßige Fische und Arten, die nicht gegessen werden, kommen schonend zurück ins Wasser. Behalten wird nur, was wirklich auf den Grill kommt.",
+            "Achten Sie auf verantwortungsvolles Angeln: Bei guten Anbietern kommen untermaßige Fische und Arten, die nicht gegessen werden, schonend zurück ins Wasser. Behalten wird nur, was wirklich auf den Grill kommt.",
           ],
           en: [
             "Many waters around Krabi lie within marine national parks where fishing is generally not allowed. Reputable operators therefore fish outside park boundaries. If in doubt, ask exactly where the fishing will take place.",
-            "We believe in responsible fishing: undersized fish and species that won’t be eaten are released gently. We only keep what is actually going on the grill.",
+            "Look for responsible fishing: good operators release undersized fish and species that won’t be eaten gently. Only what is actually going on the grill is kept.",
           ],
         },
       },
@@ -572,8 +564,8 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Brauche ich Angelerfahrung?", en: "Do I need fishing experience?" },
         a: {
-          de: "Nein. Ausrüstung und Anleitung stellt die Crew. Riff- und Tintenfischangeln sind besonders einsteigerfreundlich.",
-          en: "No. The crew provides gear and instruction. Reef and squid fishing are especially beginner-friendly.",
+          de: "Nein. Bei Angelanbietern stellt in der Regel die Crew Ausrüstung und Anleitung. Riff- und Tintenfischangeln sind besonders einsteigerfreundlich.",
+          en: "No. With fishing operators the crew usually provides gear and instruction. Reef and squid fishing are especially beginner-friendly.",
         },
       },
       {
@@ -586,8 +578,8 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Was passiert mit dem Fang?", en: "What happens to the catch?" },
         a: {
-          de: "Untermaßige Fische und nicht benötigte Arten werden zurückgesetzt.",
-          en: "Undersized fish and species not needed are released.",
+          de: "Bei verantwortungsvollen Anbietern werden untermaßige Fische und nicht benötigte Arten zurückgesetzt.",
+          en: "Responsible operators release undersized fish and species that are not needed.",
         },
       },
       {
@@ -599,7 +591,7 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["krabi-with-kids", "best-time-to-visit-krabi", "boat-day-packing-list-etiquette", "krabi-bioluminescent-plankton-night-boat-tour"],
-    tourIds: ["fishing-reef-half", "fishing-deep-sea", "fishing-night-squid"],
+    tourIds: ["4-islands", "hong-island"],
     image: IMG.fishReef,
   },
 ];

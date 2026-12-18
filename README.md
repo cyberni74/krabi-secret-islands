@@ -1,6 +1,6 @@
 # Krabi Secret Islands
 
-Website + Buchungsanfragen für private Speedboot-Touren in Krabi.
+Website + Buchungsanfragen für private Katamaran-Touren in Krabi (bis 12 Gäste, Preis pro Boot).
 TanStack Start (React 19, SSR), Tailwind v4, Framer Motion. Hosting: Vercel. Anfragen werden in einem privaten Vercel-Blob-Speicher abgelegt (keine Datenbank nötig).
 
 ## Seiten

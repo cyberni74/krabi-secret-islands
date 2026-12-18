@@ -5,7 +5,7 @@ import { AuroraBackground, ScrollProgress } from "./fx";
 import { Lightbox, TourModal } from "./modals";
 import { GuideTeaser } from "../krabi-guide/footer-links";
 import { Faq, FinalCta, Footer, LongtailFaq, Reviews } from "./sections-bottom";
-import { DroneFeature, FishingSection, Gallery, Tours } from "./sections-mid";
+import { BoatFeature, Gallery, Tours } from "./sections-mid";
 import { BottomBar, Comparison, Header, Hero } from "./sections-top";
 import { LANGS, REVIEWS_VERIFIED, type Lang } from "./content";
 import { GuestReviews } from "./guest-reviews";
@@ -38,8 +38,7 @@ function PageBody({ reviews }: { reviews: PublicReviews }): ReactNode {
         <Hero />
         <Comparison />
         <Tours />
-        <FishingSection />
-        <DroneFeature />
+        <BoatFeature />
         <Gallery />
         {REVIEWS_VERIFIED ? <Reviews /> : null}
         <LongtailFaq />

@@ -5,28 +5,30 @@ description: Handle private speedboat tour enquiries and quotes for Krabi Secret
 
 # Tour management — Krabi Secret Islands
 
-Source of truth in code: `src/components/secret-islands/booking-data.ts` (prices, zones, add-ons) and `content.ts` (tours, FAQ). Check these before quoting. If code and this file disagree, the code wins and this file needs updating.
+Source of truth in code: `src/components/secret-islands/content.ts` (`TOURS`, `SUNSET_EXTENSION`, `MAX_GUESTS`, FAQ). Check these before quoting. If code and this file disagree, the code wins and this file needs updating.
 
 ## Pricing rules
-- Prices are **per boat**, never per person. Say "per boat" in every quote.
-- Tour base prices (THB, per boat): Sunset & Night Glow Combo 19,500 (6 h, from 15:30); Sunset Romance & Dinner 16,500 (4 h); 4-Islands VIP & Sunset 18,500; Night Glow plankton tour 14,500.
-- Zone surcharge on the picker: near 0, mid +1,500, far +4,000. Chicken Island, Tup, Koh Poda, Phra Nang are all "near" (no surcharge) — but extending a trip adds time and must be priced separately.
-- Add-ons: Verpflegung an Bord 500/person (2 meals + drinks, no cook); Drohnenpaket 4,500/boat; Romantik-Deko 2,500/boat; Sekt 2,200/boat; Champagner 6,500/boat; Kindermenü 300/child.
-- **Never** offer a "Sunset fine dining / private chef / 3-course dinner" — there is no cook on board. Dinner = Verpflegung an Bord.
-- **Never** give national park fee amounts unless the team confirms them. Park fees may be quoted as included only when the team has decided so for that quote (e.g. 2 × 400 THB = 800 THB for two adults) and it is written into the total.
+- Prices are **per boat**, never per person. Say "per boat" in every quote. They are final customer prices.
+- Never mention net/partner prices, markups or commissions to guests. They are not stored in this repository (it is public).
+- Tour prices (THB, per boat, up to 12 guests), source `TOURS` in `content.ts`:
+  4 Islands 16,800 · 4 Islands Sunset (17:00–20:00) 8,400 · Hong Island 20,400 · Phi Phi 22,800 ·
+  4 Islands + Hong 24,000 · 4 Islands + Phi Phi 26,400 · Phi Phi + Hong 33,600 · James Bond + Hong 33,600 · Koh Rok + Koh Ha 46,800.
+- Sunset extension of any full-day tour (back 19:00 instead of 17:00): +4,800 per boat (`SUNSET_EXTENSION`).
+- No add-ons exist (no catering, drinks packages, Sekt/champagne, drone, decor, fishing stop). Don't offer them.
+- Included: private catamaran with captain, drinking water, soft drinks, fresh fruit, snorkel gear, life jackets.
+- **Never** give national park fee amounts unless the team confirms them. Park fees are paid on site.
 
 ## Scope rules
-- Start: Ao Nang or Krabi Town. **No hotel transfer** as a standard product — pickup only if the team confirms it for that quote (ask first, don't promise).
-- **No longtail boat** offer.
-- Private boat for the group only; no shared/group boat wording.
-- Max 5 guests per boat.
+- Boat: one private white power catamaran, twin outboard engines, large sun roof. Max **12 guests**.
+- Full-day tours 09:00–17:00 (sunset extension to 19:00 on request); 4 Islands Sunset 17:00–20:00.
+- Start: Ao Nang or Krabi Town. **No hotel transfer** as a standard product — pickup only if the team confirms it for that quote.
+- **No longtail boat** offer. Private boat for the group only; no shared/group boat wording.
 - Guide: English-speaking guide only if confirmed for the date; never claim languages the guide does not speak.
 
 ## Feasibility
-- Sunset in late December is about 18:00. Start 15:30 gives ~6 h total.
+- Koh Rok & Koh Ha: national park closed 16 May – 15 Nov. Not bookable then.
 - Tup sandbar is tide-dependent (low tide only). Check tides before promising it.
-- A stop list longer than ~6 h needs a longer booking (extension priced separately, team confirms).
-- Full moon weakens bioluminescence; new moon is strongest. Mention only if true for the date, and check the moon phase first.
+- Sunset in late December is about 18:00 – the 17:00–20:00 trip and the 19:00 extension both catch it.
 
 ## Deposit, cancellation, weather
 - Deposit: 30 % after confirmation (card or bank transfer), rest paid on tour day.
@@ -41,13 +43,13 @@ Source of truth in code: `src/components/secret-islands/booking-data.ts` (prices
 
 ## Reply style
 - Short, polite, in the customer's language (EN for international guests).
-- Give a total line: "Total for the two of you: X THB per boat".
+- Give a total line: "Total: X THB per boat".
 - Mark anything not confirmed as a placeholder in [brackets] and list it for the team. Never send placeholders as final.
 - No emoji-heavy text unless the customer uses emoji.
 
 ## Checklist before sending a quote
 1. Date and tour confirmed, availability checked (or stated as pending).
-2. Price from `booking-data.ts`, per boat, add-ons listed with totals.
+2. Price from `content.ts` (`TOURS`), per boat, sunset extension listed if booked.
 3. Park fees: included or separate — as decided by the team.
 4. Pickup, guide language, boat photos: only what is confirmed.
 5. Cancellation: only confirmed terms, otherwise marked as pending.

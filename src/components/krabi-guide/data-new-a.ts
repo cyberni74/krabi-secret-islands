@@ -4,7 +4,7 @@ import type { GuideArticleInput } from "./types";
 /**
  * New guide articles, batch A: cost pillar, national park fees, longtail vs speedboat.
  * Fact policy:
- *  - Our own prices come only from TOURS / booking-data.ts (always "ab" / per boat, Richtpreis for the tour builder).
+ *  - Our own prices come only from TOURS / SUNSET_EXTENSION in content.ts (final prices per boat, up to 12 guests).
  *  - No competitor prices. No national park fee amounts or inclusion claims on public pages.
  *  - No review quotes, no cancellation rates, no wave-height thresholds.
  */
@@ -19,12 +19,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       "Private Bootstour Krabi Kosten",
       "Krabi Boot privat mieten Preis",
       "Bootscharter Ao Nang",
-      "private Speedbootcharter Krabi pro Boot",
+      "privater Katamaran Krabi Preis pro Boot",
       "4 Islands privat Krabi Kosten",
       "Krabi Inselhopping privat lohnt sich",
       "private boat tour Krabi cost",
       "private boat charter Ao Nang price",
-      "Krabi private speedboat price per boat",
+      "Krabi private catamaran price per boat",
       "how much to rent a boat in Krabi",
       "is a private boat tour worth it Krabi",
     ],
@@ -33,8 +33,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       en: "Krabi Private Boat Tour Price 2026",
     },
     metaDescription: {
-      de: "Was kostet eine private Bootstour in Krabi? Longtail, Speedboot und Premium-Charter im Vergleich: Preis pro Boot, Nebenkosten und Leistungen.",
-      en: "Krabi private boat tour price: what does it cost? Longtail, speedboat and premium charter compared: price per boat, extras and what is included.",
+      de: "Was kostet eine private Bootstour in Krabi? Longtail, Speedboot und Katamaran im Vergleich: Preis pro Boot, Nebenkosten, Leistungen und Pro-Kopf-Rechnung.",
+      en: "Krabi private boat tour price: what does it cost? Longtail, speedboat and catamaran compared: price per boat, extras, inclusions and the per-head maths.",
     },
     h1: {
       de: "Was kostet eine private Bootstour in Krabi?",
@@ -52,13 +52,13 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Der wichtigste Unterschied zwischen einer Gruppentour und einer privaten Charter steckt in der Preislogik. Bei der Gruppentour zahlen Sie pro Kopf und teilen sich das Boot mit Fremden. Bei einer privaten Charter mieten Sie das ganze Boot samt Kapitän und Crew für einen festen Zeitraum – der Preis gilt pro Boot, egal ob zwei oder fünf Gäste mitfahren.",
-            "Bei uns liegen die Preise je nach Tour und Dauer zwischen ab 11.500 THB (Railay Escape, 4 Stunden) und ab 32.000 THB (Koh Rok Safari, 9 Stunden), jeweils pro Boot für maximal 5 Gäste. Die Spanne ist groß, weil Dauer, Entfernung und Leistungen stark variieren: Eine halbtägige Tour zu den nahen Inseln kostet deutlich weniger als ein Ganztag zu den weit entfernten Zielen.",
+            "Der wichtigste Unterschied zwischen einer Gruppentour und einer privaten Charter steckt in der Preislogik. Bei der Gruppentour zahlen Sie pro Kopf und teilen sich das Boot mit Fremden. Bei einer privaten Charter mieten Sie das ganze Boot samt Kapitän für einen festen Zeitraum – der Preis gilt pro Boot, egal ob zwei oder zwölf Gäste mitfahren.",
+            "Bei uns liegen die Preise je nach Tour zwischen 8.400 THB (4 Islands Sunset Tour, 3 Stunden) und 46.800 THB (Koh Rok + Koh Ha, ganztags), jeweils pro Boot für bis zu 12 Gäste. Die Spanne ist groß, weil Dauer und Entfernung stark variieren: Drei Abendstunden bei den nahen Inseln kosten deutlich weniger als ein Ganztag zu den weit entfernten Riffen im Süden.",
             "Rechnen Sie also nicht „Preis pro Person“, sondern „Preis pro Boot geteilt durch Ihre Gruppe“. Genau diese Rechnung machen wir in einem eigenen Abschnitt weiter unten.",
           ],
           en: [
-            "The most important difference between a group tour and a private charter lies in the pricing logic. On a group tour you pay per head and share the boat with strangers. On a private charter you rent the whole boat including captain and crew for a fixed period – the price applies per boat, whether two or five guests come along.",
-            "With us, prices range from 11,500 THB (Railay Escape, 4 hours) to 32,000 THB (Koh Rok Safari, 9 hours), depending on the tour, each per boat for a maximum of 5 guests. The range is wide because duration, distance and inclusions vary a lot: a half-day tour to the nearby islands costs far less than a full day to the distant destinations.",
+            "The most important difference between a group tour and a private charter lies in the pricing logic. On a group tour you pay per head and share the boat with strangers. On a private charter you rent the whole boat including captain for a fixed period – the price applies per boat, whether two or twelve guests come along.",
+            "With us, prices range from 8,400 THB (4 Islands Sunset Tour, 3 hours) to 46,800 THB (Koh Rok + Koh Ha, full day), each per boat for up to 12 guests. The range is wide because duration and distance vary a lot: three evening hours at the nearby islands cost far less than a full day to the distant reefs in the south.",
             "So do not think “price per person” but “price per boat divided by your group”. We do exactly that calculation in a separate section below.",
           ],
         },
@@ -69,21 +69,21 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       },
       {
         h2: {
-          de: "Drei Bootsklassen: Longtail, Standard-Speedboot, Premium-Charter",
-          en: "Three boat classes: longtail, standard speedboat, premium charter",
+          de: "Drei Bootsklassen: Longtail, Speedboot, Katamaran",
+          en: "Three boat classes: longtail, speedboat, catamaran",
         },
         body: {
           de: [
-            "Wenn man in Ao Nang am Strand nach einem privaten Boot fragt, landet man grob in einer von drei Klassen. Das ist keine amtliche Einteilung, sondern eine praktische Orientierung.",
+            "Wenn man in Ao Nang nach einem privaten Boot fragt, landet man grob in einer von drei Klassen. Das ist keine amtliche Einteilung, sondern eine praktische Orientierung.",
             "Das klassische Longtail-Boot ist das traditionelle Holzboot mit langem Propellerschaft. Es ist in der Regel die günstigste Möglichkeit, ein Boot für sich zu haben, und kommt auch in sehr flaches Wasser. Dafür ist es langsamer, offener und lauter – ausführlich beschrieben in unserem Vergleich Longtail oder Speedboot.",
-            "Das Standard-Speedboot ist ein schneller Außenborder, oft mit Platz für größere Gruppen. Auf Sammeltouren sind es häufig 30 bis 40 Personen, als private Charter dagegen nur Ihre Gruppe. Die Ausstattung schwankt von Anbieter zu Anbieter stark: Schatten, Sitzkomfort, Sicherheitsausrüstung und Motorisierung unterscheiden sich.",
-            "Zur dritten Klasse zählen wir unser Boot: ein weißes Hardtop-Kabinenboot mit zwei 300-PS-Motoren, Sitzbank und bequemen Bootssesseln, Heck-Cockpit und Schatten durch die Hardtop-Kabine, maximal 5 Gäste. Das ist ein Premium-Konzept mit Fokus auf Komfort und Ruhe statt auf Sitzplatzmaximierung – und es erklärt, warum der Preis pro Boot höher liegt als bei einem Longtail.",
+            "Das Speedboot ist ein schneller Außenborder, oft mit Platz für größere Gruppen. Auf Sammeltouren sind es häufig 30 bis 40 Personen, als private Charter dagegen nur Ihre Gruppe. Die Ausstattung schwankt von Anbieter zu Anbieter stark: Schatten, Sitzkomfort, Sicherheitsausrüstung und Motorisierung unterscheiden sich.",
+            "Zur dritten Klasse zählt unser Boot: ein weißer Power-Katamaran mit zwei Rümpfen, privat für bis zu 12 Gäste. Ein Katamaran liegt ruhiger im Wasser als ein schmales Boot und bietet viel Deckfläche zum Sitzen, Liegen und für den Einstieg ins Wasser. Das ist ein Komfort-Konzept für Familien, Paare und Freundesgruppen – und es erklärt, warum der Preis pro Boot höher liegt als bei einem Longtail.",
           ],
           en: [
-            "If you ask for a private boat on the beach in Ao Nang, you end up in roughly one of three classes. This is not an official classification but a practical guide.",
+            "If you ask for a private boat in Ao Nang, you end up in roughly one of three classes. This is not an official classification but a practical guide.",
             "The classic longtail is the traditional wooden boat with a long propeller shaft. It is usually the cheapest way to have a boat to yourself and can get into very shallow water. In return it is slower, more open and louder – described in detail in our longtail vs speedboat comparison.",
-            "The standard speedboat is a fast outboard boat, often with room for larger groups. On shared tours it is frequently 30 to 40 people; as a private charter it is just your group. Equipment varies a lot between operators: shade, seating comfort, safety gear and engine setup differ.",
-            "Our boat belongs to the third class: a white hardtop cabin boat with two 300 hp engines, a bench seat and comfortable boat chairs, a rear cockpit and shade from the hardtop cabin, maximum 5 guests. It is a premium concept focused on comfort and calm rather than maximum seat count – and it explains why the price per boat is higher than for a longtail.",
+            "The speedboat is a fast outboard boat, often with room for larger groups. On shared tours it is frequently 30 to 40 people; as a private charter it is just your group. Equipment varies a lot between operators: shade, seating comfort, safety gear and engine setup differ.",
+            "Our boat belongs to the third class: a white power catamaran with two hulls, private for up to 12 guests. A catamaran sits steadier in the water than a narrow boat and offers plenty of deck space for sitting, lounging and getting into the water. It is a comfort concept for families, couples and groups of friends – and it explains why the price per boat is higher than for a longtail.",
           ],
         },
       },
@@ -113,13 +113,13 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Der typische Streitpunkt bei Angeboten ist der Unterschied zwischen „Boot gemietet“ und „Tag organisiert“. Vier Posten fehlen besonders oft im ersten Preis:",
-            "Nationalpark-Gebühren werden pro Person erhoben und je nach Ziel unterschiedlich festgelegt. Manche Anbieter rechnen sie extra und lassen Sie vor Ort bar zahlen, andere schließen sie ein. Wie hoch sie ungefähr sind, beschreibt unser Artikel zu den Nationalpark-Gebühren in Krabi.",
+            "Nationalpark-Gebühren werden pro Person erhoben und je nach Ziel unterschiedlich festgelegt. Manche Anbieter rechnen sie extra und lassen Sie vor Ort bar zahlen, andere schließen sie ein. Wie das System funktioniert, beschreibt unser Artikel zu den Nationalpark-Gebühren in Krabi.",
             "Essen und Getränke sind der zweite Klassiker: Häufig gibt es nur Wasser, Mittagessen oder Obst kosten extra oder müssen selbst mitgebracht werden. Schnorchelausrüstung ist drittens bei manchen Angeboten kostenpflichtig oder nur in begrenzten Größen vorhanden. Und viertens der Transfer: Wie Sie zum Startpunkt kommen, ändert die Planung und manchmal den Preis.",
             "Zusätzlich lohnt die Frage nach Kraftstoff und Überstunden. Bei vielen Charter-Modellen ist der Treibstoff im Preis, bei weiten Zielen oder Verlängerungen kann es Aufschläge geben. Lassen Sie sich diese Punkte vor der Buchung schriftlich bestätigen.",
           ],
           en: [
             "The typical sticking point with offers is the difference between “boat rented” and “day organised”. Four items are especially often missing from the first price:",
-            "National park fees are charged per person and set differently depending on the destination. Some operators bill them separately and have you pay cash on site, others include them. Our article on national park fees in Krabi describes roughly how high they are.",
+            "National park fees are charged per person and set differently depending on the destination. Some operators bill them separately and have you pay cash on site, others include them. Our article on national park fees in Krabi explains how the system works.",
             "Food and drinks are the second classic: often only water is provided, while lunch or fruit costs extra or must be brought along. Third, snorkel gear is chargeable with some offers or only available in limited sizes. And fourth, the transfer: how you get to the starting point changes your planning and sometimes the price.",
             "It is also worth asking about fuel and overtime. With many charter models fuel is in the price, but distant destinations or extensions may carry surcharges. Have these points confirmed in writing before you book.",
           ],
@@ -136,41 +136,41 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Alle Preise gelten pro Boot für bis zu 5 Gäste. Zu den Standardleistungen unserer Touren gehören laut Leistungsliste das private Speedboat mit Kapitän sowie Zeit zum Schnorcheln, Schwimmen und Entspannen. Bei den meisten Inseltouren kommen Wasser, Softdrinks und eine Auswahl vorbereiteter Früchte hinzu; Schnorchelausrüstung ist kostenlos und wird bei der Buchung angekreuzt. Ob und in welcher Höhe an Ihrem Ziel eine Eintrittsgebühr anfällt, erfahren Sie bei der Buchung.",
-            "Eine Auswahl, jeweils ab-Preis pro Boot und Dauer laut Tourenliste:",
+            "Alle Preise gelten pro Boot für bis zu 12 Gäste und sind Endpreise. Enthalten sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks und frisches Obst sowie Schnorchelausrüstung und Schwimmwesten. Ob und in welcher Höhe an Ihrem Ziel eine Eintrittsgebühr anfällt, erfahren Sie bei der Buchung.",
+            "Alle Ganztagestouren laufen von 09:00 bis 17:00 Uhr ab Ao Nang. Unsere Touren im Überblick, jeweils Preis pro Boot:",
           ],
           en: [
-            "All prices apply per boat for up to 5 guests. According to the inclusion list, the standard services of our tours are the private speedboat with captain and time to snorkel, swim and relax. Most island tours add water, soft drinks and a selection of prepared fruit; snorkel gear is free and ticked when booking. Whether and how much of an entrance fee applies at your destination, you will learn when booking.",
-            "A selection, each from-price per boat and duration as listed:",
+            "All prices apply per boat for up to 12 guests and are final prices. According to the inclusion list, they cover the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks and fresh fruit, plus snorkel gear and life jackets. Whether and how much of an entrance fee applies at your destination, you will learn when booking.",
+            "All full-day trips run from 9 am to 5 pm from Ao Nang. Our tours at a glance, each price per boat:",
           ],
         },
         list: {
           de: [
-            "Railay Escape: ab 11.500 THB, 4 Std., flexible Startzeit",
-            "Family Sandbars: ab 15.500 THB, 6 Std., ab 09:00",
-            "Sunset Dinner: ab 16.500 THB, 4 Std., ab 15:30 (Dinner an Bord)",
-            "4-Islands VIP & Sunset Special: ab 18.500 THB, 6 Std., ab 13:00",
-            "Hong Lagoons: ab 21.500 THB, 7 Std., ab 08:00",
-            "James Bond Bay: ab 24.000 THB, 8 Std., ab 08:00",
-            "Phang Nga Uncharted: ab 26.000 THB, 8,5 Std., ab 08:00",
-            "Phi Phi Early Bird: ab 28.500 THB, 8 Std., ab 07:00",
-            "Koh Rok Safari: ab 32.000 THB, 9 Std., ab 07:30 (Thai-Lunch an Bord inklusive)",
+            "4 Islands Sunset Tour: 8.400 THB, 3 Std., 17:00–20:00",
+            "4 Islands Tour: 16.800 THB, ganztags",
+            "Hong Island Tour: 20.400 THB, ganztags",
+            "Phi Phi Island Tour: 22.800 THB, ganztags",
+            "Kombi 4 Islands + Hong Island: 24.000 THB, ganztags",
+            "Kombi 4 Islands + Phi Phi: 26.400 THB, ganztags",
+            "Kombi Phi Phi + Hong Island: 33.600 THB, ganztags",
+            "Kombi James Bond Island + Hong Island: 33.600 THB, ganztags",
+            "Koh Rok + Koh Ha: 46.800 THB, ganztags (nur 16. November bis 15. Mai)",
           ],
           en: [
-            "Railay Escape: from 11,500 THB, 4 hrs, flexible start",
-            "Family Sandbars: from 15,500 THB, 6 hrs, from 9 am",
-            "Sunset Dinner: from 16,500 THB, 4 hrs, from 3:30 pm (dinner on board)",
-            "4-Islands VIP & Sunset Special: from 18,500 THB, 6 hrs, from 1 pm",
-            "Hong Lagoons: from 21,500 THB, 7 hrs, from 8 am",
-            "James Bond Bay: from 24,000 THB, 8 hrs, from 8 am",
-            "Phang Nga Uncharted: from 26,000 THB, 8.5 hrs, from 8 am",
-            "Phi Phi Early Bird: from 28,500 THB, 8 hrs, from 7 am",
-            "Koh Rok Safari: from 32,000 THB, 9 hrs, from 7:30 am (Thai lunch on board included)",
+            "4 Islands Sunset Tour: 8,400 THB, 3 hrs, 5 pm–8 pm",
+            "4 Islands Tour: 16,800 THB, full day",
+            "Hong Island Tour: 20,400 THB, full day",
+            "Phi Phi Island Tour: 22,800 THB, full day",
+            "Combo 4 Islands + Hong Island: 24,000 THB, full day",
+            "Combo 4 Islands + Phi Phi: 26,400 THB, full day",
+            "Combo Phi Phi + Hong Island: 33,600 THB, full day",
+            "Combo James Bond Island + Hong Island: 33,600 THB, full day",
+            "Koh Rok + Koh Ha: 46,800 THB, full day (16 November to 15 May only)",
           ],
         },
         tip: {
-          de: "Wenn Sie Ihre Wunschroute selbst zusammenstellen, hilft der Tourkonfigurator beim Buchen. Als Richtpreise gelten dort ab 11.000 THB für einen Halbtag (4 Std.), ab 14.000 THB für Sunset (5 Std.), ab 19.000 THB ganztags (8 Std.) und ab 24.000 THB für die Expedition (10 Std.); für mittlere Ziele kommen 1.500 THB, für weite Ziele 4.000 THB Zuschlag dazu. Das endgültige Angebot bestätigen wir Ihnen individuell.",
-          en: "If you want to build your own route, the tour builder helps when booking. Guide prices there start from 11,000 THB for a half day (4 hrs), 14,000 THB for sunset (5 hrs), 19,000 THB for a full day (8 hrs) and 24,000 THB for the expedition (10 hrs); a surcharge of 1,500 THB applies for mid-distance and 4,000 THB for far destinations. We confirm the final quote individually.",
+          de: "Die einzige Zusatzoption ist die Sunset-Verlängerung: Jede Ganztagestour lässt sich für 4.800 THB pro Boot bis 19:00 Uhr verlängern, damit Sie den Sonnenuntergang auf dem Wasser erleben.",
+          en: "The only extra is the sunset extension: any full-day trip can be extended to 7 pm for 4,800 THB per boat so you see the sunset on the water.",
         },
       },
       {
@@ -180,26 +180,26 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Teilen Sie den Preis pro Boot durch die Zahl der Gäste – so bekommen Sie einen ehrlichen Pro-Kopf-Wert. Beispiele mit unseren ab-Preisen: Die Hong Lagoons (ab 21.500 THB) ergeben bei 5 Gästen rechnerisch 4.300 THB pro Person, bei 4 Gästen 5.375 THB, bei 2 Gästen 10.750 THB. Die 4-Islands VIP & Sunset Special (ab 18.500 THB) liegen bei 5 Gästen bei 3.700 THB pro Person. Der Railay Escape (ab 11.500 THB) kommt bei 5 Gästen auf 2.300 THB pro Person.",
-            "Zu zweit ist eine private Charter pro Kopf klar teurer als ein Platz auf einem Sammelboot. Der Preis kauft dann etwas anderes: einen eigenen Zeitplan, leere Buchten statt Gedränge, Ruhe für besondere Anlässe und kein Warten auf andere Gäste. Ob das den Aufpreis wert ist, ist eine ehrliche persönliche Entscheidung – für Flitterwochen, Jubiläen oder Fotofans oft ja, für ein knappes Budget nicht.",
-            "Ab drei bis fünf Gästen, etwa Familien oder Freundesgruppen, verschiebt sich die Rechnung deutlich: Das Boot ist für alle voll nutzbar, und der Pro-Kopf-Wert liegt näher an dem, was Sie auf Sammeltouren zahlen würden, während Sie weit mehr Zeit an den Stopps haben. Vergleichen Sie dabei bitte immer die Leistungen, nicht nur die Zahl.",
+            "Teilen Sie den Preis pro Boot durch die Zahl der Gäste – so bekommen Sie einen ehrlichen Pro-Kopf-Wert. Beispiele mit unseren Preisen: Die 4 Islands Tour (16.800 THB) ergibt bei 12 Gästen rechnerisch 1.400 THB pro Person, bei 8 Gästen 2.100 THB, bei 4 Gästen 4.200 THB und zu zweit 8.400 THB. Die Hong Island Tour (20.400 THB) liegt bei 12 Gästen bei 1.700 THB pro Person, bei 6 Gästen bei 3.400 THB. Die 4 Islands Sunset Tour (8.400 THB) kostet zu zweit 4.200 THB pro Person.",
+            "Zu zweit ist eine private Charter pro Kopf klar teurer als ein Platz auf einem Sammelboot. Der Preis kauft dann etwas anderes: ein eigenes Boot, Ruhe für besondere Anlässe und kein Warten auf andere Gäste. Ob das den Aufpreis wert ist, ist eine ehrliche persönliche Entscheidung – für Flitterwochen, Jubiläen oder Fotofans oft ja, für ein knappes Budget nicht.",
+            "Ab etwa sechs Gästen, etwa Familien, zwei befreundete Paare mit Kindern oder Freundesgruppen, verschiebt sich die Rechnung deutlich: Das Boot ist für alle voll nutzbar, und der Pro-Kopf-Wert liegt näher an dem, was Sie auf Sammeltouren zahlen würden, während Sie das Boot mit niemandem teilen. Vergleichen Sie dabei bitte immer die Leistungen, nicht nur die Zahl.",
           ],
           en: [
-            "Divide the price per boat by the number of guests to get an honest per-head figure. Examples using our from-prices: Hong Lagoons (from 21,500 THB) works out at 4,300 THB per person with 5 guests, 5,375 THB with 4 guests and 10,750 THB with 2 guests. The 4-Islands VIP & Sunset Special (from 18,500 THB) is 3,700 THB per person with 5 guests. The Railay Escape (from 11,500 THB) comes to 2,300 THB per person with 5 guests.",
-            "For two people a private charter is clearly more expensive per head than a seat on a shared boat. The price then buys something different: your own schedule, empty bays instead of crowds, calm for special occasions and no waiting for other guests. Whether that is worth the premium is an honest personal decision – often yes for honeymoons, anniversaries or photo fans, no for a tight budget.",
-            "From three to five guests, for example families or groups of friends, the calculation shifts considerably: the boat is fully used by everyone and the per-head value comes closer to what you would pay on shared tours, while you get far more time at each stop. Always compare inclusions, not just the number.",
+            "Divide the price per boat by the number of guests to get an honest per-head figure. Examples using our prices: the 4 Islands Tour (16,800 THB) works out at 1,400 THB per person with 12 guests, 2,100 THB with 8 guests, 4,200 THB with 4 guests and 8,400 THB for two. The Hong Island Tour (20,400 THB) is 1,700 THB per person with 12 guests and 3,400 THB with 6. The 4 Islands Sunset Tour (8,400 THB) comes to 4,200 THB per person for two.",
+            "For two people a private charter is clearly more expensive per head than a seat on a shared boat. The price then buys something different: your own boat, calm for special occasions and no waiting for other guests. Whether that is worth the premium is an honest personal decision – often yes for honeymoons, anniversaries or photo fans, no for a tight budget.",
+            "From about six guests – families, two couples with children or groups of friends – the calculation shifts considerably: the boat is fully used by everyone and the per-head value comes closer to what you would pay on shared tours, while you share the boat with no one. Always compare inclusions, not just the number.",
           ],
         },
         list: {
           de: [
-            "Gruppe von 4–5: Privatcharter lohnt sich meist am deutlichsten",
-            "Paare: eher bei besonderen Anlässen oder wenn Ruhe und Fotos im Vordergrund stehen",
-            "Familien mit Kindern: eigener Zeitplan und Schatten sind ein echter Vorteil",
+            "Gruppe ab 6 bis 12: Privatcharter lohnt sich meist am deutlichsten",
+            "Paare: eher bei besonderen Anlässen oder als kurze Sunset Tour",
+            "Familien mit Kindern: eigenes Boot, Schatten und Platz an Deck sind ein echter Vorteil",
           ],
           en: [
-            "Group of 4–5: a private charter usually pays off most clearly",
-            "Couples: more for special occasions or when calm and photos matter most",
-            "Families with children: your own schedule and shade are a real advantage",
+            "Groups of 6 to 12: a private charter usually pays off most clearly",
+            "Couples: more for special occasions or as the short sunset tour",
+            "Families with children: your own boat, shade and deck space are a real advantage",
           ],
         },
       },
@@ -210,14 +210,14 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die Nachfrage ist nicht das ganze Jahr gleich. In der Hochsaison – in der Regel von November bis April – sind gute Boote und beliebte Abfahrtszeiten früher vergeben. In der Nebensaison sind Wetter und Seegang wechselhafter, dafür ist es leerer. Mehr dazu in unserem Artikel zur besten Reisezeit für Krabi.",
-            "Wie früh sollten Sie anfragen? Je nach Saison und Wunschtermin reicht in ruhigen Wochen oft ein kurzer Vorlauf, zu Feiertagen und in der Hochsaison empfehlen wir deutlich früher. Bei uns erfolgt die Anfrage unverbindlich, die Antwort kommt meist innerhalb von 30 Minuten; ein Zeitfenster ist erst nach unserer Bestätigung reserviert.",
-            "Verhandeln ist am Strand von Ao Nang verbreitet, bei einer Privatcharter aber nur begrenzt sinnvoll. Der Preis hängt an echten Kosten wie Treibstoff, Crew und Nationalpark, und ein sehr niedriger Preis spart meist an Sicherheit oder Leistungen. Sinnvoller ist es, über den Umfang zu sprechen: Dauer, Zahl der Stopps und enthaltene Extras.",
+            "Die Nachfrage ist nicht das ganze Jahr gleich. In der Hochsaison – in der Regel von November bis April – sind gute Boote und beliebte Termine früher vergeben. In der Nebensaison sind Wetter und Seegang wechselhafter, dafür ist es leerer. Mehr dazu in unserem Artikel zur besten Reisezeit für Krabi.",
+            "Wie früh sollten Sie anfragen? Je nach Saison und Wunschtermin reicht in ruhigen Wochen oft ein kurzer Vorlauf, zu Feiertagen und in der Hochsaison empfehlen wir deutlich früher. Bei uns erfolgt die Anfrage unverbindlich, die Antwort kommt meist innerhalb von 30 Minuten; ein Termin ist erst nach unserer Bestätigung reserviert.",
+            "Verhandeln ist am Strand von Ao Nang verbreitet, bei einer Privatcharter aber nur begrenzt sinnvoll. Der Preis hängt an echten Kosten wie Treibstoff, Crew und Wartung, und ein sehr niedriger Preis spart meist an Sicherheit oder Leistungen. Sinnvoller ist es, die passende Tour zu wählen: Eine kurze Sunset Tour kostet deutlich weniger als ein Ganztag mit zwei Inselgruppen.",
           ],
           en: [
-            "Demand is not the same all year. In high season – usually from November to April – good boats and popular departure times are taken earlier. In low season weather and sea state are more changeable, but it is quieter. More in our article on the best time to visit Krabi.",
-            "How early should you ask? Depending on season and date, a short lead time is often enough in quiet weeks, while around holidays and in high season we recommend booking much earlier. With us the enquiry is non-binding, the reply usually comes within 30 minutes, and a slot is only reserved once we confirm it.",
-            "Haggling is common on the beach in Ao Nang, but only of limited use for a private charter. The price rests on real costs such as fuel, crew and national park, and a very low price usually saves on safety or inclusions. It makes more sense to talk about scope: duration, number of stops and included extras.",
+            "Demand is not the same all year. In high season – usually from November to April – good boats and popular dates are taken earlier. In low season weather and sea state are more changeable, but it is quieter. More in our article on the best time to visit Krabi.",
+            "How early should you ask? Depending on season and date, a short lead time is often enough in quiet weeks, while around holidays and in high season we recommend booking much earlier. With us the enquiry is non-binding, the reply usually comes within 30 minutes, and a date is only reserved once we confirm it.",
+            "Haggling is common on the beach in Ao Nang, but only of limited use for a private charter. The price rests on real costs such as fuel, crew and maintenance, and a very low price usually saves on safety or inclusions. It makes more sense to pick the right tour: a short sunset tour costs far less than a full day with two island groups.",
           ],
         },
       },
@@ -237,7 +237,7 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         list: {
           de: [
             "Gilt der Preis pro Boot oder pro Person – und wie viele Gäste dürfen höchstens mit?",
-            "Wie viele Motoren hat das Boot, gibt es Marine-Funk? (Unser Boot: zwei Motoren, Marine-Funk, Erste-Hilfe-Ausrüstung)",
+            "Welche Sicherheitsausrüstung ist an Bord, etwa Funk und Erste-Hilfe-Set?",
             "Gibt es Rettungswesten in passenden Größen, auch für Kinder?",
             "Ist der Anbieter als Tourveranstalter registriert, und ist der Kapitän erfahren?",
             "Was passiert bei schlechtem Wetter: Verschiebung, Ersatzroute, Rückerstattung?",
@@ -247,31 +247,13 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           ],
           en: [
             "Is the price per boat or per person – and what is the maximum number of guests?",
-            "How many engines does the boat have, is there a marine radio? (Our boat: two engines, marine radio, first-aid kit)",
+            "Which safety equipment is on board, such as a radio and first-aid kit?",
             "Are there life jackets in suitable sizes, including for children?",
             "Is the operator registered as a tour operator, and is the captain experienced?",
             "What happens in bad weather: rescheduling, alternative route, refund?",
             "Are national park fees, food, drinks, snorkel gear, fuel and transfer included?",
             "How long is the actual time at the stops, not just the total duration?",
             "Is there a written confirmation with all inclusions?",
-          ],
-        },
-      },
-      {
-        h2: {
-          de: "Zusatzoptionen: Catering, Getränke und 4K-Drohnenpaket",
-          en: "Optional extras: catering, drinks and the 4K drone package",
-        },
-        body: {
-          de: [
-            "Alles Weitere ist optional und wird bei der Buchung gewählt. Die Verpflegung an Bord kostet 500 THB pro Person und umfasst zwei Mahlzeiten mit typisch thailändischen Speisen (nicht an Bord gekocht) plus Getränke (Wasser, Cola, Cola Zero). Wer mehr möchte, kann aus weiteren Optionen wählen, etwa eine Obst- und Snackplatte (350 THB p. P.) oder ein Gourmet-Strandpicknick (1.200 THB p. P.). Einige Touren enthalten bereits eine Mahlzeit, dort entfällt der Aufpreis.",
-            "Das 4K-Drohnenpaket kostet 4.500 THB pro Boot: Pilot, Reel und 40 Luftbilder, Lieferung am selben Abend. Es ist kostenpflichtig und kein Bestandteil der Standardtour. Dazu gibt es einen Angelstopp mit Ausrüstung (1.500 THB pro Boot, eine Stunde Riff-Angeln während der Inseltour).",
-            "Planen Sie diese Posten gleich in Ihre Rechnung ein: Für eine Gruppe von vier Personen kommen allein durch das Catering 2.000 THB zusammen, mit Drohnenpaket 6.500 THB. So wissen Sie vorab, was der Tag wirklich kostet – und der Vergleich mit anderen Anbietern wird fair.",
-          ],
-          en: [
-            "Everything else is optional and chosen when booking. Catering on board costs 500 THB per person and covers two meals of typical Thai dishes (not cooked on board) plus drinks (water, Coke, Coke Zero). If you want more, you can choose further options such as a fruit and snack platter (350 THB p.p.) or a gourmet beach picnic (1,200 THB p.p.). Some tours already include a meal, in which case the surcharge does not apply.",
-            "The 4K drone package costs 4,500 THB per boat: pilot, reel and 40 aerial photos, delivered the same evening. It is chargeable and not part of the standard tour. There is also a fishing stop with gear (1,500 THB per boat, one hour of reef fishing during the island tour).",
-            "Build these items into your calculation right away: for a group of four, catering alone adds 2,000 THB, and 6,500 THB with the drone package. That way you know in advance what the day really costs – and the comparison with other operators becomes fair.",
           ],
         },
       },
@@ -283,14 +265,14 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "How much does a private boat tour in Krabi cost?",
         },
         a: {
-          de: "Das hängt von Bootsklasse, Dauer und Leistungen ab. Bei uns liegen die Preise pro Boot für maximal 5 Gäste zwischen ab 11.500 THB (Railay Escape, 4 Std.) und ab 32.000 THB (Koh Rok Safari, 9 Std.). Preise anderer Anbieter schwanken stark nach Saison und Boot; vergleichen Sie immer die Gesamtleistungen.",
-          en: "It depends on boat class, duration and inclusions. With us, prices per boat for a maximum of 5 guests range from 11,500 THB (Railay Escape, 4 hrs) to 32,000 THB (Koh Rok Safari, 9 hrs). Other operators’ prices vary widely by season and boat; always compare the total inclusions.",
+          de: "Das hängt von Bootsklasse, Dauer und Leistungen ab. Bei uns kostet der private Katamaran pro Boot für bis zu 12 Gäste zwischen 8.400 THB (4 Islands Sunset Tour, 3 Std.) und 46.800 THB (Koh Rok + Koh Ha, ganztags); die 4 Islands Tour liegt bei 16.800 THB. Preise anderer Anbieter schwanken stark nach Saison und Boot; vergleichen Sie immer die Gesamtleistungen.",
+          en: "It depends on boat class, duration and inclusions. With us the private catamaran costs between 8,400 THB (4 Islands Sunset Tour, 3 hrs) and 46,800 THB (Koh Rok + Koh Ha, full day) per boat for up to 12 guests; the 4 Islands Tour is 16,800 THB. Other operators’ prices vary widely by season and boat; always compare the total inclusions.",
         },
       },
       {
         q: {
-          de: "Ist eine private Longtail-Tour günstiger als ein Speedboot?",
-          en: "Is a private longtail cheaper than a speedboat in Krabi?",
+          de: "Ist eine private Longtail-Tour günstiger als ein Speedboot oder Katamaran?",
+          en: "Is a private longtail cheaper than a speedboat or catamaran in Krabi?",
         },
         a: {
           de: "In der Regel ja: Ein Longtail ist meist die günstigere Variante für ein eigenes Boot. Dafür ist er langsamer, offener und lauter, und weite Ziele sind damit kaum an einem Tag machbar. Was das konkret bedeutet, erklärt unser Vergleich Longtail oder Speedboot.",
@@ -303,8 +285,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "Is the Krabi private boat price per person or per boat?",
         },
         a: {
-          de: "Bei einer privaten Charter gilt der Preis pro Boot. Bei uns ist das für bis zu 5 Gäste, unabhängig davon, ob zwei oder fünf Personen mitfahren. Klären Sie das bei jedem Anbieter ausdrücklich, weil Sammeltouren pro Person abrechnen.",
-          en: "On a private charter the price is per boat. With us it covers up to 5 guests, regardless of whether two or five people come along. Clarify this with every operator explicitly because shared tours are priced per person.",
+          de: "Bei einer privaten Charter gilt der Preis pro Boot. Bei uns ist das für bis zu 12 Gäste, unabhängig davon, ob zwei oder zwölf Personen mitfahren. Klären Sie das bei jedem Anbieter ausdrücklich, weil Sammeltouren pro Person abrechnen.",
+          en: "On a private charter the price is per boat. With us it covers up to 12 guests, regardless of whether two or twelve people come along. Clarify this with every operator explicitly because shared tours are priced per person.",
         },
       },
       {
@@ -323,8 +305,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "Is a private boat worth it for two people?",
         },
         a: {
-          de: "Pro Kopf ist es teurer als eine Sammeltour. Sie bezahlen für Ruhe, einen eigenen Zeitplan und leere Buchten – oft sinnvoll bei Flitterwochen, Jubiläen oder wenn Fotos und Privatsphäre im Vordergrund stehen. Für ein knappes Budget ist eine Gruppentour die ehrlichere Wahl.",
-          en: "Per head it is more expensive than a shared tour. You pay for calm, your own schedule and empty bays – often worthwhile for honeymoons, anniversaries or when photos and privacy matter most. For a tight budget a group tour is the more honest choice.",
+          de: "Pro Kopf ist es teurer als eine Sammeltour. Sie bezahlen für Ruhe und ein Boot nur für sich – oft sinnvoll bei Flitterwochen, Jubiläen oder wenn Fotos und Privatsphäre im Vordergrund stehen. Für Paare ist die 4 Islands Sunset Tour (8.400 THB pro Boot) der günstigste Einstieg; für ein knappes Budget ist eine Gruppentour die ehrlichere Wahl.",
+          en: "Per head it is more expensive than a shared tour. You pay for calm and a boat to yourselves – often worthwhile for honeymoons, anniversaries or when photos and privacy matter most. For couples the 4 Islands Sunset Tour (8,400 THB per boat) is the cheapest way in; for a tight budget a group tour is the more honest choice.",
         },
       },
       {
@@ -345,7 +327,7 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       "avoid-crowds-krabi-timing",
       "best-time-to-visit-krabi",
     ],
-    tourIds: ["4islands-sunset", "hong-lagoons", "railay-escape"],
+    tourIds: ["4-islands", "4-islands-sunset", "hong-island"],
     image: IMG.boat,
   },
 
@@ -505,12 +487,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Ob und in welcher Höhe an Ihrem Ziel eine Eintrittsgebühr anfällt, erfahren Sie bei der Buchung. Sagen Sie uns in der Anfrage einfach, welche Route Sie interessiert, dann klären wir den Stand für Ihr Datum.",
-            "Alle Tourpreise gelten pro Boot für bis zu 5 Gäste, etwa Hong Lagoons ab 21.500 THB oder Koh Rok Safari ab 32.000 THB.",
+            "Alle Tourpreise gelten pro Boot für bis zu 12 Gäste, etwa die Hong Island Tour für 20.400 THB oder Koh Rok + Koh Ha für 46.800 THB.",
             "Praktisch: Weil unser Preis pro Boot gilt, bleibt die Rechnung übersichtlich. Sie vergleichen am Ende den Gesamtpreis Ihrer Gruppe, nicht Einzelposten.",
           ],
           en: [
             "Whether and how much of an entrance fee applies at your destination, you will learn when booking. Simply tell us in your enquiry which route interests you, and we will clarify the situation for your date.",
-            "All tour prices apply per boat for up to 5 guests, for example Hong Lagoons from 21,500 THB or Koh Rok Safari from 32,000 THB.",
+            "All tour prices apply per boat for up to 12 guests, for example the Hong Island Tour at 20,400 THB or Koh Rok + Koh Ha at 46,800 THB.",
             "In practice: because our price applies per boat, the calculation stays clear. You compare your group’s total price, not individual items.",
           ],
         },
@@ -558,12 +540,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           de: [
             "Nationalpark-Gebühren sind Teil des Schutzes dieser Gebiete: Sie sollen unter anderem Betrieb, Kontrolle und Pflege der Parks mittragen. Wie genau sie eingesetzt werden, entscheidet die Behörde. Sicher ist: Inseln wie die Hong-Lagune oder die Phang Nga Bucht bleiben nur schön, wenn Besucher sich rücksichtsvoll verhalten.",
             "Dazu gehören ein paar einfache Regeln. Lassen Sie keinen Müll zurück, auch keine kleinen Verpackungen. Berühren oder betreten Sie keine Korallen, benutzen Sie, wenn möglich, riffschonende Sonnencreme und füttern Sie keine Tiere. Halten Sie in Lagunen und Höhlen Abstand zu Felsen und Wasserlebewesen und beachten Sie die Anweisungen von Rangern und Ihrem Kapitän.",
-            "Eine private Charter mit kleiner Gruppe macht das einfacher: Bei maximal fünf Gästen ist der Eindruck auf eine Bucht geringer als bei einem Boot mit dutzenden Menschen, und wir können Zeitpunkte wählen, an denen weniger los ist. Weitere Hinweise finden Sie in unserer Packliste und Etikette für den Bootstag.",
+            "Eine private Charter macht das einfacher: Mit höchstens 12 Gästen ist der Eindruck auf eine Bucht geringer als bei einem Boot mit dutzenden Menschen, und der Kapitän kann die Reihenfolge der Stopps so legen, dass weniger los ist. Weitere Hinweise finden Sie in unserer Packliste und Etikette für den Bootstag.",
           ],
           en: [
             "National park fees are part of protecting these areas: among other things they are meant to help fund the running, monitoring and upkeep of the parks. How exactly they are used is for the authority to decide. What is certain: islands like the Hong lagoon or Phang Nga Bay stay beautiful only if visitors behave considerately.",
             "A few simple rules apply. Leave no rubbish behind, not even small wrappers. Do not touch or stand on corals, use reef-friendly sunscreen where possible and do not feed animals. In lagoons and caves keep your distance from rocks and marine life and follow the instructions of rangers and your captain.",
-            "A private charter with a small group makes this easier: with a maximum of five guests the impact on a bay is lower than with a boat carrying dozens of people, and we can choose times when it is quieter. You will find more tips in our packing list and etiquette guide for your boat day.",
+            "A private charter makes this easier: with no more than 12 guests the impact on a bay is lower than with a boat carrying dozens of people, and the captain can order the stops so you arrive when it is quieter. You will find more tips in our packing list and etiquette guide for your boat day.",
           ],
         },
       },
@@ -671,7 +653,7 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       "boat-day-packing-list-etiquette",
       "james-bond-island-phang-nga-bay",
     ],
-    tourIds: ["hong-lagoons", "phi-phi-early-bird", "james-bond-bay"],
+    tourIds: ["hong-island", "phi-phi", "james-bond-hong"],
     image: IMG.hong,
   },
 
@@ -679,7 +661,7 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
   {
     slug: "longtail-vs-speedboat-krabi",
     category: "pillar",
-    short: { de: "Longtail vs. Speedboot", en: "Longtail vs speedboat" },
+    short: { de: "Longtail, Speedboot, Katamaran", en: "Longtail vs speedboat vs catamaran" },
     primaryKeyword: "Longtail oder Speedboot Krabi",
     keywords: [
       "Longtail oder Speedboot Krabi",
@@ -688,32 +670,32 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       "Krabi Bootstour Longtail Speedboat Unterschied",
       "Longtail Boot Krabi laut nass",
       "schnellstes Boot Krabi Inseln",
-      "Krabi Boot Komfort Hardtop Kabine",
+      "Katamaran Krabi privat",
       "longtail vs speedboat Krabi",
       "Krabi longtail or speedboat which is better",
       "private longtail vs speedboat Krabi",
       "Krabi 4 islands speedboat or longtail",
-      "Krabi speedboat noise",
+      "Krabi private catamaran vs speedboat",
       "Krabi boat for seasickness",
       "Krabi longtail boat tours",
       "private longtail boat tour Ao Nang",
       "Krabi 4 islands tour by longtail boat",
     ],
     title: {
-      de: "Longtail oder Speedboot Krabi: Was passt zu Ihnen?",
-      en: "Krabi Longtail Boat Tour vs Speedboat: Which to Book?",
+      de: "Longtail, Speedboot oder Katamaran in Krabi?",
+      en: "Krabi Longtail vs Speedboat vs Catamaran: Which?",
     },
     metaDescription: {
-      de: "Longtail oder Speedboot in Krabi? Tempo, Lärm, Komfort, Seegang und Preis im Vergleich – und was eine private Charter für Ihren Tag verändert.",
-      en: "Longtail or speedboat in Krabi? Speed, noise, comfort, rough water and price compared – and what a private charter changes for your whole day out.",
+      de: "Longtail, Speedboot oder Katamaran in Krabi? Tempo, Lärm, Komfort, Seegang und Preis im Vergleich – und was eine private Charter für Ihren Tag verändert.",
+      en: "Longtail, speedboat or catamaran in Krabi? Speed, noise, comfort, rough water and price compared – and what a private charter changes for your day out.",
     },
     h1: {
-      de: "Longtail oder Speedboot in Krabi: der ehrliche Vergleich",
-      en: "Longtail or speedboat in Krabi: the honest comparison",
+      de: "Longtail, Speedboot oder Katamaran in Krabi: der ehrliche Vergleich",
+      en: "Longtail, speedboat or catamaran in Krabi: the honest comparison",
     },
     intro: {
-      de: "Longtail oder Speedboot in Krabi – diese Frage taucht bei fast jeder Planung auf, und die Antworten sind oft eher Werbung als Beratung. Tatsächlich haben beide Boote echte Stärken. Das Longtail ist ein Stück Thailand, günstig und kommt in flaches Wasser. Das Speedboot ist schneller, erreicht mehr Inseln an einem Tag und ist je nach Ausstattung deutlich komfortabler. Dieser Guide vergleicht beide ehrlich: Tempo, Lärm, Nässe, Komfort, Seegang, Reichweite und Preis. Dazu zeigen wir, warum die Gruppengröße an Bord oft wichtiger ist als der Bootstyp – und was unser eigenes Boot ausmacht. Er vertieft die Kurzantworten aus dem Abschnitt „Warum unser Speedboat statt Longtail-Boot?“ auf unserer Startseite.",
-      en: "Longtail or speedboat in Krabi – this question comes up in almost every plan, and the answers tend to be more advertising than advice. In fact both boats have real strengths. The longtail is a piece of Thailand, cheap and able to enter shallow water. The speedboat is faster, reaches more islands in a day and, depending on the equipment, is considerably more comfortable. This guide compares both honestly: speed, noise, spray, comfort, rough water, range and price. We also show why group size on board often matters more than the boat type – and what makes our own boat different. It deepens the short answers in the “Why our speedboat instead of a longtail boat?” section on our home page.",
+      de: "Longtail oder Speedboot in Krabi – diese Frage taucht bei fast jeder Planung auf, und die Antworten sind oft eher Werbung als Beratung. Tatsächlich haben beide Boote echte Stärken. Das Longtail ist ein Stück Thailand, günstig und kommt in flaches Wasser. Das Speedboot ist schneller, erreicht mehr Inseln an einem Tag und ist je nach Ausstattung deutlich komfortabler. Dieser Guide vergleicht beide ehrlich: Tempo, Lärm, Nässe, Komfort, Seegang, Reichweite und Preis. Dazu zeigen wir, warum die Gruppengröße an Bord oft wichtiger ist als der Bootstyp – und wo ein Katamaran wie unserer zwischen beiden steht.",
+      en: "Longtail or speedboat in Krabi – this question comes up in almost every plan, and the answers tend to be more advertising than advice. In fact both boats have real strengths. The longtail is a piece of Thailand, cheap and able to enter shallow water. The speedboat is faster, reaches more islands in a day and, depending on the equipment, is considerably more comfortable. This guide compares both honestly: speed, noise, spray, comfort, rough water, range and price. We also show why group size on board often matters more than the boat type – and where a catamaran like ours fits between the two.",
     },
     sections: [
       {
@@ -733,16 +715,16 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           de: [
             "Knappes Budget, kurze Strecke, Lust auf Atmosphäre: Longtail, am besten privat gemietet",
             "Weite Ziele wie Phi Phi, Koh Rok oder Phang Nga an einem Tag: Speedboot",
-            "Paare mit Fokus auf Ruhe, Foto und Sunset: Speedboot als Privatcharter",
-            "Familien mit kleinen Kindern: Boot mit Schatten, Platz und ruhigem Sitz, meist Speedboot-Charter",
+            "Paare mit Fokus auf Ruhe, Foto und Sunset: privates Boot, etwa ein Katamaran",
+            "Familien und Gruppen bis 12 Personen: Boot mit Schatten, viel Deckfläche und ruhiger Lage – ein privater Katamaran",
             "Fans von flachen, versteckten Buchten: Longtail kann Vorteile haben",
             "Wenn Sie leicht seekrank werden: kein pauschaler Sieger, siehe eigener Abschnitt",
           ],
           en: [
             "Tight budget, short distance, appetite for atmosphere: longtail, ideally rented privately",
             "Distant destinations such as Phi Phi, Koh Rok or Phang Nga in a single day: speedboat",
-            "Couples focused on calm, photos and sunset: speedboat as a private charter",
-            "Families with small children: a boat with shade, space and calm seating, mostly a speedboat charter",
+            "Couples focused on calm, photos and sunset: a private boat such as a catamaran",
+            "Families and groups of up to 12: a boat with shade, plenty of deck space and a steady ride – a private catamaran",
             "Fans of shallow, hidden coves: a longtail can have advantages",
             "If you get seasick easily: no blanket winner, see the separate section",
           ],
@@ -781,12 +763,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           de: [
             "Ein Speedboot ist ein Außenborder-Boot mit mehreren Motoren, gebaut für Tempo. Stärken: Es ist deutlich schneller als ein Longtail, erreicht entferntere Inseln in überschaubarer Zeit und lässt mehr Stunden für Stopps. Moderne Viertakt-Außenborder sind leiser und sauberer als offene Dieselmotoren, und ein höherer Rumpf bringt weniger Spritzwasser an Bord.",
             "Grenzen: Bei Seegang muss ein Speedboot die Geschwindigkeit anpassen, und bei Wellen kann die Fahrt härter werden. Auf vielen Sammeltouren sitzen 30 bis 40 Personen an Bord, die Stopps sind eng getaktet, und die Buchten füllen sich zur gleichen Zeit – das beschreiben wir als eigene Beobachtung und nicht als Statistik. Der Preis pro Boot liegt in der Regel über dem eines Longtails.",
-            "Wichtig: „Speedboot“ ist ein weiter Begriff. Ein volles Gruppenboot und ein privates Hardtop-Kabinenboot haben außer dem Motor wenig gemeinsam. Prüfen Sie deshalb Ausstattung, Platz und Gruppengröße, nicht nur den Namen.",
+            "Wichtig: „Speedboot“ ist ein weiter Begriff. Ein volles Gruppenboot und ein privat gechartertes Boot haben außer dem Motor wenig gemeinsam. Prüfen Sie deshalb Ausstattung, Platz und Gruppengröße, nicht nur den Namen.",
           ],
           en: [
             "A speedboat is an outboard boat with several engines, built for speed. Strengths: it is much faster than a longtail, reaches more distant islands in reasonable time and leaves more hours for stops. Modern four-stroke outboards are quieter and cleaner than open diesel engines, and a higher hull brings less spray on board.",
             "Limits: in rough water a speedboat must reduce speed, and in waves the ride can become harder. On many shared tours 30 to 40 people are on board, stops are tightly timed and the bays fill up at the same time – we describe this as our own observation, not as a statistic. The price per boat is usually higher than for a longtail.",
-            "Important: “speedboat” is a broad term. A full group boat and a private hardtop cabin boat share little besides the engine. So check equipment, space and group size, not just the name.",
+            "Important: “speedboat” is a broad term. A full group boat and a privately chartered boat share little besides the engine. So check equipment, space and group size, not just the name.",
           ],
         },
       },
@@ -798,65 +780,65 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Die meisten Enttäuschungen auf Bootstouren entstehen nicht durch den Bootstyp, sondern durch die Gruppe: ein fester Zeitplan, viele Gäste, volle Buchten und kaum Zeit am Wasser. Das gilt für ein Longtail mit Sammelbus genauso wie für ein überfülltes Speedboot.",
-            "Ein privates Longtail kann sich deshalb besser anfühlen als ein Gruppen-Speedboot – es gehört Ihnen, Sie bestimmen das Tempo. Umgekehrt ist ein privates Speedboot meist die ruhigste Variante, weil Sie Route, Startzeit und Dauer selbst steuern und gegen den Strom fahren können: früher los, später raus, andere Buchten.",
+            "Ein privates Longtail kann sich deshalb besser anfühlen als ein Gruppen-Speedboot – es gehört Ihnen, Sie bestimmen das Tempo. Umgekehrt ist ein privates Speedboot oder ein privater Katamaran meist die ruhigste Variante, weil Sie das Boot mit niemandem teilen und Tempo und Aufenthaltsdauer an den Stopps mit dem Kapitän abstimmen.",
             "Wer die Entscheidung klären will, stellt sich zuerst die Frage privat oder Gruppe und erst danach Longtail oder Speedboot. Zu den Kosten privater Touren lesen Sie unseren Kostenguide für private Bootstouren in Krabi.",
           ],
           en: [
             "Most disappointments on boat tours do not come from the boat type but from the group: a fixed schedule, many guests, crowded bays and hardly any time in the water. This is as true for a longtail with a shuttle bus as for a packed speedboat.",
-            "A private longtail can therefore feel better than a group speedboat – it belongs to you, you set the pace. Conversely a private speedboat is usually the calmest option because you control route, start time and duration and can go against the flow: out earlier, back later, different bays.",
+            "A private longtail can therefore feel better than a group speedboat – it belongs to you, you set the pace. Conversely a private speedboat or private catamaran is usually the calmest option because you share the boat with no one and agree the pace and time at each stop with the captain.",
             "To settle the decision, first ask private or group, and only then longtail or speedboat. For the costs of private tours read our cost guide for private boat tours in Krabi.",
           ],
         },
       },
       {
         h2: {
-          de: "Unser Boot: Hardtop-Kabinenboot mit 2×300 PS, max. 5 Gäste",
-          en: "Our boat: hardtop cabin boat with 2×300 hp, max. 5 guests",
+          de: "Die dritte Option: privater Power-Katamaran für bis zu 12 Gäste",
+          en: "The third option: a private power catamaran for up to 12 guests",
         },
         body: {
           de: [
-            "Unser Boot ist ein weißes Hardtop-Kabinenboot mit zwei 300-PS-Viertaktmotoren. Es gibt eine Sitzbank und bequeme Bootssessel, ein Heck-Cockpit und Schatten durch die Hardtop-Kabine. Es dürfen maximal 5 Gäste an Bord. Wir fahren privat: Ihr Boot, Ihr Kapitän, Ihr Zeitplan.",
-            "An Bord sind außerdem Rettungswesten in Erwachsenen- und Kindergrößen, Erste-Hilfe-Ausrüstung und Marine-Funk. Dank zwei Motoren haben wir eine Reserve an Bord. Die Standardtouren enthalten Zeit zum Schnorcheln, Schwimmen und Entspannen; Schnorchelausrüstung ist kostenlos und wird bei der Buchung angekreuzt.",
-            "Für Sie heißt das konkret: Sie können sich im Schatten unterhalten, ohne zu schreien, Ihre Sachen liegen trockener als auf einem tief liegenden Boot, und weite Ziele wie Phi Phi oder die Phang Nga Bucht sind an einem Tag möglich. Das ersetzt nicht jede Stärke eines Longtails – aber es macht den Tag ruhiger und gibt Ihnen mehr Zeit an den Stopps.",
+            "Wir selbst fahren weder Longtail noch Speedboot, sondern einen weißen Power-Katamaran. Ein Katamaran hat zwei Rümpfe und liegt dadurch breiter und ruhiger im Wasser als ein schmales Boot. Das Deck bietet viel Platz zum Sitzen, Liegen und für den Einstieg ins Wasser. Wir fahren privat für bis zu 12 Gäste, mit einem Preis pro Boot.",
+            "Im Preis enthalten sind der Kapitän, Trinkwasser, Softdrinks und frisches Obst sowie Schnorchelausrüstung und Schwimmwesten. Die Ganztagestouren laufen von 09:00 bis 17:00 Uhr ab Ao Nang und reichen von den 4 Islands über Hong Island bis Phi Phi, James Bond Island und Koh Rok.",
+            "Für Sie heißt das konkret: viel Platz an Deck, auch für größere Familien oder Freundesgruppen, eine ruhigere Lage im Wasser als auf einem schmalen Boot, und weite Ziele wie Phi Phi oder die Phang Nga Bucht sind an einem Tag möglich. Ein Katamaran ersetzt nicht jede Stärke eines Longtails – er kommt etwa nicht ganz so dicht an flache Strände –, aber er macht den Tag ruhiger.",
           ],
           en: [
-            "Our boat is a white hardtop cabin boat with two 300 hp four-stroke engines. It has a bench seat and comfortable boat chairs, a rear cockpit and shade from the hardtop cabin. A maximum of 5 guests are allowed on board. We run privately: your boat, your captain, your schedule.",
-            "On board there are also life jackets in adult and children’s sizes, a first-aid kit and a marine radio. Thanks to two engines we have a backup on board. The standard tours include time to snorkel, swim and relax; snorkel gear is free and ticked when booking.",
-            "In concrete terms: you can talk in the shade without shouting, your belongings stay drier than on a low-lying boat, and distant destinations such as Phi Phi or Phang Nga Bay are possible in a single day. It does not replace every strength of a longtail – but it makes the day calmer and gives you more time at the stops.",
+            "We ourselves run neither a longtail nor a speedboat but a white power catamaran. A catamaran has two hulls, so it sits wider and steadier in the water than a narrow boat. The deck offers plenty of room for sitting, lounging and getting into the water. We run privately for up to 12 guests, at a price per boat.",
+            "The price includes the captain, drinking water, soft drinks and fresh fruit, plus snorkel gear and life jackets. Full-day trips run from 9 am to 5 pm from Ao Nang and range from the 4 Islands and Hong Island to Phi Phi, James Bond Island and Koh Rok.",
+            "In concrete terms: plenty of deck space, even for larger families or groups of friends, a steadier ride than on a narrow boat, and distant destinations such as Phi Phi or Phang Nga Bay are possible in a single day. A catamaran does not replace every strength of a longtail – it cannot get quite as close to shallow beaches, for example – but it makes the day calmer.",
           ],
         },
         tip: {
-          de: "Möchten Sie wissen, wie sich ein Tag an Bord im Vergleich anfühlt? Auf unserer Startseite gibt es unter „Longtail vs. Speedboat“ einen Zeitverlauf der beiden Tage.",
-          en: "Want to know how a day on board compares? On our home page, under “Longtail vs. speedboat”, there is a timeline of the two days.",
+          de: "Für Paare oder einen kurzen Abend gibt es die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für 8.400 THB pro Boot – die günstigste Art, den Katamaran kennenzulernen.",
+          en: "For couples or a short evening there is the 4 Islands Sunset Tour from 5 pm to 8 pm at 8,400 THB per boat – the most affordable way to try the catamaran.",
         },
       },
       {
         h2: {
-          de: "Reichweite: Was geht mit dem Longtail, was nur mit dem Speedboot?",
-          en: "Range: what works by longtail and what only by speedboat?",
+          de: "Reichweite: Was geht mit dem Longtail, was besser mit einem größeren Boot?",
+          en: "Range: what works by longtail and what is better on a larger boat?",
         },
         body: {
           de: [
             "Die Reichweite ist der praktisch wichtigste Unterschied. Mit dem Longtail erreichen Sie nahe Ziele gut: Railay und Phra Nang ab Ao Nang, und je nach Anbieter und Seegang die klassischen 4 Islands mit Poda, Chicken Island und Tup. Für diese Strecken ist ein Longtail eine echte Option.",
-            "Weite Ziele sind mit einem Longtail dagegen kaum an einem Tag sinnvoll. Phi Phi mit Maya Bay und Pileh Lagoon liegt rund 50 Minuten von Ao Nang entfernt (siehe unsere Tourplanung), die Hong-Inseln etwa 35 Minuten, die weit entfernten Ziele wie Koh Roi, Koh Kudu und Koh Nok rund eine Stunde, jeweils mit dem Speedboot. Mit einem langsameren Boot verlängern sich diese Fahrzeiten deutlich, und Ihre Zeit an den Stopps schrumpft.",
-            "Die Frage, ob man mit einem Longtail von Krabi aus nach Phi Phi kommt, beantworten wir vorsichtig: Es ist je nach Anbieter und Wetter teils möglich, aber in der Regel eine lange, offene Überfahrt, und die meisten Phi-Phi-Touren laufen mit dem Speedboot. Fragen Sie Ihren Anbieter nach der tatsächlichen Fahrzeit und dem Wetterplan.",
+            "Weite Ziele sind mit einem Longtail dagegen kaum an einem Tag sinnvoll. Phi Phi mit Maya Bay und Pileh Lagoon, die Hong-Inseln oder James Bond Island in der Phang Nga Bucht liegen so weit von Ao Nang entfernt, dass schon mit einem schnellen Boot ein spürbarer Teil des Tages auf die Fahrt entfällt. Mit einem langsamen Longtail verlängern sich diese Fahrzeiten deutlich, und Ihre Zeit an den Stopps schrumpft.",
+            "Die Frage, ob man mit einem Longtail von Krabi aus nach Phi Phi kommt, beantworten wir vorsichtig: Es ist je nach Anbieter und Wetter teils möglich, aber in der Regel eine lange, offene Überfahrt, und die meisten Phi-Phi-Touren laufen mit Speedbooten oder größeren Booten. Fragen Sie Ihren Anbieter nach der tatsächlichen Fahrzeit und dem Wetterplan.",
           ],
           en: [
             "Range is the practically most important difference. With a longtail you reach nearby destinations well: Railay and Phra Nang from Ao Nang and, depending on the operator and sea state, the classic 4 Islands with Poda, Chicken Island and Tup. For these distances a longtail is a real option.",
-            "Distant destinations, however, make little sense by longtail in one day. Phi Phi with Maya Bay and Pileh Lagoon is about 50 minutes from Ao Nang (per our tour planning), the Hong islands about 35 minutes, the far destinations such as Koh Roi, Koh Kudu and Koh Nok around one hour, each by speedboat. With a slower boat these travel times increase considerably and your time at the stops shrinks.",
-            "As to whether you can reach Phi Phi by longtail from Krabi, we answer cautiously: depending on operator and weather it is partly possible, but usually a long, open crossing, and most Phi Phi tours run by speedboat. Ask your operator about the actual travel time and the weather plan.",
+            "Distant destinations, however, make little sense by longtail in one day. Phi Phi with Maya Bay and Pileh Lagoon, the Hong islands or James Bond Island in Phang Nga Bay are far enough from Ao Nang that even on a fast boat a noticeable part of the day goes on the ride. On a slow longtail these travel times increase considerably and your time at the stops shrinks.",
+            "As to whether you can reach Phi Phi by longtail from Krabi, we answer cautiously: depending on operator and weather it is partly possible, but usually a long, open crossing, and most Phi Phi tours run on speedboats or larger boats. Ask your operator about the actual travel time and the weather plan.",
           ],
         },
         list: {
           de: [
             "Gut per Longtail: Railay, Phra Nang, Koh Poda, Chicken Island, Tup Sandbank",
-            "Besser per Speedboot: Hong-Inseln, Phi Phi, Koh Roi, Koh Kudu, Koh Nok",
-            "Ganztägige Kombis mit mehreren weiten Zielen: Speedboot",
+            "Besser per Speedboot oder Katamaran: Hong-Inseln, Phi Phi, James Bond Island, Koh Rok",
+            "Ganztägige Kombis mit mehreren weiten Zielen: Speedboot oder Katamaran",
           ],
           en: [
             "Good by longtail: Railay, Phra Nang, Koh Poda, Chicken Island, Tup Sandbank",
-            "Better by speedboat: Hong islands, Phi Phi, Koh Roi, Koh Kudu, Koh Nok",
-            "Full-day combinations with several distant destinations: speedboat",
+            "Better by speedboat or catamaran: Hong islands, Phi Phi, James Bond Island, Koh Rok",
+            "Full-day combinations with several distant destinations: speedboat or catamaran",
           ],
         },
       },
@@ -867,13 +849,13 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Beim Lärm ist ein offener Dieselmotor am langen Schaft in der Regel deutlich präsenter als ein moderner Außenborder; Unterhaltung während der Fahrt ist auf dem Longtail oft nur mit erhobener Stimme möglich. Bei Nässe gilt: Ein tief liegendes Boot nimmt bei Wellen eher Wasser auf, ein Boot mit höherem Rumpf und Kabine bleibt trockener – ganz trocken wird aber niemand auf dem Meer, zumal Sie ja zum Baden hier sind.",
-            "Beim Komfort zählen Sitz und Schatten. Holzbänke ohne Lehne sind auf Dauer anstrengend, besonders für Kinder und ältere Gäste. Ein Boot mit Sitzbank, bequemen Sesseln und Hardtop bietet mehr Auflagefläche für den Rücken und Schutz vor der Mittagssonne. Zur Ehrlichkeit gehört: Auch ein Speedboot ist nicht automatisch komfortabel, wenn 30 bis 40 Personen darauf sitzen.",
+            "Beim Lärm ist ein offener Dieselmotor am langen Schaft in der Regel deutlich präsenter als ein moderner Außenborder; Unterhaltung während der Fahrt ist auf dem Longtail oft nur mit erhobener Stimme möglich. Bei Nässe gilt: Ein tief liegendes Boot nimmt bei Wellen eher Wasser auf, ein Boot mit höherem Rumpf und Dach bleibt trockener – ganz trocken wird aber niemand auf dem Meer, zumal Sie ja zum Baden hier sind.",
+            "Beim Komfort zählen Sitz und Schatten. Holzbänke ohne Lehne sind auf Dauer anstrengend, besonders für Kinder und ältere Gäste. Ein Boot mit richtigen Sitzplätzen, Liegefläche und Dach bietet mehr Halt für den Rücken und Schutz vor der Mittagssonne. Zur Ehrlichkeit gehört: Auch ein Speedboot ist nicht automatisch komfortabel, wenn 30 bis 40 Personen darauf sitzen.",
             "Stärken des Longtails bleiben seine Atmosphäre und die Nähe zum Wasser. Wenn Sie genau das suchen, ist Nässe und Lärm für Sie vielleicht ein Teil des Erlebnisses – und das ist legitim.",
           ],
           en: [
-            "On noise, an open diesel engine on a long shaft is usually much more present than a modern outboard; conversation during the ride on a longtail is often only possible with a raised voice. On spray: a low-lying boat takes on water more readily in waves, a boat with a higher hull and cabin stays drier – but nobody stays completely dry at sea, especially as you are here to swim.",
-            "On comfort, seat and shade count. Wooden benches without backrest become tiring, especially for children and older guests. A boat with a bench seat, comfortable chairs and a hardtop offers more back support and protection from the midday sun. In fairness: a speedboat is not automatically comfortable either when 30 to 40 people sit on it.",
+            "On noise, an open diesel engine on a long shaft is usually much more present than a modern outboard; conversation during the ride on a longtail is often only possible with a raised voice. On spray: a low-lying boat takes on water more readily in waves, a boat with a higher hull and a roof stays drier – but nobody stays completely dry at sea, especially as you are here to swim.",
+            "On comfort, seat and shade count. Wooden benches without backrest become tiring, especially for children and older guests. A boat with proper seats, lounging space and a roof offers more back support and protection from the midday sun. In fairness: a speedboat is not automatically comfortable either when 30 to 40 people sit on it.",
             "The longtail’s strengths remain its atmosphere and closeness to the water. If that is what you are after, spray and noise may be part of the experience for you – and that is perfectly legitimate.",
           ],
         },
@@ -885,12 +867,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Eine pauschale Antwort wäre unseriös. Ein Speedboot ist kürzer unterwegs, was bei Seekrankheit hilft, und bei ruhigem Meer fährt es gleichmäßig. Bei Wellenschlag kann die Fahrt härter und stoßiger werden. Ein Longtail liegt tiefer, schaukelt eher und ist langsamer – man ist dadurch länger auf dem Wasser.",
+            "Eine pauschale Antwort wäre unseriös. Ein Speedboot ist kürzer unterwegs, was bei Seekrankheit hilft, und bei ruhigem Meer fährt es gleichmäßig. Bei Wellenschlag kann die Fahrt härter und stoßiger werden. Ein Longtail liegt tiefer, schaukelt eher und ist langsamer – man ist dadurch länger auf dem Wasser. Ein Katamaran liegt dank zwei Rümpfen breiter im Wasser und rollt in der Regel weniger als ein schmales Boot; ganz ohne Bewegung ist aber kein Boot.",
             "Was in der Praxis hilft, ist weniger der Bootstyp als die Vorbereitung: guter Sitzplatz in der Mitte des Bootes, Blick zum Horizont, leichte Mahlzeit, ausreichend trinken, frische Luft und – wenn Sie anfällig sind – ein vorher mit Arzt oder Apotheke abgestimmtes Mittel. Wir geben dazu keine medizinischen Versprechen ab.",
             "Die Saison wirkt stärker als das Boot: Von etwa November bis April sind Bedingungen in der Regel ruhiger, in der Regenzeit wechselhafter. Mehr dazu in unserem Artikel zur besten Reisezeit für Krabi. Ein seriöser Anbieter verschiebt oder ändert die Route, wenn die Bedingungen nicht passen.",
           ],
           en: [
-            "A blanket answer would be unprofessional. A speedboat spends less time under way, which helps with seasickness, and in calm seas it rides evenly. In choppy water the ride can get harder and bumpier. A longtail sits lower, rocks more easily and is slower – so you are on the water longer.",
+            "A blanket answer would be unprofessional. A speedboat spends less time under way, which helps with seasickness, and in calm seas it rides evenly. In choppy water the ride can get harder and bumpier. A longtail sits lower, rocks more easily and is slower – so you are on the water longer. A catamaran sits wider on its two hulls and usually rolls less than a narrow boat; no boat is completely still, though.",
             "What helps in practice is less the boat type than preparation: a good seat in the middle of the boat, eyes on the horizon, a light meal, enough water, fresh air and – if you are prone to it – a remedy agreed beforehand with a doctor or pharmacist. We make no medical promises.",
             "Season has more effect than the boat: from about November to April conditions are generally calmer, in the rainy season more changeable. More in our article on the best time to visit Krabi. A reputable operator postpones or changes the route when conditions do not fit.",
           ],
@@ -902,18 +884,18 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       },
       {
         h2: {
-          de: "Preis: Was Longtail und Speedboot wirklich kosten",
-          en: "Price: what longtail and speedboat really cost",
+          de: "Preis: Was Longtail, Speedboot und Katamaran kosten",
+          en: "Price: what longtail, speedboat and catamaran cost",
         },
         body: {
           de: [
-            "Das Longtail ist in der Regel die günstigere Möglichkeit, ein Boot zu mieten, und genau deshalb bleibt es für viele Reisende erste Wahl. Konkrete Preise anderer Anbieter nennen wir nicht, weil sie sich schnell ändern. Bei uns gelten die Preise pro Boot für bis zu 5 Gäste, etwa ab 11.500 THB für den 4-stündigen Railay Escape und ab 18.500 THB für die 4-Islands VIP & Sunset Special.",
-            "Der Vergleich pro Kopf hängt von der Gruppengröße ab. Zu fünft verteilen sich die Kosten, zu zweit nicht. Rechnen Sie außerdem den Zeitgewinn mit: Wer an einem Tag Ziele erreicht, die mit einem langsamen Boot nicht gingen, bekommt für sein Geld mehr Erlebnis, auch wenn die Zahl höher ist.",
+            "Das Longtail ist in der Regel die günstigere Möglichkeit, ein Boot zu mieten, und genau deshalb bleibt es für viele Reisende erste Wahl. Konkrete Preise anderer Anbieter nennen wir nicht, weil sie sich schnell ändern. Bei uns gelten die Preise pro Boot für bis zu 12 Gäste, etwa 8.400 THB für die dreistündige 4 Islands Sunset Tour und 16.800 THB für die 4 Islands Tour ganztags.",
+            "Der Vergleich pro Kopf hängt von der Gruppengröße ab. Zu zwölft verteilen sich die Kosten, zu zweit nicht. Rechnen Sie außerdem den Zeitgewinn mit: Wer an einem Tag Ziele erreicht, die mit einem langsamen Boot nicht gingen, bekommt für sein Geld mehr Erlebnis, auch wenn die Zahl höher ist.",
             "Die detaillierte Kostenaufstellung, inklusive Nebenkosten und Checkliste, finden Sie im Artikel zu den Kosten einer privaten Bootstour in Krabi.",
           ],
           en: [
-            "The longtail is usually the cheaper way to rent a boat, which is exactly why it remains the first choice for many travellers. We do not quote other operators’ prices because they change quickly. With us, prices apply per boat for up to 5 guests, for example from 11,500 THB for the 4-hour Railay Escape and from 18,500 THB for the 4-Islands VIP & Sunset Special.",
-            "The per-head comparison depends on group size. With five the cost is spread, with two it is not. Also count the time gained: whoever reaches destinations in one day that a slow boat could not manage gets more experience for the money, even if the number is higher.",
+            "The longtail is usually the cheaper way to rent a boat, which is exactly why it remains the first choice for many travellers. We do not quote other operators’ prices because they change quickly. With us, prices apply per boat for up to 12 guests, for example 8,400 THB for the three-hour 4 Islands Sunset Tour and 16,800 THB for the full-day 4 Islands Tour.",
+            "The per-head comparison depends on group size. With twelve the cost is spread, with two it is not. Also count the time gained: whoever reaches destinations in one day that a slow boat could not manage gets more experience for the money, even if the number is higher.",
             "You will find the detailed cost breakdown, including extras and a checklist, in the article on the cost of a private boat tour in Krabi.",
           ],
         },
@@ -933,18 +915,18 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "Wie weit soll es gehen? Nah (Railay, Poda): Longtail oder Speedboot. Weit (Phi Phi, Hong, Phang Nga): Speedboot.",
-            "Wie wichtig sind Ruhe und Gesprächslautstärke? Sehr: Speedboot mit modernen Motoren.",
+            "Wie weit soll es gehen? Nah (Railay, Poda): Longtail, Speedboot oder Katamaran. Weit (Phi Phi, Hong, Phang Nga): Speedboot oder Katamaran.",
+            "Wie wichtig sind Ruhe und Platz an Bord? Sehr: privates Boot mit modernen Motoren, etwa ein Katamaran.",
             "Wie viel Budget haben Sie pro Gruppe? Knapp: privates Longtail oder Sammeltour.",
-            "Wer fährt mit? Kinder, ältere Gäste oder Paare mit Anlass: Schatten und Sitzkomfort sprechen für das Hardtop-Boot.",
-            "Wie wichtig ist Ihnen Zeit an den Stopps statt auf der Fahrt? Sehr: Speedboot, privat.",
+            "Wer fährt mit? Kinder, ältere Gäste oder Gruppen bis 12: Schatten, Deckfläche und ruhige Lage sprechen für den Katamaran.",
+            "Wie wichtig ist Ihnen Zeit an den Stopps statt auf der Fahrt? Sehr: privates Boot statt Sammeltour.",
           ],
           en: [
-            "How far do you want to go? Near (Railay, Poda): longtail or speedboat. Far (Phi Phi, Hong, Phang Nga): speedboat.",
-            "How important are calm and conversation volume? Very: speedboat with modern engines.",
+            "How far do you want to go? Near (Railay, Poda): longtail, speedboat or catamaran. Far (Phi Phi, Hong, Phang Nga): speedboat or catamaran.",
+            "How important are calm and space on board? Very: a private boat with modern engines, such as a catamaran.",
             "What is your budget per group? Tight: private longtail or a shared tour.",
-            "Who is coming? Children, older guests or couples with an occasion: shade and seating comfort favour the hardtop boat.",
-            "How important is time at the stops rather than under way? Very: speedboat, private.",
+            "Who is coming? Children, older guests or groups of up to 12: shade, deck space and a steady ride favour the catamaran.",
+            "How important is time at the stops rather than under way? Very: a private boat instead of a shared tour.",
           ],
         },
       },
@@ -953,8 +935,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Bieten Sie auch Longtail-Touren an?", en: "Do you offer longtail boat tours?" },
         a: {
-          de: "Nein. Wir fahren ausschließlich mit unserem privaten Speedboot, einem weißen Hardtop-Kabinenboot für höchstens fünf Gäste, ab Ao Nang. Wer eine Longtail-Tour sucht, findet in diesem Vergleich, worin sich beide Boote unterscheiden.",
-          en: "No. We only run our private speedboat, a white hardtop cabin boat for a maximum of five guests, from Ao Nang. If you are looking for a longtail tour, this comparison shows how the two boats differ.",
+          de: "Nein. Wir fahren ausschließlich mit unserem privaten weißen Power-Katamaran für bis zu 12 Gäste ab Ao Nang. Wer eine Longtail-Tour sucht, findet in diesem Vergleich, worin sich die Boote unterscheiden.",
+          en: "No. We only run our private white power catamaran for up to 12 guests from Ao Nang. If you are looking for a longtail tour, this comparison shows how the boats differ.",
         },
       },
       {
@@ -973,8 +955,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "Are speedboats in Krabi loud and uncomfortable?",
         },
         a: {
-          de: "Nicht pauschal. Moderne Viertakt-Außenborder sind in der Regel leiser als offene Dieselmotoren. Komfort hängt von Ausstattung und Gruppengröße ab: Bei 30 bis 40 Personen an Bord ist es eng, ein privates Boot mit Sitzbank, Sesseln und Hardtop-Schatten ist ruhiger.",
-          en: "Not across the board. Modern four-stroke outboards are generally quieter than open diesel engines. Comfort depends on equipment and group size: with 30 to 40 people on board it is tight, a private boat with bench seat, chairs and hardtop shade is calmer.",
+          de: "Nicht pauschal. Moderne Viertakt-Außenborder sind in der Regel leiser als offene Dieselmotoren. Komfort hängt von Ausstattung und Gruppengröße ab: Bei 30 bis 40 Personen an Bord ist es eng, ein privates Boot mit Platz und Schatten ist ruhiger.",
+          en: "Not across the board. Modern four-stroke outboards are generally quieter than open diesel engines. Comfort depends on equipment and group size: with 30 to 40 people on board it is tight, a private boat with space and shade is calmer.",
         },
       },
       {
@@ -1003,8 +985,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "How much faster is a speedboat than a longtail in Krabi?",
         },
         a: {
-          de: "Ein Speedboot ist deutlich schneller, was bei weiten Zielen den Unterschied macht: Nach unserer Tourplanung liegen Hong rund 35 Minuten, Phi Phi rund 50 Minuten und die weiten Ziele rund eine Stunde von Ao Nang entfernt. Mit einem langsameren Boot verlängert sich die Fahrtzeit entsprechend, genaue Werte hängen von Boot und Bedingungen ab.",
-          en: "A speedboat is considerably faster, which makes the difference on distant destinations: according to our tour planning Hong is about 35 minutes, Phi Phi about 50 minutes and the far destinations about one hour from Ao Nang. With a slower boat the travel time grows accordingly; exact values depend on boat and conditions.",
+          de: "Ein Speedboot ist deutlich schneller, was bei weiten Zielen wie Hong, Phi Phi oder der Phang Nga Bucht den Unterschied macht. Mit einem langsamen Longtail verlängert sich die Fahrzeit spürbar; genaue Werte hängen von Boot, Route und Bedingungen ab.",
+          en: "A speedboat is considerably faster, which makes the difference on distant destinations such as Hong, Phi Phi or Phang Nga Bay. On a slow longtail the travel time grows noticeably; exact values depend on boat, route and conditions.",
         },
       },
       {
@@ -1013,8 +995,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "Can you go to Phi Phi by longtail from Krabi?",
         },
         a: {
-          de: "Je nach Anbieter und Wetter teils möglich, aber in der Regel eine lange, offene Überfahrt. Die meisten Phi-Phi-Touren fahren mit Speedbooten. Fragen Sie Ihren Anbieter nach Fahrzeit, Wetterplan und Sicherheitsausrüstung.",
-          en: "Depending on operator and weather it is partly possible, but usually a long, open crossing. Most Phi Phi tours use speedboats. Ask your operator about travel time, weather plan and safety equipment.",
+          de: "Je nach Anbieter und Wetter teils möglich, aber in der Regel eine lange, offene Überfahrt. Die meisten Phi-Phi-Touren fahren mit Speedbooten oder größeren Booten. Fragen Sie Ihren Anbieter nach Fahrzeit, Wetterplan und Sicherheitsausrüstung.",
+          en: "Depending on operator and weather it is partly possible, but usually a long, open crossing. Most Phi Phi tours use speedboats or larger boats. Ask your operator about travel time, weather plan and safety equipment.",
         },
       },
     ],
@@ -1025,7 +1007,7 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       "best-time-to-visit-krabi",
       "krabi-with-kids",
     ],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phang-nga-uncharted"],
+    tourIds: ["4-islands", "hong-island", "james-bond-hong"],
     image: IMG.droneAerial,
   },
 ];
