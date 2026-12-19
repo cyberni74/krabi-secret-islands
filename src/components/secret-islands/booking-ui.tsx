@@ -2,7 +2,6 @@ import { animate, motion, useReducedMotion } from "framer-motion";
 import { Check, Minus, Plus } from "lucide-react";
 import { useEffect, useRef, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import { addOnAmount, type AddOn } from "./booking-data";
 import { formatTHB, useTx } from "./store";
 
 /** Tweened THB amount (writes the DOM directly, no re-render per frame). */
@@ -82,7 +81,7 @@ export function Stepper({
   );
 }
 
-/** Selectable glass chip (filters, occasions, islands). */
+/** Selectable glass chip (filters, occasions). */
 export function Chip({
   active,
   onClick,
@@ -131,88 +130,6 @@ export function CheckDot({ on, className }: { on: boolean; className?: string })
     >
       <Check className="size-3.5" strokeWidth={3} />
     </span>
-  );
-}
-
-/** Rich multi-select card for food / drinks / extras. */
-export function AddOnCard({
-  item,
-  on,
-  guests,
-  kids = 0,
-  onToggle,
-  recommended,
-}: {
-  item: AddOn;
-  on: boolean;
-  guests: number;
-  kids?: number;
-  onToggle: () => void;
-  /** Highlight text, e.g. "Empfohlen für Angeltouren". */
-  recommended?: string | null;
-}) {
-  const { t } = useTx();
-  const amount = addOnAmount(item, guests, kids);
-  return (
-    <motion.button
-      type="button"
-      layout
-      onClick={onToggle}
-      aria-pressed={on}
-      whileTap={{ scale: 0.98 }}
-      className={cn(
-        "group relative flex w-full items-start gap-3 overflow-hidden rounded-2xl border p-3.5 text-left transition sm:p-4",
-        on
-          ? "border-si-cyan/60 bg-gradient-to-br from-si-cyan/20 to-si-cyan/5 shadow-[0_10px_40px_-18px_rgb(6_182_212/0.9)]"
-          : recommended
-            ? "border-si-gold/50 bg-gradient-to-br from-si-gold/15 to-transparent hover:border-si-gold/70"
-            : "border-white/10 bg-white/[0.04] hover:border-white/20 hover:bg-white/[0.07]",
-        recommended && "pt-9 sm:pt-9",
-      )}
-    >
-      {recommended ? (
-        <span className="absolute inset-x-0 top-0 flex items-center gap-1.5 bg-gradient-to-r from-si-gold/30 to-transparent px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-200">
-          <span aria-hidden>★</span>
-          {recommended}
-        </span>
-      ) : null}
-      <span
-        aria-hidden
-        className={cn(
-          "grid size-12 shrink-0 place-items-center rounded-xl text-2xl transition",
-          on ? "bg-si-cyan/25" : "bg-white/5 group-hover:scale-105",
-        )}
-      >
-        {item.emoji}
-      </span>
-      <span className="min-w-0 flex-1">
-        <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <span className="font-bold leading-snug text-white">{t(item.label)}</span>
-          {item.tag ? (
-            <span className="rounded-full bg-si-gold/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-300">
-              {t(item.tag)}
-            </span>
-          ) : null}
-        </span>
-        <span className="mt-0.5 block text-[13px] leading-snug text-slate-400">{t(item.desc)}</span>
-        <span className="mt-2 flex flex-wrap items-baseline gap-x-2 text-sm">
-          <span className="font-bold text-cyan-300">{item.price === 0 ? t({ de: "Kostenlos", en: "Free" }) : formatTHB(item.price)}</span>
-          <span className="text-xs text-slate-400">
-            {item.price === 0
-              ? ""
-              : item.per === "person"
-              ? t({ de: "pro Person", en: "per person" })
-              : item.per === "child"
-                ? t({ de: "pro Kind", en: "per child" })
-                : t({ de: "pro Boot", en: "per boat" })}
-          </span>
-          {on && item.per !== "boat" ? (
-            <span className="text-xs font-semibold text-white/80">= {formatTHB(amount)}</span>
-          ) : null}
-        </span>
-      </span>
-      <CheckDot on={on} className="mt-0.5" />
-    </motion.button>
   );
 }
 

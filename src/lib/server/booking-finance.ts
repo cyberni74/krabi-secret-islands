@@ -1,5 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
+import { MAX_GUESTS } from "@/components/secret-islands/content";
 import { COST_CATEGORIES, PAYMENT_KINDS, PAYMENT_METHODS } from "./finance";
 
 const money = z.number().int().min(0).max(10_000_000);
@@ -14,7 +15,7 @@ const costItem = z.object({
 });
 
 const ownInput = z.object({
-  guests: z.number().int().min(1).max(5),
+  guests: z.number().int().min(1).max(MAX_GUESTS),
   hours: z.number().min(0).max(24),
   fuel_price_thb_per_l: money,
   fuel_l_per_hour: z.number().min(0).max(500),
@@ -127,7 +128,7 @@ export const setCostTemplates = createServerFn({ method: "POST" })
 
 /** Admin only: the costs a booking would get from its tour template (not saved until setBookingCosts). */
 export const previewBookingCosts = createServerFn({ method: "GET" })
-  .validator((input: unknown) => z.object({ tour_title: z.string().max(160), guests: z.number().int().min(1).max(5) }).parse(input))
+  .validator((input: unknown) => z.object({ tour_title: z.string().max(160), guests: z.number().int().min(1).max(MAX_GUESTS) }).parse(input))
   .handler(async ({ data }) => {
     await admin();
     const { loadCostTemplates } = await import("./booking-finance.server");

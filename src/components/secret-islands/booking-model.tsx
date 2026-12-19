@@ -1,111 +1,66 @@
 /**
  * Booking wizard model: draft state, pricing, validation and the operator message.
  * Pure helpers only (no components) – shared by booking.tsx and booking-steps.tsx.
+ *
+ * Model: one private catamaran, price per boat (final price), max MAX_GUESTS guests. The slot is fixed by the tour
+ * (full day 09:00–17:00 or sunset 17:00–20:00); full-day trips can be extended to 19:00 (SUNSET_EXTENSION).
  */
-import { BRAND, LANGS, SLOTS, type L, type Lang, type SlotId, type Tour } from "./content";
-import {
-  BOOKING_EXTRAS,
-  CATERING_PACKAGE,
-  DRINKS,
-  DURATIONS,
-  FOOD,
-  ISLANDS,
-  addOnAmount,
-  addOnTotal,
-  customTourPrice,
-  slotStatus,
-  tourById,
-  type AddOn,
-  type DurationId,
-} from "./booking-data";
-import { ENTRANCE_FEE_NOTE, seasonHintFor, tourClosedOn } from "./park-fees";
+import { BRAND, LANGS, MAX_GUESTS, SLOTS, SUNSET_EXTENSION, type L, type Lang, type SlotId, type Tour } from "./content";
+import { slotStatus, tourById } from "./booking-data";
+import { ENTRANCE_FEE_NOTE, tourClosedOn } from "./park-fees";
 import { formatTHB } from "./store";
 
-export type Mode = "preset" | "custom";
+export { MAX_GUESTS };
 
 export type Draft = {
-  mode: Mode;
   tourId: string | null;
-  duration: DurationId;
-  islands: string[];
   date: string | null;
+  /** Fixed by the tour (its only slot); kept in the draft for the message and the stored request. */
   slot: SlotId | null;
+  /** Total guests (adults + children), 1..MAX_GUESTS. */
   guests: number;
+  /** Of which children. */
   kids: number;
-  food: string[];
-  drinks: string[];
-  extras: string[];
+  /** Full-day trip extended to 19:00 (only for tours with `sunsetExtension`). */
+  sunsetExtension: boolean;
   name: string;
-  email: string;
   phone: string;
   hotel: string;
   wishes: string;
   occasion: string | null;
 };
 
-export const MAX_GUESTS = 5;
-
-export const OCCASIONS: { id: string; emoji: string; label: L; romance?: boolean }[] = [
-  { id: "couple", emoji: "💑", label: { de: "Paar", en: "Couple" }, romance: true },
-  { id: "honeymoon", emoji: "🌅", label: { de: "Hochzeitsreise", en: "Honeymoon" }, romance: true },
-  { id: "anniversary", emoji: "💞", label: { de: "Jahrestag", en: "Anniversary" }, romance: true },
-  { id: "proposal", emoji: "💍", label: { de: "Antrag", en: "Proposal" }, romance: true },
+export const OCCASIONS: { id: string; emoji: string; label: L }[] = [
+  { id: "couple", emoji: "💑", label: { de: "Paar", en: "Couple" } },
+  { id: "honeymoon", emoji: "🌅", label: { de: "Hochzeitsreise", en: "Honeymoon" } },
+  { id: "anniversary", emoji: "💞", label: { de: "Jahrestag", en: "Anniversary" } },
+  { id: "proposal", emoji: "💍", label: { de: "Antrag", en: "Proposal" } },
   { id: "family", emoji: "👨‍👩‍👧", label: { de: "Familie", en: "Family" } },
   { id: "friends", emoji: "🙌", label: { de: "Freunde", en: "Friends" } },
   { id: "birthday", emoji: "🎂", label: { de: "Geburtstag", en: "Birthday" } },
 ];
 
-/** Fishing trip chosen (preset fishing tour, or the fishing-stop extra on a custom tour). */
-export function isFishingContext(d: Draft) {
-  const tour = currentTour(d);
-  return tour ? tour.kind === "fishing" : d.mode === "custom" && d.extras.includes("fishing");
-}
-
-/** Couple-ish occasion or a sunset tour. */
-export function isRomanceContext(d: Draft) {
-  const occ = OCCASIONS.find((o) => o.id === d.occasion);
-  return !!occ?.romance || !!currentTour(d)?.categories.includes("sunset");
-}
-
-/** Recommendation reason for an add-on in the current draft (null = none). Never auto-selects. */
-export function recommendation(item: AddOn, d: Draft): L | null {
-  if (item.recommendFor?.includes("fishing") && isFishingContext(d))
-    return { de: "Empfohlen für Angeltouren", en: "Recommended for fishing trips" };
-  if (item.recommendFor?.includes("romance") && isRomanceContext(d))
-    return { de: "Empfohlen für Paare & Hochzeitsreisen", en: "Recommended for couples & honeymoons" };
-  return null;
-}
-
-/** Recommended items first (stable), others unchanged. */
-export function sortByRecommendation(items: AddOn[], d: Draft) {
-  const rec = items.filter((i) => recommendation(i, d));
-  return [...rec, ...items.filter((i) => !rec.includes(i))];
-}
-
 export const STEP_LABELS: L[] = [
   { de: "Tour", en: "Tour" },
   { de: "Datum & Uhrzeit", en: "Date & time" },
-  { de: "Gäste & Verpflegung", en: "Guests & catering" },
-  { de: "Extras", en: "Extras" },
+  { de: "Gäste", en: "Guests" },
   { de: "Kontakt & Übersicht", en: "Contact & summary" },
 ];
+export const STEP_COUNT = STEP_LABELS.length;
+export const LAST_STEP = STEP_COUNT - 1;
 
-export function initialDraft(tourId: string | null, custom: boolean): Draft {
+/** `custom` is ignored (the tour builder no longer exists); kept so older call sites keep working. */
+export function initialDraft(tourId: string | null, custom = false): Draft {
+  void custom;
   const tour = tourById(tourId);
   return {
-    mode: custom ? "custom" : "preset",
-    tourId: tour && !custom ? tour.id : null,
-    duration: "half",
-    islands: [],
+    tourId: tour ? tour.id : null,
     date: null,
-    slot: null,
+    slot: tour?.slots[0] ?? null,
     guests: 2,
     kids: 0,
-    food: [],
-    drinks: [],
-    extras: [],
+    sunsetExtension: false,
     name: "",
-    email: "",
     phone: "",
     hotel: "",
     wishes: "",
@@ -113,71 +68,63 @@ export function initialDraft(tourId: string | null, custom: boolean): Draft {
   };
 }
 
-export function currentTour(d: Draft): Tour | undefined {
-  return d.mode === "preset" ? tourById(d.tourId) : undefined;
+export function currentTour(d: Pick<Draft, "tourId">): Tour | undefined {
+  return tourById(d.tourId);
 }
 
 export function currentSlots(d: Draft): SlotId[] {
-  if (d.mode === "preset") return currentTour(d)?.slots ?? [];
-  return DURATIONS.find((x) => x.id === d.duration)?.slots ?? [];
+  return currentTour(d)?.slots ?? [];
 }
 
-export function durationOf(id: DurationId) {
-  return DURATIONS.find((x) => x.id === id) ?? DURATIONS[0];
+/** Patch for choosing a tour: its only slot, and the extension only where the tour offers it. */
+export function selectTour(d: Draft, tour: Tour): Partial<Draft> {
+  return { tourId: tour.id, slot: tour.slots[0] ?? null, sunsetExtension: tour.sunsetExtension ? d.sunsetExtension : false };
+}
+
+export function hasExtension(d: Draft) {
+  return !!d.sunsetExtension && !!currentTour(d)?.sunsetExtension;
 }
 
 export function basePrice(d: Draft) {
-  if (d.mode === "preset") return currentTour(d)?.price ?? 0;
-  return d.islands.length ? customTourPrice(d.duration, d.islands) : durationOf(d.duration).base;
+  return currentTour(d)?.price ?? 0;
 }
 
 export function priceBreakdown(d: Draft) {
   const base = basePrice(d);
-  const food = addOnTotal(FOOD, d.food, d.guests, d.kids);
-  const drinks = addOnTotal(DRINKS, d.drinks, d.guests, d.kids);
-  const extras = addOnTotal(BOOKING_EXTRAS, d.extras, d.guests, d.kids);
-  return { base, food, drinks, extras, total: base + food + drinks + extras };
+  const extension = hasExtension(d) ? SUNSET_EXTENSION.price : 0;
+  return { base, extension, total: base + extension };
 }
 
-export function itemAmount(item: AddOn, guests: number, kids = 0) {
-  return addOnAmount(item, guests, kids);
-}
-
-export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 export const PHONE_RE = /^\+?[\d\s()/-]{7,}$/;
 
-export type ContactErrors = { name?: L; contact?: L; email?: L; phone?: L };
+export type ContactErrors = { name?: L; phone?: L };
 
 export function contactErrors(d: Draft): ContactErrors {
   const e: ContactErrors = {};
   if (d.name.trim().length < 2) e.name = { de: "Bitte geben Sie Ihren Namen ein.", en: "Please enter your name." };
-  const email = d.email.trim();
+  // Booking runs via WhatsApp only: the guest's number arrives with the message, so phone is optional.
   const phone = d.phone.trim();
-  if (!email && !phone)
-    e.contact = { de: "Bitte E-Mail oder WhatsApp/Telefon angeben.", en: "Please enter an e-mail or WhatsApp/phone." };
-  if (email && !EMAIL_RE.test(email)) e.email = { de: "Diese E-Mail-Adresse sieht nicht gültig aus.", en: "This e-mail address doesn't look valid." };
   if (phone && !PHONE_RE.test(phone)) e.phone = { de: "Bitte Nummer mit Ländervorwahl angeben, z. B. +49 …", en: "Please include the country code, e.g. +44 …" };
   return e;
-}
-
-function tourIdOf(d: Draft) {
-  return d.mode === "preset" ? d.tourId : null;
 }
 
 /** Why the user can't leave step `i` yet (null = fine). */
 export function stepBlocker(d: Draft, i: number, todayISO: string): L | null {
   if (i === 0) {
-    if (d.mode === "preset" && !currentTour(d)) return { de: "Bitte wählen Sie eine Tour.", en: "Please choose a tour." };
-    if (d.mode === "custom" && d.islands.length === 0) return { de: "Bitte mindestens eine Insel wählen.", en: "Please choose at least one island." };
+    if (!currentTour(d)) return { de: "Bitte wählen Sie eine Tour.", en: "Please choose a tour." };
   }
   if (i === 1) {
     if (!d.date) return { de: "Bitte wählen Sie ein Datum.", en: "Please choose a date." };
-    if (tourClosedOn(tourIdOf(d), d.date))
+    if (tourClosedOn(d.tourId, d.date))
       return { de: "Diese Tour ist an diesem Datum wegen Saisonsperre nicht buchbar.", en: "This tour cannot be booked on this date (seasonal closure)." };
-    if (!d.slot || !currentSlots(d).includes(d.slot) || slotStatus(d.date, d.slot, todayISO, tourIdOf(d)) === "booked")
-      return { de: "Bitte wählen Sie eine Abfahrtszeit.", en: "Please choose a departure time." };
+    if (!d.slot || !currentSlots(d).includes(d.slot) || slotStatus(d.date, d.slot, todayISO, d.tourId) === "booked")
+      return { de: "Bitte wählen Sie ein Datum.", en: "Please choose a date." };
   }
-  if (i === 4) {
+  if (i === 2) {
+    if (d.guests < 1 || d.guests > MAX_GUESTS || d.kids > d.guests)
+      return { de: "Bitte Anzahl der Gäste prüfen.", en: "Please check the number of guests." };
+  }
+  if (i === LAST_STEP) {
     if (Object.keys(contactErrors(d)).length) return { de: "Bitte Kontaktdaten vervollständigen.", en: "Please complete your contact details." };
   }
   return null;
@@ -185,23 +132,29 @@ export function stepBlocker(d: Draft, i: number, todayISO: string): L | null {
 
 /** First step index that is not yet valid (used to cap jumping ahead). */
 export function firstBlocked(d: Draft, todayISO: string) {
-  for (let i = 0; i < 5; i++) if (stepBlocker(d, i, todayISO)) return i;
-  return 5;
+  for (let i = 0; i < STEP_COUNT; i++) if (stepBlocker(d, i, todayISO)) return i;
+  return STEP_COUNT;
 }
 
 export function htmlLang(lang: Lang) {
   return LANGS.find((l) => l.id === lang)?.html ?? lang;
 }
 
-export function slotInfo(id: SlotId, d?: Draft) {
-  const s = SLOTS.find((x) => x.id === id) ?? SLOTS[0];
-  // Preset tours can depart at their own time (e.g. 07:00 for Phi Phi); the slot only names the window.
-  const own = d && d.mode === "preset" ? currentTour(d)?.departures?.[id] : undefined;
-  return own ? { ...s, time: own } : s;
+export function slotInfo(id: SlotId) {
+  return SLOTS.find((x) => x.id === id) ?? SLOTS[0];
 }
 
-export function routeNames(d: Draft) {
-  return d.islands.map((id) => ISLANDS.find((i) => i.id === id)?.name ?? id);
+const hhmm = (minutes: number) => `${String(Math.floor(minutes / 60) % 24).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
+
+/** "09:00–17:00", "09:00–19:00" (with extension) or "17:00–20:00"; null without a tour. */
+export function timeWindow(d: Draft): string | null {
+  const tour = currentTour(d);
+  if (!tour) return null;
+  const s = slotInfo(d.slot ?? tour.slots[0] ?? "morning");
+  const [h, m] = s.time.split(":").map(Number);
+  const start = h * 60 + (m || 0);
+  const end = start + Math.round(tour.hours * 60) + (hasExtension(d) ? 120 : 0);
+  return `${hhmm(start)}–${hhmm(end)}`;
 }
 
 /**
@@ -211,19 +164,15 @@ export function buildMessage(d: Draft, lang: Lang, tOp: (l: L) => string) {
   const opLocale = lang === "de" ? "de-DE" : "en-GB";
   const price = priceBreakdown(d);
   const tour = currentTour(d);
+  const win = timeWindow(d);
   const lines: string[] = [];
   lines.push(`*${tOp({ de: "Buchungsanfrage", en: "Booking request" })} – ${BRAND.name}*`);
   lines.push("");
   if (tour) {
     lines.push(`*${tOp({ de: "Tour", en: "Tour" })}:* ${tOp(tour.title)}`);
-    lines.push(`${tOp({ de: "Dauer", en: "Duration" })}: ${tOp(tour.duration)}`);
-    lines.push(`${tOp({ de: "Preis Boot", en: "Boat price" })}: ${formatTHB(price.base)}`);
-  } else {
-    const dur = durationOf(d.duration);
-    lines.push(`*${tOp({ de: "Eigene Tour", en: "Custom tour" })}:* ${tOp(dur.label)} (${dur.hours} h)`);
-    lines.push(`${tOp({ de: "Route", en: "Route" })}: Ao Nang → ${routeNames(d).join(" → ")} → Ao Nang`);
     lines.push(`${tOp({ de: "Preis Boot", en: "Boat price" })}: ${formatTHB(price.base)}`);
   }
+  if (win) lines.push(`*${tOp({ de: "Zeit", en: "Time" })}:* ${win}`);
   if (d.date) {
     const date = new Date(`${d.date}T12:00:00`).toLocaleDateString(opLocale, {
       weekday: "short",
@@ -231,48 +180,34 @@ export function buildMessage(d: Draft, lang: Lang, tOp: (l: L) => string) {
       month: "2-digit",
       year: "numeric",
     });
-    const s = d.slot ? slotInfo(d.slot, d) : null;
-    lines.push(`*${tOp({ de: "Datum", en: "Date" })}:* ${date}${s ? ` · ${s.time} (${tOp(s.label)})` : ""}`);
+    lines.push(`*${tOp({ de: "Datum", en: "Date" })}:* ${date}`);
   }
   lines.push(
     `*${tOp({ de: "Gäste", en: "Guests" })}:* ${d.guests}${
       d.kids ? ` (${tOp({ de: "davon Kinder", en: "incl. children" })}: ${d.kids})` : ""
     }`,
   );
-
-  const section = (title: L, items: AddOn[], selected: string[]) => {
-    const chosen = items.filter((i) => selected.includes(i.id));
-    if (!chosen.length) return;
-    lines.push("");
-    lines.push(`*${tOp(title)}:*`);
-    for (const i of chosen) {
-      const amount = itemAmount(i, d.guests, d.kids);
-      const calc =
-        i.price === 0
-          ? tOp({ de: "kostenlos", en: "free" })
-          : i.per === "person"
-            ? `${d.guests} × ${formatTHB(i.price)} = ${formatTHB(amount)}`
-            : formatTHB(amount);
-      lines.push(`• ${tOp(i.label)} – ${calc}`);
-    }
-  };
-  section({ de: "Verpflegung", en: "Food" }, FOOD, d.food);
-  section({ de: "Getränke", en: "Drinks" }, DRINKS, d.drinks);
-  section({ de: "Extras", en: "Extras" }, BOOKING_EXTRAS, d.extras);
+  if (tour?.sunsetExtension) {
+    lines.push(
+      hasExtension(d)
+        ? `${tOp(SUNSET_EXTENSION.label)}: +${formatTHB(price.extension)}`
+        : `${tOp(SUNSET_EXTENSION.label)}: ${tOp({ de: "nein", en: "no" })}`,
+    );
+  }
 
   lines.push("");
-  lines.push(`*${tOp({ de: "Richtpreis gesamt", en: "Estimated total" })}: ${formatTHB(price.total)}*`);
+  lines.push(`*${tOp({ de: "Gesamtpreis", en: "Total price" })}: ${formatTHB(price.total)}*`);
   lines.push("");
   lines.push(tOp(ENTRANCE_FEE_NOTE));
   lines.push("");
   lines.push(`*${tOp({ de: "Kontakt", en: "Contact" })}:*`);
   lines.push(`${tOp({ de: "Name", en: "Name" })}: ${d.name.trim()}`);
-  if (d.email.trim()) lines.push(`${tOp({ de: "E-Mail", en: "E-mail" })}: ${d.email.trim()}`);
   if (d.phone.trim()) lines.push(`${tOp({ de: "WhatsApp/Telefon", en: "WhatsApp/phone" })}: ${d.phone.trim()}`);
   if (d.hotel.trim()) lines.push(`${tOp({ de: "Hotel", en: "Hotel" })}: ${d.hotel.trim()}`);
   const occ = OCCASIONS.find((o) => o.id === d.occasion);
   if (occ) lines.push(`${tOp({ de: "Anlass", en: "Occasion" })}: ${tOp(occ.label)}`);
-  if (d.wishes.trim()) lines.push(`${tOp({ de: "Wünsche", en: "Wishes" })}: ${d.wishes.trim()}`);
+  // Comment of the guest (optional); the guest can still edit the whole text in WhatsApp before sending.
+  if (d.wishes.trim()) lines.push(`*${tOp({ de: "Kommentar", en: "Comment" })}:* ${d.wishes.trim()}`);
   if (lang === "zh" || lang === "ko" || lang === "ja") {
     const label = LANGS.find((l) => l.id === lang)?.label ?? lang;
     lines.push(`${tOp({ de: "Sprache des Gastes", en: "Guest language" })}: ${label}`);
@@ -288,34 +223,3 @@ export function newBookingRef(now = new Date()): string {
   crypto.getRandomValues(bytes);
   return `KSI-${ymd}-${Array.from(bytes, (b) => alphabet[b % alphabet.length]).join("")}`;
 }
-
-export function mailHref(d: Draft, lang: Lang, tOp: (l: L) => string, ref?: string) {
-  const body = `${ref ? `${tOp({ de: "Anfrage-Nr.", en: "Request no." })} ${ref}\n\n` : ""}${buildMessage(d, lang, tOp).replace(/\*/g, "")}`;
-  const tour = currentTour(d);
-  const subject = `${tOp({ de: "Buchungsanfrage", en: "Booking request" })}: ${
-    tour ? tOp(tour.title) : tOp({ de: "Eigene Tour", en: "Custom tour" })
-  }${d.date ? ` · ${d.date}` : ""}${ref ? ` · ${ref}` : ""}`;
-  return `mailto:${BRAND.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-}
-
-export type Quick = { item: AddOn; list: "food" | "drinks"; primary?: boolean };
-
-/** One-click add-ons: catering always; beer for fishing, sparkling wine for couples / sunset. */
-export function quickAdds(d: Draft): Quick[] {
-  // Don't upsell what the tour already includes (e.g. dinner on the Sunset Romance tour).
-  const tour = d.mode === "preset" ? currentTour(d) : undefined;
-  const out: Quick[] = tour?.includesMeal ? [] : [{ item: CATERING_PACKAGE, list: "food", primary: true }];
-  const beer = DRINKS.find((x) => x.id === "beer");
-  const sekt = DRINKS.find((x) => x.id === "prosecco");
-  if (beer && isFishingContext(d)) out.push({ item: beer, list: "drinks" });
-  if (sekt && isRomanceContext(d) && !tour?.includesBubbly) out.push({ item: sekt, list: "drinks" });
-  return out;
-}
-
-export function toggleQuick(patch: (p: (d: Draft) => Partial<Draft>) => void, q: Quick) {
-  patch((d) => {
-    const cur = d[q.list];
-    return { [q.list]: cur.includes(q.item.id) ? cur.filter((x) => x !== q.item.id) : [...cur, q.item.id] } as Partial<Draft>;
-  });
-}
-

@@ -22,10 +22,10 @@ export const EXTRA_SECTIONS_2: Record<string, GuideSection[]> = {
   ],
   "avoid-crowds-krabi-timing": [
     {
-      h2: { de: "Warum kleine Boote im Vorteil sind", en: "Why small boats have the edge" },
+      h2: { de: "Warum private Boote im Vorteil sind", en: "Why private boats have the edge" },
       body: {
-        de: ["Ein kleines Boot braucht keinen großen Anleger, kann in flachere Buchten fahren und spontan umplanen. Wo ein großes Ausflugsboot an seinen Fahrplan gebunden ist, wechselt ein privates Speedboat einfach die Bucht, wenn es voll wird."],
-        en: ["A small boat needs no big pier, can enter shallower bays and re-plan on the spot. Where a large excursion boat is tied to its timetable, a private speedboat simply switches bays when one gets busy."],
+        de: ["Ein privates Boot ist an keinen Gruppenfahrplan gebunden. Wo ein großes Ausflugsboot zu festen Zeiten an festen Stränden hält, kann der Kapitän eines privaten Boots die Reihenfolge der Stopps tauschen und länger bleiben, wo es gerade ruhig ist."],
+        en: ["A private boat is not tied to a group timetable. Where a large excursion boat stops at fixed beaches at fixed times, the captain of a private boat can swap the order of stops and stay longer wherever it is quiet."],
       },
     },
   ],

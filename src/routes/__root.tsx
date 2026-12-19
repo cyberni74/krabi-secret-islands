@@ -1,11 +1,10 @@
-import { createRootRoute, HeadContent, Link, Outlet, Scripts, useRouterState } from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Link, Outlet, Scripts } from "@tanstack/react-router";
 import { GuideNavContext } from "@/components/krabi-guide/guide-nav-context";
 import { QueryProvider } from "@/components/query-provider";
 import { getGuideNav } from "@/lib/server/guide-data";
 import appCss from "../styles.css?url";
 import fontLatin from "@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url";
 
-const HTML_LANG: Record<string, string> = { de: "de", en: "en", zh: "zh-Hans", ko: "ko", ja: "ja" };
 
 export const Route = createRootRoute({
   // Article list for the footers (slug/category/short title only, ≈5 KB): fetched once per SSR request and never refetched on client navigation.
@@ -37,9 +36,9 @@ function NotFound() {
   return (
     <main className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center font-jakarta">
       <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-300">404</p>
-      <h1 className="text-3xl font-extrabold">Diese Seite gibt es nicht.</h1>
+      <h1 className="text-3xl font-extrabold">This page does not exist.</h1>
       <Link to="/" className="rounded-full bg-si-cyan px-6 py-3 font-bold text-si-navy">
-        Zur Startseite
+        Back to the homepage
       </Link>
     </main>
   );
@@ -47,9 +46,8 @@ function NotFound() {
 
 function Root() {
   const guideNav = Route.useLoaderData();
-  const langParam = useRouterState({ select: (s) => String((s.location.search as { lang?: string }).lang ?? "de") });
   return (
-    <html lang={HTML_LANG[langParam] ?? "de"} className="antialiased" suppressHydrationWarning>
+    <html lang="en" className="antialiased" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>

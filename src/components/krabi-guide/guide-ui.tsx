@@ -193,7 +193,7 @@ export function TourCard({ tour }: { tour: Tour }) {
       <div className="flex flex-1 flex-col p-5">
         <h3 className="text-lg font-extrabold leading-snug">
           {TOUR_SLUGS[tour.id] ? (
-            <Link to="/touren/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className="hover:text-cyan-200">
+            <Link to="/tours/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className="hover:text-cyan-200">
               {t(tour.title)}
             </Link>
           ) : (
@@ -204,7 +204,7 @@ export function TourCard({ tour }: { tour: Tour }) {
         <p className="mt-3 text-sm text-slate-300">
           {t({ de: "ab", en: "from" })}{" "}
           <span className="si-text-gradient text-xl font-extrabold">{formatTHB(tour.price)}</span>{" "}
-          {t({ de: "pro Boot · max. 5 Gäste", en: "per boat · max. 5 guests" })}
+          {t({ de: "pro Boot · bis zu 12 Gäste", en: "per boat · up to 12 guests" })}
         </p>
         <div className="mt-auto flex flex-col gap-2 pt-4">
           <button type="button" onClick={() => openBooking({ tourId: tour.id })} className={cn(btn.primary, "px-4 text-sm")}>
@@ -212,7 +212,7 @@ export function TourCard({ tour }: { tour: Tour }) {
             {t({ de: "Diese Tour buchen", en: "Book this tour" })}
           </button>
           {TOUR_SLUGS[tour.id] ? (
-            <Link to="/touren/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className={cn(btn.glass, "px-4 text-sm")}>
+            <Link to="/tours/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className={cn(btn.glass, "px-4 text-sm")}>
               {t({ de: "Details & Ablauf", en: "Details & itinerary" })}
             </Link>
           ) : (
@@ -251,8 +251,8 @@ function GuideFooter() {
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-300">
               {t({
-                de: "Private Speedboat-Touren ab Ao Nang für max. 5 Gäste – geheime Inseln, Angeltouren und 4K-Drohnen-Paket.",
-                en: "Private speedboat tours from Ao Nang for max. 5 guests – secret islands, fishing trips and a 4K drone package.",
+                de: "Private Katamaran-Touren ab Ao Nang für bis zu 12 Gäste – 4 Islands, Hong Island, Phi Phi und Sunset, Preis pro Boot.",
+                en: "Private catamaran tours from Ao Nang for up to 12 guests – 4 Islands, Hong Island, Phi Phi and sunset, price per boat.",
               })}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">

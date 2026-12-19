@@ -5,7 +5,7 @@ import type { GuideArticleInput } from "./types";
  * New guide articles, batch E: 4 Islands explained (names, geography, sandbar timing, price) and the
  * Hong vs 4 Islands vs Phi Phi decision guide.
  * Fact policy:
- *  - Our own prices come only from TOURS (content.ts), always "ab" / per boat for up to 5 guests.
+ *  - Our own prices come only from TOURS (content.ts): final prices per boat for up to 12 guests.
  *  - Travel times come only from existing site content (tour pages / guide articles).
  *  - National park: only the general sentence that an entrance fee is charged on site and is not included in the tour price. No amounts.
  *  - No tide tables, no ratings or review claims, no third-party prices.
@@ -28,7 +28,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
       "4 island tour krabi map",
       "krabi 4 island tour",
       "4 islands krabi sandbar time",
-      "4 islands krabi private speedboat price",
+      "4 islands krabi private catamaran price",
     ],
     title: {
       de: "4 Islands Krabi: Namen, Karte, Sandbank, Preise",
@@ -43,8 +43,8 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
       en: "4 Islands Krabi: names, map, sandbar timing and price",
     },
     intro: {
-      de: "Die „4 Islands“ gehören zu den meistgebuchten Touren in Krabi – und trotzdem ist selten klar, welche vier Inseln überhaupt gemeint sind, wie sie zueinander liegen und warum der Zeitpunkt über Ihren Tag entscheidet. Dieser Guide beantwortet genau das: die Namen der vier Inseln (Koh Poda, Chicken Island, Tup Island und Phra Nang/Railay), eine Karte mit Beispielroute, die typische Reihenfolge, das Timing der Tup-Sandbank im Verhältnis zu den Gezeiten und die Frage, wann es voll wird und wann nicht. Am Ende stehen die Eckdaten unserer privaten Variante, der „4-Islands VIP & Sunset Special“, samt Preis pro Boot. Alle Angaben sind als Orientierung gedacht: Wasserstand, Wetter und Andrang ändern sich von Tag zu Tag.",
-      en: "The “4 Islands” are among the most booked tours in Krabi – yet it is rarely clear which four islands are meant, how they sit relative to each other and why timing decides your day. This guide answers exactly that: the names of the four islands (Koh Poda, Chicken Island, Tup Island and Phra Nang/Railay), a map with an example route, the typical order of stops, the timing of the Tup sandbar in relation to the tides and the question of when it gets busy and when it does not. At the end you will find the key facts of our private version, the “4-Islands VIP & Sunset Special”, including the price per boat. Everything here is meant as orientation: water level, weather and crowds change from day to day.",
+      de: "Die „4 Islands“ gehören zu den meistgebuchten Touren in Krabi – und trotzdem ist selten klar, welche vier Inseln überhaupt gemeint sind, wie sie zueinander liegen und warum der Zeitpunkt über Ihren Tag entscheidet. Dieser Guide beantwortet genau das: die Namen der vier Inseln (Koh Poda, Chicken Island, Tup Island und Phra Nang/Railay), eine Karte mit Beispielroute, die typische Reihenfolge, das Timing der Tup-Sandbank im Verhältnis zu den Gezeiten und die Frage, wann es voll wird und wann nicht. Am Ende stehen die Eckdaten unserer privaten 4 Islands Tour mit dem Katamaran, samt Preis pro Boot. Alle Angaben sind als Orientierung gedacht: Wasserstand, Wetter und Andrang ändern sich von Tag zu Tag.",
+      en: "The “4 Islands” are among the most booked tours in Krabi – yet it is rarely clear which four islands are meant, how they sit relative to each other and why timing decides your day. This guide answers exactly that: the names of the four islands (Koh Poda, Chicken Island, Tup Island and Phra Nang/Railay), a map with an example route, the typical order of stops, the timing of the Tup sandbar in relation to the tides and the question of when it gets busy and when it does not. At the end you will find the key facts of our private 4 Islands Tour by catamaran, including the price per boat. Everything here is meant as orientation: water level, weather and crowds change from day to day.",
     },
     sections: [
       {
@@ -204,12 +204,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           de: [
             "Die 4 Islands sind klein und nah, deshalb steuern viele Boote sie im selben Zeitfenster an. Nach unseren Insel-Guides erreichen die meisten Tagesausflüge aus Ao Nang Koh Poda zwischen dem späteren Vormittag und dem frühen Nachmittag. Fällt zusätzlich das Niedrigwasser in die späten Vormittagsstunden, drängt sich alles an der Sandbank.",
             "Zwei Zeitfenster sind in der Regel deutlich ruhiger: der frühe Morgen und der späte Nachmittag. Wenn die Gruppenboote zurück nach Ao Nang fahren, legt sich Ruhe über die Inseln, und das Licht wird weich.",
-            "Genau darauf ist unsere Tour gebaut: Wir starten um 13:00 Uhr, wenn die Gruppenboote zurückfahren, und enden mit dem Sonnenuntergang vor den Kalksteinfelsen von Phra Nang. Ob die Sonne am Ende sichtbar ist, kann niemand garantieren; das Abendlicht ist aber auch bei Wolken da. Mehr zum Thema Timing steht in unserem Guide zu Orten und Zeiten ohne Menschenmassen.",
+            "Auf einer privaten Tour kann der Kapitän die Reihenfolge danach richten: Unsere 4 Islands Tour läuft von 09:00 bis 17:00 Uhr, und weil wir an keinen Gruppenfahrplan gebunden sind, legen wir die Stopps so, dass Sie die Sandbank bei Niedrigwasser und die vollsten Strände möglichst außerhalb der Hauptzeit erreichen. Wer den Sonnenuntergang erleben möchte, verlängert bis 19:00 Uhr oder bucht die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr. Mehr zum Thema Timing steht in unserem Guide zu Orten und Zeiten ohne Menschenmassen.",
           ],
           en: [
             "The 4 Islands are small and close together, so many boats head for them in the same time window. According to our island guides, most day trips from Ao Nang reach Koh Poda between late morning and early afternoon. If low water also falls in the late morning, everything crowds onto the sandbar.",
             "Two windows are usually much calmer: early morning and late afternoon. When the group boats head back to Ao Nang, calm settles over the islands and the light turns soft.",
-            "That is exactly what our tour is built around: we depart at 1 pm, as the group boats head home, and end with the sunset in front of Phra Nang’s limestone cliffs. Nobody can guarantee that the sun will be visible in the end, but the evening light is there even with clouds. More on timing is in our guide to places and times without the crowds.",
+            "On a private tour the captain can order the stops accordingly: our 4 Islands Tour runs from 9 am to 5 pm, and because we are not tied to a group timetable, we plan the stops so you reach the sandbar at low water and the busiest beaches outside peak time where possible. If you want the sunset, extend until 7 pm or book the 4 Islands Sunset Tour from 5 pm to 8 pm. More on timing is in our guide to places and times without the crowds.",
           ],
         },
         list: {
@@ -233,19 +233,19 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die „4-Islands VIP & Sunset Special“ ist unsere private Variante der Tour: Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang Cave. Sie dauert 6 Stunden und startet um 13:00 Uhr. Sie laufen bei Ebbe über die Tup-Sandbank, schnorcheln an Chicken Island und genießen den Sonnenuntergang vor Phra Nang, mit gekühltem Prosecco an Bord.",
-            "Der Preis liegt bei ab 18.500 THB pro Boot für bis zu 5 Gäste, nicht pro Person. Bei zwei Personen teilen Sie sich diesen Betrag also zu zweit, bei fünf Personen zu fünft. Im Preis sind laut Leistungsliste das private Speedboat mit Kapitän, Zeit zum Entspannen, Wasser und Softdrinks, der Sunset-Prosecco und die Schnorchelausrüstung enthalten.",
+            "Unsere private 4 Islands Tour mit dem Katamaran führt zu Koh Poda, Chicken Island, der Tup-Sandbank und der Phra Nang Cave. Sie läuft von 09:00 bis 17:00 Uhr ab Ao Nang. Sie baden am weißen Strand von Koh Poda, schnorcheln an Chicken Island, laufen bei Ebbe über die Tup-Sandbank und beenden den Tag an Höhle und Strand von Phra Nang.",
+            "Der Preis liegt bei 16.800 THB pro Boot für bis zu 12 Gäste, nicht pro Person. Zu zweit teilen Sie diesen Betrag also durch zwei, zu zwölft durch zwölf (1.400 THB pro Person). Im Preis sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten enthalten. Optional verlängern Sie für 4.800 THB pro Boot bis 19:00 Uhr.",
             "Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten. Ob und in welcher Höhe sie an Ihrem Ziel erhoben wird, erfahren Sie bei der Buchung; den Hintergrund erklärt unser Artikel zu den Nationalpark-Gebühren in Krabi. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
           ],
           en: [
-            "The “4-Islands VIP & Sunset Special” is our private version of the tour: Koh Poda, Chicken Island, Tup sandbar and Phra Nang Cave. It lasts 6 hours and starts at 1 pm. You walk the Tup sandbar at low tide, snorkel at Chicken Island and enjoy the sunset in front of Phra Nang, with chilled prosecco on board.",
-            "The price is from 18,500 THB per boat for up to 5 guests, not per person. With two people you split that amount between two, with five between five. According to the inclusion list the price covers the private speedboat with captain, time to relax, water and soft drinks, the sunset prosecco and snorkel gear.",
+            "Our private 4 Islands Tour by catamaran visits Koh Poda, Chicken Island, the Tup sandbar and Phra Nang Cave. It runs from 9 am to 5 pm from Ao Nang. You swim at Koh Poda’s white beach, snorkel at Chicken Island, walk the Tup sandbar at low tide and finish at Phra Nang’s cave and beach.",
+            "The price is 16,800 THB per boat for up to 12 guests, not per person. For two you split that amount between two, for twelve between twelve (1,400 THB per person). According to the inclusion list the price covers the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets. Optionally you extend until 7 pm for 4,800 THB per boat.",
             "An entrance fee is charged on site and is not included in the tour price. Whether and how much applies at your destination, you will learn when booking; our article on national park fees in Krabi explains the background. The enquiry is non-binding, and a date is only reserved once we confirm it.",
           ],
         },
         tip: {
-          de: "Auf der Tourseite /touren/4-islands-sunset finden Sie Ablauf, Leistungen und das Anfrageformular. Wer lieber morgens startet, spricht uns auf eine andere Zeitplanung an.",
-          en: "On the tour page /touren/4-islands-sunset you will find the itinerary, inclusions and the enquiry form. If you would rather start in the morning, ask us about a different schedule.",
+          de: "Auf der Tourseite der 4 Islands Tour finden Sie Ablauf, Leistungen und das Anfrageformular. Wer nur den Abend frei hat, wählt die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr (8.400 THB pro Boot).",
+          en: "On the 4 Islands Tour page you will find the itinerary, inclusions and the enquiry form. If you only have the evening free, choose the 4 Islands Sunset Tour from 5 pm to 8 pm (8,400 THB per boat).",
         },
       },
       {
@@ -317,8 +317,8 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           en: "What does a private 4 Islands tour in Krabi cost?",
         },
         a: {
-          de: "Unsere „4-Islands VIP & Sunset Special“ kostet ab 18.500 THB pro Boot für bis zu 5 Gäste, nicht pro Person. Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.",
-          en: "Our “4-Islands VIP & Sunset Special” costs from 18,500 THB per boat for up to 5 guests, not per person. An entrance fee is charged on site and is not included in the tour price.",
+          de: "Unsere private 4 Islands Tour kostet 16.800 THB pro Boot für bis zu 12 Gäste, nicht pro Person; die 4 Islands Sunset Tour 8.400 THB pro Boot. Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.",
+          en: "Our private 4 Islands Tour costs 16,800 THB per boat for up to 12 guests, not per person; the 4 Islands Sunset Tour costs 8,400 THB per boat. An entrance fee is charged on site and is not included in the tour price.",
         },
       },
       {
@@ -327,13 +327,13 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           en: "What is the best time for the 4 Islands to avoid crowds?",
         },
         a: {
-          de: "In der Regel der frühe Morgen und der späte Nachmittag. Die meisten Tagesausflüge erreichen die Inseln zwischen dem späteren Vormittag und dem frühen Nachmittag. Unsere Tour startet um 13:00 Uhr, wenn die Gruppenboote zurückfahren, und endet mit dem Sonnenuntergang bei Phra Nang.",
-          en: "Usually early morning and late afternoon. Most day trips reach the islands between late morning and early afternoon. Our tour starts at 1 pm, as the group boats head back, and ends with the sunset at Phra Nang.",
+          de: "In der Regel der frühe Morgen und der späte Nachmittag. Die meisten Tagesausflüge erreichen die Inseln zwischen dem späteren Vormittag und dem frühen Nachmittag. Auf einer privaten Tour legt der Kapitän die Stopps entsprechend; die 4 Islands Sunset Tour startet um 17:00 Uhr, wenn die Gruppenboote zurück sind.",
+          en: "Usually early morning and late afternoon. Most day trips reach the islands between late morning and early afternoon. On a private tour the captain orders the stops accordingly; the 4 Islands Sunset Tour starts at 5 pm, when the group boats are back.",
         },
       },
     ],
     related: ["krabi-tides-guide", "chicken-island-tup-sandbar", "koh-poda-guide", "railay-phra-nang-cave"],
-    tourIds: ["4islands-sunset"],
+    tourIds: ["4-islands", "4-islands-sunset"],
     image: IMG.tup,
   },
 
@@ -398,10 +398,10 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die Tabelle fasst die drei Touren zusammen. Fahrzeiten gelten für das Speedboot ab Ao Nang bei ruhiger See. Der Preis ist in jedem Fall pro Boot für bis zu 5 Gäste, nicht pro Person.",
+            "Die Tabelle fasst die drei Touren zusammen. Fahrzeiten sind grobe Richtwerte ab Ao Nang bei ruhiger See. Der Preis ist in jedem Fall pro Boot für bis zu 12 Gäste, nicht pro Person; alle drei laufen von 09:00 bis 17:00 Uhr.",
           ],
           en: [
-            "The table summarises the three tours. Travel times apply to a speedboat from Ao Nang in calm seas. In each case the price is per boat for up to 5 guests, not per person.",
+            "The table summarises the three tours. Travel times are rough guides from Ao Nang in calm seas. In each case the price is per boat for up to 12 guests, not per person; all three run from 9 am to 5 pm.",
           ],
         },
         table: {
@@ -411,7 +411,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           },
           head: [
             { de: "Tour / Gebiet", en: "Tour / area" },
-            { de: "Fahrzeit ab Ao Nang (Speedboot)", en: "Travel time from Ao Nang (speedboat)" },
+            { de: "Fahrzeit ab Ao Nang (ca.)", en: "Travel time from Ao Nang (approx.)" },
             { de: "Highlights", en: "Highlights" },
             { de: "Schnorcheln", en: "Snorkelling" },
             { de: "Ideal für", en: "Best for" },
@@ -419,7 +419,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           ],
           rows: [
             [
-              { de: "Hong Island (Tour „Hong Island Secret Lagoons“): ab 21.500 THB pro Boot, 7 Std.", en: "Hong Island (tour “Hong Island Secret Lagoons”): from 21,500 THB per boat, 7 hrs" },
+              { de: "Hong Island Tour: 20.400 THB pro Boot, ganztags", en: "Hong Island Tour: 20,400 THB per boat, full day" },
               { de: "ca. 30 bis 45 Minuten, je nach Seegang", en: "approx. 30 to 45 minutes, depending on the sea" },
               { de: "Smaragdgrüne Hong-Lagune, Koh Lao Lading, Doppelstrände von Koh Pakbia", en: "Emerald Hong lagoon, Koh Lao Lading, the twin beaches of Koh Pakbia" },
               { de: "Langes Schwimm- und Schnorchelpicknick; Ausrüstung inklusive", en: "Long swim and snorkel picnic; gear included" },
@@ -427,7 +427,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
               { de: "Lagune am besten bei höherem Wasserstand, bei Ebbe teils zu flach; Trockenzeit meist ruhiger", en: "Lagoon best at higher water, partly too shallow at low tide; dry season usually calmer" },
             ],
             [
-              { de: "4 Islands (Tour „4-Islands VIP & Sunset Special“): ab 18.500 THB pro Boot, 6 Std.", en: "4 Islands (tour “4-Islands VIP & Sunset Special”): from 18,500 THB per boat, 6 hrs" },
+              { de: "4 Islands Tour: 16.800 THB pro Boot, ganztags", en: "4 Islands Tour: 16,800 THB per boat, full day" },
               { de: "Poda-Gruppe 15 bis 30 Minuten; zwischen den Inseln wenige Bootsminuten", en: "Poda group 15 to 30 minutes; a few boat minutes between the islands" },
               { de: "Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang Cave, Sunset", en: "Koh Poda, Chicken Island, Tup sandbar, Phra Nang Cave, sunset" },
               { de: "Riffe an Chicken Island, Korallen an Koh Poda (für Einsteiger); Ausrüstung inklusive", en: "Reefs at Chicken Island, coral at Koh Poda (for beginners); gear included" },
@@ -435,7 +435,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
               { de: "Sandbank hängt vom Niedrigwasser des Tages ab, nicht von der Saison; Trockenzeit meist ruhiger", en: "Sandbar depends on the day’s low water, not on the season; dry season usually calmer" },
             ],
             [
-              { de: "Phi Phi (Tour „Phi Phi Early Bird“): ab 28.500 THB pro Boot, 8 Std.", en: "Phi Phi (tour “Phi Phi Early Bird”): from 28,500 THB per boat, 8 hrs" },
+              { de: "Phi Phi Island Tour: 22.800 THB pro Boot, ganztags", en: "Phi Phi Island Tour: 22,800 THB per boat, full day" },
               { de: "ca. 45 bis 60 Minuten bei ruhiger See", en: "approx. 45 to 60 minutes in calm seas" },
               { de: "Maya Bay, Pileh Lagoon, Viking Cave, Bamboo Island", en: "Maya Bay, Pileh Lagoon, Viking Cave, Bamboo Island" },
               { de: "Baden in der Pileh Lagoon und an Bamboo Island; in Maya Bay nicht erlaubt; Ausrüstung inklusive", en: "Swimming in Pileh Lagoon and at Bamboo Island; not allowed in Maya Bay; gear included" },
@@ -477,12 +477,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         body: {
           de: [
             "Die 4 Islands sind die kompakteste der drei Touren. Die Poda-Gruppe liegt nach unseren Tourdaten nur 15 bis 30 Minuten von Ao Nang entfernt, zwischen den Inseln sind es wenige Bootsminuten. Das heißt: viel Zeit im Wasser, wenig Zeit auf dem Boot. Die Stationen sind Koh Poda, Chicken Island, die Tup-Sandbank und Phra Nang.",
-            "Der Haken ist der Andrang: Die Inseln sind klein und werden von vielen Gruppentouren in demselben Zeitfenster angefahren. Unsere private Variante startet deshalb um 13:00 Uhr, wenn die Gruppenboote zurückfahren, und endet mit dem Sonnenuntergang vor Phra Nang. Wie Sandbank und Gezeiten zusammenhängen, erklärt unser Guide zu den 4 Islands mit Namen, Lage und Timing.",
+            "Der Haken ist der Andrang: Die Inseln sind klein und werden von vielen Gruppentouren in demselben Zeitfenster angefahren. Auf unserer privaten Tour legt der Kapitän die Reihenfolge so, dass Sie die vollsten Zeitfenster möglichst umgehen; die kurze 4 Islands Sunset Tour startet ohnehin erst um 17:00 Uhr. Wie Sandbank und Gezeiten zusammenhängen, erklärt unser Guide zu den 4 Islands mit Namen, Lage und Timing.",
             "Für Erstbesucher ist das oft die beste Wahl: Sie sehen die bekanntesten Motive, die Fahrt ist kurz, und der Tag lässt sich leicht an Kinder oder Einsteiger anpassen.",
           ],
           en: [
             "The 4 Islands are the most compact of the three tours. According to our tour data the Poda group is only 15 to 30 minutes from Ao Nang, with a few boat minutes between the islands. That means a lot of time in the water and little time on the boat. The stops are Koh Poda, Chicken Island, the Tup sandbar and Phra Nang.",
-            "The catch is the crowds: the islands are small and are visited by many group tours in the same time window. Our private version therefore starts at 1 pm, as the group boats head back, and ends with the sunset in front of Phra Nang. How sandbar and tides relate is explained in our guide to the 4 Islands with names, layout and timing.",
+            "The catch is the crowds: the islands are small and are visited by many group tours in the same time window. On our private tour the captain orders the stops to avoid the busiest windows where possible; the short 4 Islands Sunset Tour only starts at 5 pm anyway. How sandbar and tides relate is explained in our guide to the 4 Islands with names, layout and timing.",
             "For first-timers this is often the best choice: you see the best-known motifs, the ride is short, and the day is easy to adapt to children or beginners.",
           ],
         },
@@ -495,12 +495,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Phi Phi besteht aus der bewohnten Hauptinsel Phi Phi Don und der unbewohnten, felsigen Phi Phi Leh mit Maya Bay, Pileh Lagoon und Viking Cave. Mit dem Speedboat dauert die Überfahrt ab Ao Nang bei ruhiger See etwa 45 bis 60 Minuten, deshalb ist es der längste der drei Tage: Unsere Early-Bird-Tour dauert 8 Stunden und startet um 07:00 Uhr.",
+            "Phi Phi besteht aus der bewohnten Hauptinsel Phi Phi Don und der unbewohnten, felsigen Phi Phi Leh mit Maya Bay, Pileh Lagoon und Viking Cave. Die Überfahrt ab Ao Nang ist die längste der drei, deshalb bleibt an diesem Tag am wenigsten Zeit an den Stopps; unsere Phi Phi Island Tour läuft von 09:00 bis 17:00 Uhr.",
             "Der frühe Start ist der Kern des Konzepts: Wir erreichen Maya Bay, bevor die großen Ausflugsboote und Fähren ankommen. Danach folgen die türkise Pileh Lagoon, die Viking Cave und eine Mittagspause am weißen Strand von Bamboo Island.",
             "Wichtig sind zwei Hinweise. Erstens ist das Schwimmen in Maya Bay seit der Wiedereröffnung nicht erlaubt, gebadet wird zum Beispiel in der Pileh Lagoon. Zweitens ist die Bucht nach den zuletzt veröffentlichten Terminen vom 1. August bis 30. September geschlossen; auch kurzfristige Änderungen sind möglich. Beides erklären wir in unseren Guides zu Maya Bay und zu Phi Phi früh morgens.",
           ],
           en: [
-            "Phi Phi consists of the inhabited main island of Phi Phi Don and the uninhabited, rocky Phi Phi Leh with Maya Bay, Pileh Lagoon and Viking Cave. By speedboat the crossing from Ao Nang takes about 45 to 60 minutes in calm seas, which is why it is the longest of the three days: our Early Bird tour lasts 8 hours and starts at 7 am.",
+            "Phi Phi consists of the inhabited main island of Phi Phi Don and the uninhabited, rocky Phi Phi Leh with Maya Bay, Pileh Lagoon and Viking Cave. The crossing from Ao Nang is the longest of the three, which is why this day has the least time at the stops; our Phi Phi Island Tour runs from 9 am to 5 pm.",
             "The early start is the core of the concept: we reach Maya Bay before the big excursion boats and ferries arrive. Then come the turquoise Pileh Lagoon, Viking Cave and a lunch break on Bamboo Island’s white beach.",
             "Two notes matter. First, swimming in Maya Bay has not been allowed since the reopening; you swim in Pileh Lagoon, for example. Second, according to the most recently published dates the bay is closed from 1 August to 30 September; short-notice changes are possible too. We explain both in our guides to Maya Bay and to Phi Phi early in the morning.",
           ],
@@ -523,17 +523,17 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         list: {
           de: [
             "Familien mit Kindern: 4 Islands. Kurze Fahrt, flaches Wasser an der Sandbank und kinderfreundliche Strände (Details im Guide Krabi mit Kindern)",
-            "Paare: Hong Island für Ruhe und Lagunen, oder die 4 Islands mit Sonnenuntergang und Prosecco an Bord",
+            "Paare: Hong Island für Ruhe und Lagunen, oder die kurze 4 Islands Sunset Tour am Abend",
             "Schnorchler: Hong (langes Schwimm- und Schnorchelpicknick) oder 4 Islands (Chicken Island). Für die klarsten Riffe der Andamanensee bietet unsere Koh-Rok-Tour mit rund 9 Stunden einen eigenen Tag",
-            "Fotografen: Hong früh am Morgen für die Lagune, die 4 Islands am späten Nachmittag für Sandbank und Abendlicht, Phi Phi für Maya Bay im ersten Licht. Unser Drohnen-Paket passt zu allen dreien",
+            "Fotografen: die Hong-Lagune bei passendem Wasserstand, die 4 Islands mit Sandbank und – mit Sunset-Verlängerung – Abendlicht, Phi Phi für Maya Bay und die Pileh-Lagune",
             "Erstbesucher: 4 Islands als kompakter Einstieg, Phi Phi, wenn Sie sich den langen Tag zutrauen",
             "Wenig Zeit: 4 Islands mit nur 6 Stunden inklusive Sunset",
           ],
           en: [
             "Families with children: 4 Islands. Short ride, shallow water at the sandbar and child-friendly beaches (details in the Krabi with kids guide)",
-            "Couples: Hong Island for calm and lagoons, or the 4 Islands with sunset and prosecco on board",
+            "Couples: Hong Island for calm and lagoons, or the short 4 Islands Sunset Tour in the evening",
             "Snorkellers: Hong (long swim and snorkel picnic) or 4 Islands (Chicken Island). For the clearest reefs of the Andaman Sea, our Koh Rok tour of about 9 hours is a day of its own",
-            "Photographers: Hong early in the morning for the lagoon, the 4 Islands in the late afternoon for sandbar and evening light, Phi Phi for Maya Bay in the first light. Our drone package suits all three",
+            "Photographers: Hong Lagoon at the right water level, the 4 Islands with the sandbar and – with the sunset extension – evening light, Phi Phi for Maya Bay and Pileh Lagoon",
             "First-timers: 4 Islands as a compact introduction, Phi Phi if you are up for the long day",
             "Short on time: 4 Islands with only 6 hours including sunset",
           ],
@@ -547,12 +547,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Alle drei Touren sind private Charter, der Preis gilt also pro Boot für bis zu 5 Gäste: ab 18.500 THB für die 4 Islands, ab 21.500 THB für Hong Island und ab 28.500 THB für Phi Phi. Die Preisunterschiede spiegeln vor allem Dauer und Entfernung. Eine Einordnung der Kosten pro Person und der Posten, die bei Angeboten oft fehlen, steht in unserem Kostenguide.",
+            "Alle drei Touren sind private Charter, der Preis gilt also pro Boot für bis zu 12 Gäste: 16.800 THB für die 4 Islands, 20.400 THB für Hong Island und 22.800 THB für Phi Phi. Wer zwei davon verbinden möchte, wählt eine Kombi: 4 Islands + Hong 24.000 THB, 4 Islands + Phi Phi 26.400 THB, Phi Phi + Hong 33.600 THB. Eine Einordnung der Kosten pro Person und der Posten, die bei Angeboten oft fehlen, steht in unserem Kostenguide.",
             "Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten. Ob und in welcher Höhe sie an Ihrem Ziel erhoben wird, erfahren Sie bei der Buchung.",
             "Unsicher, welche Tour zu Ihrem Datum passt? Schreiben Sie uns Wunschdatum, Gruppengröße und Interessen. Wir sagen Ihnen ehrlich, welche Tour an diesem Tag wegen Wasserstand, Wetter und Saison am sinnvollsten ist. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
           ],
           en: [
-            "All three tours are private charters, so the price applies per boat for up to 5 guests: from 18,500 THB for the 4 Islands, from 21,500 THB for Hong Island and from 28,500 THB for Phi Phi. The price differences mainly reflect duration and distance. A breakdown of the cost per person and of the items often missing from offers is in our cost guide.",
+            "All three tours are private charters, so the price applies per boat for up to 12 guests: 16,800 THB for the 4 Islands, 20,400 THB for Hong Island and 22,800 THB for Phi Phi. If you want to combine two of them, choose a combo: 4 Islands + Hong 24,000 THB, 4 Islands + Phi Phi 26,400 THB, Phi Phi + Hong 33,600 THB. A breakdown of the cost per person and of the items often missing from offers is in our cost guide.",
             "An entrance fee is charged on site and is not included in the tour price. Whether and how much applies at your destination, you will learn when booking.",
             "Not sure which tour fits your date? Send us your preferred date, group size and interests. We will tell you honestly which tour makes the most sense on that day given water level, weather and season. The enquiry is non-binding, and a date is only reserved once we confirm it.",
           ],
@@ -610,13 +610,13 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           en: "What do the tours cost, and is the national park fee included?",
         },
         a: {
-          de: "Unsere Preise gelten pro Boot für bis zu 5 Gäste: ab 18.500 THB (4 Islands), ab 21.500 THB (Hong Island), ab 28.500 THB (Phi Phi). Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.",
-          en: "Our prices apply per boat for up to 5 guests: from 18,500 THB (4 Islands), from 21,500 THB (Hong Island), from 28,500 THB (Phi Phi). An entrance fee is charged on site and is not included in the tour price.",
+          de: "Unsere Preise gelten pro Boot für bis zu 12 Gäste: 16.800 THB (4 Islands), 20.400 THB (Hong Island), 22.800 THB (Phi Phi). Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.",
+          en: "Our prices apply per boat for up to 12 guests: 16,800 THB (4 Islands), 20,400 THB (Hong Island), 22,800 THB (Phi Phi). An entrance fee is charged on site and is not included in the tour price.",
         },
       },
     ],
     related: ["hong-island-krabi", "phi-phi-maya-bay-early-morning", "chicken-island-tup-sandbar", "maya-bay-open-closed-dates"],
-    tourIds: ["hong-lagoons", "4islands-sunset", "phi-phi-early-bird"],
+    tourIds: ["hong-island", "4-islands", "phi-phi"],
     image: IMG.hong,
   },
 ];

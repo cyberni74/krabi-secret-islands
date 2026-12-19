@@ -1,8 +1,8 @@
 import { AnimatePresence, motion, useMotionValue, useSpring } from "framer-motion";
-import { ArrowRight, Check, ChevronLeft, ChevronRight, Clock, MapPin, Sparkles, Sun, Users, X } from "lucide-react";
+import { ArrowRight, Check, ChevronLeft, ChevronRight, Clock, MapPin, Sparkles, Sun, Sunset, Users, X } from "lucide-react";
 import { useCallback, useEffect, useState, type UIEvent } from "react";
 import { cn } from "@/lib/utils";
-import { ARTICLES, SLOTS, TOURS, UI, altFor, type Article, type Tour } from "./content";
+import { ARTICLES, MAX_GUESTS, SLOTS, SUNSET_EXTENSION, TOURS, UI, altFor, type Article, type Tour } from "./content";
 import { btn } from "./fx";
 import { formatTHB, useSI, useTx } from "./store";
 import { Sheet, SmartImage, useLockBody } from "./ui";
@@ -28,7 +28,7 @@ function TourDetails({ tour }: { tour: Tour }) {
   const { t } = useTx();
   const openBooking = useSI((s) => s.openBooking);
   const slots = SLOTS.filter((s) => tour.slots.includes(s.id));
-  const fishing = tour.kind === "fishing";
+  const sunsetTour = tour.slots.includes("sunset");
 
   return (
     <>
@@ -54,7 +54,7 @@ function TourDetails({ tour }: { tour: Tour }) {
                 <span className="rounded-full bg-si-gold px-2.5 py-1 text-xs font-extrabold text-si-navy">{t(tour.badge)}</span>
               ) : null}
               <span className="si-glass rounded-full px-2.5 py-1 text-xs font-bold text-white">
-                {fishing ? `🎣 ${t({ de: "Angeltour", en: "Fishing trip" })}` : `🏝️ ${t({ de: "Inseltour", en: "Island tour" })}`}
+                {sunsetTour ? `🌅 ${t({ de: "Sunset", en: "Sunset" })}` : `🏝️ ${t({ de: "Inseltour", en: "Island tour" })}`}
               </span>
             </div>
             <h3 className="text-2xl font-extrabold leading-tight text-white sm:text-3xl">{t(tour.title)}</h3>
@@ -67,10 +67,10 @@ function TourDetails({ tour }: { tour: Tour }) {
               <Clock className="size-4 text-cyan-300" /> {t(tour.duration)}
             </span>
             <span className="si-glass flex items-center gap-1.5 rounded-xl px-3 py-2 text-slate-200">
-              {t(UI.from)} <b className="text-white">{formatTHB(tour.price)}</b> {t(UI.perBoat)}
+              <b className="text-white">{formatTHB(tour.price)}</b> {t(UI.perBoat)}
             </span>
             <span className="si-glass flex items-center gap-1.5 rounded-xl px-3 py-2 text-slate-200">
-              <Users className="size-4 text-cyan-300" /> {t({ de: "bis 5 Gäste", en: "up to 5 guests" })}
+              <Users className="size-4 text-cyan-300" /> {t({ de: `bis ${MAX_GUESTS} Gäste`, en: `up to ${MAX_GUESTS} guests` })}
             </span>
           </div>
 
@@ -131,17 +131,37 @@ function TourDetails({ tour }: { tour: Tour }) {
 
           {slots.length ? (
             <div>
-              <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.2em] text-cyan-200">
-                {t({ de: "Abfahrtszeiten", en: "Departure times" })}
-              </p>
+              <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.2em] text-cyan-200">{t({ de: "Uhrzeit", en: "Time" })}</p>
               <div className="flex flex-wrap gap-2">
-                {slots.map((s) => (
-                  <span key={s.id} className="si-glass flex items-center gap-2 rounded-xl px-3 py-2 text-sm">
-                    {s.id === "sunset" ? <Sun className="size-4 text-si-gold" /> : <Clock className="size-4 text-cyan-300" />}
-                    <b className="tabular-nums text-white">{s.time}</b>
-                    <span className="text-slate-400">{t(s.label)}</span>
-                  </span>
-                ))}
+                {slots.map((s) => {
+                  const [h, m] = s.time.split(":").map(Number);
+                  const end = h * 60 + (m || 0) + Math.round(tour.hours * 60);
+                  const endStr = `${String(Math.floor(end / 60) % 24).padStart(2, "0")}:${String(end % 60).padStart(2, "0")}`;
+                  return (
+                    <span key={s.id} className="si-glass flex items-center gap-2 rounded-xl px-3 py-2 text-sm">
+                      {s.id === "sunset" ? <Sun className="size-4 text-si-gold" /> : <Clock className="size-4 text-cyan-300" />}
+                      <b className="tabular-nums text-white">
+                        {s.time}–{endStr}
+                      </b>
+                      <span className="text-slate-400">{t(s.label)}</span>
+                    </span>
+                  );
+                })}
+              </div>
+            </div>
+          ) : null}
+
+          {tour.sunsetExtension ? (
+            <div className="flex items-start gap-3 rounded-2xl border border-si-gold/30 bg-si-gold/10 p-4">
+              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-si-gold/20 text-amber-200">
+                <Sunset className="size-5" />
+              </span>
+              <div className="min-w-0 flex-1">
+                <p className="flex flex-wrap items-baseline justify-between gap-x-3 font-bold text-white">
+                  <span>{t({ de: "Option", en: "Option" })}: {t(SUNSET_EXTENSION.label)}</span>
+                  <span className="tabular-nums text-amber-300">+{formatTHB(SUNSET_EXTENSION.price)}</span>
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-slate-300">{t(SUNSET_EXTENSION.desc)}</p>
               </div>
             </div>
           ) : null}
@@ -153,9 +173,7 @@ function TourDetails({ tour }: { tour: Tour }) {
         style={{ paddingBottom: "calc(1rem + env(safe-area-inset-bottom))" }}
       >
         <div className="min-w-0">
-          <p className="text-xs text-slate-400">
-            {t(UI.from)} · {t(UI.perBoat)}
-          </p>
+          <p className="text-xs text-slate-400">{t(UI.perBoat)}</p>
           <p className="text-xl font-black text-white">{formatTHB(tour.price)}</p>
         </div>
         <button type="button" onClick={() => openBooking({ tourId: tour.id })} className={cn(btn.primary, "h-14 flex-1")}>

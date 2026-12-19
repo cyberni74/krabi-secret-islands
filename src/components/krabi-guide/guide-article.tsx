@@ -257,8 +257,8 @@ function ArticleView({ article, related, galleryFiles }: { article: GuideArticle
             </h2>
             <p className="mt-2 text-slate-300">
               {t({
-                de: "Privates Speedboat ab Ao Nang für maximal 5 Gäste – Route und Timing nach Gezeiten und Ihren Wünschen.",
-                en: "Private speedboat from Ao Nang for a maximum of 5 guests – route and timing planned around the tides and your wishes.",
+                de: "Privater Katamaran ab Ao Nang für bis zu 12 Gäste – Preis pro Boot, Stopps in Ihrem Tempo und passend zu den Gezeiten.",
+                en: "Private catamaran from Ao Nang for up to 12 guests – price per boat, stops at your own pace and timed around the tides.",
               })}
             </p>
             <div className="mt-5 flex flex-col gap-3 sm:flex-row">
@@ -286,9 +286,9 @@ function ArticleView({ article, related, galleryFiles }: { article: GuideArticle
               <Toc article={article} />
             </nav>
             <GlassCard className="p-5">
-              <p className="text-sm font-bold">{t({ de: "Privat, max. 5 Gäste", en: "Private, max. 5 guests" })}</p>
+              <p className="text-sm font-bold">{t({ de: "Privat, bis zu 12 Gäste", en: "Private, up to 12 guests" })}</p>
               <p className="mt-1 text-sm text-slate-300">
-                {t({ de: "Ihr eigenes Speedboat – Sie bestimmen das Timing.", en: "Your own speedboat – you set the timing." })}
+                {t({ de: "Ihr eigener Katamaran – nur Ihre Gruppe an Bord.", en: "Your own catamaran – only your group on board." })}
               </p>
               <button
                 type="button"

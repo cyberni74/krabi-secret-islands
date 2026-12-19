@@ -11,7 +11,7 @@ export const ENTRANCE_FEE_NOTE: L = {
 
 /** Koh Rok & Koh Haa: official DNP closure 16 May – 15 Nov. */
 const CLOSED: Record<string, { from: string; to: string; hint: L }> = {
-  "koh-rok-safari": {
+  "koh-rok-koh-ha": {
     from: "05-16",
     to: "11-15",
     hint: {

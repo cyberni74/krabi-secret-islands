@@ -7,18 +7,11 @@ import {
   ChevronDown,
   Clock,
   Expand,
-  Fish,
   MapPin,
-  Plane,
-  ShieldCheck,
-  Sparkles,
-  UtensilsCrossed,
-  Wand2,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { keepLang, keepLangDetail } from "./lang-context";
-import { DURATIONS } from "./booking-data";
 import {
   GALLERY,
   GALLERY_TABS,
@@ -26,13 +19,14 @@ import {
   TOURS,
   UI,
   altFor,
-  AERIAL_SHOTS,
+  BOAT_PHOTOS,
+  SUNSET_EXTENSION,
   type GalleryCat,
   type L,
   type Tour,
   type TourCategory,
 } from "./content";
-import { Assemble, AssembleItem, GlassCard, ScrollScene, SectionTitle, btn, useParallax } from "./fx";
+import { Assemble, AssembleItem, GlassCard, ScrollScene, SectionTitle, btn } from "./fx";
 import { formatTHB, useSI, useTx } from "./store";
 import { TOUR_PAGE_LINK, TOUR_SLUGS } from "./tour-slugs";
 import { SmartImage } from "./ui";
@@ -76,7 +70,6 @@ function Chips<T extends string>({
               />
             ) : null}
             <span className="relative whitespace-nowrap">
-              {it.id === "fishing" ? "🎣 " : null}
               {t(it.label)}
             </span>
           </button>
@@ -95,7 +88,6 @@ export function Tours() {
   const scroller = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
   const [expanded, setExpanded] = useState(false);
-  const openTour = useSI((s) => s.openTour);
   const LIMIT = 6;
 
   useEffect(() => {
@@ -123,15 +115,6 @@ export function Tours() {
         <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
           <SectionTitle eyebrow={t(UI.toursEyebrow)} title={t(UI.toursTitle)} sub={t(UI.toursSub)} className="mb-6 min-w-0 flex-1 sm:mb-10" />
           <div className="mb-6 flex shrink-0 flex-wrap items-center gap-2 sm:mb-12 sm:justify-end">
-          <button
-            type="button"
-            onClick={() => openTour("plankton-night")}
-            className="si-glow-border si-glass group inline-flex min-h-11 items-center gap-2 rounded-full px-4 py-1.5 text-left text-sm font-bold text-white transition hover:bg-white/15"
-          >
-            <span aria-hidden>🌌</span>
-            <span>{t({ de: "Night Glow – leuchtendes Plankton", en: "Night Glow – bioluminescent plankton" })}</span>
-            <ArrowRight className="size-4 text-cyan-300 transition group-hover:translate-x-0.5" />
-          </button>
           <motion.p
             key={filter}
             initial={{ opacity: 0, y: 8 }}
@@ -209,7 +192,7 @@ export function Tours() {
           ))}
         </div>
 
-        <BuilderTeaser />
+        <SunsetExtensionNote />
       </div>
     </section>
   );
@@ -219,7 +202,7 @@ function TourCard({ tour }: { tour: Tour }) {
   const { t } = useTx();
   const openTour = useSI((s) => s.openTour);
   const openBooking = useSI((s) => s.openBooking);
-  const fishing = tour.kind === "fishing";
+  const cat = tour.categories[0];
   return (
     <GlassCard as="article" tilt className="group flex h-full flex-col overflow-hidden">
       <div className="relative aspect-[4/3] overflow-hidden rounded-t-3xl">
@@ -241,10 +224,10 @@ function TourCard({ tour }: { tour: Tour }) {
           <span
             className={cn(
               "si-glass flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold",
-              fishing ? "text-amber-200" : "text-cyan-200",
+              cat === "sunset" ? "text-amber-200" : "text-cyan-200",
             )}
           >
-            {fishing ? "🎣" : "🏝️"} {fishing ? t({ de: "Angeltour", en: "Fishing" }) : t({ de: "Inseltour", en: "Island tour" })}
+            {cat === "sunset" ? "🌅" : "🏝️"} {t(CATEGORY_LABEL[cat])}
           </span>
         </div>
         <div className="absolute bottom-3 left-4 right-4 flex items-end justify-between gap-2 text-white">
@@ -268,9 +251,11 @@ function TourCard({ tour }: { tour: Tour }) {
         </div>
         <div className="mt-auto flex items-end justify-between gap-2 pt-5">
           <p className="leading-none">
-            <span className="block text-[11px] font-semibold uppercase tracking-wider text-slate-400">{t(UI.from)}</span>
             <span className="si-text-gradient text-2xl font-extrabold">{formatTHB(tour.price)}</span>
             <span className="ml-1 text-xs text-slate-400">{t(UI.perBoat)}</span>
+            <span className="mt-1.5 block text-xs text-slate-400">
+              {t({ de: "Endpreis · bis 12 Gäste", en: "Final price · up to 12 guests" })}
+            </span>
           </p>
         </div>
         <div className="mt-4 grid grid-cols-2 gap-2">
@@ -301,7 +286,7 @@ function TourPageLink({ tourId, className }: { tourId: string; className?: strin
   const { t } = useTx();
   return (
     <Link
-      to="/touren/$slug"
+      to="/tours/$slug"
       params={{ slug: TOUR_SLUGS[tourId] }}
       search={keepLangDetail}
       className={cn("flex items-center justify-center gap-1.5 rounded-xl font-semibold text-cyan-300 transition hover:text-white", className)}
@@ -313,232 +298,64 @@ function TourPageLink({ tourId, className }: { tourId: string; className?: strin
   );
 }
 
-function BuilderTeaser() {
+const CATEGORY_LABEL: Record<TourCategory, L> = {
+  single: { de: "Tagestour", en: "Day trip" },
+  combo: { de: "Kombi-Tour", en: "Combo trip" },
+  sunset: { de: "Sunset", en: "Sunset" },
+};
+
+/** One line about the optional sunset extension of the full-day trips. */
+function SunsetExtensionNote() {
   const { t } = useTx();
-  const openBooking = useSI((s) => s.openBooking);
-  const minBase = Math.min(...DURATIONS.map((d) => d.base));
-  const steps = [
-    { icon: Clock, title: { de: "Dauer wählen", en: "Pick a duration" }, sub: { de: "Halbtags bis Expedition", en: "Half day to expedition" } },
-    { icon: MapPin, title: { de: "Inseln kombinieren", en: "Combine islands" }, sub: { de: "Bis zu 7 Stopps", en: "Up to 7 stops" } },
-    { icon: UtensilsCrossed, title: { de: "Essen & Drinks", en: "Food & drinks" }, sub: { de: "Thai-Lunch, Früchte, Bar", en: "Thai lunch, fruit, bar" } },
-  ];
   return (
-    <ScrollScene from="tilt" intensity={0.7} className="mt-14">
-      <GlassCard glow className="overflow-hidden p-6 sm:p-10">
-        <div className="pointer-events-none absolute -right-20 -top-24 size-72 rounded-full bg-si-gold/20 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 -left-10 size-72 rounded-full bg-si-cyan/20 blur-3xl" />
-        <div className="relative grid gap-8 lg:grid-cols-[1fr_1.25fr] lg:items-center">
-          <div>
-            <span className="mb-3 inline-flex items-center gap-1.5 rounded-full bg-si-gold/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-amber-200 ring-1 ring-si-gold/30">
-              <Wand2 className="size-3.5" /> {t({ de: "Tour-Baukasten", en: "Tour builder" })}
-            </span>
-            <h3 className="text-2xl font-extrabold leading-tight text-white sm:text-3xl">
-              {t({ de: "Bauen Sie Ihre eigene Traumroute", en: "Build your own dream route" })}
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-300 sm:text-base">
-              {t({
-                de: "Keine Lust auf Standard? Stellen Sie Ihre Tour in drei Schritten zusammen – mit Live-Preis.",
-                en: "Not into standard? Put your tour together in three steps – with a live price.",
-              })}
-            </p>
-            <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
-              <button type="button" onClick={() => openBooking({ custom: true })} className={cn(btn.gold, "h-14 w-full sm:w-auto")}>
-                <Sparkles className="size-5" />
-                {t({ de: "Eigene Tour bauen", en: "Build your own tour" })}
-              </button>
-              <p className="text-center text-xs text-slate-400 sm:text-left">
-                {t(UI.from)} <span className="font-bold text-white">{formatTHB(minBase)}</span> {t(UI.perBoat)}
-              </p>
-            </div>
-          </div>
-          <Assemble className="grid gap-3 sm:grid-cols-3" stagger={0.12}>
-            {steps.map((s, i) => (
-              <AssembleItem
-                key={s.title.de}
-                variant="flip"
-                className="flex items-center gap-3 rounded-2xl bg-white/[0.05] p-3 ring-1 ring-white/10 sm:block sm:p-4"
-              >
-                <div className="flex shrink-0 items-center gap-2 sm:mb-2">
-                  <span className="grid size-10 place-items-center rounded-xl bg-si-cyan/15 text-cyan-300 ring-1 ring-si-cyan/30">
-                    <s.icon className="size-[18px]" />
-                  </span>
-                  <span className="hidden text-xs font-black text-slate-500 sm:inline">0{i + 1}</span>
-                </div>
-                <div className="min-w-0">
-                  <p className="font-bold text-white">{t(s.title)}</p>
-                  <p className="text-xs text-slate-400">{t(s.sub)}</p>
-                </div>
-              </AssembleItem>
-            ))}
-          </Assemble>
-        </div>
-      </GlassCard>
-    </ScrollScene>
+    <div className="si-glass mt-10 flex flex-col items-start gap-3 rounded-3xl p-5 sm:flex-row sm:items-center sm:gap-5 sm:p-6">
+      <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-si-gold/15 text-2xl ring-1 ring-si-gold/30" aria-hidden>
+        🌅
+      </span>
+      <div className="min-w-0">
+        <p className="font-extrabold text-white">
+          {t(SUNSET_EXTENSION.label)} · +{formatTHB(SUNSET_EXTENSION.price)} {t(UI.perBoat)}
+        </p>
+        <p className="mt-1 text-sm leading-relaxed text-slate-300">
+          {t({
+            de: "Jede Ganztagestour lässt sich verlängern: Statt um 17:00 sind Sie um 19:00 zurück und erleben den Sonnenuntergang auf dem Meer. Einfach bei der Buchung auswählen.",
+            en: "Every full-day trip can be extended: back at 7 pm instead of 5 pm, with the sunset on the sea. Just pick it when booking.",
+          })}
+        </p>
+      </div>
+    </div>
   );
 }
 
-/* ───────────────────────── Fishing spotlight ───────────────────────── */
+/* ───────────────────────── Our boat ───────────────────────── */
 
-const SPECIES: L[] = [
-  { de: "Zackenbarsch", en: "Grouper" },
-  { de: "Snapper", en: "Snapper" },
-  { de: "Barrakuda", en: "Barracuda" },
-  { de: "Königsmakrele", en: "King mackerel" },
-  { de: "Thun", en: "Tuna" },
-  { de: "Tintenfisch", en: "Squid" },
+const BOAT_POINTS: L[] = [
+  { de: "Zwei Rümpfe: ruhig und stabil im Wasser", en: "Two hulls: calm and stable in the water" },
+  { de: "Großes Sonnendach – viel Schatten an Bord", en: "Large sun roof – plenty of shade on board" },
+  { de: "Gepolsterte Sitzbänke und Tisch im Heck", en: "Cushioned bench seats and a table in the rear" },
+  { de: "Bugdeck zum Sonnen und für Fotos", en: "Bow deck for sunbathing and photos" },
+  { de: "Zwei Außenbordmotoren", en: "Twin outboard engines" },
+  { de: "Bis 12 Gäste – nur Ihre Gruppe", en: "Up to 12 guests – your group only" },
 ];
 
-export function FishingSection() {
-  const { t } = useTx();
-  const fishing = TOURS.filter((tr) => tr.kind === "fishing");
-  const styles: L[] = [
-    { de: "Riff-Angeln", en: "Reef fishing" },
-    { de: "Deep Sea Trolling", en: "Deep sea trolling" },
-    { de: "Nacht-Tintenfisch", en: "Night squid fishing" },
-  ];
-
-  return (
-    <section id="angeln" className="relative scroll-mt-24 overflow-hidden py-20 sm:py-28">
-      {/* Sonar rings */}
-      <div aria-hidden className="pointer-events-none absolute left-1/2 top-40 -z-10 -translate-x-1/2 sm:left-[18%]">
-        {[0, 1, 2].map((i) => (
-          <motion.span
-            key={i}
-            className="absolute left-1/2 top-1/2 size-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-si-cyan/25"
-            initial={{ scale: 0.2, opacity: 0.8 }}
-            animate={{ scale: 1, opacity: 0 }}
-            transition={{ duration: 6, repeat: Infinity, delay: i * 2, ease: "easeOut" }}
-          />
-        ))}
-      </div>
-
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
-        <ScrollScene from="left" intensity={0.6}>
-          <SectionTitle
-            eyebrow={t({ de: "🎣 Angeltouren", en: "🎣 Fishing trips" })}
-            title={t({ de: "Ihr Fang. Ihr Boot. Ihre Andamanensee.", en: "Your catch. Your boat. Your Andaman Sea." })}
-            sub={t({
-              de: "Vom Riff-Angeln für Einsteiger über Deep Sea Trolling bis zum Nacht-Tintenfischangeln.",
-              en: "From beginner reef fishing to deep sea trolling and night squid fishing, with your own boat and crew.",
-            })}
-            className="mb-6"
-          />
-          <Assemble className="mb-6 grid grid-cols-2 gap-2" stagger={0.08}>
-            {styles.map((s) => (
-              <AssembleItem key={s.de} variant="left" className="flex items-center gap-2 text-sm font-semibold text-slate-200">
-                <span className="grid size-6 shrink-0 place-items-center rounded-full bg-si-cyan/15 text-cyan-300">
-                  <Check className="size-3.5" strokeWidth={3} />
-                </span>
-                {t(s)}
-              </AssembleItem>
-            ))}
-          </Assemble>
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-slate-400">
-            {t({ de: "Was hier anbeißt", en: "What bites here" })}
-          </p>
-          <Assemble className="flex flex-wrap gap-2" stagger={0.05}>
-            {SPECIES.map((s) => (
-              <AssembleItem key={s.de} variant="scale">
-                <span className="si-glass flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-white">
-                  <Fish className="size-3.5 text-cyan-300" />
-                  {t(s)}
-                </span>
-              </AssembleItem>
-            ))}
-          </Assemble>
-          <div className="mt-6 inline-flex items-center gap-2.5 rounded-2xl bg-si-gold/10 px-4 py-3 text-sm font-bold text-amber-200 ring-1 ring-si-gold/30">
-            <ShieldCheck className="size-5 shrink-0" />
-            {t({ de: "Ausrüstung & Guide inklusive", en: "Gear & guide included" })}
-          </div>
-        </ScrollScene>
-
-        <ScrollScene from="right" intensity={0.6}>
-          <Assemble className="grid gap-4 sm:grid-cols-2" stagger={0.1}>
-            {fishing.map((tour) => (
-              <AssembleItem key={tour.id} variant="flip" className="h-full">
-                <FishingCard tour={tour} />
-              </AssembleItem>
-            ))}
-          </Assemble>
-        </ScrollScene>
-      </div>
-    </section>
-  );
-}
-
-function FishingCard({ tour }: { tour: Tour }) {
-  const { t } = useTx();
-  const openTour = useSI((s) => s.openTour);
-  const openBooking = useSI((s) => s.openBooking);
-  return (
-    <GlassCard tilt className="group flex h-full flex-row overflow-hidden sm:flex-col">
-      <div className="relative w-32 shrink-0 overflow-hidden rounded-l-3xl sm:aspect-[16/10] sm:w-full sm:rounded-l-none sm:rounded-t-3xl">
-        <SmartImage
-          src={tour.image}
-          alt={t(altFor(tour.image))}
-          className="si-fallback absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-110"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-si-navy/80 to-transparent" />
-        <span className="absolute left-2 top-2 text-xl drop-shadow">🎣</span>
-        {tour.badge ? (
-          <span className="absolute bottom-2 left-2 hidden rounded-full bg-gradient-to-r from-si-gold to-amber-300 px-2.5 py-0.5 text-[11px] font-bold text-si-navy sm:inline-block">
-            {t(tour.badge)}
-          </span>
-        ) : null}
-      </div>
-      <div className="flex min-w-0 flex-1 flex-col p-4">
-        <p className="font-extrabold leading-snug text-white">{t(tour.title)}</p>
-        <p className="mt-1 flex items-center gap-1 text-xs text-slate-400">
-          <Clock className="size-3.5 shrink-0 text-cyan-300" /> {t(tour.duration)}
-        </p>
-        <p className="mt-2 leading-none">
-          <span className="text-[11px] font-semibold uppercase text-slate-400">{t(UI.from)} </span>
-          <span className="si-text-gradient text-lg font-extrabold">{formatTHB(tour.price)}</span>
-          <span className="ml-1 text-[11px] text-slate-400">{t(UI.perBoat)}</span>
-        </p>
-        <div className="mt-auto grid grid-cols-2 gap-2 pt-3">
-          <button
-            type="button"
-            onClick={() => openTour(tour.id)}
-            className="min-h-12 min-w-0 rounded-xl bg-white/[0.07] px-2 py-1 text-xs leading-tight font-bold text-white ring-1 ring-white/15 transition hover:bg-white/15 sm:text-sm"
-          >
-            {t({ de: "Details", en: "Details" })}
-          </button>
-          <button
-            type="button"
-            onClick={() => openBooking({ tourId: tour.id })}
-            className="min-h-12 min-w-0 rounded-xl bg-gradient-to-r from-si-cyan to-cyan-300 px-2 py-1 text-xs leading-tight font-bold text-si-navy transition hover:brightness-110 sm:text-sm"
-          >
-            {t({ de: "Buchen", en: "Book" })}
-          </button>
-        </div>
-        <TourPageLink tourId={tour.id} className="mt-1 min-h-11 text-xs sm:text-sm" />
-      </div>
-    </GlassCard>
-  );
-}
-
-/* ───────────────────────── Drone feature ───────────────────────── */
-
-export function DroneFeature() {
+export function BoatFeature() {
   const { t } = useTx();
   const openLightbox = useSI((s) => s.openLightbox);
   const openBooking = useSI((s) => s.openBooking);
-  const { ref: pRef, y: pY } = useParallax(50);
-  const samples = AERIAL_SHOTS.map((s) => ({ src: s.src, title: t(s.title) }));
+  const photos = BOAT_PHOTOS.map((p) => ({ src: p.src, title: t(p.title) }));
 
   return (
-    <section id="drohne" className="relative scroll-mt-24 py-20 sm:py-28">
+    <section id="boot" className="relative scroll-mt-24 py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4">
         <ScrollScene from="up" intensity={0.8}>
           <GlassCard className="overflow-hidden p-6 sm:p-10 lg:p-14">
             <div className="pointer-events-none absolute -right-32 -top-32 size-96 rounded-full bg-si-cyan/20 blur-3xl" />
             <div className="pointer-events-none absolute -bottom-40 -left-20 size-96 rounded-full bg-si-gold/15 blur-3xl" />
-            <div className="relative grid items-center gap-12 md:grid-cols-[1.1fr_0.9fr]">
+            <div className="relative grid items-center gap-10 md:grid-cols-[1fr_1fr]">
               <div>
-                <SectionTitle eyebrow={t(UI.droneEyebrow)} title={t(UI.droneTitle)} sub={t(UI.droneText)} className="mb-8" />
+                <SectionTitle eyebrow={t(UI.boatEyebrow)} title={t(UI.boatTitle)} sub={t(UI.boatText)} className="mb-8" />
                 <Assemble as="ul" className="mb-8 grid gap-3 sm:grid-cols-2" stagger={0.09}>
-                  {UI.droneFeatures.map((f) => (
+                  {BOAT_POINTS.map((f) => (
                     <AssembleItem
                       as="li"
                       key={f.de}
@@ -553,8 +370,8 @@ export function DroneFeature() {
                   ))}
                 </Assemble>
                 <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <button type="button" onClick={() => openLightbox(samples, 0)} className={cn(btn.gold, "h-14 px-4 text-[15px]")}>
-                    <Plane className="size-5" /> {t(UI.droneButton)}
+                  <button type="button" onClick={() => openLightbox(photos, 0)} className={cn(btn.gold, "h-14 px-4 text-[15px]")}>
+                    <Camera className="size-5" /> {t({ de: "Fotos vom Boot", en: "Boat photos" })}
                   </button>
                   <button type="button" onClick={() => openBooking()} className={cn(btn.glass, "h-14")}>
                     {t({ de: "Tour buchen", en: "Book a tour" })}
@@ -562,68 +379,33 @@ export function DroneFeature() {
                 </div>
               </div>
 
-              <div ref={pRef} className="relative mx-auto w-full max-w-[22rem]">
-                {/* Phone frame */}
-                <motion.button
-                  type="button"
-                  onClick={() => openLightbox(samples, 0)}
-                  initial={{ opacity: 0, y: 60, rotate: -6 }}
-                  whileInView={{ opacity: 1, y: 0, rotate: -3 }}
-                  viewport={{ once: true, margin: "-60px" }}
-                  transition={{ duration: 0.9, ease: EASE }}
-                  className="relative mx-auto block w-[62%] rounded-[2.6rem] border border-white/20 bg-black/60 p-2 shadow-[0_40px_100px_-30px_rgb(6_182_212/0.6)]"
-                  aria-label={samples[0].title}
-                >
-                  <span className="si-fallback relative block aspect-[9/19] overflow-hidden rounded-[2.1rem]">
-                    <SmartImage src={AERIAL_SHOTS[0].src} alt={t(altFor(AERIAL_SHOTS[0].src))} className="absolute inset-0 size-full object-cover" />
-                    <span className="absolute left-1/2 top-2 h-5 w-20 -translate-x-1/2 rounded-full bg-black" />
-                    <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 px-3 py-4 text-left text-[11px] font-bold text-white [overflow-wrap:anywhere] min-[360px]:p-4 min-[360px]:text-xs">
-                      {samples[0].title}
-                    </span>
-                    <span className="absolute right-3 top-9 grid size-9 place-items-center rounded-full bg-white/25 text-white backdrop-blur-md">
+              <div className="grid grid-cols-2 gap-3">
+                {photos.map((p, i) => (
+                  <motion.button
+                    key={p.src}
+                    type="button"
+                    onClick={() => openLightbox(photos, i)}
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: "-40px" }}
+                    transition={{ duration: 0.7, delay: i * 0.08, ease: EASE }}
+                    aria-label={p.title}
+                    className={cn(
+                      "si-fallback group relative block overflow-hidden rounded-2xl ring-1 ring-white/15",
+                      i === 0 ? "col-span-2 aspect-[16/9]" : "aspect-[4/3]",
+                    )}
+                  >
+                    <SmartImage
+                      src={p.src}
+                      alt={t(altFor(p.src))}
+                      sizes={i === 0 ? "(min-width: 768px) 40vw, 90vw" : "(min-width: 768px) 20vw, 45vw"}
+                      className="absolute inset-0 size-full object-cover transition duration-700 group-hover:scale-105"
+                    />
+                    <span className="absolute right-2 top-2 grid size-8 place-items-center rounded-full bg-black/40 text-white backdrop-blur-md">
                       <Expand className="size-4" />
                     </span>
-                  </span>
-                </motion.button>
-
-                {/* Floating thumbs */}
-                <motion.div style={{ y: pY }} className="absolute -right-1 top-6 w-[34%] sm:-right-4">
-                  <button
-                    type="button"
-                    onClick={() => openLightbox(samples, 1)}
-                    aria-label={samples[1].title}
-                    className="si-fallback relative block aspect-[4/5] w-full rotate-6 overflow-hidden rounded-2xl border-2 border-white/20 shadow-2xl"
-                  >
-                    <SmartImage src={samples[1].src} alt={t(altFor(samples[1].src))} className="absolute inset-0 size-full object-cover" />
-                  </button>
-                </motion.div>
-                <motion.div style={{ y: pY }} className="absolute -left-1 bottom-16 w-[32%] sm:-left-4">
-                  <button
-                    type="button"
-                    onClick={() => openLightbox(samples, 2)}
-                    aria-label={samples[2].title}
-                    className="si-fallback relative block aspect-square w-full -rotate-6 overflow-hidden rounded-2xl border-2 border-white/20 shadow-2xl"
-                  >
-                    <SmartImage src={samples[2].src} alt={t(altFor(samples[2].src))} className="absolute inset-0 size-full object-cover" />
-                  </button>
-                </motion.div>
-
-                {/* Price chip */}
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.8, y: 20 }}
-                  whileInView={{ opacity: 1, scale: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: 0.4, ease: EASE }}
-                  className="si-glass-strong absolute -right-2 bottom-24 flex items-center gap-2.5 rounded-2xl px-4 py-3"
-                >
-                  <span className="grid size-9 place-items-center rounded-xl bg-si-gold/20 text-si-gold">
-                    <Camera className="size-5" />
-                  </span>
-                  <div>
-                    <p className="text-sm font-extrabold text-white">{t({ de: "Ab ฿4,500", en: "From ฿4,500" })}</p>
-                    <p className="text-[11px] text-slate-400">{t({ de: "pro Tour", en: "per tour" })}</p>
-                  </div>
-                </motion.div>
+                  </motion.button>
+                ))}
               </div>
             </div>
           </GlassCard>

@@ -159,7 +159,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["koh-rok-koh-haa", "chicken-island-tup-sandbar", "boat-day-packing-list-etiquette", "krabi-with-kids"],
-    tourIds: ["koh-rok-safari", "4islands-sunset", "hong-lagoons"],
+    tourIds: ["koh-rok-koh-ha", "4-islands", "hong-island"],
     image: IMG.reef,
   },
 
@@ -169,7 +169,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
     category: "insider",
     short: { de: "Mit Kindern", en: "With kids" },
     primaryKeyword: "Krabi mit Kindern",
-    keywords: ["Krabi mit Kindern", "Krabi with kids", "Krabi Familienurlaub", "family boat tour Krabi", "Ao Nang mit Kindern", "Schnorcheln Krabi", "Krabi Kinder Bootstour Sicherheit", "Schwimmwesten Kinder Boot", "Krabi family speedboat", "Krabi mit Baby", "Krabi Teenager Aktivitäten"],
+    keywords: ["Krabi mit Kindern", "Krabi with kids", "Krabi Familienurlaub", "family boat tour Krabi", "Ao Nang mit Kindern", "Schnorcheln Krabi", "Krabi Kinder Bootstour Sicherheit", "Schwimmwesten Kinder Boot", "Krabi family catamaran", "Krabi mit Baby", "Krabi Teenager Aktivitäten"],
     title: {
       de: "Krabi mit Kindern: Inseln, Boote & Familientipps",
       en: "Krabi with Kids: Islands, Boats & Family Tips",
@@ -183,8 +183,8 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       en: "Krabi with kids – relaxed island days for the whole family",
     },
     intro: {
-      de: "Krabi mit Kindern ist eine wunderbare Idee: flache Sandbänke, warmes Wasser, Felsen zum Staunen und kurze Bootsfahrten zu Inseln wie aus dem Bilderbuch. Gleichzeitig stellen Kinder eigene Anforderungen – an Sonnenschutz, Pausen, Sicherheit und die Länge eines Ausflugs. In diesem Guide teilen wir, was sich bei Familien auf unseren Booten bewährt hat und welche Inseln für kleine und große Entdecker am besten passen.",
-      en: "Krabi with kids is a wonderful idea: shallow sandbars, warm water, cliffs to marvel at and short boat rides to picture-book islands. At the same time, children have their own needs – sun protection, breaks, safety and the length of an outing. In this guide we share what has worked for families on our boats and which islands suit small and big explorers best.",
+      de: "Krabi mit Kindern ist eine wunderbare Idee: flache Sandbänke, warmes Wasser, Felsen zum Staunen und kurze Bootsfahrten zu Inseln wie aus dem Bilderbuch. Gleichzeitig stellen Kinder eigene Anforderungen – an Sonnenschutz, Pausen, Sicherheit und die Länge eines Ausflugs. In diesem Guide teilen wir, was sich bei Familien auf dem Wasser bewährt hat und welche Inseln für kleine und große Entdecker am besten passen.",
+      en: "Krabi with kids is a wonderful idea: shallow sandbars, warm water, cliffs to marvel at and short boat rides to picture-book islands. At the same time, children have their own needs – sun protection, breaks, safety and the length of an outing. In this guide we share what has worked for families on the water and which islands suit small and big explorers best.",
     },
     sections: [
       {
@@ -238,7 +238,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "Lieber Halbtag als Ganztag – vier bis fünf Stunden reichen für kleine Kinder",
+            "Bei einem Ganztagesausflug feste Schatten- und Ruhepausen einplanen – für sehr kleine Kinder ist eine kürzere Abendtour eine Alternative",
             "Früh starten, solange es kühl und das Meer ruhig ist",
             "Wenige Stopps, dafür lange Badepausen",
             "Schwimmwesten in Kindergröße – vorher beim Anbieter nachfragen",
@@ -246,7 +246,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
             "Mittel gegen Reiseübelkeit für empfindliche Kinder",
           ],
           en: [
-            "Half day rather than full day – four to five hours is plenty for small children",
+            "On a full-day trip, build in fixed shade and rest breaks – for very small children a shorter evening trip is an alternative",
             "Start early while it is cool and the sea is calm",
             "Fewer stops, longer swim breaks",
             "Child-sized life jackets – check with the operator beforehand",
@@ -259,12 +259,12 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
         h2: { de: "Erlebnisse, die Kinder lieben", en: "Experiences children love" },
         body: {
           de: [
-            "Neben Sandbänken und Schnorcheln sind es oft die kleinen Abenteuer, die in Erinnerung bleiben: der Hühnerkopf-Felsen von Chicken Island, das schwimmende Fußballfeld von Koh Panyee, ein selbst gefangener Fisch beim Riff- oder Tintenfischangeln oder das Funkeln des leuchtenden Planktons am Abend.",
-            "Ein privates Boot hat mit Kindern einen großen Vorteil: Wenn jemand müde, hungrig oder seekrank ist, passen wir das Programm an – ohne dass eine ganze Gruppe warten muss.",
+            "Neben Sandbänken und Schnorcheln sind es oft die kleinen Abenteuer, die in Erinnerung bleiben: der Hühnerkopf-Felsen von Chicken Island, das schwimmende Fußballfeld von Koh Panyee, die Fahrt in die Hong-Lagune zwischen senkrechten Felswänden oder der Spaziergang über die Sandbank mitten im Meer.",
+            "Ein privates Boot hat mit Kindern einen großen Vorteil: Wenn jemand müde, hungrig oder seekrank ist, passen wir das Programm an – ohne dass eine ganze Gruppe warten muss. Unser Katamaran liegt dabei ruhiger im Wasser als ein schmales Speedboat, und mit Platz für bis zu 12 Gäste fahren auch Großfamilien oder zwei befreundete Familien gemeinsam zu einem Preis pro Boot.",
           ],
           en: [
-            "Besides sandbars and snorkelling, it is often the small adventures that stick: the chicken-head rock of Chicken Island, the floating football pitch of Koh Panyee, a fish caught on a reef or squid fishing trip, or the sparkle of bioluminescent plankton in the evening.",
-            "A private boat has a big advantage with children: if someone is tired, hungry or seasick, we adapt the plan – without a whole group having to wait.",
+            "Besides sandbars and snorkelling, it is often the small adventures that stick: the chicken-head rock of Chicken Island, the floating football pitch of Koh Panyee, the ride into Hong Lagoon between sheer rock walls or the walk across a sandbar in the middle of the sea.",
+            "A private boat has a big advantage with children: if someone is tired, hungry or seasick, we adapt the plan – without a whole group having to wait. Our catamaran also sits steadier in the water than a narrow speedboat, and with room for up to 12 guests even extended families or two families travelling together share one price per boat.",
           ],
         },
       },
@@ -294,13 +294,13 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       {
         q: { de: "Gibt es Kinderschwimmwesten an Bord?", en: "Are there children’s life jackets on board?" },
         a: {
-          de: "Bei uns ja. Teilen Sie uns bei der Buchung Alter und Größe der Kinder mit, damit die passenden Westen bereitliegen.",
-          en: "With us, yes. Tell us your children’s ages and sizes when booking so the right vests are ready.",
+          de: "Schwimmwesten sind bei uns an Bord. Teilen Sie uns bei der Buchung Alter und Größe der Kinder mit, damit wir passende Größen bestätigen können.",
+          en: "Life jackets are on board with us. Tell us your children’s ages and sizes when booking so we can confirm suitable sizes.",
         },
       },
     ],
     related: ["chicken-island-tup-sandbar", "james-bond-island-phang-nga-bay", "krabi-fishing-guide", "best-snorkeling-spots-krabi"],
-    tourIds: ["family-sandbars", "james-bond-bay", "fishing-night-squid"],
+    tourIds: ["4-islands", "james-bond-hong"],
     image: IMG.family,
   },
 
@@ -324,8 +324,8 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       en: "Packing list & etiquette – perfectly prepared for your Krabi boat day",
     },
     intro: {
-      de: "Ein Tag auf dem Speedboat zwischen den Krabi-Inseln ist schnell gepackt – wenn man weiß, worauf es ankommt. Sonne, Salzwasser und Spritzwasser stellen eigene Anforderungen, und in Nationalparks und Dörfern gelten Regeln, die man kennen sollte. Hier finden Sie unsere erprobte Packliste für Bootstouren in Thailand und die wichtigsten Etikette-Tipps, damit Sie entspannt schwimmen, schnorcheln und genießen können.",
-      en: "A day on a speedboat among the Krabi islands is easy to pack for – once you know what matters. Sun, salt water and spray have their own demands, and national parks and villages have rules worth knowing. Here is our tried-and-tested packing list for boat trips in Thailand plus the key etiquette tips, so you can swim, snorkel and enjoy yourself without worries.",
+      de: "Ein Tag auf dem Boot zwischen den Krabi-Inseln ist schnell gepackt – wenn man weiß, worauf es ankommt. Sonne, Salzwasser und Spritzwasser stellen eigene Anforderungen, und in Nationalparks und Dörfern gelten Regeln, die man kennen sollte. Hier finden Sie unsere erprobte Packliste für Bootstouren in Thailand und die wichtigsten Etikette-Tipps, damit Sie entspannt schwimmen, schnorcheln und genießen können.",
+      en: "A day on a boat among the Krabi islands is easy to pack for – once you know what matters. Sun, salt water and spray have their own demands, and national parks and villages have rules worth knowing. Here is our tried-and-tested packing list for boat trips in Thailand plus the key etiquette tips, so you can swim, snorkel and enjoy yourself without worries.",
     },
     sections: [
       {
@@ -365,10 +365,10 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
         h2: { de: "Was Sie besser zu Hause lassen", en: "What to leave at home" },
         body: {
           de: [
-            "Teure Schmuckstücke, unnötige Wertsachen und große Rollkoffer haben auf einem Speedboat nichts verloren. Auch Glasflaschen sind unpraktisch und in Nationalparks unerwünscht. Plastiktüten und Einwegverpackungen sollten Sie möglichst vermeiden – was mit an Bord kommt, muss auch wieder mit zurück.",
+            "Teure Schmuckstücke, unnötige Wertsachen und große Rollkoffer haben auf einem Boot nichts verloren. Auch Glasflaschen sind unpraktisch und in Nationalparks unerwünscht. Plastiktüten und Einwegverpackungen sollten Sie möglichst vermeiden – was mit an Bord kommt, muss auch wieder mit zurück.",
           ],
           en: [
-            "Expensive jewellery, unnecessary valuables and large suitcases have no place on a speedboat. Glass bottles are impractical too and unwelcome in national parks. Avoid plastic bags and single-use packaging where possible – whatever comes on board has to go back with you.",
+            "Expensive jewellery, unnecessary valuables and large suitcases have no place on a boat. Glass bottles are impractical too and unwelcome in national parks. Avoid plastic bags and single-use packaging where possible – whatever comes on board has to go back with you.",
           ],
         },
         tip: {
@@ -442,7 +442,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["krabi-island-hopping-planner", "best-snorkeling-spots-krabi", "krabi-with-kids", "krabi-photo-drone-spots"],
-    tourIds: ["4islands-sunset", "koh-rok-safari"],
+    tourIds: ["4-islands", "koh-rok-koh-ha"],
     image: IMG.boat,
   },
 
@@ -528,13 +528,13 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
         },
       },
       {
-        h2: { de: "Unser 4K-Drohnen-Paket", en: "Our 4K drone package" },
+        h2: { de: "Drohne auf der Bootstour: vorher absprechen", en: "Drones on a boat trip: agree beforehand" },
         body: {
           de: [
-            "Wenn Sie sich nicht selbst um Registrierung, Akkus und Starts vom schwankenden Boot kümmern möchten, buchen Sie einfach unser 4K-Drohnen-Paket dazu. Unser Pilot filmt Ihr Boot an Sandbänken, Lagunen und zwischen den Karstfelsen – und Sie genießen den Tag, statt hinter der Fernbedienung zu stehen.",
+            "Wer die eigene Drohne mitnimmt, sollte das vor der Tour mit dem Anbieter klären: wo gestartet und gelandet werden darf, ob an den geplanten Stopps Nationalpark-Regeln gelten und wie viel Platz an Deck ist. Auf einem breiten Katamaran ist das Deck zwar stabiler als auf einem schmalen Boot, Starts und Landungen über dem Wasser bleiben aber anspruchsvoll – üben Sie vorher an Land und planen Sie genug Akkus ein.",
           ],
           en: [
-            "If you don’t want to deal with registration, batteries and launches from a rocking boat yourself, simply add our 4K drone package. Our pilot films your boat at sandbars, lagoons and among the karst towers – while you enjoy the day instead of standing behind the controller.",
+            "If you bring your own drone, clear it with the operator before the trip: where you may take off and land, whether national park rules apply at the planned stops and how much deck space there is. A wide catamaran deck is steadier than a narrow boat, but take-offs and landings over water remain demanding – practise on land first and bring enough batteries.",
           ],
         },
       },
@@ -542,10 +542,10 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
         h2: { de: "Fototipps vom Boot aus", en: "Photo tips from the boat" },
         body: {
           de: [
-            "Ein kleines Boot ist das beste Stativ für ungewöhnliche Perspektiven. Fotografieren Sie Inseln aus dem Wasser heraus, mit der Kamera knapp über der Oberfläche, oder nutzen Sie den Bug als Vordergrund. Für Halb-über-, halb-unter-Wasser-Bilder ist eine Action-Cam mit Dome-Port ideal – am besten in ruhigem, klarem Wasser beim Schnorcheln.",
+            "Ein privates Boot ist das beste Stativ für ungewöhnliche Perspektiven. Fotografieren Sie Inseln aus dem Wasser heraus, mit der Kamera knapp über der Oberfläche, oder nutzen Sie den Bug als Vordergrund. Für Halb-über-, halb-unter-Wasser-Bilder ist eine Action-Cam mit Dome-Port ideal – am besten in ruhigem, klarem Wasser beim Schnorcheln.",
           ],
           en: [
-            "A small boat is the best tripod for unusual perspectives. Shoot islands from the water with the camera just above the surface, or use the bow as a foreground. For split over-under shots, an action cam with a dome port is ideal – best in calm, clear water while snorkelling.",
+            "A private boat is the best tripod for unusual perspectives. Shoot islands from the water with the camera just above the surface, or use the bow as a foreground. For split over-under shots, an action cam with a dome port is ideal – best in calm, clear water while snorkelling.",
           ],
         },
         tip: {
@@ -578,7 +578,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["chicken-island-tup-sandbar", "koh-poda-guide", "hong-island-krabi", "james-bond-island-phang-nga-bay"],
-    tourIds: ["phang-nga-uncharted", "4islands-sunset", "sunset-dinner"],
+    tourIds: ["james-bond-hong", "4-islands", "4-islands-sunset"],
     image: IMG.droneAerial,
   },
 
@@ -706,7 +706,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["koh-roi-hidden-lagoon", "koh-kudu-koh-nok", "hong-island-krabi", "railay-phra-nang-cave"],
-    tourIds: ["phang-nga-uncharted", "hong-lagoons"],
+    tourIds: ["james-bond-hong", "hong-island"],
     image: IMG.turquoiseBay,
   },
 ];

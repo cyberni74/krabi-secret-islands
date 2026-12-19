@@ -15,15 +15,15 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
     },
     metaDescription: {
       de: "Koh Roi in der Phang Nga Bucht: wie Sie die versteckte Lagune erreichen, welches Gezeitenfenster passt und warum die Insel ein echter Geheimtipp ab Krabi ist.",
-      en: "Koh Roi in Phang Nga Bay: how to reach the hidden lagoon, which tide window works and why the island is a true hidden gem reachable from Krabi by speedboat.",
+      en: "Koh Roi in Phang Nga Bay: how to reach the hidden lagoon, which tide window works and why the island is a true hidden gem in the bay north of Krabi and Ao Nang.",
     },
     h1: {
       de: "Koh Roi – die versteckte Lagune in der Phang Nga Bucht",
       en: "Koh Roi – the hidden lagoon in Phang Nga Bay",
     },
     intro: {
-      de: "Koh Roi ist eine dieser Inseln, an denen die meisten Boote einfach vorbeifahren. Von außen sieht sie aus wie einer der vielen bewachsenen Kalksteinfelsen der Phang Nga Bucht. Doch hinter einer schmalen Öffnung in der Felswand verbirgt sich eine stille, grüne Lagune, umgeben von Dschungel und hohen Wänden. Wer einmal durch den Durchgang geschwommen ist, versteht, warum Koh Roi zu den spannendsten Geheimtipps ab Krabi gehört.",
-      en: "Koh Roi is one of those islands most boats simply pass by. From the outside it looks like one of the many overgrown limestone rocks in Phang Nga Bay. But behind a narrow opening in the cliff lies a quiet, green lagoon surrounded by jungle and high walls. Once you have swum through the passage, you understand why Koh Roi is one of the most exciting hidden gems you can reach from Krabi.",
+      de: "Koh Roi ist eine dieser Inseln, an denen die meisten Boote einfach vorbeifahren. Von außen sieht sie aus wie einer der vielen bewachsenen Kalksteinfelsen der Phang Nga Bucht. Doch hinter einer schmalen Öffnung in der Felswand verbirgt sich eine stille, grüne Lagune, umgeben von Dschungel und hohen Wänden. Wer einmal durch den Durchgang geschwommen ist, versteht, warum Koh Roi zu den spannendsten Geheimtipps ab Krabi gehört. Hinweis: Koh Roi steht nicht auf dem Programm unserer festen Katamaran-Touren; in die Phang Nga Bucht fahren wir mit der Kombi James Bond Island + Hong Island.",
+      en: "Koh Roi is one of those islands most boats simply pass by. From the outside it looks like one of the many overgrown limestone rocks in Phang Nga Bay. But behind a narrow opening in the cliff lies a quiet, green lagoon surrounded by jungle and high walls. Once you have swum through the passage, you understand why Koh Roi is one of the most exciting hidden gems you can reach from Krabi. Note: Koh Roi is not part of our fixed catamaran tours; we visit Phang Nga Bay on the James Bond Island + Hong Island combo.",
     },
     sections: [
       {
@@ -137,7 +137,7 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["koh-kudu-koh-nok", "secret-beaches-lagoons-krabi", "james-bond-island-phang-nga-bay", "krabi-tides-guide"],
-    tourIds: ["phang-nga-uncharted"],
+    tourIds: ["james-bond-hong"],
     image: IMG.roi,
   },
 
@@ -161,8 +161,8 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
       en: "Koh Kudu & Koh Nok – lagoon, beach and silence in Phang Nga Bay",
     },
     intro: {
-      de: "Wenn Sie in Krabi nach einem Inseltag ohne Menschenmassen suchen, sind Koh Kudu und Koh Nok eine hervorragende Wahl. Die beiden Inseln liegen in der Phang Nga Bucht und stehen auf kaum einem Standardprogramm. Koh Kudu überrascht mit einer Lagune im Inneren der Insel, Koh Nok mit einem ruhigen Strand, an dem Sie oft nur Ihr eigenes Boot sehen. Hier erfahren Sie, was Sie erwartet und wie Sie den Tag am besten planen.",
-      en: "If you are looking for an island day in Krabi without crowds, Koh Kudu and Koh Nok are an excellent choice. Both islands lie in Phang Nga Bay and appear on hardly any standard itinerary. Koh Kudu surprises with a lagoon inside the island, Koh Nok with a quiet beach where you often see only your own boat. Here is what to expect and how best to plan the day.",
+      de: "Wenn Sie in Krabi nach einem Inseltag ohne Menschenmassen suchen, sind Koh Kudu und Koh Nok eine hervorragende Wahl. Die beiden Inseln liegen in der Phang Nga Bucht und stehen auf kaum einem Standardprogramm. Koh Kudu überrascht mit einer Lagune im Inneren der Insel, Koh Nok mit einem ruhigen Strand, an dem Sie oft nur Ihr eigenes Boot sehen. Hier erfahren Sie, was Sie erwartet und wie Sie den Tag am besten planen. Hinweis: Koh Kudu und Koh Nok sind kein Stopp unserer festen Katamaran-Touren; die Phang Nga Bucht erleben Sie bei uns auf der Kombi James Bond Island + Hong Island.",
+      en: "If you are looking for an island day in Krabi without crowds, Koh Kudu and Koh Nok are an excellent choice. Both islands lie in Phang Nga Bay and appear on hardly any standard itinerary. Koh Kudu surprises with a lagoon inside the island, Koh Nok with a quiet beach where you often see only your own boat. Here is what to expect and how best to plan the day. Note: Koh Kudu and Koh Nok are not stops on our fixed catamaran tours; with us you experience Phang Nga Bay on the James Bond Island + Hong Island combo.",
     },
     sections: [
       {
@@ -211,14 +211,14 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
             "Erste Lagune im passenden Gezeitenfenster",
             "Zweite Lagune oder Schnorchelstopp",
             "Mittagspause und Baden an Koh Nok",
-            "Rückfahrt entlang der Karstfelsen, optional mit Drohnenaufnahmen",
+            "Rückfahrt entlang der Karstfelsen",
           ],
           en: [
             "Early start from Ao Nang, smooth ride into the bay",
             "First lagoon in the right tide window",
             "Second lagoon or a snorkel stop",
             "Lunch break and swimming at Koh Nok",
-            "Return along the karst towers, optionally with drone footage",
+            "Return along the karst towers",
           ],
         },
       },
@@ -226,11 +226,11 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
         h2: { de: "Warum hier so wenig los ist", en: "Why it is so quiet here" },
         body: {
           de: [
-            "Die meisten Gruppentouren aus Ao Nang konzentrieren sich auf die Poda-Gruppe, Hong und Phi Phi. Die Inseln der Phang Nga Bucht liegen für große Boote mit festem Programm etwas ungünstig, und die gezeitenabhängigen Lagunen passen schlecht in einen starren Zeitplan. Für ein kleines, privates Boot sind das keine Hindernisse, sondern genau die Chancen, die einen Tag besonders machen.",
+            "Die meisten Gruppentouren aus Ao Nang konzentrieren sich auf die Poda-Gruppe, Hong und Phi Phi. Die Inseln der Phang Nga Bucht liegen für große Boote mit festem Programm etwas ungünstig, und die gezeitenabhängigen Lagunen passen schlecht in einen starren Zeitplan. Für ein privates Boot ohne festen Fahrplan sind das keine Hindernisse, sondern genau die Chancen, die einen Tag besonders machen.",
             "Ganz menschenleer ist natürlich kein Ort garantiert – aber die Wahrscheinlichkeit, eine Lagune oder einen Strand für sich zu haben, ist hier deutlich höher als an den Klassikern.",
           ],
           en: [
-            "Most group tours from Ao Nang focus on the Poda group, Hong and Phi Phi. The Phang Nga Bay islands are a little awkward for big boats with a fixed schedule, and tide-dependent lagoons fit poorly into a rigid timetable. For a small private boat these are not obstacles but exactly the opportunities that make a day special.",
+            "Most group tours from Ao Nang focus on the Poda group, Hong and Phi Phi. The Phang Nga Bay islands are a little awkward for big boats with a fixed schedule, and tide-dependent lagoons fit poorly into a rigid timetable. For a private boat without a fixed timetable these are not obstacles but exactly the opportunities that make a day special.",
             "Of course, no place is guaranteed empty – but the chance of having a lagoon or beach to yourself is much higher here than at the classics.",
           ],
         },
@@ -265,13 +265,13 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
       {
         q: { de: "Gibt es auf Koh Nok Restaurants?", en: "Are there restaurants on Koh Nok?" },
         a: {
-          de: "Verlassen Sie sich nicht darauf. Bringen Sie Essen und Getränke mit dem Boot mit – bei einer privaten Tour ist das in der Regel organisiert.",
-          en: "Don’t count on it. Bring food and drinks on the boat – on a private tour this is usually organised.",
+          de: "Verlassen Sie sich nicht darauf. Bringen Sie Essen und Getränke mit dem Boot mit und fragen Sie bei privaten Touren vorab, was an Bord enthalten ist.",
+          en: "Don’t count on it. Bring food and drinks on the boat, and on a private tour ask in advance what is included on board.",
         },
       },
     ],
     related: ["koh-roi-hidden-lagoon", "james-bond-island-phang-nga-bay", "avoid-crowds-krabi-timing", "secret-beaches-lagoons-krabi"],
-    tourIds: ["phang-nga-uncharted"],
+    tourIds: ["james-bond-hong"],
     image: IMG.kudu,
   },
 
@@ -281,7 +281,7 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
     category: "island",
     short: { de: "Phi Phi & Maya Bay", en: "Phi Phi & Maya Bay" },
     primaryKeyword: "Phi Phi early morning",
-    keywords: ["Phi Phi early morning", "Maya Bay ohne Menschen", "Phi Phi Tour ab Krabi", "Maya Bay Regeln", "Pileh Lagoon", "Bamboo Island", "Maya Bay offen", "Maya Bay Wiedereröffnung", "Pileh Lagoon früh", "Phi Phi Speedboot privat", "Phi Phi Tagestour ab Ao Nang"],
+    keywords: ["Phi Phi early morning", "Maya Bay ohne Menschen", "Phi Phi Tour ab Krabi", "Maya Bay Regeln", "Pileh Lagoon", "Bamboo Island", "Maya Bay offen", "Maya Bay Wiedereröffnung", "Pileh Lagoon früh", "Phi Phi Katamaran privat", "Phi Phi Tagestour ab Ao Nang"],
     title: {
       de: "Phi Phi & Maya Bay früh morgens: Insider-Guide",
       en: "Phi Phi & Maya Bay Early Morning: Insider Guide",
@@ -424,7 +424,7 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["avoid-crowds-krabi-timing", "best-time-to-visit-krabi", "koh-rok-koh-haa", "krabi-photo-drone-spots"],
-    tourIds: ["phi-phi-early-bird"],
+    tourIds: ["phi-phi"],
     image: IMG.maya,
   },
 
@@ -577,7 +577,7 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["best-time-to-visit-krabi", "boat-day-packing-list-etiquette", "phi-phi-maya-bay-early-morning", "krabi-with-kids"],
-    tourIds: ["koh-rok-safari"],
+    tourIds: ["koh-rok-koh-ha"],
     image: IMG.reef,
   },
 
@@ -593,7 +593,7 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
       en: "James Bond Island from Krabi: Phang Nga Bay Guide",
     },
     metaDescription: {
-      de: "James Bond Island ab Krabi: Khao Phing Kan, Koh Tapu, das Stelzendorf Koh Panyee und Mangroven der Phang Nga Bay – mit Tipps zu Timing und Route per Speedboat.",
+      de: "James Bond Island ab Krabi: Khao Phing Kan, Koh Tapu, das Stelzendorf Koh Panyee und Mangroven der Phang Nga Bay – mit Tipps zu Timing und Route per Boot.",
       en: "James Bond Island from Krabi: Khao Phing Kan, Koh Tapu, the stilt village of Koh Panyee and the mangroves of Phang Nga Bay – with timing and route tips.",
     },
     h1: {
@@ -716,7 +716,7 @@ export const ISLAND_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["koh-roi-hidden-lagoon", "koh-kudu-koh-nok", "krabi-with-kids", "best-time-to-visit-krabi"],
-    tourIds: ["james-bond-bay", "phang-nga-uncharted"],
+    tourIds: ["james-bond-hong"],
     image: IMG.jamesBond,
   },
 ];

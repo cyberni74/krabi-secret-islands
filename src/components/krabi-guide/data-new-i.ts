@@ -3,7 +3,7 @@ import type { GuideArticleInput } from "./types";
 
 /**
  * New guide articles, batch I: one-day island hopping for solo travellers / small parties, with how-to steps.
- * Fact policy as in batch H: own prices only "ab" per boat for up to 5 guests, travel times only from existing site content,
+ * Fact policy as in batch H: own prices only from TOURS (final, per boat, up to 12 guests), travel times only as rough ranges,
  * park fee = general sentence only (no amounts, not included), no longtail/hotel-transfer offers, no tide tables.
  */
 export const NEW_ARTICLES_I: GuideArticleInput[] = [
@@ -44,11 +44,11 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
         h2: { de: "Krabi Island Hopping an einem Tag", en: "Krabi island hopping in one day" },
         body: {
           de: [
-            "Ein Tag reicht, um die Höhepunkte der Küste vor Ao Nang zu sehen. Die beliebteste Strecke sind die 4 Islands: Poda Island mit dem markanten Felsen, Chicken Island, die Tup-Sandbank und Phra Nang Cave Beach. Nach unseren Tourdaten liegen diese Ziele nur etwa 10 bis 15 Minuten per Speedboot von Ao Nang entfernt, sodass mehr Zeit zum Baden und Schnorcheln bleibt als auf der Fahrt.",
+            "Ein Tag reicht, um die Höhepunkte der Küste vor Ao Nang zu sehen. Die beliebteste Strecke sind die 4 Islands: Poda Island mit dem markanten Felsen, Chicken Island, die Tup-Sandbank und Phra Nang Cave Beach. Diese Ziele liegen nur eine kurze Bootsfahrt von Ao Nang entfernt, sodass mehr Zeit zum Baden und Schnorcheln bleibt als auf der Fahrt.",
             "Die genaue Reihenfolge der Stopps kann variieren. Wind, Wellengang und Wasserstand entscheiden, welche Bucht zuerst sinnvoll ist. Wer lieber Lagunen sehen möchte, wählt stattdessen die Hong-Inseln; die Unterschiede erklärt der Vergleich von Hong, 4 Islands und Phi Phi.",
           ],
           en: [
-            "One day is enough to see the highlights of the coast off Ao Nang. The most popular route is the 4 Islands: Poda Island with its striking rock, Chicken Island, the Tup sandbar and Phra Nang Cave Beach. According to our tour data these places are only about 10 to 15 minutes by speedboat from Ao Nang, so there is more time for swimming and snorkelling than for travelling.",
+            "One day is enough to see the highlights of the coast off Ao Nang. The most popular route is the 4 Islands: Poda Island with its striking rock, Chicken Island, the Tup sandbar and Phra Nang Cave Beach. These places are only a short boat ride from Ao Nang, so there is more time for swimming and snorkelling than for travelling.",
             "The exact order of the stops can vary. Wind, swell and water level decide which bay makes sense first. If you prefer lagoons, choose the Hong Islands instead; the comparison of Hong, 4 Islands and Phi Phi explains the differences.",
           ],
         },
@@ -67,12 +67,12 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
         h2: { de: "So könnte Ihr Island-Hopping-Tag aussehen", en: "What your island hopping day could look like" },
         body: {
           de: [
-            "Sie starten in Ao Nang oder Krabi Town, je nach Wunsch. Taxis dorthin sind in Krabi günstig. Vom Pier aus geht es mit dem privaten Speedboat hinaus, ohne Wartezeit auf eine Gruppe.",
+            "Sie starten in Ao Nang. Taxis dorthin sind in Krabi günstig. Vom Treffpunkt aus geht es mit dem privaten Katamaran hinaus, ohne Wartezeit auf eine Gruppe.",
             "Auf den Inseln bleibt Zeit zum Schwimmen, Schnorcheln und Entspannen am Strand. Bei Ebbe kann sich zwischen Tup Island und Chicken Island eine Sandbank zeigen, die beide Inseln zu verbinden scheint. An Phra Nang Beach sorgen Höhle und steile Felsen für eine besonders eindrucksvolle Kulisse.",
             "Am späten Nachmittag sind Sie zurück. Planen Sie den Abend entspannt und vermeiden Sie eine knappe Anschlussverbindung, denn Routen und Zeiten können sich wetterbedingt ändern.",
           ],
           en: [
-            "You start in Ao Nang or Krabi Town, as you prefer. Taxis there are cheap in Krabi. From the pier you head out on the private speedboat, with no waiting for a group.",
+            "You start in Ao Nang. Taxis there are cheap in Krabi. From the meeting point you head out on the private catamaran, with no waiting for a group.",
             "On the islands there is time for swimming, snorkelling and relaxing on the beach. At low tide a sandbar can appear between Tup Island and Chicken Island that seems to join the two islands. At Phra Nang Beach the cave and the steep cliffs make an especially impressive backdrop.",
             "You are back in the late afternoon. Plan the evening relaxed and avoid a tight onward connection, because routes and times can change with the weather.",
           ],
@@ -87,11 +87,11 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
         h2: { de: "Allein unterwegs: Was Sie wissen sollten", en: "Travelling alone: what to know" },
         body: {
           de: [
-            "Für Alleinreisende ist ein privates Boot bequem: Route, Tempo und Stopps richten sich nach Ihnen. Der Preis gilt pro Boot für bis zu 5 Gäste, nicht pro Person. Allein zahlen Sie damit mehr pro Kopf als zu mehreren. Rechnen Sie Ihre Reisegruppe deshalb vorher durch: Bei uns beginnt die 4 Islands Tour ab 18.500 THB pro Boot.",
+            "Für Alleinreisende ist ein privates Boot bequem: Route, Tempo und Stopps richten sich nach Ihnen. Der Preis gilt pro Boot für bis zu 12 Gäste, nicht pro Person. Allein zahlen Sie damit deutlich mehr pro Kopf als zu mehreren. Rechnen Sie Ihre Reisegruppe deshalb vorher durch: Bei uns kostet die 4 Islands Tour 16.800 THB pro Boot, die kürzere 4 Islands Sunset Tour 8.400 THB. Für Alleinreisende mit kleinem Budget ist eine Gruppentour oft die ehrlichere Wahl.",
             "Wer sich das Boot teilen möchte, kann die Plätze mit Mitreisenden füllen, zum Beispiel aus dem Hotel oder einem Hostel. Fragen Sie vor der Buchung, was enthalten ist, etwa Mittagessen, Getränke und Schnorchelausrüstung. Einige Inseln und Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt an den Rangern bezahlt wird.",
           ],
           en: [
-            "A private boat is comfortable for solo travellers: route, pace and stops follow you. The price is per boat for up to 5 guests, not per person. Travelling alone, you therefore pay more per head than in a group. Work it out for your party beforehand: with us the 4 Islands tour starts from 18,500 THB per boat.",
+            "A private boat is comfortable for solo travellers: route, pace and stops follow you. The price is per boat for up to 12 guests, not per person. Travelling alone, you therefore pay considerably more per head than in a group. Work it out for your party beforehand: with us the 4 Islands Tour costs 16,800 THB per boat, the shorter 4 Islands Sunset Tour 8,400 THB. For solo travellers on a tight budget a group tour is often the more honest choice.",
             "If you want to share the boat you can fill the seats with other travellers, for example from your hotel or hostel. Ask before booking what is included, such as lunch, drinks and snorkel gear. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers.",
           ],
         },
@@ -154,8 +154,8 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
           {
             name: { de: "Startort und Datum festlegen.", en: "Set start point and date." },
             text: {
-              de: "Ao Nang oder Krabi Town. Prüfen Sie Wetter und Gezeiten für den Tag.",
-              en: "Ao Nang or Krabi Town. Check weather and tides for the day.",
+              de: "Ao Nang. Prüfen Sie Wetter und Gezeiten für den Tag.",
+              en: "Ao Nang. Check weather and tides for the day.",
             },
           },
           {
@@ -207,15 +207,15 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
       {
         q: { de: "Ist die Tour auch allein sinnvoll?", en: "Does the tour make sense if I travel alone?" },
         a: {
-          de: "Ja. Bei einem privaten Boot müssen Sie Route und Transport nicht selbst organisieren. Der Preis gilt pro Boot für bis zu 5 Gäste, allein zahlen Sie also mehr pro Person als zu mehreren.",
-          en: "Yes. With a private boat you do not have to organise route and transport yourself. The price is per boat for up to 5 guests, so alone you pay more per person than in a group.",
+          de: "Ja. Bei einem privaten Boot müssen Sie Route und Transport nicht selbst organisieren. Der Preis gilt pro Boot für bis zu 12 Gäste, allein zahlen Sie also mehr pro Person als zu mehreren.",
+          en: "Yes. With a private boat you do not have to organise route and transport yourself. The price is per boat for up to 12 guests, so alone you pay more per person than in a group.",
         },
       },
       {
         q: { de: "Wo startet die Tour?", en: "Where does the tour start?" },
         a: {
-          de: "In Ao Nang oder Krabi Town, je nach Wunsch. Taxis dorthin sind günstig.",
-          en: "In Ao Nang or Krabi Town, as you prefer. Taxis there are cheap.",
+          de: "In Ao Nang. Taxis dorthin sind günstig.",
+          en: "In Ao Nang. Taxis there are cheap.",
         },
       },
       {
@@ -257,7 +257,7 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
       "krabi-boat-tours-rainy-season",
       "best-time-to-visit-krabi",
     ],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phi-phi-early-bird"],
+    tourIds: ["4-islands", "hong-island", "phi-phi"],
     image: IMG.tupChicken,
   },
 ];

@@ -1,22 +1,22 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
+import { MAX_GUESTS } from "@/components/secret-islands/content";
 
 const str = (max: number) => z.string().max(max);
 
+/**
+ * Booking draft (catamaran model: one tour, fixed slot, optional sunset extension). Unknown keys sent by an old,
+ * still-open wizard tab (mode, islands, food, drinks, extras …) are stripped by zod.
+ */
 const draftSchema = z.object({
-  mode: z.enum(["preset", "custom"]),
   tourId: str(80).nullable(),
-  duration: str(20),
-  islands: z.array(str(40)).max(12),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
-  slot: str(20).nullable(),
-  guests: z.number().int().min(1).max(5),
-  kids: z.number().int().min(0).max(5),
-  food: z.array(str(40)).max(20),
-  drinks: z.array(str(40)).max(20),
-  extras: z.array(str(40)).max(20),
+  slot: z.enum(["morning", "sunset"]).nullable().catch(null),
+  guests: z.number().int().min(1).max(MAX_GUESTS),
+  kids: z.number().int().min(0).max(MAX_GUESTS),
+  sunsetExtension: z.boolean().default(false),
   name: z.string().trim().min(2).max(120),
-  email: str(200),
+  email: str(200).optional(),
   phone: str(60),
   hotel: str(200),
   wishes: str(2000),
@@ -26,7 +26,7 @@ const draftSchema = z.object({
 const submissionSchema = z.object({
   ref: z.string().regex(/^KSI-\d{6}-[A-Z0-9]{4}$/),
   lang: z.enum(["de", "en", "zh", "ko", "ja"]),
-  channel: z.enum(["wa", "mail"]),
+  channel: z.enum(["wa", "mail"]).default("wa"),
   draft: draftSchema,
   /** Honeypot – real users never fill it. */
   website: z.string().max(0).optional(),
@@ -38,7 +38,6 @@ export type BookingSubmission = z.infer<typeof submissionSchema>;
 export const submitBookingRequest = createServerFn({ method: "POST" })
   .validator((input: unknown) => submissionSchema.parse(input))
   .handler(async ({ data }) => {
-    if (!data.draft.email.trim() && !data.draft.phone.trim()) return { ok: false as const, error: "contact-missing" };
     const { storeBookingRequest } = await import("./booking-requests.server");
     try {
       return await storeBookingRequest(data);

@@ -30,24 +30,23 @@ export function absUrl(src: string) {
 export const ROBOTS_LARGE_IMAGES = { name: "robots", content: "max-image-preview:large" } as const;
 
 /** Absolute, language-addressable URL. German is the default and keeps the unprefixed path. */
-export function pageUrl(path: string, lang: Lang = "de") {
-  return `${SITE_URL}${localizedPath(path, lang)}`;
+export function pageUrl(path: string, _lang?: Lang) {
+  void _lang;
+  return `${SITE_URL}${localizedPath(path)}`;
 }
 
 const HTML_LANG: Record<Lang, string> = Object.fromEntries(LANGS.map((l) => [l.id, l.html])) as Record<Lang, string>;
-const OG_LOCALE: Record<Lang, string> = { de: "de_DE", en: "en_US", zh: "zh_CN", ko: "ko_KR", ja: "ja_JP" };
 
 export function htmlLang(lang: Lang) {
   return HTML_LANG[lang];
 }
 
-/** canonical (self-referencing) + hreflang for every available language + x-default (English version when available: the best fallback for visitors whose language has no own version). */
-export function langLinks(path: string, lang: Lang, available: readonly Lang[]) {
-  return [
-    { rel: "canonical", href: pageUrl(path, lang) },
-    ...available.map((l) => ({ rel: "alternate", hrefLang: HTML_LANG[l], href: pageUrl(path, l) })),
-    { rel: "alternate", hrefLang: "x-default", href: pageUrl(path, available.includes("en") ? "en" : "de") },
-  ];
+/** Self-referencing canonical only (English-only site, no hreflang). */
+export function langLinks(path: string, _lang?: Lang, _available?: readonly Lang[]) {
+  // English only: a self-referencing canonical, no hreflang alternates (there are no other language versions).
+  void _lang;
+  void _available;
+  return [{ rel: "canonical", href: pageUrl(path) }];
 }
 
 /** Shared <head> links of the Secret Islands / Insider Guide pages (icons, manifest and fonts live in __root.tsx). */
@@ -103,7 +102,7 @@ export function socialMeta(o: {
     { property: "og:title", content: o.title },
     { property: "og:description", content: o.description },
     { property: "og:url", content: o.url },
-    { property: "og:locale", content: OG_LOCALE[o.lang] },
+    { property: "og:locale", content: "en_US" },
     ...(img
       ? [
           { property: "og:image", content: absUrl(img.src) },
@@ -138,7 +137,7 @@ export function businessNode(lang: Lang): Json {
     name: BRAND.name,
     url: `${SITE_URL}${LANDING_PATH}`,
     logo: `${SITE_URL}${LOGO_URL}`,
-    image: `${SITE_URL}/images/private-speedboat-krabi.jpg`,
+    image: `${SITE_URL}/images/private-catamaran-krabi.jpg`,
     email: BRAND.email,
     telephone: `+${BRAND.whatsapp}`,
     address: {
@@ -201,8 +200,7 @@ function toursNode(lang: Lang, url: string): Json {
           "@type": "Offer",
           price: tour.price,
           priceCurrency: "THB",
-          // The tour detail page (German/English only); zh/ko/ja visitors are sent to the English page.
-          url: pageUrl(`${TOURS_PATH}/${TOUR_SLUGS[tour.id]}`, lang === "de" ? "de" : "en"),
+          url: pageUrl(`${TOURS_PATH}/${TOUR_SLUGS[tour.id]}`),
           description: translate(UI.perBoat, lang),
         },
       },

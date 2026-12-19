@@ -17,7 +17,7 @@ function InfoLinkItem({ link, lang }: { link: InfoLink; lang: "de" | "en" }) {
   const arrow = <ArrowRight className="size-4" aria-hidden />;
   if (link.kind === "tours") {
     return (
-      <Link to="/touren" search={keepLang} className={linkCls}>
+      <Link to="/tours" search={keepLang} className={linkCls}>
         {label}
         {arrow}
       </Link>
@@ -28,7 +28,7 @@ function InfoLinkItem({ link, lang }: { link: InfoLink; lang: "de" | "en" }) {
     const slug = tour ? TOUR_SLUGS[tour.id] : undefined;
     if (!slug) return null;
     return (
-      <Link to="/touren/$slug" params={{ slug }} search={keepLang} className={linkCls}>
+      <Link to="/tours/$slug" params={{ slug }} search={keepLang} className={linkCls}>
         {label}
         {arrow}
       </Link>
@@ -166,7 +166,7 @@ function InfoView() {
               <Sparkles className="size-4" />
               {lang === "de" ? "Tour anfragen" : "Request a tour"}
             </button>
-            <Link to="/touren" search={keepLang} className={btn.glass}>
+            <Link to="/tours" search={keepLang} className={btn.glass}>
               {lang === "de" ? "Alle Touren ansehen" : "View all tours"}
               <ArrowRight className="size-4" />
             </Link>

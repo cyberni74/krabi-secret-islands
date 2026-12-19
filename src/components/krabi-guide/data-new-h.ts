@@ -5,8 +5,8 @@ import type { GuideArticleInput } from "./types";
  * New guide articles, batch H: inspirational overview pillar "Inselhopping Krabi" (island groups, season,
  * boat choice, tips). Complements the practical planner (krabi-island-hopping-planner).
  * Fact policy:
- *  - Our own prices come only from TOURS (content.ts), always "ab" / per boat for up to 5 guests.
- *  - Travel times come only from existing site content (booking-data.ts ISLANDS, tour pages), always "about / ca.".
+ *  - Our own prices come only from TOURS (content.ts): final prices per boat for up to 12 guests.
+ *  - Travel times are rough general ranges, always "about / ca.".
  *  - National park: only the general sentence that an entrance fee may be charged on site and is not included. No amounts.
  *  - Closures: Maya Bay as stated in the maya-bay-open-closed-dates article; Koh Rok / Koh Haa per park authority.
  *  - No ratings, review claims, third-party prices or tide tables.
@@ -26,7 +26,7 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
       "Krabi island hopping guide",
       "Krabi island tours",
       "Andaman Sea boat tour",
-      "Krabi private speedboat island hopping",
+      "Krabi private catamaran island hopping",
       "best time island hopping Krabi",
     ],
     title: {
@@ -136,7 +136,7 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
           head: [
             { de: "Gruppe", en: "Group" },
             { de: "Stationen", en: "Stops" },
-            { de: "Ab Ao Nang per Speedboat", en: "From Ao Nang by speedboat" },
+            { de: "Fahrzeit ab Ao Nang (ca.)", en: "Travel time from Ao Nang (approx.)" },
             { de: "Gut für", en: "Good for" },
             { de: "Passende Tour", en: "Matching tour" },
           ],
@@ -146,21 +146,21 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
               { de: "Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang Cave", en: "Koh Poda, Chicken Island, Tup sandbar, Phra Nang Cave" },
               { de: "ca. 15 bis 30 Minuten", en: "about 15 to 30 minutes" },
               { de: "Sandbank bei Ebbe, Schnorcheln, Abendlicht", en: "Sandbar at low tide, snorkelling, evening light" },
-              { de: "4-Islands VIP & Sunset Special (ab 13:00)", en: "4-Islands VIP & Sunset Special (from 1 pm)" },
+              { de: "4 Islands Tour (09:00–17:00) oder 4 Islands Sunset Tour (17:00–20:00)", en: "4 Islands Tour (9 am–5 pm) or 4 Islands Sunset Tour (5 pm–8 pm)" },
             ],
             [
               { de: "Hong-Gruppe", en: "Hong group" },
               { de: "Koh Hong, Koh Lao Lading, Koh Pakbia", en: "Koh Hong, Koh Lao Lading, Koh Pakbia" },
               { de: "ca. 30 bis 45 Minuten", en: "about 30 to 45 minutes" },
               { de: "Lagune, Schwimmen, langes Schnorchelpicknick", en: "Lagoon, swimming, long snorkel picnic" },
-              { de: "Hong Island Secret Lagoons (ab 08:00)", en: "Hong Island Secret Lagoons (from 8 am)" },
+              { de: "Hong Island Tour (09:00–17:00)", en: "Hong Island Tour (9 am–5 pm)" },
             ],
             [
               { de: "Phi Phi", en: "Phi Phi" },
               { de: "Maya Bay (kein Schwimmen), Pileh Lagoon, Viking Cave, Bamboo Island", en: "Maya Bay (no swimming), Pileh Lagoon, Viking Cave, Bamboo Island" },
               { de: "ca. 45 bis 60 Minuten", en: "about 45 to 60 minutes" },
-              { de: "Der große Name, früher Start, Ganztagesausflug", en: "The big name, early start, full-day trip" },
-              { de: "Phi Phi Early Bird (ab 07:00)", en: "Phi Phi Early Bird (from 7 am)" },
+              { de: "Der große Name, Ganztagesausflug", en: "The big name, full-day trip" },
+              { de: "Phi Phi Island Tour (09:00–17:00)", en: "Phi Phi Island Tour (9 am–5 pm)" },
             ],
           ],
         },
@@ -196,26 +196,26 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Wir sind ehrlich: Es gibt in Krabi mehr als eine Art, die Inseln zu erreichen. Das klassische Longtail ist ein traditionelles Holzboot, langsamer und lauter, das sich vor allem für kurze Strecken eignet, etwa nach Railay oder zu den nahen Inseln. Dazu kommen große Gruppenboote mit festem Fahrplan. Wir selbst fahren ausschließlich privat mit einem Speedboat und bieten weder Longtail-Touren noch Katamaran- oder Yachttouren an. Einen ausführlichen Vergleich finden Sie im Guide zu Longtail und Speedboot.",
-            "Unser Boot ist ein weißes Hardtop-Kabinenboot mit zwei Motoren zu je 300 PS. Es bietet Platz für höchstens 5 Gäste, eine Sitzbank, bequeme Bootssessel und Schatten. Weil das Boot nur Ihnen gehört, bestimmen Sie gemeinsam mit dem Kapitän das Tempo, die Reihenfolge der Stopps und die Zeit an jedem Ort. Das ist vor allem dann wertvoll, wenn Gezeiten und Wellengang den Ablauf des Tages mitbestimmen.",
-            "Der Preis gilt pro Boot, nicht pro Person. Bei einer Gruppe von fünf Gästen teilen sich also fünf Personen denselben Betrag. Wie sich das im Vergleich zu Gruppentouren rechnet, erklärt der Kostenguide zur privaten Bootscharter in Krabi.",
+            "Wir sind ehrlich: Es gibt in Krabi mehr als eine Art, die Inseln zu erreichen. Das klassische Longtail ist ein traditionelles Holzboot, langsamer und lauter, das sich vor allem für kurze Strecken eignet, etwa nach Railay oder zu den nahen Inseln. Dazu kommen Speedboote und große Gruppenboote mit festem Fahrplan. Wir selbst fahren ausschließlich privat mit einem Power-Katamaran und bieten keine Longtail- oder Speedboot-Touren an. Einen ausführlichen Vergleich finden Sie im Guide Longtail, Speedboot oder Katamaran.",
+            "Unser Boot ist ein weißer Power-Katamaran für bis zu 12 Gäste, mit viel Deckfläche und Schatten. Weil das Boot nur Ihnen gehört, stimmen Sie mit dem Kapitän das Tempo und die Zeit an jedem Ort ab. Das ist vor allem dann wertvoll, wenn Gezeiten und Wellengang den Ablauf des Tages mitbestimmen.",
+            "Der Preis gilt pro Boot, nicht pro Person. Bei einer Gruppe von zwölf Gästen teilen sich also zwölf Personen denselben Betrag. Wie sich das im Vergleich zu Gruppentouren rechnet, erklärt der Kostenguide zur privaten Bootscharter in Krabi.",
           ],
           en: [
-            "To be honest, there is more than one way to reach the islands in Krabi. The classic longtail is a traditional wooden boat, slower and louder, best suited to short hops such as Railay or the nearby islands. Then there are large group boats on a fixed schedule. We run only private trips on a speedboat and do not offer longtail, catamaran or yacht tours. A detailed comparison is in the guide on longtail versus speedboat.",
-            "Our boat is a white hardtop cabin boat with twin 300 hp engines. It takes a maximum of 5 guests and has a bench seat, comfortable boat chairs and shade. Because the boat is yours alone, you decide together with the captain on the pace, the order of stops and the time at each place. That is especially valuable when tides and swell influence the day.",
-            "The price is per boat, not per person. With a group of five guests, five people share the same amount. How this compares with group tours is explained in the cost guide to private boat charters in Krabi.",
+            "To be honest, there is more than one way to reach the islands in Krabi. The classic longtail is a traditional wooden boat, slower and louder, best suited to short hops such as Railay or the nearby islands. Then there are speedboats and large group boats on a fixed schedule. We run only private trips on a power catamaran and do not offer longtail or speedboat tours. A detailed comparison is in the guide on longtail, speedboat or catamaran.",
+            "Our boat is a white power catamaran for up to 12 guests, with plenty of deck space and shade. Because the boat is yours alone, you agree the pace and the time at each place with the captain. That is especially valuable when tides and swell influence the day.",
+            "The price is per boat, not per person. With a group of twelve guests, twelve people share the same amount. How this compares with group tours is explained in the cost guide to private boat charters in Krabi.",
           ],
         },
         list: {
           de: [
             "Longtail: traditionell, langsamer und lauter, für kurze Strecken",
             "Gruppenboot: fester Fahrplan, geteilte Stopps, in der Regel günstiger pro Person",
-            "Privates Speedboat (unser Angebot): eigene Route und Zeiten, maximal 5 Gäste, Preis pro Boot",
+            "Privater Katamaran (unser Angebot): nur Ihre Gruppe, bis zu 12 Gäste, Preis pro Boot",
           ],
           en: [
             "Longtail: traditional, slower and louder, for short hops",
             "Group boat: fixed schedule, shared stops, usually cheaper per person",
-            "Private speedboat (our offer): your own route and timing, maximum 5 guests, price per boat",
+            "Private catamaran (our offer): your group only, up to 12 guests, price per boat",
           ],
         },
       },
@@ -283,12 +283,12 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die Touren starten wahlweise in Ao Nang oder in Krabi Town; der Treffpunkt wird nach Absprache festgelegt. Einen Hotel-Transfer bieten wir nicht an. Innerhalb von Ao Nang und nach Krabi Town sind Taxis vor Ort in der Regel günstig und unkompliziert, sodass die Anreise zum Treffpunkt selten ein Problem ist.",
-            "Unsere drei Touren für den Einstieg sind die „4-Islands VIP & Sunset Special“ (6 Std., ab 13:00 Uhr, ab 18.500 THB pro Boot), die „Hong Island Secret Lagoons & Hidden Bays“ (7 Std., ab 08:00 Uhr, ab 21.500 THB pro Boot) und der „Phi Phi Early Bird“ (8 Std., ab 07:00 Uhr, ab 28.500 THB pro Boot). Alle Preise gelten für bis zu 5 Gäste. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
+            "Die Touren starten in Ao Nang; der Treffpunkt wird nach Absprache festgelegt. Einen Hotel-Transfer bieten wir nicht an. Innerhalb von Krabi sind Taxis vor Ort in der Regel günstig und unkompliziert, sodass die Anreise zum Treffpunkt selten ein Problem ist.",
+            "Unsere drei Touren für den Einstieg sind die 4 Islands Tour (16.800 THB pro Boot), die Hong Island Tour (20.400 THB) und die Phi Phi Island Tour (22.800 THB), jeweils von 09:00 bis 17:00 Uhr. Kürzer geht es mit der 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.400 THB). Alle Preise gelten pro Boot für bis zu 12 Gäste. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
           ],
           en: [
-            "Tours start in either Ao Nang or Krabi Town; the meeting place is agreed with you. We do not offer hotel transfers. Within Ao Nang and to Krabi Town, local taxis are usually cheap and straightforward, so getting to the meeting place is rarely a problem.",
-            "Our three tours to start with are the “4-Islands VIP & Sunset Special” (6 hrs, from 1 pm, from 18,500 THB per boat), the “Hong Island Secret Lagoons & Hidden Bays” (7 hrs, from 8 am, from 21,500 THB per boat) and the “Phi Phi Early Bird” (8 hrs, from 7 am, from 28,500 THB per boat). All prices are for up to 5 guests. The enquiry is non-binding, and a date is only reserved once we confirm it.",
+            "Tours start in Ao Nang; the meeting place is agreed with you. We do not offer hotel transfers. Within Krabi, local taxis are usually cheap and straightforward, so getting to the meeting place is rarely a problem.",
+            "Our three tours to start with are the 4 Islands Tour (16,800 THB per boat), the Hong Island Tour (20,400 THB) and the Phi Phi Island Tour (22,800 THB), each from 9 am to 5 pm. For something shorter there is the 4 Islands Sunset Tour (5 pm–8 pm, 8,400 THB). All prices are per boat for up to 12 guests. The enquiry is non-binding, and a date is only reserved once we confirm it.",
           ],
         },
         tip: {
@@ -324,8 +324,8 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
           en: "Longtail or speedboat for a boat tour in Krabi?",
         },
         a: {
-          de: "Das Longtail ist ein traditionelles, langsameres und lauteres Boot, das sich für kurze Strecken eignet. Ein Speedboat ist schneller und erreicht auch weiter entfernte Ziele zügig. Wir fahren ausschließlich mit einem privaten Speedboat für maximal 5 Gäste. Mehr dazu im Guide zu Longtail und Speedboot.",
-          en: "The longtail is a traditional, slower and louder boat that suits short hops. A speedboat is faster and reaches more distant destinations quickly. We run only a private speedboat for a maximum of 5 guests. More in the guide on longtail versus speedboat.",
+          de: "Das Longtail ist ein traditionelles, langsameres und lauteres Boot, das sich für kurze Strecken eignet. Speedboote und Katamarane sind schneller und erreichen auch weiter entfernte Ziele zügig. Wir fahren ausschließlich mit einem privaten Power-Katamaran für bis zu 12 Gäste. Mehr dazu im Guide Longtail, Speedboot oder Katamaran.",
+          en: "The longtail is a traditional, slower and louder boat that suits short hops. Speedboats and catamarans are faster and reach more distant destinations quickly. We run only a private power catamaran for up to 12 guests. More in the guide on longtail, speedboat or catamaran.",
         },
       },
       {
@@ -334,8 +334,8 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
           en: "How much does a private boat tour in Krabi cost?",
         },
         a: {
-          de: "Bei uns ab 18.500 THB pro Boot für die 4 Islands, ab 21.500 THB für Hong Island und ab 28.500 THB für Phi Phi Early Bird, jeweils für bis zu 5 Gäste und nicht pro Person. Eine Eintrittsgebühr, falls fällig, wird vor Ort bezahlt und ist nicht enthalten.",
-          en: "With us from 18,500 THB per boat for the 4 Islands, from 21,500 THB for Hong Island and from 28,500 THB for Phi Phi Early Bird, each for up to 5 guests and not per person. An entrance fee, if due, is paid on site and is not included.",
+          de: "Bei uns 16.800 THB pro Boot für die 4 Islands, 20.400 THB für Hong Island und 22.800 THB für Phi Phi, jeweils für bis zu 12 Gäste und nicht pro Person. Eine Eintrittsgebühr, falls fällig, wird vor Ort bezahlt und ist nicht enthalten.",
+          en: "With us 16,800 THB per boat for the 4 Islands, 20,400 THB for Hong Island and 22,800 THB for Phi Phi, each for up to 12 guests and not per person. An entrance fee, if due, is paid on site and is not included.",
         },
       },
       {
@@ -361,7 +361,7 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
       "maya-bay-open-closed-dates",
       "krabi-boat-tours-rainy-season",
     ],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phi-phi-early-bird"],
+    tourIds: ["4-islands", "hong-island", "phi-phi"],
     image: IMG.karstAerial,
   },
 ];

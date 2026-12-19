@@ -83,11 +83,11 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
         body: {
           de: [
             "Die schönsten Strände liegen auf den Inseln. Koh Poda hat einen langen, hellen Strand mit dem markanten Felsen davor. Die Tup-Sandbank ist bei Ebbe ein weißer Sandstreifen, der Tup Island und Chicken Island zu verbinden scheint. In der Hong-Gruppe liegt die Lagune von Koh Hong, in der das Wasser auffallend grün wirkt.",
-            "Diese Strände erreichen Sie per Boot. Nach unseren Tourdaten sind die 4 Islands etwa 10 bis 15 Minuten per Speedboat von Ao Nang entfernt, die Hong-Gruppe etwa 30 bis 35 Minuten. Einige Inseln und Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt bei den Rangern bezahlt wird.",
+            "Diese Strände erreichen Sie per Boot. Die 4 Islands liegen nur eine kurze Bootsfahrt von Ao Nang entfernt, die Hong-Gruppe etwas weiter draußen. Einige Inseln und Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt bei den Rangern bezahlt wird.",
           ],
           en: [
             "The most beautiful beaches are on the islands. Koh Poda has a long, pale beach with the striking rock in front of it. At low tide the Tup sandbar is a white strip of sand that seems to join Tup Island and Chicken Island. The Hong group contains the lagoon of Koh Hong, where the water looks strikingly green.",
-            "You reach these beaches by boat. According to our tour data the 4 Islands are about 10 to 15 minutes by speedboat from Ao Nang, the Hong group about 30 to 35 minutes. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers.",
+            "You reach these beaches by boat. The 4 Islands are only a short ride from Ao Nang, the Hong group a little further out. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers.",
           ],
         },
         tip: {
@@ -169,8 +169,8 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       {
         q: { de: "Wie komme ich zu Strand und Inseln ohne Gedränge?", en: "How do I reach beaches and islands without the crowds?" },
         a: {
-          de: "Mit einem frühen Start oder am späten Nachmittag. Ein privates Speedboat startet in Ao Nang oder Krabi Town und richtet sich nach Ihrem Zeitplan.",
-          en: "With an early start or in the late afternoon. A private speedboat starts in Ao Nang or Krabi Town and follows your schedule.",
+          de: "Zu ruhigen Tageszeiten, etwa am späten Nachmittag. Unser privater Katamaran startet in Ao Nang; die 4 Islands Sunset Tour legt um 17:00 Uhr ab, wenn die Gruppenboote zurück sind.",
+          en: "At quiet times of day, for example in the late afternoon. Our private catamaran starts in Ao Nang; the 4 Islands Sunset Tour leaves at 5 pm, when the group boats are back.",
         },
       },
       {
@@ -198,7 +198,7 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       "avoid-crowds-krabi-timing",
       "krabi-tides-guide",
     ],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phi-phi-early-bird"],
+    tourIds: ["4-islands", "hong-island", "phi-phi"],
     image: IMG.railayBeach,
   },
   {
@@ -221,8 +221,8 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       en: "Ao Nang Without the Crowds: Quiet Spots & Tips",
     },
     metaDescription: {
-      de: "Ao Nang ohne Massentourismus erleben: ruhige Uhrzeiten, stille Strände in der Nähe und Inseln, die Sie mit einem privaten Speedboat abseits der Gruppen besuchen.",
-      en: "Experience Ao Nang without the crowds: quiet times of day, calm beaches nearby and islands you can visit by private speedboat away from the groups.",
+      de: "Ao Nang ohne Massentourismus erleben: ruhige Uhrzeiten, stille Strände in der Nähe und Inseln, die Sie mit einem privaten Katamaran abseits der Gruppen besuchen.",
+      en: "Experience Ao Nang without the crowds: quiet times of day, calm beaches nearby and islands you can visit by private catamaran away from the groups.",
     },
     h1: {
       de: "Ao Nang ohne Massentourismus erleben: so finden Sie die ruhigen Seiten",
@@ -263,15 +263,15 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       },
       {
         id: "islands-without-groups",
-        h2: { de: "Inseln ohne Gruppen: das private Speedboat", en: "Islands without groups: the private speedboat" },
+        h2: { de: "Inseln ohne Gruppen: der private Katamaran", en: "Islands without groups: the private catamaran" },
         body: {
           de: [
-            "Viele Touren legen zur gleichen Zeit ab und erreichen dieselben Buchten, deshalb sind Poda, Chicken Island und Hong mittags oft voll. Mit einem privaten Speedboat bestimmen Sie den Zeitpunkt. Sie fahren früh, wenn die Buchten noch leer sind, oder am Nachmittag, wenn die Gruppen schon zurück sind.",
-            "Das Boot gehört für den Tag Ihnen und bis zu 4 weiteren Gästen, die Route richtet sich nach Wetter, Wellengang und Wasserstand. Bei uns startet es in Ao Nang oder Krabi Town. Der Preis gilt pro Boot, nicht pro Person.",
+            "Viele Touren legen zur gleichen Zeit ab und erreichen dieselben Buchten, deshalb sind Poda, Chicken Island und Hong mittags oft voll. Mit einem privaten Boot sind Sie nicht an diesen Fahrplan gebunden: Der Kapitän legt die Stopps so, dass Sie die vollsten Zeitfenster möglichst umgehen, und die 4 Islands Sunset Tour startet erst um 17:00 Uhr, wenn die Gruppen schon zurück sind.",
+            "Der Katamaran gehört für die Tour Ihnen und bis zu 11 weiteren Gästen aus Ihrer Gruppe; die Reihenfolge der Stopps richtet sich nach Wetter, Wellengang und Wasserstand. Bei uns startet er in Ao Nang. Der Preis gilt pro Boot, nicht pro Person.",
           ],
           en: [
-            "Many tours set off at the same time and reach the same bays, so Poda, Chicken Island and Hong are often full at midday. With a private speedboat you choose the time. You go early when the bays are still empty, or in the afternoon when the groups are already back.",
-            "The boat is yours for the day together with up to 4 other guests, and the route follows weather, swell and water level. With us it starts in Ao Nang or Krabi Town. The price is per boat, not per person.",
+            "Many tours set off at the same time and reach the same bays, so Poda, Chicken Island and Hong are often full at midday. On a private boat you are not tied to that timetable: the captain orders the stops to avoid the busiest windows where possible, and the 4 Islands Sunset Tour only leaves at 5 pm, when the groups are already back.",
+            "The catamaran is yours for the trip together with up to 11 other guests from your group, and the order of stops follows weather, swell and water level. With us it starts in Ao Nang. The price is per boat, not per person.",
           ],
         },
         tip: {
@@ -319,15 +319,15 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       {
         q: { de: "Wie besuche ich die Inseln ohne Gruppe?", en: "How do I visit the islands without a group?" },
         a: {
-          de: "Mit einem privaten Speedboat. Sie legen früh oder am späten Nachmittag ab und bestimmen Route und Tempo. Das Boot fasst bis zu 5 Gäste, der Preis gilt pro Boot.",
-          en: "With a private speedboat. You set off early or in the late afternoon and decide route and pace. The boat takes up to 5 guests, and the price is per boat.",
+          de: "Mit einem privaten Boot, etwa unserem Katamaran für bis zu 12 Gäste, der Preis gilt pro Boot. Ganztags fahren wir von 09:00 bis 17:00 Uhr, die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr.",
+          en: "With a private boat, such as our catamaran for up to 12 guests, priced per boat. Full-day trips run from 9 am to 5 pm, the 4 Islands Sunset Tour from 5 pm to 8 pm.",
         },
       },
       {
         q: { de: "Wo startet die Tour?", en: "Where does the tour start?" },
         a: {
-          de: "In Ao Nang oder Krabi Town, je nach Wunsch. Taxis dorthin sind günstig.",
-          en: "In Ao Nang or Krabi Town, as you prefer. Taxis there are cheap.",
+          de: "In Ao Nang. Den genauen Treffpunkt bestätigen wir nach der Anfrage; Taxis dorthin sind günstig.",
+          en: "In Ao Nang. We confirm the exact meeting point after your enquiry; taxis there are cheap.",
         },
       },
       {
@@ -348,7 +348,7 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       "ao-nang-vs-railay-where-to-stay",
       "private-boat-charter-krabi-cost",
     ],
-    tourIds: ["4islands-sunset", "hong-lagoons", "phi-phi-early-bird"],
+    tourIds: ["4-islands", "hong-island", "phi-phi"],
     image: IMG.turquoiseBay,
   },
 ];

@@ -1,39 +1,40 @@
 /**
- * Tour landing pages: /touren (overview of all tours) and /touren/<slug> (one tour).
- * Same shell as the Insider Guide (GuideShell: header, floating dock, footer). All texts are German + English only
- * (`useGuideLang`), plain {de,en} objects from the content layer – no translate()/t() keys for zh/ko/ja.
+ * Tour landing pages: /tours (overview of all tours) and /tours/<slug> (one tour).
+ * Same shell as the Insider Guide (GuideShell: header, floating dock, footer). The site is English only, so these pages
+ * always render the `en` side of the {de,en} content objects (`useTourLang`), regardless of a saved language choice.
  */
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check, ChevronDown, ChevronRight, Clock, Flag, MapPin, Sailboat, Sparkles, Users, Wand2 } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, ChevronRight, Clock, Flag, MapPin, Sailboat, Sparkles, Sunset, Users } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { BRAND, TOURS, altFor, type L, type Tour } from "../secret-islands/content";
 import { GlassCard, SectionTitle, btn } from "../secret-islands/fx";
-import { keepLang } from "../secret-islands/lang-context";
 import { formatTHB, useSI } from "../secret-islands/store";
-import { BOAT_FACTS, MAX_GUESTS, formatHours, formatTime, getTourPage, stopName, tourFaq, tourStarts } from "../secret-islands/tour-pages";
-import { TOUR_SLUGS } from "../secret-islands/tour-slugs";
+import { BOAT_FACTS, MAX_GUESTS, SUNSET_EXTENSION, formatHours, formatTime, getTourPage, parkFeeText, stopName, tourFaq, tourStarts } from "../secret-islands/tour-pages";
+import { TOUR_GROUPS, TOUR_SLUGS } from "../secret-islands/tour-slugs";
 import { SmartImage } from "../secret-islands/ui";
 import type { GuideCard } from "./guide-meta";
-import { useGuideLang, type GuideLang } from "./guide-helpers";
+import type { GuideLang } from "./guide-helpers";
 import { ArticleCard, GuideShell } from "./guide-ui";
 
 const bi = (l: L, lang: GuideLang) => l[lang];
+/** The tour pages are English only (the site language is English; visitors translate with the browser / Google Translate). */
+const useTourLang = (): GuideLang => "en";
 
 /* ───────── Breadcrumb ───────── */
 function TourBreadcrumb({ tourName }: { tourName?: string }) {
-  const lang = useGuideLang();
+  const lang = useTourLang();
   return (
     <nav aria-label={lang === "de" ? "Brotkrümelnavigation" : "Breadcrumb"} className="mb-5">
       <ol className="flex flex-wrap items-center gap-1 text-[13px] font-semibold text-slate-300">
         <li>
-          <Link to="/" search={keepLang} className="inline-flex min-h-8 items-center rounded hover:text-white">
+          <Link to="/" className="inline-flex min-h-8 items-center rounded hover:text-white">
             {lang === "de" ? "Startseite" : "Home"}
           </Link>
         </li>
         <li className="inline-flex items-center gap-1">
           <ChevronRight aria-hidden className="size-3.5 text-slate-500" />
           {tourName ? (
-            <Link to="/touren" search={keepLang} className="inline-flex min-h-8 items-center rounded hover:text-white">
+            <Link to="/tours" className="inline-flex min-h-8 items-center rounded hover:text-white">
               {lang === "de" ? "Touren" : "Tours"}
             </Link>
           ) : (
@@ -58,10 +59,10 @@ function TourBreadcrumb({ tourName }: { tourName?: string }) {
 /* ───────── Shared cards ───────── */
 /** Whole card is one real link to the tour page (crawlable, ≥ 44 px touch target). */
 export function TourLinkCard({ tour }: { tour: Tour }) {
-  const lang = useGuideLang();
+  const lang = useTourLang();
   return (
     <GlassCard as="article" className="group h-full overflow-hidden">
-      <Link to="/touren/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} search={keepLang} className="flex h-full flex-col">
+      <Link to="/tours/$slug" params={{ slug: TOUR_SLUGS[tour.id] }} className="flex h-full flex-col">
         <div className="relative aspect-[16/10] overflow-hidden rounded-t-3xl">
           <SmartImage
             src={tour.image}
@@ -78,8 +79,8 @@ export function TourLinkCard({ tour }: { tour: Tour }) {
           <h3 className="text-lg font-extrabold leading-snug text-white">{bi(tour.title, lang)}</h3>
           <p className="mt-1.5 text-sm leading-relaxed text-slate-300">{bi(tour.short, lang)}</p>
           <p className="mt-auto pt-4 text-sm text-slate-300">
-            {lang === "de" ? "ab" : "from"} <span className="si-text-gradient text-xl font-extrabold">{formatTHB(tour.price)}</span>{" "}
-            {lang === "de" ? "pro Boot" : "per boat"}
+            <span className="si-text-gradient text-xl font-extrabold">{formatTHB(tour.price)}</span>{" "}
+            {lang === "de" ? `pro Boot · bis ${MAX_GUESTS} Gäste` : `per boat · up to ${MAX_GUESTS} guests`}
           </p>
           <span className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-cyan-300 transition group-hover:gap-2.5">
             {lang === "de" ? "Details & Ablauf" : "Details & itinerary"}
@@ -109,7 +110,7 @@ function SectionH2({ children, id }: { children: React.ReactNode; id?: string })
 }
 
 function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
-  const lang = useGuideLang();
+  const lang = useTourLang();
   const openBooking = useSI((s) => s.openBooking);
   const found = getTourPage(slug)!;
   const { tour, page } = found;
@@ -123,7 +124,6 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
     <GlassCard glow className="p-5 sm:p-6">
       <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">{lang === "de" ? "Preis" : "Price"}</p>
       <p className="mt-1 leading-none">
-        <span className="text-sm text-slate-300">{lang === "de" ? "ab " : "from "}</span>
         <span className="si-text-gradient text-4xl font-extrabold">{formatTHB(tour.price)}</span>
       </p>
       <p className="mt-2 text-sm font-semibold text-slate-200">
@@ -134,7 +134,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
           <Clock className="mt-0.5 size-4 shrink-0 text-si-cyan" />
           <div>
             <dt className="sr-only">{lang === "de" ? "Dauer" : "Duration"}</dt>
-            <dd>{lang === "de" ? "Dauer: " : "Duration: "}{formatHours(tour.hours, lang)}</dd>
+            <dd>{bi(tour.duration, lang)}</dd>
           </div>
         </div>
         <div className="flex items-start gap-2.5">
@@ -152,6 +152,16 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
           <dd>{lang === "de" ? `Privat, maximal ${MAX_GUESTS} Gäste` : `Private, maximum ${MAX_GUESTS} guests`}</dd>
         </div>
       </dl>
+      {tour.sunsetExtension ? (
+        <div className="mt-4 rounded-2xl border border-si-gold/30 bg-si-gold/10 p-3.5 text-sm">
+          <p className="flex items-center gap-2 font-bold text-amber-200">
+            <Sunset className="size-4 shrink-0" />
+            {bi(SUNSET_EXTENSION.label, lang)}: +{formatTHB(SUNSET_EXTENSION.price)}
+          </p>
+          <p className="mt-1 leading-relaxed text-slate-300">{bi(SUNSET_EXTENSION.desc, lang)}</p>
+        </div>
+      ) : null}
+      <p className="mt-4 text-xs leading-relaxed text-slate-400">{parkFeeText(lang)}</p>
       <div className="mt-5 flex flex-col gap-3">
         <button type="button" onClick={() => openBooking({ tourId: tour.id })} className={cn(btn.primary, "w-full")}>
           <Sparkles className="size-4" />
@@ -213,7 +223,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
             <ol className="mt-6 space-y-0">
               <TimelineItem
                 icon={<Flag className="size-4" />}
-                title={lang === "de" ? "Start ab Ao Nang" : "Start from Ao Nang"}
+                title={lang === "de" ? "Abfahrt Ao Nang / Krabi" : "Departure from Ao Nang / Krabi"}
                 text={
                   starts.length === 1
                     ? formatTime(starts[0].time, lang)
@@ -230,8 +240,8 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
               <TimelineItem
                 last
                 icon={<Sailboat className="size-4" />}
-                title={lang === "de" ? "Gesamtdauer der Tour" : "Total tour time"}
-                text={`${formatHours(tour.hours, lang)} · ${bi(tour.duration, lang)}`}
+                title={lang === "de" ? "Zurück in Ao Nang / Krabi" : "Back in Ao Nang / Krabi"}
+                text={`${formatHours(tour.hours, lang)} · ${bi(tour.duration, lang)}${tour.sunsetExtension ? ` · ${lang === "de" ? "optional" : "optional"}: ${bi(SUNSET_EXTENSION.label, lang)}` : ""}`}
               />
             </ol>
             {page.figure ? (
@@ -322,8 +332,8 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
               ))}
             </div>
             <div className="mt-8">
-              <Link to="/touren" search={keepLang} className={btn.glass}>
-                {lang === "de" ? "Alle 15 Touren ansehen" : "See all 15 tours"}
+              <Link to="/tours" className={btn.glass}>
+                {lang === "de" ? `Alle ${TOURS.length} Touren ansehen` : `See all ${TOURS.length} tours`}
               </Link>
             </div>
           </div>
@@ -366,13 +376,10 @@ function TimelineItem({ icon, title, text, last }: { icon: React.ReactNode; titl
   );
 }
 
-const priceTextDe = (n: number) => `${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".")} THB`;
-const priceTextEn = (n: number) => `THB ${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",")}`;
-
-/* ───────── Overview /touren ───────── */
+/* ───────── Overview /tours ───────── */
 const HUB_INTRO: L = {
-  de: "Eine Krabi Bootstour privat, das heißt bei uns: Alle unsere Ausflüge fahren Sie ohne fremde Gäste, im weißen Hardtop-Kabinenboot mit höchstens fünf Gästen und einem Preis pro Boot statt pro Person. Hier finden Sie jede Tour mit Route, Ablauf, Inklusivleistungen und häufigen Fragen, von der Hong-Lagune über Phi Phi am frühen Morgen und James Bond Island bis zu Sunset-Dinner, leuchtendem Plankton und Angeltouren. Schnorchel-Equipment stellen wir kostenlos zur Verfügung, bitte bei der Buchung ankreuzen. Passt keine Tour genau, stellen Sie Ihre eigene im Tour-Baukasten zusammen.",
-  en: "Our private boat tours in Krabi from Ao Nang are exactly that, private: you travel on all of them in a white hardtop cabin boat with a maximum of five guests and a price per boat instead of per person. Here you find every tour with route, itinerary, inclusions and frequently asked questions, from Hong Lagoon via Phi Phi in the early morning and James Bond Island to sunset dinner, glowing plankton and fishing trips. We provide snorkel gear free of charge, please tick it when booking. If no tour fits exactly, build your own in the tour builder.",
+  de: "Alle unsere Touren sind privat: Sie fahren mit Ihrer eigenen Gruppe auf einem weißen Power-Katamaran mit Kapitän, für bis zu 12 Gäste und zu einem Preis pro Boot statt pro Person.",
+  en: "Every trip we run is private: just your group on a white power catamaran with captain, for up to 12 guests and at one price per boat instead of per person. Full-day tours leave Ao Nang / Krabi at 9 am and are back at 5 pm – add the sunset extension and you return at 7 pm with the sunset on the water. Choose the classic 4 Islands Tour, the emerald lagoon of Hong Island, Phi Phi with Maya Bay and Pileh Lagoon, the reefs of Koh Rok and Koh Ha, a combo day that joins two destinations, or a three-hour sunset trip. With two hulls the catamaran sits calmly in the water, and the large hardtop roof keeps you in the shade between stops. Drinking water, soft drinks, fresh fruit, snorkel gear and life jackets are always included.",
 };
 
 export function ToursHubPage() {
@@ -384,42 +391,41 @@ export function ToursHubPage() {
 }
 
 function HubView() {
-  const lang = useGuideLang();
+  const lang = useTourLang();
   const openBooking = useSI((s) => s.openBooking);
-  const island = TOURS.filter((t) => t.kind === "island");
-  const fishing = TOURS.filter((t) => t.kind === "fishing");
   const min = Math.min(...TOURS.map((t) => t.price));
-  const groups: { id: string; title: string; tours: Tour[] }[] = [
-    { id: "inseltouren", title: lang === "de" ? "Inseltouren und Sunset-Touren" : "Island and sunset tours", tours: island },
-    { id: "angeltouren", title: lang === "de" ? "Angeltouren" : "Fishing trips", tours: fishing },
-  ];
+  const groups = TOUR_GROUPS.map((g) => ({ ...g, tours: TOURS.filter((t) => t.categories[0] === g.id && TOUR_SLUGS[t.id]) })).filter((g) => g.tours.length);
   return (
     <section lang={lang} className="px-4 pt-28 sm:px-6 sm:pt-32">
       <div className="mx-auto max-w-6xl">
         <TourBreadcrumb />
         <h1 className="max-w-4xl text-[2rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl">
-          {lang === "de" ? "Krabi Bootstour privat: alle 15 Krabi Ausflüge ab Ao Nang" : "Private Boat Tours Krabi from Ao Nang: All 15 Tours"}
+          {lang === "de" ? `Private Katamaran-Touren in Krabi: alle ${TOURS.length} Touren ab Ao Nang` : `Private Boat Tours in Krabi: ${TOURS.length} Catamaran Trips from Ao Nang`}
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-200">{bi(HUB_INTRO, lang)}</p>
         <p className="mt-4 text-sm font-semibold text-slate-300">
-          {lang === "de" ? "Preise ab " : "Prices from "}
+          {lang === "de" ? "Ab " : "From "}
           <span className="si-text-gradient text-lg font-extrabold">{formatTHB(min)}</span>{" "}
-          {lang === "de" ? `pro Boot · max. ${MAX_GUESTS} Gäste · Start ab Ao Nang` : `per boat · max. ${MAX_GUESTS} guests · start from Ao Nang`}
+          {lang === "de" ? `pro Boot · bis ${MAX_GUESTS} Gäste` : `per boat · up to ${MAX_GUESTS} guests`}
         </p>
+        <p className="mt-1 text-xs text-slate-400">{parkFeeText(lang)}</p>
+        <nav aria-label={lang === "de" ? "Tourarten" : "Tour types"} className="mt-6 flex flex-wrap gap-2">
+          {groups.map((g) => (
+            <a key={g.id} href={`#${g.anchor}`} className="si-glass inline-flex min-h-11 items-center rounded-full px-4 text-sm font-bold text-cyan-200 hover:text-white">
+              {bi(g.title, lang)} ({g.tours.length})
+            </a>
+          ))}
+        </nav>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <button type="button" onClick={() => openBooking()} className={btn.primary}>
             <Sparkles className="size-4" />
             {lang === "de" ? "Tour anfragen" : "Request a tour"}
           </button>
-          <button type="button" onClick={() => openBooking({ custom: true })} className={btn.glass}>
-            <Wand2 className="size-4" />
-            {lang === "de" ? "Eigene Tour bauen" : "Build your own tour"}
-          </button>
         </div>
 
         {groups.map((g) => (
-          <div key={g.id} id={g.id} className="scroll-mt-24 pt-14">
-            <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">{g.title}</h2>
+          <div key={g.id} id={g.anchor} className="scroll-mt-24 pt-14">
+            <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">{bi(g.title, lang)}</h2>
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {g.tours.map((t) => (
                 <TourLinkCard key={t.id} tour={t} />
@@ -429,10 +435,10 @@ function HubView() {
         ))}
 
         <p className="mt-12 text-sm text-slate-400">
-          <Link to="/krabi-guide" search={keepLang} className="font-semibold text-cyan-300 hover:text-white">
+          <Link to="/krabi-guide" className="font-semibold text-cyan-300 hover:text-white">
             Krabi Insider Guide
           </Link>{" "}
-          {lang === "de" ? "· Hintergrundwissen zu Inseln, Gezeiten und Reisezeit · " : "· background on islands, tides and best time to visit · "}
+          {lang === "de" ? "· Hintergrundwissen zu Inseln, Gezeiten und Reisezeit · " : "· background on islands, tides and the best time to visit · "}
           {BRAND.name}
         </p>
       </div>

@@ -1,9 +1,7 @@
-import { AnimatePresence, motion, useScroll, useTransform, type PanInfo } from "framer-motion";
+import { motion, useScroll, useTransform, type PanInfo } from "framer-motion";
 import {
   BookOpen,
   Check,
-  ChevronDown,
-  Globe,
   HelpCircle,
   Images,
   Sailboat,
@@ -17,17 +15,16 @@ import {
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
-import { AERIAL_SHOTS, BRAND, COMPARISON, IMG, LANGS, UI, altFor, type ComparisonId } from "./content";
+import { AERIAL_SHOTS, BRAND, COMPARISON, IMG, UI, altFor, type ComparisonId } from "./content";
 import { Assemble, AssembleItem, CountUp, GlassCard, Magnetic, Marquee, ScrollScene, SectionTitle, SplitReveal, btn } from "./fx";
-import { useSwitchLang } from "./lang";
+import { TranslateMenu } from "./translate-widget";
 import { keepLang, keepLangDetail } from "./lang-context";
 import { scrollToId, useSI, useTx } from "./store";
 import { BrandLogo, SmartImage, WhatsAppIcon } from "./ui";
 
 const NAV = [
   { id: "touren", label: UI.navTours },
-  { id: "angeln", label: { de: "Angeln", en: "Fishing" } },
-  { id: "drohne", label: UI.navDrone },
+  { id: "boot", label: UI.navBoat },
   { id: "galerie", label: UI.navGallery },
   { id: "guide", label: { de: "Insider Guide", en: "Insider Guide" } },
   { id: "faq", label: UI.navFaq },
@@ -90,13 +87,12 @@ export function Header() {
                 <span className="relative">{t(n.label)}</span>
               </>
             );
-            if (n.id === "touren" || n.id === "angeln")
+            if (n.id === "touren")
               return (
                 <Link
                   key={n.id}
-                  to="/touren"
+                  to="/tours"
                   search={keepLangDetail}
-                  hash={n.id === "angeln" ? "angeltouren" : undefined}
                   className={cls}
                   activeProps={{ className: "text-white" }}
                 >
@@ -137,7 +133,7 @@ export function Header() {
             <BookOpen className="size-5" />
             <span className="sr-only">Insider Guide</span>
           </Link>
-          <LangMenu />
+          <TranslateMenu />
           <button
             type="button"
             onClick={() => openBooking()}
@@ -159,84 +155,6 @@ export function Header() {
         </div>
       </motion.div>
     </header>
-  );
-}
-
-function LangMenu() {
-  const { lang } = useTx();
-  const setLang = useSwitchLang();
-  const [open, setOpen] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
-  const current = LANGS.find((l) => l.id === lang) ?? LANGS[0];
-  // Only the start page is translated into zh/ko/ja; tours, guides and info exist in German + English only.
-  const onLanding = useRouterState({ select: (s) => s.location.pathname === "/" });
-  const offered = onLanding ? LANGS : LANGS.filter((l) => l.id === "de" || l.id === "en");
-
-  useEffect(() => {
-    if (!open) return;
-    const onDown = (e: PointerEvent) => {
-      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false);
-    };
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
-    document.addEventListener("pointerdown", onDown);
-    window.addEventListener("keydown", onKey);
-    return () => {
-      document.removeEventListener("pointerdown", onDown);
-      window.removeEventListener("keydown", onKey);
-    };
-  }, [open]);
-
-  return (
-    <div ref={ref} className="relative">
-      <button
-        type="button"
-        onClick={() => setOpen((o) => !o)}
-        aria-haspopup="listbox"
-        aria-expanded={open}
-        aria-label="Language"
-        className="flex h-11 items-center gap-1.5 rounded-full bg-white/[0.07] pl-3 pr-2.5 text-xs font-bold uppercase text-white ring-1 ring-white/15 transition hover:bg-white/15"
-      >
-        <Globe className="size-4 text-cyan-200" />
-        {current.id}
-        <ChevronDown className={cn("size-3.5 transition", open && "rotate-180")} />
-      </button>
-      <AnimatePresence>
-        {open ? (
-          <motion.ul
-            role="listbox"
-            aria-label="Language"
-            initial={{ opacity: 0, y: -8, scale: 0.95, filter: "blur(6px)" }}
-            animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
-            exit={{ opacity: 0, y: -8, scale: 0.95, filter: "blur(6px)" }}
-            transition={{ duration: 0.18 }}
-            className="si-glass-strong absolute right-0 top-14 w-48 origin-top-right overflow-hidden rounded-2xl p-1.5"
-          >
-            {offered.map((l) => (
-              <li key={l.id}>
-                <button
-                  type="button"
-                  role="option"
-                  aria-selected={l.id === lang}
-                  lang={l.html}
-                  onClick={() => {
-                    setLang(l.id);
-                    setOpen(false);
-                  }}
-                  className={cn(
-                    "flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-sm font-semibold transition",
-                    l.id === lang ? "bg-si-cyan/15 text-cyan-200" : "text-slate-200 hover:bg-white/10",
-                  )}
-                >
-                  <span className="text-lg leading-none">{l.flag}</span>
-                  <span className="flex-1">{l.label}</span>
-                  {l.id === lang ? <Check className="size-4" strokeWidth={3} /> : null}
-                </button>
-              </li>
-            ))}
-          </motion.ul>
-        ) : null}
-      </AnimatePresence>
-    </div>
   );
 }
 
@@ -278,7 +196,7 @@ export function BottomBar() {
         aria-label={t({ de: "Schnellzugriff", en: "Quick access" })}
         className="si-glass-strong pointer-events-auto flex w-full max-w-[26rem] items-center gap-0.5 rounded-[1.6rem] p-1.5 md:w-auto md:max-w-full shadow-[0_18px_50px_-18px_rgb(0_0_0/0.9)]"
       >
-        <Link to="/touren" search={keepLangDetail} className={itemCls}>
+        <Link to="/tours" search={keepLangDetail} className={itemCls}>
           <Sailboat className="size-5 text-cyan-300" />
           <span>{t(DOCK_TOURS)}</span>
         </Link>
@@ -309,11 +227,13 @@ export function BottomBar() {
 const ISLAND_NAMES = [
   "Koh Poda",
   "Koh Hong",
-  "Koh Roi",
-  "Koh Kudu",
+  "James Bond Island",
   "Maya Bay",
-  "Railay",
+  "Phra Nang",
   "Phi Phi",
+  "Koh Rok",
+  "Koh Ha",
+  "Bamboo Island",
   "Chicken Island",
   "Tup Sandbar",
   "Koh Pakbia",
@@ -337,8 +257,8 @@ export function Hero() {
 
   const stats = [
     { node: <CountUp to={100} suffix=" %" />, icon: <Star className="size-4 fill-si-gold text-si-gold" />, label: UI.stats[0].l },
-    { node: <><CountUp to={2} />{" × 300"}</>, icon: <Sailboat className="size-4 text-cyan-300" />, label: UI.stats[1].l },
-    { node: <CountUp to={5} />, icon: <Users className="size-4 text-cyan-300" />, label: UI.stats[2].l },
+    { node: <CountUp to={2} />, icon: <Sailboat className="size-4 text-cyan-300" />, label: UI.stats[1].l },
+    { node: <CountUp to={12} />, icon: <Users className="size-4 text-cyan-300" />, label: UI.stats[2].l },
   ];
 
   return (
@@ -392,9 +312,9 @@ export function Hero() {
                   {t(UI.heroPrimary)}
                 </button>
               </Magnetic>
-              <button type="button" onClick={() => openBooking({ custom: true })} className={cn(btn.glass, "h-14 text-base")}>
+              <button type="button" onClick={() => scrollToId("touren")} className={cn(btn.glass, "h-14 text-base")}>
                 <Wand2 className="size-5 text-si-gold" />
-                {t({ de: "Eigene Tour bauen", en: "Build your own tour" })}
+                {t({ de: "Touren & Preise", en: "Tours & prices" })}
               </button>
               <button
                 type="button"

@@ -1,11 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ToursHubPage } from "@/components/krabi-guide/tour-page";
-import { validateDetailLangSearch } from "@/components/secret-islands/lang-context";
-import { tourPageLang, toursHubHead } from "@/components/secret-islands/tour-seo";
+import { TOURS_PATH } from "@/components/secret-islands/tour-slugs";
 
+/** Former German overview /touren → /tours (permanent; any ?lang= is dropped). */
 export const Route = createFileRoute("/touren/")({
-  // Tour pages exist in German + English: `?lang=en` is the English URL; zh/ko/ja show the English text and canonicalise to it.
-  validateSearch: validateDetailLangSearch,
-  head: ({ match }) => toursHubHead(tourPageLang(match.search)),
-  component: ToursHubPage,
+  server: {
+    handlers: {
+      GET: () => new Response(null, { status: 301, headers: { location: TOURS_PATH, "cache-control": "public, max-age=3600" } }),
+    },
+  },
 });
