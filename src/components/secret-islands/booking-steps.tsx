@@ -1,10 +1,10 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { CalendarDays, ChevronLeft, ChevronRight, Clock, Mail, Sailboat, Sun, Sunset, Users } from "lucide-react";
+import { CalendarDays, ChevronLeft, ChevronRight, Clock, Sailboat, Sun, Sunset, Users } from "lucide-react";
 import { useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
 import { ParkFeeNotice, SeasonNotice } from "./park-fee-notice";
 import { nextOpenDate, tourClosedOn } from "./park-fees";
-import { BRAND, SUNSET_EXTENSION, TOUR_FILTERS, TOURS, altFor, type TourCategory } from "./content";
+import { SUNSET_EXTENSION, TOUR_FILTERS, TOURS, altFor, type TourCategory } from "./content";
 import { dayStatus, slotStatus, toISODate, type SlotStatus } from "./booking-data";
 import { AnimatedPrice, CheckDot, Chip, IncludedStrip, Field, SectionHead, Stepper, inputCls } from "./booking-ui";
 import {
@@ -433,8 +433,7 @@ export function ContactStep({
   showErrors,
   onSend,
   waHref,
-  mailtoHref,
-}: StepProps & { showErrors: boolean; onSend: (via: "wa" | "mail") => boolean; waHref: string; mailtoHref: string }) {
+}: StepProps & { showErrors: boolean; onSend: () => boolean; waHref: string }) {
   const { t } = useTx();
   const errs = contactErrors(draft);
   const e = (k: keyof typeof errs) => (showErrors && errs[k] ? t(errs[k]!) : undefined);
@@ -447,25 +446,17 @@ export function ContactStep({
         <Field label={`${t({ de: "Name", en: "Name" })} *`} error={e("name")}>
           <input className={inputCls} value={draft.name} onChange={(ev) => patch({ name: ev.target.value })} autoComplete="name" placeholder={t({ de: "Vor- und Nachname", en: "First and last name" })} />
         </Field>
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-1">
-          <Field label={t({ de: "E-Mail", en: "E-mail" })} error={e("email")}>
-            <input className={inputCls} type="email" inputMode="email" value={draft.email} onChange={(ev) => patch({ email: ev.target.value })} autoComplete="email" placeholder="name@mail.com" />
-          </Field>
-          <Field label={t({ de: "WhatsApp / Telefon", en: "WhatsApp / phone" })} error={e("phone")}>
-            <input className={inputCls} type="tel" inputMode="tel" value={draft.phone} onChange={(ev) => patch({ phone: ev.target.value })} autoComplete="tel" placeholder="+49 170 1234567" />
-          </Field>
-        </div>
-        {e("contact") ? (
-          <p role="alert" className="-mt-2 text-xs font-semibold text-rose-300">
-            {e("contact")}
-          </p>
-        ) : (
-          <p className="-mt-2 text-xs text-slate-500">{t({ de: "* Name sowie E-Mail oder WhatsApp/Telefon erforderlich", en: "* Name plus e-mail or WhatsApp/phone required" })}</p>
-        )}
+        <Field
+          label={t({ de: "WhatsApp-Nummer (optional)", en: "WhatsApp number (optional)" })}
+          hint={t({ de: "Nur falls Sie von einer anderen Nummer schreiben", en: "Only if you write from a different number" })}
+          error={e("phone")}
+        >
+          <input className={inputCls} type="tel" inputMode="tel" value={draft.phone} onChange={(ev) => patch({ phone: ev.target.value })} autoComplete="tel" placeholder="+44 7700 900123" />
+        </Field>
         <Field label={t({ de: "Hotel (optional)", en: "Hotel (optional)" })} hint={t({ de: "Hilft bei der Absprache des Treffpunkts", en: "Helps us agree the meeting point" })}>
           <input className={inputCls} value={draft.hotel} onChange={(ev) => patch({ hotel: ev.target.value })} placeholder={t({ de: "z. B. Centara Ao Nang", en: "e.g. Centara Ao Nang" })} />
         </Field>
-        <Field label={t({ de: "Wünsche & Fragen", en: "Wishes & questions" })}>
+        <Field label={t({ de: "Kommentar (optional)", en: "Comment (optional)" })}>
           <textarea
             className={cn(inputCls, "min-h-28 resize-y py-3")}
             value={draft.wishes}
@@ -484,27 +475,19 @@ export function ContactStep({
             rel="noopener noreferrer"
             aria-disabled={!valid}
             onClick={(ev) => {
-              if (!onSend("wa")) ev.preventDefault();
+              if (!onSend()) ev.preventDefault();
             }}
             className={cn(btn.whatsapp, "w-full", !valid && "opacity-60")}
           >
             <WhatsAppIcon className="size-5" />
-            {t({ de: "Per WhatsApp senden", en: "Send via WhatsApp" })}
-          </a>
-          <a
-            href={valid ? mailtoHref : undefined}
-            aria-disabled={!valid}
-            onClick={(ev) => {
-              if (!onSend("mail")) ev.preventDefault();
-            }}
-            className={cn(btn.glass, "w-full", !valid && "opacity-60")}
-          >
-            <Mail className="size-5" />
-            {t({ de: "Per E-Mail senden", en: "Send via e-mail" })}
+            {t({ de: "Anfrage per WhatsApp senden", en: "Send request via WhatsApp" })}
           </a>
         </div>
         <p className="mt-2 text-center text-xs text-slate-500">
-          {t({ de: "Unverbindliche Anfrage an", en: "Non-binding request to" })} {BRAND.email}
+          {t({
+            de: "Buchung nur per WhatsApp: Ihre Buchungsdaten stehen schon in der Nachricht, Sie können noch einen Kommentar ergänzen.",
+            en: "Booking is via WhatsApp only: your booking details are already in the message – just add a comment if you like.",
+          })}
         </p>
       </section>
     </div>

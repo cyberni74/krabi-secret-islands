@@ -24,7 +24,6 @@ export type Draft = {
   /** Full-day trip extended to 19:00 (only for tours with `sunsetExtension`). */
   sunsetExtension: boolean;
   name: string;
-  email: string;
   phone: string;
   hotel: string;
   wishes: string;
@@ -62,7 +61,6 @@ export function initialDraft(tourId: string | null, custom = false): Draft {
     kids: 0,
     sunsetExtension: false,
     name: "",
-    email: "",
     phone: "",
     hotel: "",
     wishes: "",
@@ -97,19 +95,15 @@ export function priceBreakdown(d: Draft) {
   return { base, extension, total: base + extension };
 }
 
-export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 export const PHONE_RE = /^\+?[\d\s()/-]{7,}$/;
 
-export type ContactErrors = { name?: L; contact?: L; email?: L; phone?: L };
+export type ContactErrors = { name?: L; phone?: L };
 
 export function contactErrors(d: Draft): ContactErrors {
   const e: ContactErrors = {};
   if (d.name.trim().length < 2) e.name = { de: "Bitte geben Sie Ihren Namen ein.", en: "Please enter your name." };
-  const email = d.email.trim();
+  // Booking runs via WhatsApp only: the guest's number arrives with the message, so phone is optional.
   const phone = d.phone.trim();
-  if (!email && !phone)
-    e.contact = { de: "Bitte E-Mail oder WhatsApp/Telefon angeben.", en: "Please enter an e-mail or WhatsApp/phone." };
-  if (email && !EMAIL_RE.test(email)) e.email = { de: "Diese E-Mail-Adresse sieht nicht gültig aus.", en: "This e-mail address doesn't look valid." };
   if (phone && !PHONE_RE.test(phone)) e.phone = { de: "Bitte Nummer mit Ländervorwahl angeben, z. B. +49 …", en: "Please include the country code, e.g. +44 …" };
   return e;
 }
@@ -208,12 +202,12 @@ export function buildMessage(d: Draft, lang: Lang, tOp: (l: L) => string) {
   lines.push("");
   lines.push(`*${tOp({ de: "Kontakt", en: "Contact" })}:*`);
   lines.push(`${tOp({ de: "Name", en: "Name" })}: ${d.name.trim()}`);
-  if (d.email.trim()) lines.push(`${tOp({ de: "E-Mail", en: "E-mail" })}: ${d.email.trim()}`);
   if (d.phone.trim()) lines.push(`${tOp({ de: "WhatsApp/Telefon", en: "WhatsApp/phone" })}: ${d.phone.trim()}`);
   if (d.hotel.trim()) lines.push(`${tOp({ de: "Hotel", en: "Hotel" })}: ${d.hotel.trim()}`);
   const occ = OCCASIONS.find((o) => o.id === d.occasion);
   if (occ) lines.push(`${tOp({ de: "Anlass", en: "Occasion" })}: ${tOp(occ.label)}`);
-  if (d.wishes.trim()) lines.push(`${tOp({ de: "Wünsche", en: "Wishes" })}: ${d.wishes.trim()}`);
+  // Comment of the guest (optional); the guest can still edit the whole text in WhatsApp before sending.
+  if (d.wishes.trim()) lines.push(`*${tOp({ de: "Kommentar", en: "Comment" })}:* ${d.wishes.trim()}`);
   if (lang === "zh" || lang === "ko" || lang === "ja") {
     const label = LANGS.find((l) => l.id === lang)?.label ?? lang;
     lines.push(`${tOp({ de: "Sprache des Gastes", en: "Guest language" })}: ${label}`);
@@ -228,13 +222,4 @@ export function newBookingRef(now = new Date()): string {
   const bytes = new Uint8Array(4);
   crypto.getRandomValues(bytes);
   return `KSI-${ymd}-${Array.from(bytes, (b) => alphabet[b % alphabet.length]).join("")}`;
-}
-
-export function mailHref(d: Draft, lang: Lang, tOp: (l: L) => string, ref?: string) {
-  const body = `${ref ? `${tOp({ de: "Anfrage-Nr.", en: "Request no." })} ${ref}\n\n` : ""}${buildMessage(d, lang, tOp).replace(/\*/g, "")}`;
-  const tour = currentTour(d);
-  const subject = `${tOp({ de: "Buchungsanfrage", en: "Booking request" })}${tour ? `: ${tOp(tour.title)}` : ""}${
-    d.date ? ` · ${d.date}` : ""
-  }${ref ? ` · ${ref}` : ""}`;
-  return `mailto:${BRAND.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }

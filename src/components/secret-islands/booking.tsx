@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowLeft, ArrowRight, CalendarDays, Check, Clock, Send, Ship, UserRound, Users, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarDays, Check, Clock, Ship, UserRound, Users, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { toISODate } from "./booking-data";
@@ -14,7 +14,6 @@ import {
   firstBlocked,
   htmlLang,
   initialDraft,
-  mailHref,
   priceBreakdown,
   slotInfo,
   stepBlocker,
@@ -119,7 +118,6 @@ function Wizard({
     [draft, lang, tOp, ref],
   );
   const waHref = waLink(message);
-  const mailtoHref = mailHref(draft, lang, tOp, ref);
 
   const goTo = (i: number) => {
     if (i === step || i < 0 || i > LAST_STEP) return;
@@ -131,7 +129,7 @@ function Wizard({
 
   const markErrors = () => setSession((s) => (s ? { ...s, showErrors: true } : s));
 
-  const onSend = (via: "wa" | "mail") => {
+  const onSend = () => {
     if (stepBlocker(draft, LAST_STEP, todayISO) || reachable < LAST_STEP) {
       markErrors();
       return false;
@@ -139,7 +137,7 @@ function Wizard({
     setSession((s) => (s ? { ...s, sent: true, saved: s.saved === "saved" ? "saved" : "saving" } : s));
     // Store the request server-side in parallel (never blocks opening WhatsApp / the mail app – popup blockers).
     if (session.saved !== "saved") {
-      submitBookingRequest({ data: { ref, lang, channel: via, draft, website: "" } })
+      submitBookingRequest({ data: { ref, lang, channel: "wa", draft, website: "" } })
         .then((r) => setSession((s) => (s && s.ref === ref ? { ...s, saved: r.ok ? "saved" : "failed" } : s)))
         .catch(() => setSession((s) => (s && s.ref === ref ? { ...s, saved: "failed" } : s)));
     }
@@ -151,11 +149,11 @@ function Wizard({
       if (!blocker) goTo(step + 1);
       return;
     }
-    if (onSend("wa")) window.open(waHref, "_blank", "noopener,noreferrer");
+    if (onSend()) window.open(waHref, "_blank", "noopener,noreferrer");
   };
 
   const stepProps = { draft, patch, todayISO };
-  const nextLabel = step === LAST_STEP ? t({ de: "Anfrage senden", en: "Send request" }) : t({ de: "Weiter", en: "Next" });
+  const nextLabel = step === LAST_STEP ? t({ de: "Per WhatsApp senden", en: "Send via WhatsApp" }) : t({ de: "Weiter", en: "Next" });
   const nextDisabled = step < LAST_STEP && !!blocker;
 
   return (
@@ -218,7 +216,7 @@ function Wizard({
         <div className="relative z-10 flex min-h-0 flex-1 overflow-clip">
           <div ref={scrollRef} className="min-h-0 min-w-0 flex-1 overflow-y-auto overflow-x-hidden overscroll-contain px-4 py-5 sm:px-6 lg:py-6">
             {sent ? (
-              <Success draft={draft} onClose={onClose} waHref={waHref} mailtoHref={mailtoHref} bookingRef={ref} saved={session.saved} />
+              <Success draft={draft} onClose={onClose} waHref={waHref} bookingRef={ref} saved={session.saved} />
             ) : (
               <AnimatePresence mode="wait" custom={dir} initial={false}>
                 <motion.div
@@ -233,7 +231,7 @@ function Wizard({
                   {step === 1 ? <DateStep {...stepProps} /> : null}
                   {step === 2 ? <GuestsStep {...stepProps} /> : null}
                   {step === 3 ? (
-                    <ContactStep {...stepProps} showErrors={showErrors} onSend={onSend} waHref={waHref} mailtoHref={mailtoHref} />
+                    <ContactStep {...stepProps} showErrors={showErrors} onSend={onSend} waHref={waHref} />
                   ) : null}
                 </motion.div>
               </AnimatePresence>
@@ -486,14 +484,12 @@ function Success({
   draft,
   onClose,
   waHref,
-  mailtoHref,
   bookingRef,
   saved,
 }: {
   draft: Draft;
   onClose: () => void;
   waHref: string;
-  mailtoHref: string;
   bookingRef: string;
   saved: Session["saved"];
 }) {
@@ -531,7 +527,7 @@ function Success({
           {t({ de: "Anfrage vorbereitet", en: "Request prepared" })}
         </motion.h3>
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.45 }} className="mt-3 text-slate-300">
-          {t({ de: "Bitte senden Sie die Nachricht in WhatsApp bzw. Ihrem Mailprogramm ab – wir antworten meist innerhalb von 30 Minuten.", en: "Please send the message in WhatsApp or your mail app – we usually reply within 30 minutes." })}
+          {t({ de: "Bitte senden Sie die Nachricht in WhatsApp ab – wir antworten meist innerhalb von 30 Minuten.", en: "Please send the message in WhatsApp – we usually reply within 30 minutes." })}
         </motion.p>
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="si-glass mt-5 rounded-2xl px-4 py-3 text-sm">
           <p className="text-slate-400">{t({ de: "Ihre Anfrage-Nr.", en: "Your request no." })}</p>
@@ -551,16 +547,10 @@ function Success({
             <Check className="size-5" />
             {t({ de: "Fertig", en: "Done" })}
           </button>
-          <div className="grid grid-cols-2 gap-2.5">
-            <a href={waHref} target="_blank" rel="noopener noreferrer" className={cn(btn.glass, "px-3 text-sm")}>
-              <WhatsAppIcon className="size-4 text-si-wa" />
-              {t({ de: "WhatsApp erneut öffnen", en: "Reopen WhatsApp" })}
-            </a>
-            <a href={mailtoHref} className={cn(btn.glass, "px-3 text-sm")}>
-              <Send className="size-4" />
-              {t({ de: "E-Mail erneut öffnen", en: "Reopen e-mail" })}
-            </a>
-          </div>
+          <a href={waHref} target="_blank" rel="noopener noreferrer" className={cn(btn.glass, "px-3 text-sm")}>
+            <WhatsAppIcon className="size-4 text-si-wa" />
+            {t({ de: "WhatsApp erneut öffnen", en: "Reopen WhatsApp" })}
+          </a>
         </motion.div>
       </div>
     </div>

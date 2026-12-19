@@ -1,7 +1,7 @@
 # Krabi Secret Islands
 
 Website + Buchungsanfragen für private Katamaran-Touren in Krabi (bis 12 Gäste, Preis pro Boot).
-TanStack Start (React 19, SSR), Tailwind v4, Framer Motion. Hosting: Vercel. Anfragen werden in einem privaten Vercel-Blob-Speicher abgelegt (keine Datenbank nötig).
+TanStack Start (React 19, SSR), Tailwind v4, Framer Motion. Hosting: Vercel. Gebucht wird nur per WhatsApp (vorausgefüllte Nachricht, Gast kann einen Kommentar ergänzen). Anfragen werden zusätzlich in einem privaten Vercel-Blob-Speicher abgelegt (keine Datenbank nötig).
 
 ## Seiten
 - `/` – Landingpage (DE/EN/ZH/KO/JA über `?lang=`)
@@ -18,6 +18,7 @@ TanStack Start (React 19, SSR), Tailwind v4, Framer Motion. Hosting: Vercel. Anf
 | `RESEND_API_KEY` | optional | E-Mail bei neuer Anfrage (resend.com) |
 | `BOOKING_NOTIFY_EMAIL` | optional | Empfänger dieser E-Mails |
 | `BOOKING_FROM_EMAIL` | optional | Absender, z. B. `Krabi Secret Islands <buchung@krabi-secret-islands.com>` |
+| `PARTNER_MARKUP_PERCENT` | optional | Aufschlag in % auf den Partner-Nettopreis (z. B. `20`). Nur serverseitig: ergibt Netto und Marge in `/anfragen` und der Benachrichtigungs-Mail, nie sichtbar für Gäste |
 
 ## Lokal
 ```sh

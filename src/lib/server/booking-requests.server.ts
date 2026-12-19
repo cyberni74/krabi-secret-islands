@@ -35,6 +35,10 @@ export type BookingRow = {
   /** e.g. "09:00–19:00". Missing on older rows. */
   time_window?: string | null;
   total_thb: number;
+  /** Operator only (never sent to guests): customer price, partner net price and margin in THB. Net/margin null when PARTNER_MARKUP_PERCENT is not set. */
+  gross_thb?: number | null;
+  net_thb?: number | null;
+  margin_thb?: number | null;
   name: string;
   email: string | null;
   phone: string | null;
@@ -147,6 +151,25 @@ async function notifyByEmail(ref: string, subject: string, text: string, replyTo
   return { sent: true as const };
 }
 
+/**
+ * Partner net price = customer price / (1 + PARTNER_MARKUP_PERCENT/100). The percentage lives only in the server
+ * environment (the repository is public). Without it net and margin stay null.
+ */
+function partnerAmounts(gross: number): Pick<BookingRow, "gross_thb" | "net_thb" | "margin_thb"> {
+  const p = Number(process.env.PARTNER_MARKUP_PERCENT);
+  if (!Number.isFinite(p) || p <= 0) return { gross_thb: gross, net_thb: null, margin_thb: null };
+  const net = Math.round(gross / (1 + p / 100));
+  return { gross_thb: gross, net_thb: net, margin_thb: gross - net };
+}
+
+function partnerLines(gross: number): string {
+  const a = partnerAmounts(gross);
+  const f = (n: number) => `฿${n.toLocaleString("de-DE")}`;
+  return a.net_thb == null
+    ? `Brutto (Kunde): ${f(gross)}\nNetto/Marge: PARTNER_MARKUP_PERCENT nicht gesetzt`
+    : `Brutto (Kunde): ${f(gross)}\nNetto (Partner): ${f(a.net_thb)}\nMarge: ${f(a.margin_thb!)}`;
+}
+
 export async function storeBookingRequest(input: BookingSubmission) {
   const ipHash = clientIpHash();
   if (ipHash && rateLimited(ipHash)) return { ok: false as const, error: "rate-limited" };
@@ -176,8 +199,9 @@ export async function storeBookingRequest(input: BookingSubmission) {
     sunset_extension: hasExtension(draft),
     time_window: timeWindow(draft),
     total_thb: price.total,
+    ...partnerAmounts(price.total),
     name: draft.name.trim(),
-    email: draft.email.trim() || null,
+    email: null,
     phone: draft.phone.trim() || null,
     hotel: draft.hotel.trim() || null,
     occasion: draft.occasion,
@@ -190,8 +214,8 @@ export async function storeBookingRequest(input: BookingSubmission) {
   const mail = await notifyByEmail(
     input.ref,
     `Neue Anfrage ${input.ref}: ${tourTitle} · ${draft.date ?? "–"} · ${draft.guests} Pers. · ฿${price.total.toLocaleString("de-DE")}`,
-    message,
-    draft.email.trim() || null,
+    `${message}\n\n${partnerLines(price.total)}`,
+    null,
   ).catch((err) => {
     console.error("[booking] e-mail failed", err);
     return { sent: false as const, reason: "exception" };
@@ -273,6 +297,10 @@ export async function storeManualRequest(input: {
   tour_date: string | null;
   guests: number;
   total_thb: number;
+  /** Operator only (never sent to guests): customer price, partner net price and margin in THB. Net/margin null when PARTNER_MARKUP_PERCENT is not set. */
+  gross_thb?: number | null;
+  net_thb?: number | null;
+  margin_thb?: number | null;
   message: string;
 }) {
   const row = baseRow({

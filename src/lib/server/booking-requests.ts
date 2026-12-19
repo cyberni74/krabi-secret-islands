@@ -16,7 +16,7 @@ const draftSchema = z.object({
   kids: z.number().int().min(0).max(MAX_GUESTS),
   sunsetExtension: z.boolean().default(false),
   name: z.string().trim().min(2).max(120),
-  email: str(200),
+  email: str(200).optional(),
   phone: str(60),
   hotel: str(200),
   wishes: str(2000),
@@ -26,7 +26,7 @@ const draftSchema = z.object({
 const submissionSchema = z.object({
   ref: z.string().regex(/^KSI-\d{6}-[A-Z0-9]{4}$/),
   lang: z.enum(["de", "en", "zh", "ko", "ja"]),
-  channel: z.enum(["wa", "mail"]),
+  channel: z.enum(["wa", "mail"]).default("wa"),
   draft: draftSchema,
   /** Honeypot – real users never fill it. */
   website: z.string().max(0).optional(),
@@ -38,7 +38,6 @@ export type BookingSubmission = z.infer<typeof submissionSchema>;
 export const submitBookingRequest = createServerFn({ method: "POST" })
   .validator((input: unknown) => submissionSchema.parse(input))
   .handler(async ({ data }) => {
-    if (!data.draft.email.trim() && !data.draft.phone.trim()) return { ok: false as const, error: "contact-missing" };
     const { storeBookingRequest } = await import("./booking-requests.server");
     try {
       return await storeBookingRequest(data);
