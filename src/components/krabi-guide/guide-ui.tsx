@@ -251,8 +251,8 @@ function GuideFooter() {
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-300">
               {t({
-                de: "Private Katamaran-Touren ab Ao Nang für bis zu 12 Gäste – 4 Islands, Hong Island, Phi Phi und Sunset, Preis pro Boot.",
-                en: "Private catamaran tours from Ao Nang for up to 12 guests – 4 Islands, Hong Island, Phi Phi and sunset, price per boat.",
+                de: "Private Katamaran-Touren ab Ao Nang & Krabi Town für bis zu 12 Gäste – 4 Islands, Hong Island, Phi Phi und Sunset, Preis pro Boot.",
+                en: "Private catamaran tours from Ao Nang & Krabi Town for up to 12 guests – 4 Islands, Hong Island, Phi Phi and sunset, price per boat.",
               })}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">

@@ -38,8 +38,8 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
       en: "Ao Nang or Railay: where to stay in Krabi",
     },
     intro: {
-      de: "Fast jede Krabi-Planung stößt früher oder später auf dieselbe Frage: Ao Nang oder Railay? Beide Orte liegen nur wenige Bootsminuten voneinander entfernt, fühlen sich aber völlig verschieden an. Ao Nang ist der lebendige Strand- und Restaurantort mit Läden, Massagen und dem Treiben der Boote. Railay ist eine Halbinsel, die Kalksteinwände vom Festland trennen und die Sie nur per Boot erreichen: ruhiger, landschaftlich spektakulär, aber mit mehr Aufwand beim Gepäck. Dieser Guide vergleicht beide ohne Hotelempfehlungen und ohne erfundene Zahlen, dafür mit Blick auf das, was uns täglich beschäftigt: Wie wirkt sich Ihre Unterkunft auf Ihre Inseltage mit dem Boot aus? Wir sind ein privater Katamaran-Charter ab Ao Nang und kennen beide Seiten aus der Bootsperspektive.",
-      en: "Sooner or later almost every Krabi plan runs into the same question: Ao Nang or Railay? The two places are only a few minutes apart by boat, yet they feel completely different. Ao Nang is the lively beach and restaurant town with shops, massage places and the comings and goings of boats. Railay is a peninsula cut off from the mainland by limestone cliffs, reachable only by boat: quieter and scenically spectacular, but with more effort when it comes to luggage. This guide compares the two without hotel recommendations and without invented numbers, but with a view of what occupies us every day: how does your base affect your island days by boat? We are a private catamaran charter from Ao Nang and know both sides from the boat’s point of view.",
+      de: "Fast jede Krabi-Planung stößt früher oder später auf dieselbe Frage: Ao Nang oder Railay? Beide Orte liegen nur wenige Bootsminuten voneinander entfernt, fühlen sich aber völlig verschieden an. Ao Nang ist der lebendige Strand- und Restaurantort mit Läden, Massagen und dem Treiben der Boote. Railay ist eine Halbinsel, die Kalksteinwände vom Festland trennen und die Sie nur per Boot erreichen: ruhiger, landschaftlich spektakulär, aber mit mehr Aufwand beim Gepäck. Dieser Guide vergleicht beide ohne Hotelempfehlungen und ohne erfundene Zahlen, dafür mit Blick auf das, was uns täglich beschäftigt: Wie wirkt sich Ihre Unterkunft auf Ihre Inseltage mit dem Boot aus? Wir sind ein privater Katamaran-Charter ab Ao Nang & Krabi Town und kennen beide Seiten aus der Bootsperspektive.",
+      en: "Sooner or later almost every Krabi plan runs into the same question: Ao Nang or Railay? The two places are only a few minutes apart by boat, yet they feel completely different. Ao Nang is the lively beach and restaurant town with shops, massage places and the comings and goings of boats. Railay is a peninsula cut off from the mainland by limestone cliffs, reachable only by boat: quieter and scenically spectacular, but with more effort when it comes to luggage. This guide compares the two without hotel recommendations and without invented numbers, but with a view of what occupies us every day: how does your base affect your island days by boat? We are a private catamaran charter from Ao Nang & Krabi Town and know both sides from the boat’s point of view.",
     },
     sections: [
       {
@@ -104,13 +104,13 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
             "Stärken: Restaurantauswahl, kurze Wege, Straßenanbindung, viele Anbieter für Ausflüge",
             "Schwächen: mehr Trubel, Strand nicht bei jedem Wasserstand ideal zum Baden",
             "Geeignet für: erste Krabi-Reise, Familien, Gäste mit vielen Ausflugstagen",
-            "Boote: Longtails und Speedboote starten in der Umgebung; unsere privaten Touren beginnen in Ao Nang",
+            "Boote: Longtails und Speedboote starten in der Umgebung; unsere privaten Touren beginnen in Ao Nang oder Krabi Town",
           ],
           en: [
             "Strengths: restaurant choice, short distances, road connections, many tour providers",
             "Weaknesses: more bustle, beach not ideal for swimming at every water level",
             "Suited to: first Krabi trip, families, guests with many excursion days",
-            "Boats: longtails and speedboats leave from the area; our private tours start in Ao Nang",
+            "Boats: longtails and speedboats leave from the area; our private tours start in Ao Nang or Krabi Town",
           ],
         },
       },
@@ -199,15 +199,15 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Für uns ist diese Frage die wichtigste im Vergleich. Unsere privaten Katamaran-Touren starten ab Ao Nang; den Treffpunkt bestätigen wir nach Ihrer Anfrage. Wenn Sie in Ao Nang wohnen, ist der Weg zum Boot deshalb kurz und unkompliziert: Sie müssen morgens nicht erst eine Überfahrt organisieren, bevor Ihr Inseltag beginnt.",
+            "Für uns ist diese Frage die wichtigste im Vergleich. Unsere privaten Katamaran-Touren starten ab Ao Nang oder Krabi Town; den Treffpunkt bestätigen wir nach Ihrer Anfrage. Wenn Sie in Ao Nang wohnen, ist der Weg zum Boot deshalb kurz und unkompliziert: Sie müssen morgens nicht erst eine Überfahrt organisieren, bevor Ihr Inseltag beginnt.",
             "Wenn Sie in Railay wohnen, sieht es anders aus. Ob ein Start von Railay aus möglich ist, hängt von Wasserstand, Wetter und der gewünschten Route ab und ist keine Selbstverständlichkeit. Sprechen Sie das bitte bei der Anfrage an, nennen Sie Ihre Unterkunft und Ihren Wunschtermin, und wir klären gemeinsam, wie der Treffpunkt aussehen kann. Versprechen können wir einen Railay-Start nicht ohne Rückfrage.",
-            "Die Startzeit ist der zweite Punkt. Unsere Ganztagestouren starten um 09:00 Uhr in Ao Nang. Wer in Railay wohnt, muss vorher mit einem Longtail zum Festland übersetzen, und das spricht in der Praxis für Ao Nang, wenn Sie mehrere Boottage planen. Die 4 Islands Sunset Tour um 17:00 Uhr ist von Railay aus entspannter erreichbar.",
+            "Die Startzeit ist der zweite Punkt. Unsere Ganztagestouren starten um 09:00 Uhr in Ao Nang oder Krabi Town. Wer in Railay wohnt, muss vorher mit einem Longtail zum Festland übersetzen, und das spricht in der Praxis für Ao Nang, wenn Sie mehrere Boottage planen. Die 4 Islands Sunset Tour um 17:00 Uhr ist von Railay aus entspannter erreichbar.",
             "Umgekehrt gilt: Wer in Ao Nang wohnt, sieht Railay und Phra Nang unkompliziert vom Boot aus. Die 4 Islands Tour hält an der Phra Nang Cave, und die 4 Islands Sunset Tour endet mit dem Sonnenuntergang vor den Felsen von Phra Nang. Sie erleben die Kulisse, ohne dort wohnen zu müssen.",
           ],
           en: [
-            "For us this is the most important question in the comparison. Our private catamaran tours start from Ao Nang; we confirm the meeting point after your enquiry. If you stay in Ao Nang, the way to the boat is therefore short and uncomplicated.",
+            "For us this is the most important question in the comparison. Our private catamaran tours start from Ao Nang or Krabi Town; we confirm the meeting point after your enquiry. If you stay in Ao Nang, the way to the boat is therefore short and uncomplicated.",
             "If you stay in Railay, things look different. Whether a start from Railay is possible depends on water level, weather and the route you want, and is not a given. Please raise it when you enquire, tell us your accommodation and preferred date, and we will work out together what the meeting point can look like. We cannot promise a start from Railay without checking first.",
-            "Start time is the second point. Our full-day trips start at 9 am in Ao Nang. If you stay in Railay, you first need to cross to the mainland by longtail, and in practice that favours Ao Nang if you plan several boat days. The 4 Islands Sunset Tour at 5 pm is easier to reach from Railay.",
+            "Start time is the second point. Our full-day trips start at 9 am in Ao Nang or Krabi Town. If you stay in Railay, you first need to cross to the mainland by longtail, and in practice that favours Ao Nang if you plan several boat days. The 4 Islands Sunset Tour at 5 pm is easier to reach from Railay.",
             "Conversely, if you stay in Ao Nang you can easily see Railay and Phra Nang from the boat. The 4 Islands Tour stops at Phra Nang Cave, and the 4 Islands Sunset Tour ends with the sunset in front of the Phra Nang cliffs. You experience the scenery without having to stay there.",
           ],
         },
@@ -226,13 +226,13 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
             "Die Frage Ao Nang oder Railay blendet aus, dass es weitere Optionen gibt. Wir erwähnen sie nur kurz und nur dort, wo wir sicher sind, damit Sie die Landkarte im Kopf haben.",
             "Klong Muang und Tubkaek sind Strandabschnitte nördlich von Ao Nang, die als ruhiger und weitläufiger gelten. Sie liegen nicht direkt am Trubel, brauchen für Ausflüge aber meist ein Fahrzeug oder einen Transfer. Wenn Ihnen Ao Nang zu geschäftig ist, Railay aber zu umständlich, können sie einen Mittelweg darstellen.",
             "Krabi Town ist die Provinzhauptstadt am Fluss, mit Märkten und einem anderen, eher alltäglichen Charakter. Sie ist keine Strandbasis und eignet sich vor allem als Zwischenstopp oder für Gäste, die Stadtleben bevorzugen. Für Inselausflüge ist die Anreise zu den Anlegern weiter.",
-            "Wenn Sie eine dieser Alternativen erwägen, beachten Sie: Unsere Touren starten ab Ao Nang, und Sie kommen selbst zum Treffpunkt, den wir nach Ihrer Anfrage bestätigen.",
+            "Wenn Sie eine dieser Alternativen erwägen, beachten Sie: Unsere Touren starten ab Ao Nang oder Krabi Town, und Sie kommen selbst zum Treffpunkt, den wir nach Ihrer Anfrage bestätigen.",
           ],
           en: [
             "The question of Ao Nang or Railay hides the fact that there are other options. We mention them only briefly and only where we are sure, so that you have the map in your head.",
             "Klong Muang and Tubkaek are beach areas north of Ao Nang that are considered quieter and more spread out. They are not right in the bustle, but for excursions they usually need a vehicle or a transfer. If Ao Nang is too busy for you but Railay too awkward, they can be a middle path.",
             "Krabi Town is the provincial capital on the river, with markets and a different, more everyday character. It is not a beach base and suits above all as a stopover or for guests who prefer town life. For island trips the journey to the piers is longer.",
-            "If you are considering one of these alternatives, note that our tours start from Ao Nang and you make your own way to the meeting point, which we confirm after your enquiry.",
+            "If you are considering one of these alternatives, note that our tours start from Ao Nang or Krabi Town and you make your own way to the meeting point, which we confirm after your enquiry.",
           ],
         },
       },
@@ -258,12 +258,12 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
         h2: { de: "Unsere Empfehlung", en: "Our recommendation" },
         body: {
           de: [
-            "Aus der Sicht eines Bootscharters ab Ao Nang: Für die erste Krabi-Reise und für alle, die mehrere Inseltage planen, ist Ao Nang die einfachere Basis. Kurze Wege, Straßenanbindung, viel Auswahl und ein kurzer Weg zum Boot. Railay lässt sich von dort aus per Longtail oder als Sunset-Kulisse auf dem Wasser erleben.",
+            "Aus der Sicht eines Bootscharters ab Ao Nang & Krabi Town: Für die erste Krabi-Reise und für alle, die mehrere Inseltage planen, ist Ao Nang die einfachere Basis. Kurze Wege, Straßenanbindung, viel Auswahl und ein kurzer Weg zum Boot. Railay lässt sich von dort aus per Longtail oder als Sunset-Kulisse auf dem Wasser erleben.",
             "Wer bewusst Ruhe und Kulisse sucht, wenig Gepäck hat und mit einem kleineren Angebot zufrieden ist, wird Railay lieben. Planen Sie dann frühe Startzeiten und den Zugang zum Boot mit etwas Puffer, und sprechen Sie uns auf einen möglichen Treffpunkt an.",
             "Ein ehrlicher Hinweis zum Schluss: Wir vermitteln keine Unterkünfte und nennen deshalb keine Namen. Prüfen Sie Lage, Zugang und aktuelle Bewertungen selbst. Wenn Sie uns Ihre Unterkunft nennen, planen wir Ihren Bootstag darum herum.",
           ],
           en: [
-            "From the point of view of a boat charter from Ao Nang: for a first Krabi trip and for anyone planning several island days, Ao Nang is the simpler base. Short distances, road connections, plenty of choice and a short way to the boat. From there you can visit Railay by longtail or enjoy it as a sunset backdrop from the water.",
+            "From the point of view of a boat charter from Ao Nang & Krabi Town: for a first Krabi trip and for anyone planning several island days, Ao Nang is the simpler base. Short distances, road connections, plenty of choice and a short way to the boat. From there you can visit Railay by longtail or enjoy it as a sunset backdrop from the water.",
             "If you deliberately want quiet and scenery, have little luggage and are happy with a smaller offering, you will love Railay. Then plan early start times and boat access with some buffer, and ask us about a possible meeting point.",
             "One honest note at the end: we do not broker accommodation and therefore name no hotels. Check location, access and current reviews yourself. If you tell us your accommodation, we plan your boat day around it.",
           ],
@@ -295,8 +295,8 @@ export const NEW_ARTICLES_D: GuideArticleInput[] = [
       {
         q: { de: "Kann man von Railay Bootstouren starten?", en: "Can you start a private boat tour from Railay?" },
         a: {
-          de: "Unsere Touren starten ab Ao Nang, und Sie kommen selbst zum Treffpunkt. Ob ein Start von Railay aus möglich ist, hängt von Wasserstand, Wetter und Route ab. Bitte nennen Sie uns bei der Anfrage Ihre Unterkunft und Ihren Wunschtermin, dann klären wir den Treffpunkt.",
-          en: "Our tours start from Ao Nang, and you make your own way to the meeting point. Whether a start from Railay is possible depends on water level, weather and route. When you enquire, please tell us your accommodation and preferred date, and we will clarify the meeting point.",
+          de: "Unsere Touren starten ab Ao Nang oder Krabi Town, und Sie kommen selbst zum Treffpunkt. Ob ein Start von Railay aus möglich ist, hängt von Wasserstand, Wetter und Route ab. Bitte nennen Sie uns bei der Anfrage Ihre Unterkunft und Ihren Wunschtermin, dann klären wir den Treffpunkt.",
+          en: "Our tours start from Ao Nang or Krabi Town, and you make your own way to the meeting point. Whether a start from Railay is possible depends on water level, weather and route. When you enquire, please tell us your accommodation and preferred date, and we will clarify the meeting point.",
         },
       },
       {

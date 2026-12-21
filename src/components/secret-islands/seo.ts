@@ -190,7 +190,7 @@ function toursNode(lang: Lang, url: string): Json {
         name: translate(tour.title, lang),
         description: translate(tour.description, lang),
         image: absUrl(tour.image),
-        tripOrigin: { "@type": "Place", name: "Ao Nang, Krabi" },
+        tripOrigin: { "@type": "Place", name: "Ao Nang or Krabi Town, Krabi" },
         itinerary: {
           "@type": "ItemList",
           itemListElement: tour.stops.map((s, j) => ({ "@type": "ListItem", position: j + 1, item: { "@type": "Place", name: s } })),

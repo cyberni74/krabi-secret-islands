@@ -182,11 +182,11 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
         body: {
           de: [
             "Wir fahren einen weißen Power-Katamaran mit Schiffsmotoren für den Bootsbetrieb, kein Boot mit umgebautem Fahrzeugmotor. Das Boot gehört für die Tour nur Ihrer Gruppe von bis zu 12 Gästen: keine fremden Touristen, kein Umsteigen, keine Wartezeit auf andere. Auf dem breiten Deck finden Sie leicht einen Platz mit Abstand zu den Motoren, und wir stimmen den Sitzplatz ab, wenn Sie empfindlich auf Abgase reagieren oder mit Kindern reisen.",
-            "Der Preis gilt pro Boot für bis zu 12 Gäste. Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt bei den Rangern bezahlt wird. Die Touren starten in Ao Nang.",
+            "Der Preis gilt pro Boot für bis zu 12 Gäste. Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt bei den Rangern bezahlt wird. Die Touren starten in Ao Nang oder Krabi Town.",
           ],
           en: [
             "We run a white power catamaran with marine engines built for boats, not a boat with a converted vehicle engine. The boat is yours alone for the trip, for your group of up to 12 guests: no strangers, no changing boats, no waiting for others. On the wide deck it is easy to find a seat away from the engines, and we adapt seating if you are sensitive to exhaust or travel with children.",
-            "The price is per boat for up to 12 guests. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers. Tours start in Ao Nang.",
+            "The price is per boat for up to 12 guests. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers. Tours start in Ao Nang or Krabi Town.",
           ],
         },
         tip: {

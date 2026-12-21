@@ -270,16 +270,16 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       en: "Krabi Sunset Boat Tour: Private Catamaran Guide",
     },
     metaDescription: {
-      de: "Sonnenuntergang vom Wasser: beste Zeiten, Spots und Ablauf einer privaten Sunset-Tour ab Ao Nang – 4 Islands Sunset Tour von 17 bis 20 Uhr ab 8.400 THB.",
-      en: "Watch the sunset from the water: best times, spots and schedule of a private sunset tour from Ao Nang – the 4 Islands Sunset Tour, 5–8 pm, from 8,400 THB.",
+      de: "Sonnenuntergang vom Wasser: beste Zeiten, Spots und Ablauf einer privaten Sunset-Tour ab Ao Nang & Krabi Town – 4 Islands Sunset Tour von 17 bis 20 Uhr ab 8.400 THB.",
+      en: "Watch the sunset from the water: best times, spots and schedule of a private sunset tour from Ao Nang & Krabi Town – the 4 Islands Sunset Tour, 5–8 pm, from 8,400 THB.",
     },
     h1: {
       de: "Sunset-Tour in Krabi: der Sonnenuntergang vom privaten Katamaran",
       en: "Krabi sunset boat tour: the sunset from a private catamaran",
     },
     intro: {
-      de: "Krabi liegt an der Andamanensee, und wer abends aufs Meer blickt, schaut nach Westen – genau dorthin, wo die Sonne untergeht. Vom Strand aus ist das schön, vom Wasser aus ist es etwas anderes: Sie sehen die Kalksteinfelsen als Silhouetten, das Licht färbt Wasser und Wolken, und niemand steht zwischen Ihnen und dem Horizont. Eine private Sunset-Tour in Krabi ab Ao Nang bringt Sie genau dorthin, mit eigenem Katamaran für bis zu 12 Gäste und ohne fremde Mitfahrer. Dieser Guide erklärt die besten Spots, unsere beiden Sunset-Optionen mit Zeiten und Preisen, wie Gezeiten und Jahreszeit den Abend beeinflussen und wie Sie auch bei Wolken einen guten Abend haben.",
-      en: "Krabi sits on the Andaman Sea, and when you look out over the water in the evening you look west – exactly where the sun goes down. From the beach that is lovely; from the water it is something else: you see the limestone cliffs as silhouettes, the light colours water and clouds, and nobody stands between you and the horizon. A private sunset boat tour in Krabi from Ao Nang takes you right there, on your own catamaran for up to 12 guests and with no strangers on board. This guide explains the best spots, our two sunset options with times and prices, how tides and season shape the evening, and how to have a good evening even with clouds.",
+      de: "Krabi liegt an der Andamanensee, und wer abends aufs Meer blickt, schaut nach Westen – genau dorthin, wo die Sonne untergeht. Vom Strand aus ist das schön, vom Wasser aus ist es etwas anderes: Sie sehen die Kalksteinfelsen als Silhouetten, das Licht färbt Wasser und Wolken, und niemand steht zwischen Ihnen und dem Horizont. Eine private Sunset-Tour in Krabi ab Ao Nang & Krabi Town bringt Sie genau dorthin, mit eigenem Katamaran für bis zu 12 Gäste und ohne fremde Mitfahrer. Dieser Guide erklärt die besten Spots, unsere beiden Sunset-Optionen mit Zeiten und Preisen, wie Gezeiten und Jahreszeit den Abend beeinflussen und wie Sie auch bei Wolken einen guten Abend haben.",
+      en: "Krabi sits on the Andaman Sea, and when you look out over the water in the evening you look west – exactly where the sun goes down. From the beach that is lovely; from the water it is something else: you see the limestone cliffs as silhouettes, the light colours water and clouds, and nobody stands between you and the horizon. A private sunset boat tour in Krabi from Ao Nang & Krabi Town takes you right there, on your own catamaran for up to 12 guests and with no strangers on board. This guide explains the best spots, our two sunset options with times and prices, how tides and season shape the evening, and how to have a good evening even with clouds.",
     },
     sections: [
       {
@@ -518,8 +518,8 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       },
       {
         q: {
-          de: "Wie lange dauert eine Sunset-Tour ab Ao Nang?",
-          en: "How long is a sunset tour from Ao Nang?",
+          de: "Wie lange dauert eine Sunset-Tour ab Ao Nang & Krabi Town?",
+          en: "How long is a sunset tour from Ao Nang & Krabi Town?",
         },
         a: {
           de: "Die 4 Islands Sunset Tour dauert drei Stunden, von 17:00 bis 20:00 Uhr. Wer den ganzen Tag auf dem Wasser verbringen möchte, bucht eine Ganztagestour (09:00–17:00 Uhr) mit Sunset-Verlängerung bis 19:00 Uhr.",

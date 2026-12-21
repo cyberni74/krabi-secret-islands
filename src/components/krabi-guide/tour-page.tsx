@@ -223,7 +223,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
             <ol className="mt-6 space-y-0">
               <TimelineItem
                 icon={<Flag className="size-4" />}
-                title={lang === "de" ? "Abfahrt Ao Nang / Krabi" : "Departure from Ao Nang / Krabi"}
+                title={lang === "de" ? "Abfahrt Ao Nang / Krabi Town" : "Departure from Ao Nang / Krabi Town"}
                 text={
                   starts.length === 1
                     ? formatTime(starts[0].time, lang)
@@ -240,7 +240,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
               <TimelineItem
                 last
                 icon={<Sailboat className="size-4" />}
-                title={lang === "de" ? "Zurück in Ao Nang / Krabi" : "Back in Ao Nang / Krabi"}
+                title={lang === "de" ? "Zurück in Ao Nang / Krabi Town" : "Back in Ao Nang / Krabi Town"}
                 text={`${formatHours(tour.hours, lang)} · ${bi(tour.duration, lang)}${tour.sunsetExtension ? ` · ${lang === "de" ? "optional" : "optional"}: ${bi(SUNSET_EXTENSION.label, lang)}` : ""}`}
               />
             </ol>
@@ -379,7 +379,7 @@ function TimelineItem({ icon, title, text, last }: { icon: React.ReactNode; titl
 /* ───────── Overview /tours ───────── */
 const HUB_INTRO: L = {
   de: "Alle unsere Touren sind privat: Sie fahren mit Ihrer eigenen Gruppe auf einem weißen Power-Katamaran mit Kapitän, für bis zu 12 Gäste und zu einem Preis pro Boot statt pro Person.",
-  en: "Every trip we run is private: just your group on a white power catamaran with captain, for up to 12 guests and at one price per boat instead of per person. Full-day tours leave Ao Nang / Krabi at 9 am and are back at 5 pm – add the sunset extension and you return at 7 pm with the sunset on the water. Choose the classic 4 Islands Tour, the emerald lagoon of Hong Island, Phi Phi with Maya Bay and Pileh Lagoon, the reefs of Koh Rok and Koh Ha, a combo day that joins two destinations, or a three-hour sunset trip. With two hulls the catamaran sits calmly in the water, and the large hardtop roof keeps you in the shade between stops. Drinking water, soft drinks, fresh fruit, snorkel gear and life jackets are always included.",
+  en: "Every trip we run is private: just your group on a white power catamaran with captain, for up to 12 guests and at one price per boat instead of per person. Full-day tours leave Ao Nang or Krabi Town at 9 am and are back at 5 pm – add the sunset extension and you return at 7 pm with the sunset on the water. Choose the classic 4 Islands Tour, the emerald lagoon of Hong Island, Phi Phi with Maya Bay and Pileh Lagoon, the reefs of Koh Rok and Koh Ha, a combo day that joins two destinations, or a three-hour sunset trip. With two hulls the catamaran sits calmly in the water, and the large hardtop roof keeps you in the shade between stops. Drinking water, soft drinks, fresh fruit, snorkel gear and life jackets are always included.",
 };
 
 export function ToursHubPage() {
@@ -400,7 +400,7 @@ function HubView() {
       <div className="mx-auto max-w-6xl">
         <TourBreadcrumb />
         <h1 className="max-w-4xl text-[2rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl">
-          {lang === "de" ? `Private Katamaran-Touren in Krabi: alle ${TOURS.length} Touren ab Ao Nang` : `Private Boat Tours in Krabi: ${TOURS.length} Catamaran Trips from Ao Nang`}
+          {lang === "de" ? `Private Katamaran-Touren in Krabi: alle ${TOURS.length} Touren ab Ao Nang & Krabi\u00A0Town` : `Private Boat Tours in Krabi: ${TOURS.length} Catamaran Trips from Ao Nang & Krabi\u00A0Town`}
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-200">{bi(HUB_INTRO, lang)}</p>
         <p className="mt-4 text-sm font-semibold text-slate-300">

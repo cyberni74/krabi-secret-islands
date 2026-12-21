@@ -137,11 +137,11 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Alle Preise gelten pro Boot für bis zu 12 Gäste und sind Endpreise. Enthalten sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks und frisches Obst sowie Schnorchelausrüstung und Schwimmwesten. Ob und in welcher Höhe an Ihrem Ziel eine Eintrittsgebühr anfällt, erfahren Sie bei der Buchung.",
-            "Alle Ganztagestouren laufen von 09:00 bis 17:00 Uhr ab Ao Nang. Unsere Touren im Überblick, jeweils Preis pro Boot:",
+            "Alle Ganztagestouren laufen von 09:00 bis 17:00 Uhr ab Ao Nang & Krabi Town. Unsere Touren im Überblick, jeweils Preis pro Boot:",
           ],
           en: [
             "All prices apply per boat for up to 12 guests and are final prices. According to the inclusion list, they cover the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks and fresh fruit, plus snorkel gear and life jackets. Whether and how much of an entrance fee applies at your destination, you will learn when booking.",
-            "All full-day trips run from 9 am to 5 pm from Ao Nang. Our tours at a glance, each price per boat:",
+            "All full-day trips run from 9 am to 5 pm from Ao Nang & Krabi Town. Our tours at a glance, each price per boat:",
           ],
         },
         list: {
@@ -798,12 +798,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Wir selbst fahren weder Longtail noch Speedboot, sondern einen weißen Power-Katamaran. Ein Katamaran hat zwei Rümpfe und liegt dadurch breiter und ruhiger im Wasser als ein schmales Boot. Das Deck bietet viel Platz zum Sitzen, Liegen und für den Einstieg ins Wasser. Wir fahren privat für bis zu 12 Gäste, mit einem Preis pro Boot.",
-            "Im Preis enthalten sind der Kapitän, Trinkwasser, Softdrinks und frisches Obst sowie Schnorchelausrüstung und Schwimmwesten. Die Ganztagestouren laufen von 09:00 bis 17:00 Uhr ab Ao Nang und reichen von den 4 Islands über Hong Island bis Phi Phi, James Bond Island und Koh Rok.",
+            "Im Preis enthalten sind der Kapitän, Trinkwasser, Softdrinks und frisches Obst sowie Schnorchelausrüstung und Schwimmwesten. Die Ganztagestouren laufen von 09:00 bis 17:00 Uhr ab Ao Nang & Krabi Town und reichen von den 4 Islands über Hong Island bis Phi Phi, James Bond Island und Koh Rok.",
             "Für Sie heißt das konkret: viel Platz an Deck, auch für größere Familien oder Freundesgruppen, eine ruhigere Lage im Wasser als auf einem schmalen Boot, und weite Ziele wie Phi Phi oder die Phang Nga Bucht sind an einem Tag möglich. Ein Katamaran ersetzt nicht jede Stärke eines Longtails – er kommt etwa nicht ganz so dicht an flache Strände –, aber er macht den Tag ruhiger.",
           ],
           en: [
             "We ourselves run neither a longtail nor a speedboat but a white power catamaran. A catamaran has two hulls, so it sits wider and steadier in the water than a narrow boat. The deck offers plenty of room for sitting, lounging and getting into the water. We run privately for up to 12 guests, at a price per boat.",
-            "The price includes the captain, drinking water, soft drinks and fresh fruit, plus snorkel gear and life jackets. Full-day trips run from 9 am to 5 pm from Ao Nang and range from the 4 Islands and Hong Island to Phi Phi, James Bond Island and Koh Rok.",
+            "The price includes the captain, drinking water, soft drinks and fresh fruit, plus snorkel gear and life jackets. Full-day trips run from 9 am to 5 pm from Ao Nang & Krabi Town and range from the 4 Islands and Hong Island to Phi Phi, James Bond Island and Koh Rok.",
             "In concrete terms: plenty of deck space, even for larger families or groups of friends, a steadier ride than on a narrow boat, and distant destinations such as Phi Phi or Phang Nga Bay are possible in a single day. A catamaran does not replace every strength of a longtail – it cannot get quite as close to shallow beaches, for example – but it makes the day calmer.",
           ],
         },
@@ -935,8 +935,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Bieten Sie auch Longtail-Touren an?", en: "Do you offer longtail boat tours?" },
         a: {
-          de: "Nein. Wir fahren ausschließlich mit unserem privaten weißen Power-Katamaran für bis zu 12 Gäste ab Ao Nang. Wer eine Longtail-Tour sucht, findet in diesem Vergleich, worin sich die Boote unterscheiden.",
-          en: "No. We only run our private white power catamaran for up to 12 guests from Ao Nang. If you are looking for a longtail tour, this comparison shows how the boats differ.",
+          de: "Nein. Wir fahren ausschließlich mit unserem privaten weißen Power-Katamaran für bis zu 12 Gäste ab Ao Nang & Krabi Town. Wer eine Longtail-Tour sucht, findet in diesem Vergleich, worin sich die Boote unterscheiden.",
+          en: "No. We only run our private white power catamaran for up to 12 guests from Ao Nang & Krabi Town. If you are looking for a longtail tour, this comparison shows how the boats differ.",
         },
       },
       {

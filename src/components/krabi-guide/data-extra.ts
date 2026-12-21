@@ -78,14 +78,14 @@ export const EXTRA_SECTIONS: Record<string, GuideSection[]> = {
       },
       list: {
         de: [
-          "Früh: Abfahrt in Ao Nang, erster Stopp an Phra Nang, solange der Strand leer ist",
+          "Früh: Abfahrt in Ao Nang oder Krabi Town, erster Stopp an Phra Nang, solange der Strand leer ist",
           "Vormittag: Tup-Sandbank, wenn das Niedrigwasser passt",
           "Mittag: Schnorcheln an einer ruhigen Riffseite statt am vollen Hauptstrand",
           "Nachmittag: Badepause im Schatten, Lunch an Bord",
           "Später Nachmittag: Koh Poda, wenn die Gruppen abfahren, Sunset vom Boot",
         ],
         en: [
-          "Early: leave Ao Nang, first stop Phra Nang while the beach is empty",
+          "Early: leave Ao Nang or Krabi Town, first stop Phra Nang while the beach is empty",
           "Morning: the Tup sandbar, if low water fits",
           "Midday: snorkelling on a quiet reef side instead of the busy main beach",
           "Afternoon: a swim break in the shade, lunch on board",

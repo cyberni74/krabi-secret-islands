@@ -8,12 +8,12 @@ import type { TourPageContent } from "./tour-pages";
  */
 export const TOUR_PAGES_A: Record<string, TourPageContent> = {
   "4-islands": {
-    title: { de: "4 Islands Tour Krabi im privaten Katamaran", en: "4 Islands Tour Krabi by Private Catamaran from Ao Nang" },
+    title: { de: "4 Islands Tour Krabi im privaten Katamaran", en: "4 Islands Catamaran from Ao Nang & Krabi Town" },
     description: {
-      de: "4 Islands Tour Krabi privat ab Ao Nang: Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang im eigenen Katamaran. Bis 12 Gäste, Preis pro Boot, 9–17 Uhr.",
-      en: "4 Islands Tour Krabi from Ao Nang on your own catamaran: Koh Poda, Chicken Island, Tup sandbar and Phra Nang. Up to 12 guests, one price per boat, 9 am–5 pm.",
+      de: "4 Islands Tour privat ab Ao Nang & Krabi Town: Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang im eigenen Katamaran. Bis 12 Gäste, Preis pro Boot, 9–17 Uhr.",
+      en: "4 Islands Tour from Ao Nang & Krabi Town on your own catamaran: Koh Poda, Chicken Island, Tup sandbar and Phra Nang. Up to 12 guests, one price per boat, 9 am–5 pm.",
     },
-    h1: { de: "4 Islands Tour Krabi: privat im Katamaran ab Ao Nang", en: "4 Islands Tour Krabi: Private Catamaran from Ao Nang" },
+    h1: { de: "4 Islands Tour: privat im Katamaran ab Ao Nang & Krabi\u00A0Town", en: "4 Islands Tour: Private Catamaran from Ao Nang & Krabi\u00A0Town" },
     intro: {
       de: "Die 4 Islands Tour ist der Klassiker vor Ao Nang: Koh Poda, Chicken Island, die Tup-Sandbank und der Strand von Phra Nang liegen nah beieinander, die Wege zwischen den Stopps sind kurz. Genau deshalb sind die vier Inseln tagsüber auch gut besucht. Mit dem privaten Katamaran ändert sich vor allem eines: Sie bestimmen, wie lange Sie bleiben und in welcher Reihenfolge wir fahren, statt einem Gruppenprogramm mit festen Zeiten zu folgen.\n\nWir starten um 9 Uhr. Am weißen Strand von Koh Poda wird gebadet, am Riff von Chicken Island geschnorchelt. Die Tup-Sandbank lohnt sich vor allem bei Ebbe, wenn ein Sandweg zwischen den Inseln aus dem Wasser auftaucht; deshalb planen wir die Route nach den Gezeiten des Tages. Zum Abschluss geht es zum Phra Nang Cave Beach mit seinen Kalksteinfelsen. Zwischen den Stopps sitzen Sie im Schatten des großen Hardtop-Dachs oder vorne auf dem offenen Vorschiff. Wasser, Softdrinks und frisches Obst sind an Bord, Schnorchelausrüstung und Schwimmwesten auch. Wer den Tag nicht um 17 Uhr beenden möchte, bucht die Sunset-Verlängerung bis 19 Uhr dazu.",
       en: "The 4 Islands Tour is the classic trip off Ao Nang: Koh Poda, Chicken Island, the Tup sandbar and Phra Nang beach sit close together, so the hops between stops are short. That is also why the four islands are busy during the day. A private catamaran changes one thing above all: you decide how long you stay and in which order we go, instead of following a group schedule with fixed times.\n\nWe leave at 9 am. You swim at Koh Poda's white beach and snorkel the reef at Chicken Island. The Tup sandbar is best at low tide, when a strip of sand rises between the islands, so we plan the route around the day's tides. We finish at Phra Nang Cave Beach and its limestone cliffs. Between stops you sit in the shade of the large hardtop roof or out on the open bow deck. Water, soft drinks and fresh fruit are on board, and so are snorkel gear and life jackets. If you would rather not end the day at 5 pm, add the sunset extension until 7 pm.",
@@ -58,8 +58,8 @@ export const TOUR_PAGES_A: Record<string, TourPageContent> = {
       width: 1536,
       height: 1024,
       alt: {
-        de: "Karte der 4 Islands bei Ao Nang, Krabi: Startpunkt Ao Nang, Chicken Island, Tup Island, Koh Poda und Phra Nang Beach/Railay mit Beispielroute und ungefähren Fahrzeiten",
-        en: "Map of the 4 Islands near Ao Nang, Krabi: starting point Ao Nang, Chicken Island, Tup Island, Koh Poda and Phra Nang Beach/Railay with an example route and approximate travel times",
+        de: "Karte der 4 Islands bei Ao Nang, Krabi: Startpunkt Ao Nang oder Krabi Town, Chicken Island, Tup Island, Koh Poda und Phra Nang Beach/Railay mit Beispielroute und ungefähren Fahrzeiten",
+        en: "Map of the 4 Islands near Ao Nang, Krabi: starting point Ao Nang or Krabi Town, Chicken Island, Tup Island, Koh Poda and Phra Nang Beach/Railay with an example route and approximate travel times",
       },
       caption: {
         de: "Die 4 Islands bei Ao Nang mit Beispielroute. Fahrzeiten sind ungefähre Richtwerte, die Reihenfolge richtet sich nach Seegang und Gezeiten.",
@@ -71,8 +71,8 @@ export const TOUR_PAGES_A: Record<string, TourPageContent> = {
   "4-islands-sunset": {
     title: { de: "Sunset Tour Krabi: 4 Islands im Katamaran", en: "Sunset Tour Krabi: 4 Islands by Private Catamaran, 5–8 pm" },
     description: {
-      de: "Sunset Tour Krabi im privaten Katamaran: 17–20 Uhr ab Ao Nang, Badestopp an Koh Poda, Sonnenuntergang vor Phra Nang. Bis 12 Gäste, ein Preis pro Boot.",
-      en: "Sunset Tour Krabi on a private catamaran: 5–8 pm from Ao Nang, a swim at Koh Poda and the sunset off Phra Nang. Up to 12 guests, one price for the whole boat.",
+      de: "Sunset Tour Krabi im privaten Katamaran: 17–20 Uhr ab Ao Nang & Krabi Town, Badestopp an Koh Poda, Sonnenuntergang vor Phra Nang. Bis 12 Gäste, ein Preis pro Boot.",
+      en: "Sunset Tour Krabi on a private catamaran: 5–8 pm from Ao Nang & Krabi Town, a swim at Koh Poda and the sunset off Phra Nang. Up to 12 guests, one price for the whole boat.",
     },
     h1: { de: "Sunset Tour Krabi: 4 Islands am Abend im privaten Katamaran", en: "Sunset Tour Krabi: the 4 Islands at Dusk by Private Catamaran" },
     intro: {
@@ -123,10 +123,10 @@ export const TOUR_PAGES_A: Record<string, TourPageContent> = {
   },
 
   "hong-island": {
-    title: { de: "Hong Island Tour Krabi im privaten Katamaran", en: "Hong Island Tour Krabi by Private Catamaran from Ao Nang" },
+    title: { de: "Hong Island Tour Krabi im privaten Katamaran", en: "Hong Island Catamaran from Ao Nang & Krabi Town" },
     description: {
-      de: "Hong Island Tour ab Ao Nang im privaten Katamaran: Lagune von Koh Hong, Hong Beach, Koh Lao Lading und Koh Pakbia. Bis 12 Gäste, Preis pro Boot, 9–17 Uhr.",
-      en: "Hong Island Tour from Ao Nang on a private catamaran: Koh Hong Lagoon, Hong Beach, Koh Lao Lading and Koh Pakbia. Up to 12 guests, price per boat, 9 am–5 pm.",
+      de: "Hong Island Tour ab Ao Nang & Krabi Town im privaten Katamaran: Lagune von Koh Hong, Hong Beach, Koh Lao Lading und Koh Pakbia. Bis 12 Gäste, Preis pro Boot, 9–17 Uhr.",
+      en: "Hong Island Tour from Ao Nang & Krabi Town on a private catamaran: Koh Hong Lagoon, Hong Beach, Koh Lao Lading and Koh Pakbia. Up to 12 guests, price per boat, 9 am–5 pm.",
     },
     h1: { de: "Hong Island Tour: Lagune und Buchten privat ab Krabi", en: "Hong Island Tour: Lagoon and Bays Privately from Krabi" },
     intro: {
@@ -179,8 +179,8 @@ export const TOUR_PAGES_A: Record<string, TourPageContent> = {
   "phi-phi": {
     title: { de: "Phi Phi Tour ab Krabi im privaten Katamaran", en: "Phi Phi Tour from Krabi by Private Catamaran, up to 12" },
     description: {
-      de: "Phi Phi Tour ab Krabi und Ao Nang im privaten Katamaran: Maya Bay, Pileh-Lagune, Viking Cave und Bamboo Island. Bis 12 Gäste, Preis pro Boot, 9–17 Uhr.",
-      en: "Phi Phi Tour from Krabi and Ao Nang on a private catamaran: Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island. Up to 12 guests, price per boat, 9 am–5 pm.",
+      de: "Phi Phi Tour ab Ao Nang & Krabi Town im privaten Katamaran: Maya Bay, Pileh-Lagune, Viking Cave und Bamboo Island. Bis 12 Gäste, Preis pro Boot, 9–17 Uhr.",
+      en: "Phi Phi Tour from Ao Nang & Krabi Town on a private catamaran: Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island. Up to 12 guests, price per boat, 9 am–5 pm.",
     },
     h1: { de: "Phi Phi Tour ab Krabi: Maya Bay und Pileh-Lagune privat", en: "Phi Phi Tour from Krabi: Maya Bay and Pileh Lagoon, Private" },
     intro: {

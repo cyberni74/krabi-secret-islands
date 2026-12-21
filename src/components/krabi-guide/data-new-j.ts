@@ -169,8 +169,8 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
       {
         q: { de: "Wie komme ich zu Strand und Inseln ohne Gedränge?", en: "How do I reach beaches and islands without the crowds?" },
         a: {
-          de: "Zu ruhigen Tageszeiten, etwa am späten Nachmittag. Unser privater Katamaran startet in Ao Nang; die 4 Islands Sunset Tour legt um 17:00 Uhr ab, wenn die Gruppenboote zurück sind.",
-          en: "At quiet times of day, for example in the late afternoon. Our private catamaran starts in Ao Nang; the 4 Islands Sunset Tour leaves at 5 pm, when the group boats are back.",
+          de: "Zu ruhigen Tageszeiten, etwa am späten Nachmittag. Unser privater Katamaran startet in Ao Nang oder Krabi Town; die 4 Islands Sunset Tour legt um 17:00 Uhr ab, wenn die Gruppenboote zurück sind.",
+          en: "At quiet times of day, for example in the late afternoon. Our private catamaran starts in Ao Nang or Krabi Town; the 4 Islands Sunset Tour leaves at 5 pm, when the group boats are back.",
         },
       },
       {
@@ -267,11 +267,11 @@ export const NEW_ARTICLES_J: GuideArticleInput[] = [
         body: {
           de: [
             "Viele Touren legen zur gleichen Zeit ab und erreichen dieselben Buchten, deshalb sind Poda, Chicken Island und Hong mittags oft voll. Mit einem privaten Boot sind Sie nicht an diesen Fahrplan gebunden: Der Kapitän legt die Stopps so, dass Sie die vollsten Zeitfenster möglichst umgehen, und die 4 Islands Sunset Tour startet erst um 17:00 Uhr, wenn die Gruppen schon zurück sind.",
-            "Der Katamaran gehört für die Tour Ihnen und bis zu 11 weiteren Gästen aus Ihrer Gruppe; die Reihenfolge der Stopps richtet sich nach Wetter, Wellengang und Wasserstand. Bei uns startet er in Ao Nang. Der Preis gilt pro Boot, nicht pro Person.",
+            "Der Katamaran gehört für die Tour Ihnen und bis zu 11 weiteren Gästen aus Ihrer Gruppe; die Reihenfolge der Stopps richtet sich nach Wetter, Wellengang und Wasserstand. Bei uns startet er in Ao Nang oder Krabi Town. Der Preis gilt pro Boot, nicht pro Person.",
           ],
           en: [
             "Many tours set off at the same time and reach the same bays, so Poda, Chicken Island and Hong are often full at midday. On a private boat you are not tied to that timetable: the captain orders the stops to avoid the busiest windows where possible, and the 4 Islands Sunset Tour only leaves at 5 pm, when the groups are already back.",
-            "The catamaran is yours for the trip together with up to 11 other guests from your group, and the order of stops follows weather, swell and water level. With us it starts in Ao Nang. The price is per boat, not per person.",
+            "The catamaran is yours for the trip together with up to 11 other guests from your group, and the order of stops follows weather, swell and water level. With us it starts in Ao Nang or Krabi Town. The price is per boat, not per person.",
           ],
         },
         tip: {

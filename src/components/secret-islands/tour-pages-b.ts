@@ -8,13 +8,13 @@ export const TOUR_PAGES_B: Record<string, TourPageContent> = {
   "4-islands-hong": {
     title: { de: "4 Islands + Hong Island: Kombi-Tour Krabi", en: "4 Islands + Hong Island Combo Tour Krabi, Private Boat" },
     description: {
-      de: "4 Islands und Hong Island an einem Tag: private Katamaran-Tour ab Ao Nang mit Hong-Lagune, Tup-Sandbank, Koh Poda und Phra Nang. Bis 12 Gäste, pro Boot.",
-      en: "4 Islands and Hong Island in one day: a private catamaran tour from Ao Nang with Hong Lagoon, Tup sandbar, Koh Poda and Phra Nang. Up to 12 guests, per boat.",
+      de: "4 Islands und Hong Island an einem Tag: private Katamaran-Tour ab Ao Nang & Krabi Town mit Hong-Lagune, Tup-Sandbank, Koh Poda und Phra Nang. Bis 12 Gäste, pro Boot.",
+      en: "4 Islands and Hong Island in one day: a private catamaran tour from Ao Nang & Krabi Town with Hong Lagoon, Tup sandbar, Koh Poda and Phra Nang. Up to 12 guests, per boat.",
     },
     h1: { de: "Kombi-Tour Krabi: 4 Islands und Hong Island an einem Tag", en: "Krabi Combo Tour: 4 Islands and Hong Island in One Day" },
     intro: {
-      de: "Die 4 Islands und Hong Island sind die zwei beliebtesten Bootstouren ab Ao Nang – normalerweise zwei getrennte Ausflüge. Mit dem privaten Katamaran verbinden Sie beide an einem Tag, weil das Boot nur nach Ihrem Plan fährt und nicht auf andere Gäste wartet.\n\nVormittags geht es nach Norden zur Lagune von Koh Hong mit ihren senkrechten Kalksteinwänden und weiter nach Koh Pakbia mit zwei kleinen Sandstränden. Am Nachmittag folgen die 4 Islands: die Tup-Sandbank, Chicken Island zum Schnorcheln, der weiße Strand von Koh Poda und zum Schluss Phra Nang Cave Beach. Wie lange wir an welchem Stopp bleiben, richten wir nach den Gezeiten des Tages – die Hong-Lagune ist bei Flut am schönsten, die Sandbank bei Ebbe. Sechs Stopps an einem Tag bedeuten etwas weniger Zeit pro Strand als bei den Einzeltouren; dafür sehen Sie die Highlights beider Touren ohne zweiten Ausflugstag.\n\nZwischen den Stopps sitzen Sie im Schatten des Hardtop-Dachs, der Katamaran liegt dank zwei Rümpfen ruhig im Wasser. Wasser, Softdrinks, frisches Obst, Schnorchelausrüstung und Schwimmwesten sind inklusive. Abfahrt 9 Uhr, zurück 17 Uhr.",
-      en: "The 4 Islands and Hong Island are the two most popular boat trips from Ao Nang – normally two separate outings. On a private catamaran you can do both in one day, because the boat follows only your plan and waits for no other guests.\n\nIn the morning we head north to Koh Hong's lagoon with its sheer limestone walls and on to Koh Pakbia with two small sandy beaches. The afternoon belongs to the 4 Islands: the Tup sandbar, Chicken Island for snorkelling, Koh Poda's white beach and finally Phra Nang Cave Beach. How long we stay at each stop depends on the day's tides – Hong Lagoon is best at high tide, the sandbar at low tide. Six stops in one day mean a little less time per beach than on the single trips; in return you see the highlights of both without a second day out.\n\nBetween stops you sit in the shade of the hardtop roof, and the catamaran sits calmly thanks to its two hulls. Water, soft drinks, fresh fruit, snorkel gear and life jackets are included. Departure 9 am, back 5 pm.",
+      de: "Die 4 Islands und Hong Island sind die zwei beliebtesten Bootstouren ab Ao Nang & Krabi Town – normalerweise zwei getrennte Ausflüge. Mit dem privaten Katamaran verbinden Sie beide an einem Tag, weil das Boot nur nach Ihrem Plan fährt und nicht auf andere Gäste wartet.\n\nVormittags geht es nach Norden zur Lagune von Koh Hong mit ihren senkrechten Kalksteinwänden und weiter nach Koh Pakbia mit zwei kleinen Sandstränden. Am Nachmittag folgen die 4 Islands: die Tup-Sandbank, Chicken Island zum Schnorcheln, der weiße Strand von Koh Poda und zum Schluss Phra Nang Cave Beach. Wie lange wir an welchem Stopp bleiben, richten wir nach den Gezeiten des Tages – die Hong-Lagune ist bei Flut am schönsten, die Sandbank bei Ebbe. Sechs Stopps an einem Tag bedeuten etwas weniger Zeit pro Strand als bei den Einzeltouren; dafür sehen Sie die Highlights beider Touren ohne zweiten Ausflugstag.\n\nZwischen den Stopps sitzen Sie im Schatten des Hardtop-Dachs, der Katamaran liegt dank zwei Rümpfen ruhig im Wasser. Wasser, Softdrinks, frisches Obst, Schnorchelausrüstung und Schwimmwesten sind inklusive. Abfahrt 9 Uhr, zurück 17 Uhr.",
+      en: "The 4 Islands and Hong Island are the two most popular boat trips from Ao Nang & Krabi Town – normally two separate outings. On a private catamaran you can do both in one day, because the boat follows only your plan and waits for no other guests.\n\nIn the morning we head north to Koh Hong's lagoon with its sheer limestone walls and on to Koh Pakbia with two small sandy beaches. The afternoon belongs to the 4 Islands: the Tup sandbar, Chicken Island for snorkelling, Koh Poda's white beach and finally Phra Nang Cave Beach. How long we stay at each stop depends on the day's tides – Hong Lagoon is best at high tide, the sandbar at low tide. Six stops in one day mean a little less time per beach than on the single trips; in return you see the highlights of both without a second day out.\n\nBetween stops you sit in the shade of the hardtop roof, and the catamaran sits calmly thanks to its two hulls. Water, soft drinks, fresh fruit, snorkel gear and life jackets are included. Departure 9 am, back 5 pm.",
     },
     audience: {
       de: "Für Reisende mit wenigen Tagen in Krabi, die die bekanntesten Inseln und die Hong-Lagune sehen möchten, und für Familien und Gruppen bis 12 Personen, die einen Ausflugstag statt zwei planen.",
@@ -62,8 +62,8 @@ export const TOUR_PAGES_B: Record<string, TourPageContent> = {
   "4-islands-phi-phi": {
     title: { de: "4 Islands + Phi Phi: Kombi-Tour ab Krabi", en: "4 Islands + Phi Phi Combo Tour from Krabi, Private Boat" },
     description: {
-      de: "Phi Phi und die 4 Islands an einem Tag: private Katamaran-Tour ab Ao Nang mit Maya Bay, Pileh-Lagune, Bamboo Island und Koh Poda. Bis 12 Gäste, pro Boot.",
-      en: "Phi Phi and the 4 Islands in one day: private catamaran tour from Ao Nang with Maya Bay, Pileh Lagoon, Bamboo Island and Koh Poda. Up to 12 guests, per boat.",
+      de: "Phi Phi und die 4 Islands an einem Tag: private Katamaran-Tour ab Ao Nang & Krabi Town mit Maya Bay, Pileh-Lagune, Bamboo Island und Koh Poda. Bis 12 Gäste, pro Boot.",
+      en: "Phi Phi and the 4 Islands in one day: private catamaran tour from Ao Nang & Krabi Town with Maya Bay, Pileh Lagoon, Bamboo Island and Koh Poda. Up to 12 guests, per boat.",
     },
     h1: { de: "Kombi-Tour ab Krabi: Phi Phi und 4 Islands an einem Tag", en: "Combo Tour from Krabi: Phi Phi and the 4 Islands in One Day" },
     intro: {
@@ -103,8 +103,8 @@ export const TOUR_PAGES_B: Record<string, TourPageContent> = {
       width: 1536,
       height: 1024,
       alt: {
-        de: "Karte der 4 Islands bei Ao Nang, Krabi: Startpunkt Ao Nang, Chicken Island, Tup Island, Koh Poda und Phra Nang Beach/Railay mit Beispielroute und ungefähren Fahrzeiten",
-        en: "Map of the 4 Islands near Ao Nang, Krabi: starting point Ao Nang, Chicken Island, Tup Island, Koh Poda and Phra Nang Beach/Railay with an example route and approximate travel times",
+        de: "Karte der 4 Islands bei Ao Nang, Krabi: Startpunkt Ao Nang oder Krabi Town, Chicken Island, Tup Island, Koh Poda und Phra Nang Beach/Railay mit Beispielroute und ungefähren Fahrzeiten",
+        en: "Map of the 4 Islands near Ao Nang, Krabi: starting point Ao Nang or Krabi Town, Chicken Island, Tup Island, Koh Poda and Phra Nang Beach/Railay with an example route and approximate travel times",
       },
       caption: {
         de: "Die Inseln vor Ao Nang, die auf dem Rückweg von Phi Phi angefahren werden. Fahrzeiten sind ungefähre Richtwerte.",

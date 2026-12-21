@@ -23,16 +23,16 @@ export const INFO_META = {
     en: "Private Boat Tour in Krabi | Meeting Point, Prices, Boat",
   },
   description: {
-    de: "Private Bootstour Krabi: Treffpunkt in Ao Nang, was der Preis pro Boot enthält, privater Katamaran oder Gruppe, und ein Tag mit 4 Islands und Sunset.",
-    en: "Private boat tour Krabi: meeting point in Ao Nang, what the per-boat price includes, a private catamaran versus a group, and a 4 Islands sunset day.",
+    de: "Private Bootstour Krabi: Treffpunkt in Ao Nang oder Krabi Town, was der Preis pro Boot enthält, privater Katamaran oder Gruppe, und ein Tag mit 4 Islands und Sunset.",
+    en: "Private boat tour Krabi: meeting point in Ao Nang or Krabi Town, what the per-boat price includes, a private catamaran versus a group, and a 4 Islands sunset day.",
   },
   h1: {
     de: "Krabi Bootstour: Infos vor der Buchung",
     en: "Krabi private boat tour: info before you book",
   },
   intro: {
-    de: "Wo startet die Tour, was ist im Preis enthalten, lohnt sich ein privates Boot gegenüber einer Gruppentour und wie sieht ein Tag mit den 4 Islands und Sonnenuntergang aus? Hier finden Sie die vier Antworten, die uns vor der Buchung am häufigsten gestellt werden. Alle Touren fahren wir privat mit unserem Power-Katamaran ab Ao Nang, für bis zu 12 Gäste und zu einem Preis pro Boot.",
-    en: "Where does the tour start, what is included in the price, is a private boat worth it compared with a group tour, and what does a day with the 4 Islands and sunset look like? Here are the four answers we are asked most often before booking. We run all tours privately on our power catamaran from Ao Nang, for up to 12 guests and at a price per boat.",
+    de: "Wo startet die Tour, was ist im Preis enthalten, lohnt sich ein privates Boot gegenüber einer Gruppentour und wie sieht ein Tag mit den 4 Islands und Sonnenuntergang aus? Hier finden Sie die vier Antworten, die uns vor der Buchung am häufigsten gestellt werden. Alle Touren fahren wir privat mit unserem Power-Katamaran ab Ao Nang & Krabi Town, für bis zu 12 Gäste und zu einem Preis pro Boot.",
+    en: "Where does the tour start, what is included in the price, is a private boat worth it compared with a group tour, and what does a day with the 4 Islands and sunset look like? Here are the four answers we are asked most often before booking. We run all tours privately on our power catamaran from Ao Nang & Krabi Town, for up to 12 guests and at a price per boat.",
   },
 } as const;
 
@@ -40,43 +40,43 @@ export const INFO_SECTIONS: InfoSection[] = [
   /* 1 ─────────────────────────── Meeting point */
   {
     id: "treffpunkt-ao-nang",
-    h2: { de: "Krabi Bootstour Treffpunkt: Start in Ao Nang", en: "Krabi boat tour meeting point: start in Ao Nang" },
+    h2: { de: "Krabi Bootstour Treffpunkt: Start in Ao Nang oder Krabi Town", en: "Krabi boat tour meeting point: start in Ao Nang or Krabi Town" },
     body: {
       de: [
-        "Alle unsere Touren starten in Ao Nang an der Küste von Krabi. Vor Ort sind Taxis günstig, sodass Sie von Ihrem Hotel unkompliziert zum Treffpunkt kommen. Anders als bei Gruppentouren wartet dabei kein Sammelbus auf andere Gäste: Ihr Katamaran fährt los, wenn Ihre Gruppe da ist.",
+        "Alle unsere Touren starten in Ao Nang oder Krabi Town an der Küste von Krabi. Vor Ort sind Taxis günstig, sodass Sie von Ihrem Hotel unkompliziert zum Treffpunkt kommen. Anders als bei Gruppentouren wartet dabei kein Sammelbus auf andere Gäste: Ihr Katamaran fährt los, wenn Ihre Gruppe da ist.",
         "Den genauen Treffpunkt, die Startzeit und eine Wegbeschreibung schicken wir Ihnen nach Ihrer Anfrage per WhatsApp oder E-Mail, abgestimmt auf Ihre Tour. Die Startzeiten sind einfach: Alle Ganztagestouren laufen von 09:00 bis 17:00 Uhr, auf Wunsch mit Sunset-Verlängerung bis 19:00 Uhr. Die 4 Islands Sunset Tour startet um 17:00 Uhr und endet um 20:00 Uhr.",
         "Wie es mit Parkplätzen für den eigenen Mietwagen oder Roller aussieht, bestätigen wir Ihnen bei der Anfrage. Nennen Sie uns dazu einfach den gewünschten Tag.",
       ],
       en: [
-        "All our tours start in Ao Nang on the Krabi coast. Taxis are cheap locally, so getting from your hotel to the meeting point is easy. Unlike group tours there is no shuttle bus waiting for other guests: your catamaran leaves when your group is there.",
+        "All our tours start in Ao Nang or Krabi Town on the Krabi coast. Taxis are cheap locally, so getting from your hotel to the meeting point is easy. Unlike group tours there is no shuttle bus waiting for other guests: your catamaran leaves when your group is there.",
         "We send you the exact meeting point, start time and directions by WhatsApp or e-mail after your inquiry, tailored to your tour. Start times are simple: all full-day trips run from 9 am to 5 pm, optionally extended to 7 pm for the sunset. The 4 Islands Sunset Tour starts at 5 pm and ends at 8 pm.",
         "How parking works for your own rental car or scooter, we confirm when you inquire. Just tell us the day you have in mind.",
       ],
     },
     list: {
       de: [
-        "Start: Ao Nang, privater Power-Katamaran, bis zu 12 Gäste",
+        "Start: Ao Nang oder Krabi Town, privater Power-Katamaran, bis zu 12 Gäste",
         "Anreise zum Treffpunkt: Taxis sind vor Ort günstig",
         "Treffpunkt und Zeit bestätigen wir nach der Anfrage per WhatsApp oder E-Mail",
         "Parken mit Mietwagen oder Roller: Bestätigung bei der Anfrage",
       ],
       en: [
-        "Start: Ao Nang, private power catamaran, up to 12 guests",
+        "Start: Ao Nang or Krabi Town, private power catamaran, up to 12 guests",
         "Getting to the meeting point: taxis are cheap locally",
         "We confirm meeting point and time after your inquiry by WhatsApp or e-mail",
         "Parking with a rental car or scooter: confirmed when you inquire",
       ],
     },
     links: [
-      { kind: "tours", label: { de: "Alle Touren ab Ao Nang", en: "All tours from Ao Nang" } },
+      { kind: "tours", label: { de: "Alle Touren ab Ao Nang & Krabi Town", en: "All tours from Ao Nang & Krabi Town" } },
       { kind: "guide", slug: "ao-nang-vs-railay-where-to-stay", label: { de: "Ao Nang oder Railay: Wo wohnen?", en: "Ao Nang vs Railay: where to stay" } },
     ],
     faq: [
       {
-        q: { de: "Wo ist der Treffpunkt für die Bootstour in Ao Nang?", en: "Where is the meeting point for the boat tour in Ao Nang?" },
+        q: { de: "Wo ist der Treffpunkt für die Bootstour in Ao Nang oder Krabi Town?", en: "Where is the meeting point for the boat tour in Ao Nang or Krabi Town?" },
         a: {
-          de: "Die Touren starten in Ao Nang. Den genauen Treffpunkt und die Startzeit bestätigen wir Ihnen nach der Anfrage per WhatsApp oder E-Mail.",
-          en: "The tours start in Ao Nang. We confirm the exact meeting point and start time after your inquiry by WhatsApp or e-mail.",
+          de: "Die Touren starten in Ao Nang oder Krabi Town. Den genauen Treffpunkt und die Startzeit bestätigen wir Ihnen nach der Anfrage per WhatsApp oder E-Mail.",
+          en: "The tours start in Ao Nang or Krabi Town. We confirm the exact meeting point and start time after your inquiry by WhatsApp or e-mail.",
         },
       },
       {
@@ -186,7 +186,7 @@ export const INFO_SECTIONS: InfoSection[] = [
         ],
         [
           { de: "Start", en: "Start" },
-          { de: "Ab Ao Nang, Treffpunkt nach Absprache", en: "From Ao Nang, meeting point agreed with you" },
+          { de: "Ab Ao Nang oder Krabi Town, Treffpunkt nach Absprache", en: "From Ao Nang or Krabi Town, meeting point agreed with you" },
           { de: "Feste Abfahrt, meist mit Sammel-Pickup", en: "Fixed departure, usually with shared pick-up" },
         ],
         [
@@ -225,23 +225,23 @@ export const INFO_SECTIONS: InfoSection[] = [
     h2: { de: "Ein-Tages-Route: 4 Islands und Sunset", en: "One-day route: 4 Islands and sunset" },
     body: {
       de: [
-        "Die beliebteste Tagesroute ist unsere 4 Islands Tour mit dem privaten Katamaran: Wir legen um 09:00 Uhr in Ao Nang ab und fahren bis 17:00 Uhr über die vier berühmten Stopps Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang. Je nach Seegang und Gezeiten passt der Kapitän die Reihenfolge an, damit Sie die Sandbank bei Niedrigwasser erreichen.",
+        "Die beliebteste Tagesroute ist unsere 4 Islands Tour mit dem privaten Katamaran: Wir legen um 09:00 Uhr in Ao Nang oder Krabi Town ab und fahren bis 17:00 Uhr über die vier berühmten Stopps Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang. Je nach Seegang und Gezeiten passt der Kapitän die Reihenfolge an, damit Sie die Sandbank bei Niedrigwasser erreichen.",
         "Wer den Sonnenuntergang auf dem Wasser erleben möchte, hat zwei Möglichkeiten: die Ganztagestour mit Sunset-Verlängerung bis 19:00 Uhr (4.800 THB pro Boot zusätzlich) oder die kurze 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für 8.400 THB pro Boot. Zu welcher Uhrzeit die Sonne in welchem Monat untergeht, steht in unserer berechneten Übersicht im Guide.",
       ],
       en: [
-        "The most popular one-day route is our 4 Islands tour by private catamaran: we leave Ao Nang at 9 am and spend until 5 pm on the four famous stops Koh Poda, Chicken Island, the Tup sandbar and Phra Nang. Depending on sea and tides the captain adjusts the order so you reach the sandbar at low water.",
+        "The most popular one-day route is our 4 Islands tour by private catamaran: we leave Ao Nang or Krabi Town at 9 am and spend until 5 pm on the four famous stops Koh Poda, Chicken Island, the Tup sandbar and Phra Nang. Depending on sea and tides the captain adjusts the order so you reach the sandbar at low water.",
         "If you want to see the sunset on the water, there are two options: the full-day trip with the sunset extension until 7 pm (an extra 4,800 THB per boat) or the short 4 Islands Sunset Tour from 5 pm to 8 pm for 8,400 THB per boat. At what time the sun sets in which month is in our calculated overview in the guide.",
       ],
     },
     list: {
       de: [
-        "09:00 Uhr: Start in Ao Nang",
+        "09:00 Uhr: Start in Ao Nang oder Krabi Town",
         "Tagsüber: Koh Poda, Chicken Island, Tup-Sandbank (bei Niedrigwasser begehbar) und Bucht von Phra Nang, Reihenfolge nach Seegang und Gezeiten",
         "Zwischendurch: Zeit zum Schnorcheln, Schwimmen und Entspannen",
         "17:00 Uhr: Rückkehr nach Ao Nang, mit Sunset-Verlängerung um 19:00 Uhr",
       ],
       en: [
-        "9 am: start in Ao Nang",
+        "9 am: start in Ao Nang or Krabi Town",
         "During the day: Koh Poda, Chicken Island, the Tup sandbar (walkable at low tide) and the bay of Phra Nang, order depending on sea and tides",
         "In between: time to snorkel, swim and relax",
         "5 pm: back in Ao Nang, or 7 pm with the sunset extension",
@@ -257,8 +257,8 @@ export const INFO_SECTIONS: InfoSection[] = [
       {
         q: { de: "Wie lange dauert die 4-Islands-Tour?", en: "How long does the 4 Islands tour take?" },
         a: {
-          de: "Die Ganztagestour läuft von 09:00 bis 17:00 Uhr ab Ao Nang und kostet 16.800 THB pro Boot für bis zu 12 Gäste. Mit Sunset-Verlängerung sind Sie um 19:00 Uhr zurück. Die 4 Islands Sunset Tour dauert drei Stunden, von 17:00 bis 20:00 Uhr.",
-          en: "The full-day trip runs from 9 am to 5 pm from Ao Nang and costs 16,800 THB per boat for up to 12 guests. With the sunset extension you are back at 7 pm. The 4 Islands Sunset Tour takes three hours, from 5 pm to 8 pm.",
+          de: "Die Ganztagestour läuft von 09:00 bis 17:00 Uhr ab Ao Nang oder Krabi Town und kostet 16.800 THB pro Boot für bis zu 12 Gäste. Mit Sunset-Verlängerung sind Sie um 19:00 Uhr zurück. Die 4 Islands Sunset Tour dauert drei Stunden, von 17:00 bis 20:00 Uhr.",
+          en: "The full-day trip runs from 9 am to 5 pm from Ao Nang or Krabi Town and costs 16,800 THB per boat for up to 12 guests. With the sunset extension you are back at 7 pm. The 4 Islands Sunset Tour takes three hours, from 5 pm to 8 pm.",
         },
       },
       {

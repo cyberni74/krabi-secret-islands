@@ -387,8 +387,8 @@ export const PILLAR_ARTICLES: GuideArticleInput[] = [
       en: "Planning Krabi island hopping – routes, timing and the right boat",
     },
     intro: {
-      de: "Krabi Insel-Hopping ist für viele der Grund, überhaupt nach Krabi zu reisen. Doch zwischen einem perfekten Inseltag und einem hektischen Ausflug mit hundert anderen Menschen liegen oft nur ein paar Entscheidungen: welches Boot, welche Route, welche Uhrzeit. Dieser Planer fasst zusammen, was wir aus unzähligen Fahrten ab Ao Nang gelernt haben – von der Bootswahl bis zur Reihenfolge der Stopps.",
-      en: "Krabi island hopping is the reason many people travel to Krabi in the first place. Yet the difference between a perfect island day and a hectic outing with a hundred other people often comes down to a few decisions: which boat, which route, what time. This planner sums up what we have learned from countless trips out of Ao Nang – from choosing the boat to the order of your stops.",
+      de: "Krabi Insel-Hopping ist für viele der Grund, überhaupt nach Krabi zu reisen. Doch zwischen einem perfekten Inseltag und einem hektischen Ausflug mit hundert anderen Menschen liegen oft nur ein paar Entscheidungen: welches Boot, welche Route, welche Uhrzeit. Dieser Planer fasst zusammen, was wir aus unzähligen Fahrten ab Ao Nang & Krabi Town gelernt haben – von der Bootswahl bis zur Reihenfolge der Stopps.",
+      en: "Krabi island hopping is the reason many people travel to Krabi in the first place. Yet the difference between a perfect island day and a hectic outing with a hundred other people often comes down to a few decisions: which boat, which route, what time. This planner sums up what we have learned from countless trips out of Ao Nang & Krabi Town – from choosing the boat to the order of your stops.",
     },
     sections: [
       {

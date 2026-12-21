@@ -27,8 +27,8 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
       en: "Krabi Island Hopping Tour in One Day: Solo & Couples",
     },
     metaDescription: {
-      de: "Krabi Island Hopping Tour an einem Tag: Ablauf der 4 Islands ab Ao Nang, Tipps für Alleinreisende, Packliste, Wetter und Schritt-für-Schritt-Anleitung.",
-      en: "Krabi island hopping tour in one day: how the 4 Islands trip from Ao Nang works, tips for solo travellers, packing list, weather and a step-by-step how-to.",
+      de: "Krabi Island Hopping Tour an einem Tag: Ablauf der 4 Islands ab Ao Nang & Krabi Town, Tipps für Alleinreisende, Packliste, Wetter und Schritt-für-Schritt-Anleitung.",
+      en: "Krabi island hopping tour in one day: how the 4 Islands trip from Ao Nang & Krabi Town works, tips for solo travellers, packing list, weather and a step-by-step how-to.",
     },
     h1: {
       de: "Krabi Island Hopping Tour an einem Tag: So klappt es auch allein",
@@ -67,12 +67,12 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
         h2: { de: "So könnte Ihr Island-Hopping-Tag aussehen", en: "What your island hopping day could look like" },
         body: {
           de: [
-            "Sie starten in Ao Nang. Taxis dorthin sind in Krabi günstig. Vom Treffpunkt aus geht es mit dem privaten Katamaran hinaus, ohne Wartezeit auf eine Gruppe.",
+            "Sie starten in Ao Nang oder Krabi Town. Taxis dorthin sind in Krabi günstig. Vom Treffpunkt aus geht es mit dem privaten Katamaran hinaus, ohne Wartezeit auf eine Gruppe.",
             "Auf den Inseln bleibt Zeit zum Schwimmen, Schnorcheln und Entspannen am Strand. Bei Ebbe kann sich zwischen Tup Island und Chicken Island eine Sandbank zeigen, die beide Inseln zu verbinden scheint. An Phra Nang Beach sorgen Höhle und steile Felsen für eine besonders eindrucksvolle Kulisse.",
             "Am späten Nachmittag sind Sie zurück. Planen Sie den Abend entspannt und vermeiden Sie eine knappe Anschlussverbindung, denn Routen und Zeiten können sich wetterbedingt ändern.",
           ],
           en: [
-            "You start in Ao Nang. Taxis there are cheap in Krabi. From the meeting point you head out on the private catamaran, with no waiting for a group.",
+            "You start in Ao Nang or Krabi Town. Taxis there are cheap in Krabi. From the meeting point you head out on the private catamaran, with no waiting for a group.",
             "On the islands there is time for swimming, snorkelling and relaxing on the beach. At low tide a sandbar can appear between Tup Island and Chicken Island that seems to join the two islands. At Phra Nang Beach the cave and the steep cliffs make an especially impressive backdrop.",
             "You are back in the late afternoon. Plan the evening relaxed and avoid a tight onward connection, because routes and times can change with the weather.",
           ],
