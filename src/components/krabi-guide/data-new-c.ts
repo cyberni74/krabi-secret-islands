@@ -301,8 +301,8 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       {
         q: { de: "Kann man Maya Bay mit einem Privatboot besuchen?", en: "Can you visit Maya Bay by private boat?" },
         a: {
-          de: "Ja, zum Beispiel ab Ao Nang mit unserem privaten Katamaran für bis zu 12 Gäste (09:00–17:00 Uhr). Es gelten dieselben Regeln wie für alle Boote: Termine und Zugangsregeln legt die Nationalparkbehörde fest und kann sie ändern, und Schwimmen in der Bucht ist nicht erlaubt.",
-          en: "Yes, for example from Ao Nang on our private catamaran for up to 12 guests (9 am–5 pm). The same rules apply as for all boats: dates and access rules are set by the national park authority and can change, and swimming in the bay is not allowed.",
+          de: "Ja, zum Beispiel ab Ao Nang & Krabi Town mit unserem privaten Katamaran für bis zu 12 Gäste (09:00–17:00 Uhr). Es gelten dieselben Regeln wie für alle Boote: Termine und Zugangsregeln legt die Nationalparkbehörde fest und kann sie ändern, und Schwimmen in der Bucht ist nicht erlaubt.",
+          en: "Yes, for example from Ao Nang & Krabi Town on our private catamaran for up to 12 guests (9 am–5 pm). The same rules apply as for all boats: dates and access rules are set by the national park authority and can change, and swimming in the bay is not allowed.",
         },
       },
     ],
@@ -661,8 +661,8 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       en: "Krabi itinerary for 3, 5 or 7 days",
     },
     intro: {
-      de: "Ein guter Krabi Reiseplan für 5 Tage sieht anders aus als einer für 3 oder 7 Tage, und er beginnt nicht mit einer Liste von Sehenswürdigkeiten, sondern mit einer Frage: Wie verteilen Sie Ihre Boottage? Die Inseln und Lagunen vor Krabi sind der Hauptgrund für die Reise, aber Wetter, Gezeiten und Ihr Energielevel entscheiden, wann sie sich lohnen. Dieser Guide zeigt drei Tag-für-Tag-Pläne mit Strand-, Land- und Boottagen, erklärt, in welcher Reihenfolge Sie die Ziele planen, und verknüpft jeden Boottag mit einer passenden privaten Katamaran-Tour ab Ao Nang. Er ist als Verteilerseite gedacht: Zu jeder Station finden Sie vertiefende Guides. Preise von Dritten, Öffnungszeiten von Attraktionen und Fahrpläne nennen wir bewusst nicht, denn sie ändern sich. Bei den eigenen Touren stehen die Preise pro Boot (max. 5 Gäste).",
-      en: "A good Krabi itinerary for 5 days looks different from one for 3 or 7 days, and it does not start with a list of sights but with a question: how do you distribute your boat days? The islands and lagoons off Krabi are the main reason for the trip, but weather, tides and your energy level decide when they are worthwhile. This guide shows three day-by-day plans with beach, land and boat days, explains in which order to plan the destinations and links every boat day with a suitable private catamaran tour from Ao Nang. It is meant as a hub page: you will find in-depth guides for each stop. We deliberately give no third-party prices, attraction opening hours or timetables because they change. For our own tours, prices are per boat (max. 5 guests).",
+      de: "Ein guter Krabi Reiseplan für 5 Tage sieht anders aus als einer für 3 oder 7 Tage, und er beginnt nicht mit einer Liste von Sehenswürdigkeiten, sondern mit einer Frage: Wie verteilen Sie Ihre Boottage? Die Inseln und Lagunen vor Krabi sind der Hauptgrund für die Reise, aber Wetter, Gezeiten und Ihr Energielevel entscheiden, wann sie sich lohnen. Dieser Guide zeigt drei Tag-für-Tag-Pläne mit Strand-, Land- und Boottagen, erklärt, in welcher Reihenfolge Sie die Ziele planen, und verknüpft jeden Boottag mit einer passenden privaten Katamaran-Tour ab Ao Nang & Krabi Town. Er ist als Verteilerseite gedacht: Zu jeder Station finden Sie vertiefende Guides. Preise von Dritten, Öffnungszeiten von Attraktionen und Fahrpläne nennen wir bewusst nicht, denn sie ändern sich. Bei den eigenen Touren stehen die Preise pro Boot (max. 5 Gäste).",
+      en: "A good Krabi itinerary for 5 days looks different from one for 3 or 7 days, and it does not start with a list of sights but with a question: how do you distribute your boat days? The islands and lagoons off Krabi are the main reason for the trip, but weather, tides and your energy level decide when they are worthwhile. This guide shows three day-by-day plans with beach, land and boat days, explains in which order to plan the destinations and links every boat day with a suitable private catamaran tour from Ao Nang & Krabi Town. It is meant as a hub page: you will find in-depth guides for each stop. We deliberately give no third-party prices, attraction opening hours or timetables because they change. For our own tours, prices are per boat (max. 5 guests).",
     },
     sections: [
       {
@@ -815,12 +815,12 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Für die meisten Reisenden ist Ao Nang die praktische Basis: viele Unterkünfte, Restaurants, Läden und kurze Wege zu den Abfahrtsorten der Boote. Railay ist ruhiger und landschaftlich beeindruckend, mit Kletterfelsen und Stränden, aber nur per Boot erreichbar, was die Logistik etwas komplizierter macht.",
-            "Aus Boot-Sicht hat beides Vorteile. Unsere Touren starten in Ao Nang. Railay-Gäste kommen per Longtail in wenigen Minuten dorthin. Entscheiden Sie nach Ihrem Reisetyp: Wer abends Auswahl sucht, wählt Ao Nang; wer Ruhe mag, Railay.",
+            "Aus Boot-Sicht hat beides Vorteile. Unsere Touren starten in Ao Nang oder Krabi Town. Railay-Gäste kommen per Longtail in wenigen Minuten dorthin. Entscheiden Sie nach Ihrem Reisetyp: Wer abends Auswahl sucht, wählt Ao Nang; wer Ruhe mag, Railay.",
             "Eine eigene Gegenüberstellung der beiden Orte planen wir als separaten Guide. Wenn Sie Fragen zur Lage haben, beraten wir Sie gern bei der Buchung.",
           ],
           en: [
             "For most travellers Ao Nang is the practical base: plenty of accommodation, restaurants, shops and short distances to the boat departure points. Railay is quieter and scenically impressive, with climbing cliffs and beaches, but reachable only by boat, which makes logistics a little more complicated.",
-            "From a boat perspective both have advantages. Our tours start in Ao Nang. Railay guests get there by longtail in a few minutes. Decide by your travel type: if you want choice in the evening, pick Ao Nang; if you like quiet, Railay.",
+            "From a boat perspective both have advantages. Our tours start in Ao Nang or Krabi Town. Railay guests get there by longtail in a few minutes. Decide by your travel type: if you want choice in the evening, pick Ao Nang; if you like quiet, Railay.",
             "We plan a dedicated comparison of the two places as a separate guide. If you have questions about the location, we are happy to advise you when booking.",
           ],
         },

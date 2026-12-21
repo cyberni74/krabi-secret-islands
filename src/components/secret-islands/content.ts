@@ -31,7 +31,7 @@ export const LONGTAIL_CROWD_IMG = {
   src: seoImage("crowded-longtail-boat-krabi.webp"),
   alt: {
     de: "Überfülltes Longtail-Boot in Krabi: genervtes Paar auf harten Holzbänken zwischen fremden Touristen und quengelnden Kindern",
-    en: "Crowded longtail boat in Krabi packed with tourists – the opposite of a private speedboat tour from Ao Nang",
+    en: "Crowded longtail boat in Krabi packed with tourists – the opposite of a private catamaran tour from Ao Nang & Krabi Town",
   },
 };
 
@@ -180,7 +180,7 @@ export const IMAGE_ALT: Record<string, L> = {
   },
   [IMG.hongAerial]: {
     de: "Luftaufnahme von Koh Hong bei Krabi: türkises Wasser, weißer Sandstrand und Kalksteinfelsen",
-    en: "Koh Hong island private tour from Ao Nang: aerial view of the beach, lagoon and limestone cliffs",
+    en: "Koh Hong island private tour from Ao Nang & Krabi Town: aerial view of the beach, lagoon and limestone cliffs",
   },
   [IMG.boat]: {
     de: "Weißer Power-Katamaran mit Sonnendach und zwei Außenbordmotoren vor Kalksteininseln bei Krabi",
@@ -240,11 +240,11 @@ export const IMAGE_ALT: Record<string, L> = {
   },
   [IMG.roi]: {
     de: "Versteckte Lagune von Koh Roi in der Phang-Nga-Bucht, umschlossen von Kalksteinfelsen",
-    en: "Koh Roi lagoon private boat tour from Ao Nang: a hidden lagoon enclosed by limestone cliffs in Phang Nga Bay",
+    en: "Koh Roi lagoon private boat tour from Ao Nang & Krabi Town: a hidden lagoon enclosed by limestone cliffs in Phang Nga Bay",
   },
   [IMG.kudu]: {
     de: "Zum Himmel offene Höhle auf Koh Kudu in der Phang-Nga-Bucht mit grünem Wasser",
-    en: "Koh Kudu private boat tour in Phang Nga Bay: an open-roof cave with green water, reached from Ao Nang",
+    en: "Koh Kudu private boat tour in Phang Nga Bay: an open-roof cave with green water, reached from Ao Nang & Krabi Town",
   },
   [IMG.reef]: {
     de: "Schnorcheln über einem Korallenriff bei Krabi: Meeresschildkröte zwischen bunten Rifffischen",
@@ -272,7 +272,7 @@ export const IMAGE_ALT: Record<string, L> = {
   },
   [IMG.railay]: {
     de: "Railay Beach bei Krabi in der goldenen Stunde, gerahmt von Kalksteinfelsen",
-    en: "Railay Beach private boat tour from Ao Nang: golden-hour sand and limestone cliffs in Krabi",
+    en: "Railay Beach private boat tour from Ao Nang & Krabi Town: golden-hour sand and limestone cliffs in Krabi",
   },
   [LONGTAIL_CROWD_IMG.src]: LONGTAIL_CROWD_IMG.alt,
 };
@@ -314,7 +314,7 @@ export const UI = {
     en: "Private catamaran • Up to 12 guests • Price per boat",
   },
   heroTitleA: { de: "Krabi Secret Islands –", en: "Krabi Secret Islands –" },
-  heroTitleB: { de: "Ihr privater Katamaran ab Ao Nang", en: "your private catamaran from Ao Nang" },
+  heroTitleB: { de: "Ihr privater Katamaran ab Ao Nang & Krabi\u00A0Town", en: "your private catamaran from Ao Nang & Krabi\u00A0Town" },
   heroSub: {
     de: "4 Islands, Hong Island, Phi Phi, James Bond Island und Koh Rok – mit dem eigenen Power-Katamaran statt im vollen Gruppenboot. Ruhig im Wasser, viel Platz und Schatten, Ihr Tempo.",
     en: "4 Islands, Hong Island, Phi Phi, James Bond Island and Koh Rok – on your own power catamaran instead of a packed group boat. Steady in the water, plenty of space and shade, your pace.",
@@ -576,8 +576,8 @@ export const TOURS: Tour[] = [
     id: "phi-phi",
     title: { de: "Phi Phi Island Tour mit dem privaten Katamaran", en: "Phi Phi Island Tour by Private Catamaran" },
     short: {
-      de: "Maya Bay, Pileh-Lagune und Bamboo Island – ab Ao Nang, privat für bis zu 12 Gäste.",
-      en: "Maya Bay, Pileh Lagoon and Bamboo Island – from Ao Nang, private for up to 12 guests.",
+      de: "Maya Bay, Pileh-Lagune und Bamboo Island – ab Ao Nang & Krabi Town, privat für bis zu 12 Gäste.",
+      en: "Maya Bay, Pileh Lagoon and Bamboo Island – from Ao Nang & Krabi Town, private for up to 12 guests.",
     },
     categories: ["single"],
     image: IMG.maya,
@@ -982,11 +982,11 @@ export const FAQ: { q: L; a: L }[] = [
  */
 export const SEO_META = {
   title: {
-    de: "Privater Katamaran Krabi | Private Bootstour ab Ao Nang",
-    en: "Private Catamaran Tours Krabi from Ao Nang | Secret Islands",
+    de: "Privater Katamaran ab Ao Nang & Krabi Town",
+    en: "Catamaran Tours from Ao Nang & Krabi Town | Secret Islands",
   },
   description: {
-    de: "Private Bootstour Krabi im eigenen Katamaran ab Ao Nang: 4 Islands, Hong Island, Phi Phi, James Bond Island. Bis 12 Gäste, Preis pro Boot ab 8.400 THB.",
-    en: "Private boat tour Krabi on your own catamaran from Ao Nang: 4 Islands, Hong Island, Phi Phi, James Bond Island. Max 12 guests, price per boat from 8,400 THB.",
+    de: "Private Bootstour im Katamaran ab Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Bis 12 Gäste, Preis pro Boot ab 8.400 THB.",
+    en: "Private catamaran tour from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Max 12 guests, price per boat from 8,400 THB.",
   },
 };

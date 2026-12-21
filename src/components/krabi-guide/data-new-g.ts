@@ -109,11 +109,11 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die Kombi startet um 09:00 Uhr in Ao Nang und endet um 17:00 Uhr. Sie kostet 24.000 THB pro Boot für bis zu 12 Gäste, nicht pro Person – zu zwölft sind das rechnerisch 2.000 THB pro Kopf. Enthalten sind der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten.",
+            "Die Kombi startet um 09:00 Uhr in Ao Nang oder Krabi Town und endet um 17:00 Uhr. Sie kostet 24.000 THB pro Boot für bis zu 12 Gäste, nicht pro Person – zu zwölft sind das rechnerisch 2.000 THB pro Kopf. Enthalten sind der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten.",
             "Ehrlich gesagt: Sechs Stopps an einem Tag bedeuten kürzere Aufenthalte als bei einer einzelnen Inselgruppe. Wer lieber länger an der Lagune oder auf der Sandbank bleibt, wählt eine der beiden Einzeltouren. Möglich ist die Kombi, weil ein privater Katamaran nicht auf andere Gäste wartet.",
           ],
           en: [
-            "The combo leaves Ao Nang at 9 am and ends at 5 pm. It costs 24,000 THB per boat for up to 12 guests, not per person – with twelve that works out at 2,000 THB per head. Included are the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets.",
+            "The combo leaves Ao Nang or Krabi Town at 9 am and ends at 5 pm. It costs 24,000 THB per boat for up to 12 guests, not per person – with twelve that works out at 2,000 THB per head. Included are the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets.",
             "To be honest: six stops in one day mean shorter stays than with a single island group. If you would rather stay longer at the lagoon or on the sandbar, choose one of the two single tours. The combo works because a private catamaran waits for no one else.",
           ],
         },
@@ -386,12 +386,12 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Unsere private Phi Phi Island Tour mit dem Katamaran verbindet genau diese Ziele. Wir fahren um 09:00 Uhr ab Ao Nang los, besuchen Maya Bay, schwimmen in der türkisfarbenen Pileh-Lagune, fahren an der Viking Cave vorbei und machen Pause am weißen Strand von Bamboo Island. Um 17:00 Uhr sind Sie zurück.",
+            "Unsere private Phi Phi Island Tour mit dem Katamaran verbindet genau diese Ziele. Wir fahren um 09:00 Uhr ab Ao Nang oder Krabi Town los, besuchen Maya Bay, schwimmen in der türkisfarbenen Pileh-Lagune, fahren an der Viking Cave vorbei und machen Pause am weißen Strand von Bamboo Island. Um 17:00 Uhr sind Sie zurück.",
             "Die Reihenfolge passt der Kapitän dem Andrang des Tages an; Maya Bay, wo die Uhrzeit am meisten zählt, kommt oft zuerst. Bamboo Island als Strandstopp passt gut ans Ende, wenn Sie nach Lagune und Felsen einfach im Wasser liegen und essen möchten. Die Tabelle zeigt, was Sie an jedem Stopp tun können.",
             "Der Preis liegt bei 22.800 THB pro Boot für bis zu 12 Gäste, nicht pro Person. Im Preis enthalten sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Schnorchelausrüstung und Schwimmwesten, Trinkwasser, Softdrinks und frisches Obst. Wer Phi Phi mit einer zweiten Inselgruppe verbinden möchte, wählt die Kombi 4 Islands + Phi Phi (26.400 THB) oder Phi Phi + Hong Island (33.600 THB).",
           ],
           en: [
-            "Our private Phi Phi Island Tour by catamaran combines exactly these destinations. We leave Ao Nang at 9 am, visit Maya Bay, swim in turquoise Pileh Lagoon, pass Viking Cave and take a break on Bamboo Island’s white beach. You are back at 5 pm.",
+            "Our private Phi Phi Island Tour by catamaran combines exactly these destinations. We leave Ao Nang or Krabi Town at 9 am, visit Maya Bay, swim in turquoise Pileh Lagoon, pass Viking Cave and take a break on Bamboo Island’s white beach. You are back at 5 pm.",
             "The captain adapts the order to the day’s crowds; Maya Bay, where timing matters most, often comes first. Bamboo Island as a beach stop fits well at the end, when after the lagoon and the cliffs you simply want to lie in the water and eat. The table shows what you can do at each stop.",
             "The price is 22,800 THB per boat for up to 12 guests, not per person. According to the inclusion list it covers the private power catamaran with captain, time to snorkel, swim and relax, snorkel gear and life jackets, drinking water, soft drinks and fresh fruit. If you want to combine Phi Phi with a second island group, choose the 4 Islands + Phi Phi combo (26,400 THB) or Phi Phi + Hong Island (33,600 THB).",
           ],
@@ -518,8 +518,8 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
           en: "How do I get from Krabi to Bamboo Island?",
         },
         a: {
-          de: "Am einfachsten mit einer Bootstour, die dort anlegt. Unsere private Phi Phi Island Tour mit dem Katamaran läuft von 09:00 bis 17:00 Uhr ab Ao Nang und verbindet Maya Bay, Pileh-Lagune, Viking Cave und Bamboo Island.",
-          en: "Most easily with a boat tour that stops there. Our private Phi Phi Island Tour by catamaran runs from 9 am to 5 pm from Ao Nang and combines Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island.",
+          de: "Am einfachsten mit einer Bootstour, die dort anlegt. Unsere private Phi Phi Island Tour mit dem Katamaran läuft von 09:00 bis 17:00 Uhr ab Ao Nang & Krabi Town und verbindet Maya Bay, Pileh-Lagune, Viking Cave und Bamboo Island.",
+          en: "Most easily with a boat tour that stops there. Our private Phi Phi Island Tour by catamaran runs from 9 am to 5 pm from Ao Nang & Krabi Town and combines Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island.",
         },
       },
       {

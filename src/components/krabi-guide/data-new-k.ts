@@ -5,7 +5,7 @@ import type { GuideArticleInput } from "./types";
  * New guide articles, batch K: history / culture pillar "Krabi history and coast" (from the owner's draft, rewritten).
  * Fact policy: historical claims only as reported by the cited sources (listed in the last section, incl. their limits);
  * no operator or platform names, no third-party prices, no ratings; our own offer only as "private catamaran, price per boat,
- * up to 12 guests, start in Ao Nang"; park fee = general sentence. The two historic-looking pictures are
+ * up to 12 guests, start in Ao Nang or Krabi Town"; park fee = general sentence. The two historic-looking pictures are
  * AI illustrations and are captioned as such (never presented as archive photos).
  */
 const ILLUSTRATION: { de: string; en: string } = {
@@ -200,13 +200,13 @@ export const NEW_ARTICLES_K: GuideArticleInput[] = [
         body: {
           de: [
             "Das traditionelle Longtail-Boot ist in Krabi nicht nur ein Fotomotiv, sondern auch ein praktisches Mittel für kurze Strecken. Wir fahren ausschließlich mit einem privaten Power-Katamaran für bis zu 12 Gäste; die Unterschiede erklärt der Guide Longtail, Speedboot oder Katamaran. Wer eine Privat-Bootstour ab Ao Nang plant, klärt, ob der Preis pro Boot oder pro Person gilt, wie viele Gäste erlaubt sind, welche Stopps enthalten sind und ob Nationalparkgebühren extra anfallen.",
-            "Bei uns gilt der Preis pro Boot für bis zu 12 Gäste. Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr. Diese ist nicht im Tourpreis enthalten und wird vor Ort direkt bei den Rangern bezahlt. Die Touren starten in Ao Nang.",
+            "Bei uns gilt der Preis pro Boot für bis zu 12 Gäste. Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr. Diese ist nicht im Tourpreis enthalten und wird vor Ort direkt bei den Rangern bezahlt. Die Touren starten in Ao Nang oder Krabi Town.",
             "Auch „Luxus“ ist keine genormte Kategorie. Prüfen Sie Boottyp, Schattenplätze, Verpflegung, Sicherheitsausrüstung und Stornobedingungen. Und vergleichen Sie bei einem günstigen Angebot nicht nur den Preis in der Überschrift: Ein niedriger Preis ist nur dann gut, wenn Ausrüstung, Eintritte und Rückfahrt klar erklärt sind. „Beste Bootstour in Krabi“ ist ein Suchbegriff, kein objektives Ranking. Was „beste“ heißt, hängt davon ab, ob jemand möglichst viele Orte sehen, weniger Zeit auf dem Boot verbringen, in einer kleinen Gruppe reisen oder sein eigenes Tempo wählen möchte.",
             "Auch eine Plankton-Tour bei Nacht taucht als Suchbegriff auf. Biolumineszenz ist ein Naturphänomen, und ob man sie sieht, hängt von Umwelt- und Lichtbedingungen ab. Kein Anbieter kann in jeder Lage ein spektakuläres Erlebnis garantieren. Wer eine solche Fahrt plant, fragt nach realistischen Erwartungen, Umweltregeln und dem Ablauf. Wir selbst bieten keine Nacht- oder Plankton-Tour an.",
           ],
           en: [
             "The traditional longtail boat is not just a photo opportunity in Krabi. It is also a practical way to cover short distances. We run only a private power catamaran for up to 12 guests; the differences are explained in the guide on longtail, speedboat or catamaran. Anyone planning a private boat tour from Ao Nang should clarify whether the price is per boat or per person, how many passengers are allowed, which stops are included and whether national park fees are extra.",
-            "With us the price is per boat for up to 12 guests. Some islands and national parks charge an entrance fee. It is not included in the tour price and is paid on site directly to the rangers. Tours start in Ao Nang.",
+            "With us the price is per boat for up to 12 guests. Some islands and national parks charge an entrance fee. It is not included in the tour price and is paid on site directly to the rangers. Tours start in Ao Nang or Krabi Town.",
             "\"Luxury\" is not a standardised category either. Check the boat type, shaded areas, food and drinks, safety equipment and cancellation terms. And when you see a cheap offer, do not compare only the headline price: a low-cost ticket is only a good deal if equipment, entry fees and the return journey are clearly explained. \"Best boat tour in Krabi\" is a search term, not an objective ranking. \"Best\" depends on whether someone wants to see as many places as possible, spend less time on the boat, travel with a small group or set their own pace.",
             "A bioluminescent plankton tour also appears as a search phrase. Bioluminescence is a natural phenomenon, and whether it can be seen depends on environmental and light conditions. No operator can guarantee a dramatic sighting in every circumstance. Anyone considering a trip focused on bioluminescence should ask about realistic expectations, environmental rules and what the excursion actually involves. We do not run a night or plankton tour ourselves.",
           ],
@@ -309,8 +309,8 @@ export const NEW_ARTICLES_K: GuideArticleInput[] = [
       {
         q: { de: "Von wo startet eine Bootstour in Krabi?", en: "Where does a boat tour in Krabi start?" },
         a: {
-          de: "Die TAT beschreibt Ao Nang als wichtigen Ausgangspunkt für Bootsfahrten zu nahen Inseln, Phra Nang und Railay. Unser privater Katamaran startet ebenfalls in Ao Nang.",
-          en: "The TAT describes Ao Nang as a major starting point for boat trips to nearby islands, Phra Nang and Railay. Our private catamaran starts in Ao Nang too.",
+          de: "Die TAT beschreibt Ao Nang als wichtigen Ausgangspunkt für Bootsfahrten zu nahen Inseln, Phra Nang und Railay. Unser privater Katamaran startet ebenfalls in Ao Nang oder Krabi Town.",
+          en: "The TAT describes Ao Nang as a major starting point for boat trips to nearby islands, Phra Nang and Railay. Our private catamaran starts in Ao Nang or Krabi Town too.",
         },
       },
       {

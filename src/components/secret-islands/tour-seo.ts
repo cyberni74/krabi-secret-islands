@@ -25,7 +25,7 @@ import {
 type Json = Record<string, unknown>;
 
 /** Last content change of the tour pages (sitemap lastmod). Bump when the copy or tour data changes materially. */
-export const TOUR_PAGES_UPDATED = "2026-12-18";
+export const TOUR_PAGES_UPDATED = "2026-12-21";
 
 /** Language of the tour pages: always English (the site is English only). */
 const EN = "en" as const;
@@ -120,7 +120,7 @@ export function tourJsonLd(tour: Tour, page: TourPageContent): Json {
         image: absUrl(tour.image),
         inLanguage: EN,
         touristType: touristTypes(tour, EN),
-        tripOrigin: { "@type": "Place", name: "Ao Nang, Krabi" },
+        tripOrigin: { "@type": "Place", name: "Ao Nang or Krabi Town, Krabi" },
         itinerary: {
           "@type": "ItemList",
           itemListElement: tour.stops.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Place", name: stopName(s, EN) } })),
@@ -168,8 +168,8 @@ export const TOURS_HUB_META = {
     en: "Private Boat Tours Krabi by Catamaran | Krabi Secret Islands",
   },
   description: {
-    de: "Private catamaran tours from Ao Nang, Krabi: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok and sunset. Up to 12 guests, one price per boat.",
-    en: "Private catamaran tours from Ao Nang, Krabi: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok and sunset. Up to 12 guests, one price per boat.",
+    de: "Private catamaran tours from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok and sunset. Up to 12 guests, one price per boat.",
+    en: "Private catamaran tours from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok and sunset. Up to 12 guests, one price per boat.",
   },
 };
 

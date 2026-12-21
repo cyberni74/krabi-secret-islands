@@ -257,8 +257,8 @@ function ArticleView({ article, related, galleryFiles }: { article: GuideArticle
             </h2>
             <p className="mt-2 text-slate-300">
               {t({
-                de: "Privater Katamaran ab Ao Nang für bis zu 12 Gäste – Preis pro Boot, Stopps in Ihrem Tempo und passend zu den Gezeiten.",
-                en: "Private catamaran from Ao Nang for up to 12 guests – price per boat, stops at your own pace and timed around the tides.",
+                de: "Privater Katamaran ab Ao Nang & Krabi Town für bis zu 12 Gäste – Preis pro Boot, Stopps in Ihrem Tempo und passend zu den Gezeiten.",
+                en: "Private catamaran from Ao Nang & Krabi Town for up to 12 guests – price per boat, stops at your own pace and timed around the tides.",
               })}
             </p>
             <div className="mt-5 flex flex-col gap-3 sm:flex-row">

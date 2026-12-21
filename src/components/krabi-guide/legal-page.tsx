@@ -51,14 +51,14 @@ function Imprint({ lang }: { lang: "de" | "en" }) {
     [BRAND.email, "E-Mail"],
     [BRAND.whatsappDisplay, "WhatsApp"],
     [lang === "de" ? "Anfragen jederzeit · Antwort meist in 30 Minuten" : "Requests any time · reply usually within 30 minutes", lang === "de" ? "Erreichbarkeit" : "Availability"],
-    [lang === "de" ? "Abfahrten ab Ao Nang" : "Departures from Ao Nang", lang === "de" ? "Tourstart" : "Departures"],
+    [lang === "de" ? "Abfahrten ab Ao Nang & Krabi Town" : "Departures from Ao Nang & Krabi Town", lang === "de" ? "Tourstart" : "Departures"],
   ];
   return (
     <div className="mt-8 space-y-6 text-base leading-relaxed text-slate-200">
       <p>
         {lang === "de"
-          ? "Krabi Secret Islands betreibt private Katamaran-Touren ab Ao Nang. Die folgenden Angaben sind die Kontaktdaten, die auf dieser Website genannt werden."
-          : "Krabi Secret Islands runs private catamaran tours from Ao Nang. The details below are the contact facts published on this website."}
+          ? "Krabi Secret Islands betreibt private Katamaran-Touren ab Ao Nang & Krabi Town. Die folgenden Angaben sind die Kontaktdaten, die auf dieser Website genannt werden."
+          : "Krabi Secret Islands runs private catamaran tours from Ao Nang & Krabi Town. The details below are the contact facts published on this website."}
       </p>
       <dl className="space-y-3">
         {rows.map(([value, label]) => (

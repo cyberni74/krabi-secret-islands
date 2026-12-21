@@ -283,11 +283,11 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die Touren starten in Ao Nang; der Treffpunkt wird nach Absprache festgelegt. Einen Hotel-Transfer bieten wir nicht an. Innerhalb von Krabi sind Taxis vor Ort in der Regel günstig und unkompliziert, sodass die Anreise zum Treffpunkt selten ein Problem ist.",
+            "Die Touren starten in Ao Nang oder Krabi Town; der Treffpunkt wird nach Absprache festgelegt. Einen Hotel-Transfer bieten wir nicht an. Innerhalb von Krabi sind Taxis vor Ort in der Regel günstig und unkompliziert, sodass die Anreise zum Treffpunkt selten ein Problem ist.",
             "Unsere drei Touren für den Einstieg sind die 4 Islands Tour (16.800 THB pro Boot), die Hong Island Tour (20.400 THB) und die Phi Phi Island Tour (22.800 THB), jeweils von 09:00 bis 17:00 Uhr. Kürzer geht es mit der 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.400 THB). Alle Preise gelten pro Boot für bis zu 12 Gäste. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
           ],
           en: [
-            "Tours start in Ao Nang; the meeting place is agreed with you. We do not offer hotel transfers. Within Krabi, local taxis are usually cheap and straightforward, so getting to the meeting place is rarely a problem.",
+            "Tours start in Ao Nang or Krabi Town; the meeting place is agreed with you. We do not offer hotel transfers. Within Krabi, local taxis are usually cheap and straightforward, so getting to the meeting place is rarely a problem.",
             "Our three tours to start with are the 4 Islands Tour (16,800 THB per boat), the Hong Island Tour (20,400 THB) and the Phi Phi Island Tour (22,800 THB), each from 9 am to 5 pm. For something shorter there is the 4 Islands Sunset Tour (5 pm–8 pm, 8,400 THB). All prices are per boat for up to 12 guests. The enquiry is non-binding, and a date is only reserved once we confirm it.",
           ],
         },

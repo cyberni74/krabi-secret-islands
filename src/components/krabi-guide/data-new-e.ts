@@ -113,8 +113,8 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           width: 1536,
           height: 1024,
           alt: {
-            de: "Karte der 4 Islands bei Ao Nang, Krabi: Startpunkt Ao Nang, Chicken Island, Tup Island, Koh Poda und Phra Nang Beach/Railay mit Beispielroute und ungefähren Fahrzeiten",
-            en: "Map of the 4 Islands near Ao Nang, Krabi: starting point Ao Nang, Chicken Island, Tup Island, Koh Poda and Phra Nang Beach/Railay with an example route and approximate travel times",
+            de: "Karte der 4 Islands bei Ao Nang, Krabi: Startpunkt Ao Nang oder Krabi Town, Chicken Island, Tup Island, Koh Poda und Phra Nang Beach/Railay mit Beispielroute und ungefähren Fahrzeiten",
+            en: "Map of the 4 Islands near Ao Nang, Krabi: starting point Ao Nang or Krabi Town, Chicken Island, Tup Island, Koh Poda and Phra Nang Beach/Railay with an example route and approximate travel times",
           },
           caption: {
             de: "Die 4 Islands bei Ao Nang mit Beispielroute. Fahrzeiten sind ungefähre Richtwerte, die Reihenfolge richtet sich nach Seegang und Gezeiten.",
@@ -123,12 +123,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die Karte zeigt die vier Stationen mit einer Beispielroute; hier dieselbe Geografie so, wie Sie sie vom Boot aus erleben. Ausgangspunkt ist Ao Nang. Von dort liegen alle vier Stationen im Süden und Südwesten, also in Richtung Railay und offenes Meer. Die Poda-Gruppe liegt nach unseren Tourdaten nur 15 bis 30 Minuten von Ao Nang entfernt. Das ist der Grund, warum die 4 Islands auch mit einem Start am frühen Nachmittag funktionieren.",
+            "Die Karte zeigt die vier Stationen mit einer Beispielroute; hier dieselbe Geografie so, wie Sie sie vom Boot aus erleben. Ausgangspunkt ist Ao Nang oder Krabi Town. Von dort liegen alle vier Stationen im Süden und Südwesten, also in Richtung Railay und offenes Meer. Die Poda-Gruppe liegt nach unseren Tourdaten nur 15 bis 30 Minuten von Ao Nang entfernt. Das ist der Grund, warum die 4 Islands auch mit einem Start am frühen Nachmittag funktionieren.",
             "Koh Poda liegt südwestlich von Ao Nang und ist die am weitesten „draußen“ gelegene der vier Stationen. Chicken Island und die Tup-Sandbank liegen von Koh Poda nur wenige Bootsminuten entfernt, und zwar so dicht beieinander, dass Sie beide in einem Zug erleben. Die Sandbank verläuft zwischen den kleinen Inseln Koh Tup und Koh Kai, und die Felsspitze von Chicken Island ragt direkt daneben auf. Phra Nang Cave Beach und Railay liegen ebenfalls nur wenige Bootsminuten von dieser Gruppe entfernt, an der Kalksteinhalbinsel mit den großen Felswänden.",
             "Im Kopf lässt sich das als Dreieck merken: Ao Nang und Railay als Küstenpunkte, Koh Poda mit Chicken Island und Tup als Inselgruppe davor. Weil die Abstände zwischen den Inseln kurz sind, verbringen Sie wenig Zeit mit Fahren und viel Zeit im Wasser oder am Strand.",
           ],
           en: [
-            "The map shows the four stops with an example route; here is the same geography as you experience it from the boat. The starting point is Ao Nang. From there all four stops lie to the south and southwest, towards Railay and the open sea. According to our tour data the Poda group is only 15 to 30 minutes from Ao Nang. That is why the 4 Islands also work with a start in the early afternoon.",
+            "The map shows the four stops with an example route; here is the same geography as you experience it from the boat. The starting point is Ao Nang or Krabi Town. From there all four stops lie to the south and southwest, towards Railay and the open sea. According to our tour data the Poda group is only 15 to 30 minutes from Ao Nang. That is why the 4 Islands also work with a start in the early afternoon.",
             "Koh Poda lies southwest of Ao Nang and is the stop furthest “out” of the four. Chicken Island and the Tup sandbar are only a few boat minutes from Koh Poda, and so close to each other that you experience both in one go. The sandbar runs between the small islands of Koh Tup and Koh Kai, and the rock pinnacle of Chicken Island rises right next to it. Phra Nang Cave Beach and Railay are also only a few boat minutes from this group, on the limestone peninsula with the big cliffs.",
             "You can remember it as a triangle: Ao Nang and Railay as coastal points, with Koh Poda, Chicken Island and Tup as the island group in front of them. Because the distances between the islands are short, you spend little time travelling and a lot of time in the water or on the beach.",
           ],
@@ -233,12 +233,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Unsere private 4 Islands Tour mit dem Katamaran führt zu Koh Poda, Chicken Island, der Tup-Sandbank und der Phra Nang Cave. Sie läuft von 09:00 bis 17:00 Uhr ab Ao Nang. Sie baden am weißen Strand von Koh Poda, schnorcheln an Chicken Island, laufen bei Ebbe über die Tup-Sandbank und beenden den Tag an Höhle und Strand von Phra Nang.",
+            "Unsere private 4 Islands Tour mit dem Katamaran führt zu Koh Poda, Chicken Island, der Tup-Sandbank und der Phra Nang Cave. Sie läuft von 09:00 bis 17:00 Uhr ab Ao Nang & Krabi Town. Sie baden am weißen Strand von Koh Poda, schnorcheln an Chicken Island, laufen bei Ebbe über die Tup-Sandbank und beenden den Tag an Höhle und Strand von Phra Nang.",
             "Der Preis liegt bei 16.800 THB pro Boot für bis zu 12 Gäste, nicht pro Person. Zu zweit teilen Sie diesen Betrag also durch zwei, zu zwölft durch zwölf (1.400 THB pro Person). Im Preis sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten enthalten. Optional verlängern Sie für 4.800 THB pro Boot bis 19:00 Uhr.",
             "Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten. Ob und in welcher Höhe sie an Ihrem Ziel erhoben wird, erfahren Sie bei der Buchung; den Hintergrund erklärt unser Artikel zu den Nationalpark-Gebühren in Krabi. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
           ],
           en: [
-            "Our private 4 Islands Tour by catamaran visits Koh Poda, Chicken Island, the Tup sandbar and Phra Nang Cave. It runs from 9 am to 5 pm from Ao Nang. You swim at Koh Poda’s white beach, snorkel at Chicken Island, walk the Tup sandbar at low tide and finish at Phra Nang’s cave and beach.",
+            "Our private 4 Islands Tour by catamaran visits Koh Poda, Chicken Island, the Tup sandbar and Phra Nang Cave. It runs from 9 am to 5 pm from Ao Nang & Krabi Town. You swim at Koh Poda’s white beach, snorkel at Chicken Island, walk the Tup sandbar at low tide and finish at Phra Nang’s cave and beach.",
             "The price is 16,800 THB per boat for up to 12 guests, not per person. For two you split that amount between two, for twelve between twelve (1,400 THB per person). According to the inclusion list the price covers the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets. Optionally you extend until 7 pm for 4,800 THB per boat.",
             "An entrance fee is charged on site and is not included in the tour price. Whether and how much applies at your destination, you will learn when booking; our article on national park fees in Krabi explains the background. The enquiry is non-binding, and a date is only reserved once we confirm it.",
           ],

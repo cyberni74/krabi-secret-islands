@@ -127,8 +127,8 @@ export function tourFaq(tour: Tour, page: TourPageContent, lang: TourLang): { q:
   const startQ = lang === "de" ? "Wo startet die Tour und wann geht es los?" : "Where does the tour start and at what time?";
   const startA =
     lang === "de"
-      ? `Abfahrt ist in Ao Nang bzw. Krabi um ${times}. Den genauen Treffpunkt bestätigen wir Ihnen nach der Anfrage; vor Ort kommen Sie bequem per Taxi hin.`
-      : `Departure is from Ao Nang / Krabi at ${times}. We confirm the exact meeting point after your inquiry; a taxi gets you there easily.`;
+      ? `Abfahrt ist in Ao Nang oder Krabi Town um ${times}. Den genauen Treffpunkt bestätigen wir Ihnen nach der Anfrage; vor Ort kommen Sie bequem per Taxi hin.`
+      : `Departure is from Ao Nang or Krabi Town at ${times}. We confirm the exact meeting point after your inquiry; a taxi gets you there easily.`;
   return [...items, { q: startQ, a: startA }, { q, a }];
 }
 
