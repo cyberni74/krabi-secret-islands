@@ -263,14 +263,17 @@ export function Hero() {
 
   return (
     <>
-      <section ref={ref} id="top" className="relative isolate flex min-h-[100svh] items-end overflow-hidden">
-        <motion.div style={{ y: bgY, scale: bgScale }} className="si-fallback absolute inset-0 -z-20 will-change-transform">
+      <section ref={ref} id="top" className="relative isolate flex flex-col overflow-hidden bg-si-navy pt-16 lg:min-h-[100svh] lg:flex-row lg:items-end lg:bg-transparent lg:pt-0">
+        <div className="relative aspect-[16/10] w-full overflow-hidden lg:hidden">
+          <SmartImage src={IMG.hero} alt={t(altFor(IMG.hero))} priority width={1600} height={1000} className="absolute inset-0 size-full object-cover object-center" />
+        </div>
+        <motion.div style={{ y: bgY, scale: bgScale }} className="si-fallback absolute inset-0 -z-20 hidden will-change-transform lg:block">
           <SmartImage src={IMG.hero} alt={t(altFor(IMG.hero))} priority width={1600} height={900} className="absolute inset-0 size-full object-cover object-center" />
         </motion.div>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-si-navy via-si-navy/60 to-si-navy/20" />
+        <div className="absolute inset-0 -z-10 hidden bg-gradient-to-t from-si-navy via-si-navy/60 to-si-navy/20 lg:block" />
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(80%_60%_at_15%_85%,rgb(6_182_212/0.25),transparent_70%)]" />
 
-        <div className="mx-auto grid w-full max-w-6xl grid-cols-[minmax(0,1fr)] gap-8 px-4 pb-14 pt-28 sm:pb-24 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+        <div className="mx-auto grid w-full max-w-6xl grid-cols-[minmax(0,1fr)] gap-8 px-4 pb-14 pt-8 sm:pb-24 lg:pt-28 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <motion.div style={{ y: contentY, opacity: contentOpacity }} className="min-w-0">
             <motion.div
               initial={false}
