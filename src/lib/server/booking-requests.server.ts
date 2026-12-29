@@ -11,7 +11,7 @@ import { get, list, put } from "@vercel/blob";
 import { getRequest } from "@tanstack/react-start/server";
 import { buildMessage, currentTour, hasExtension, priceBreakdown, timeWindow, type Draft } from "@/components/secret-islands/booking-model";
 import { translate } from "@/components/secret-islands/store";
-import type { Lang } from "@/components/secret-islands/content";
+import { tourMaxGuests, type Lang } from "@/components/secret-islands/content";
 import type { BookingSubmission } from "./booking-requests";
 import type { CostItem, Payment } from "./finance";
 
@@ -35,10 +35,14 @@ export type BookingRow = {
   /** e.g. "09:00–19:00". Missing on older rows. */
   time_window?: string | null;
   total_thb: number;
-  /** Operator only (never sent to guests): customer price, partner net price and margin in THB. Net/margin null when PARTNER_MARKUP_PERCENT is not set. */
+  /** Operator only (never sent to guests): customer price, fixed-table net price and commission (gross − net) in THB. */
   gross_thb?: number | null;
   net_thb?: number | null;
   margin_thb?: number | null;
+  /** Fishing tours: "fish-snorkel" | "fish-only". */
+  fish_mode?: string | null;
+  /** "How did you hear about us?" id (see SOURCES). Missing on older rows. */
+  source?: string | null;
   name: string;
   email: string | null;
   phone: string | null;
@@ -151,35 +155,29 @@ async function notifyByEmail(ref: string, subject: string, text: string, replyTo
   return { sent: true as const };
 }
 
-/**
- * Partner net price = customer price / (1 + PARTNER_MARKUP_PERCENT/100). The percentage lives only in the server
- * environment (the repository is public). Without it net and margin stay null.
- */
-function partnerAmounts(gross: number): Pick<BookingRow, "gross_thb" | "net_thb" | "margin_thb"> {
-  const p = Number(process.env.PARTNER_MARKUP_PERCENT);
-  if (!Number.isFinite(p) || p <= 0) return { gross_thb: gross, net_thb: null, margin_thb: null };
-  const net = Math.round(gross / (1 + p / 100));
-  return { gross_thb: gross, net_thb: net, margin_thb: gross - net };
+/** Net, gross and commission from the fixed net table (content.ts) – no percentage in the environment any more. */
+function partnerAmounts(draft: Draft): Pick<BookingRow, "gross_thb" | "net_thb" | "margin_thb"> {
+  const p = priceBreakdown(draft);
+  return { gross_thb: p.total, net_thb: p.netTotal, margin_thb: p.total - p.netTotal };
 }
 
-function partnerLines(gross: number): string {
-  const a = partnerAmounts(gross);
+function partnerLines(draft: Draft): string {
+  const a = partnerAmounts(draft);
   const f = (n: number) => `฿${n.toLocaleString("de-DE")}`;
-  return a.net_thb == null
-    ? `Brutto (Kunde): ${f(gross)}\nNetto/Marge: PARTNER_MARKUP_PERCENT nicht gesetzt`
-    : `Brutto (Kunde): ${f(gross)}\nNetto (Partner): ${f(a.net_thb)}\nMarge: ${f(a.margin_thb!)}`;
+  return `Brutto (Kunde): ${f(a.gross_thb!)}\nNetto: ${f(a.net_thb!)}\nProvision: ${f(a.margin_thb!)}`;
 }
 
 export async function storeBookingRequest(input: BookingSubmission) {
   const ipHash = clientIpHash();
   if (ipHash && rateLimited(ipHash)) return { ok: false as const, error: "rate-limited" };
 
-  const draft: Draft = input.draft;
+  const draft = input.draft as Draft;
   const lang = input.lang as Lang;
   // Recompute on the server – never trust a client-side total.
   const price = priceBreakdown(draft);
   const tour = currentTour(draft);
   if (!tour) return { ok: false as const, error: "unknown-tour" };
+  if (draft.guests > tourMaxGuests(tour) || draft.kids > draft.guests) return { ok: false as const, error: "too-many-guests" };
   const tourTitle = translate(tour.title, "de");
   const opT = (l: { de: string; en: string }) => l.de;
   const message = `Anfrage-Nr. ${input.ref}\n\n${buildMessage(draft, lang, opT).replace(/\*/g, "")}`;
@@ -199,7 +197,9 @@ export async function storeBookingRequest(input: BookingSubmission) {
     sunset_extension: hasExtension(draft),
     time_window: timeWindow(draft),
     total_thb: price.total,
-    ...partnerAmounts(price.total),
+    ...partnerAmounts(draft),
+    fish_mode: tour.fishing ? draft.fishMode : null,
+    source: draft.source,
     name: draft.name.trim(),
     email: null,
     phone: draft.phone.trim() || null,
@@ -214,7 +214,7 @@ export async function storeBookingRequest(input: BookingSubmission) {
   const mail = await notifyByEmail(
     input.ref,
     `Neue Anfrage ${input.ref}: ${tourTitle} · ${draft.date ?? "–"} · ${draft.guests} Pers. · ฿${price.total.toLocaleString("de-DE")}`,
-    `${message}\n\n${partnerLines(price.total)}`,
+    `${message}\n\n${partnerLines(draft)}`,
     null,
   ).catch((err) => {
     console.error("[booking] e-mail failed", err);
@@ -297,7 +297,6 @@ export async function storeManualRequest(input: {
   tour_date: string | null;
   guests: number;
   total_thb: number;
-  /** Operator only (never sent to guests): customer price, partner net price and margin in THB. Net/margin null when PARTNER_MARKUP_PERCENT is not set. */
   gross_thb?: number | null;
   net_thb?: number | null;
   margin_thb?: number | null;

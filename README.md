@@ -18,7 +18,6 @@ TanStack Start (React 19, SSR), Tailwind v4, Framer Motion. Hosting: Vercel. Geb
 | `RESEND_API_KEY` | optional | E-Mail bei neuer Anfrage (resend.com) |
 | `BOOKING_NOTIFY_EMAIL` | optional | Empfänger dieser E-Mails |
 | `BOOKING_FROM_EMAIL` | optional | Absender, z. B. `Krabi Secret Islands <buchung@krabi-secret-islands.com>` |
-| `PARTNER_MARKUP_PERCENT` | optional | Aufschlag in % auf den Partner-Nettopreis (z. B. `20`). Nur serverseitig: ergibt Netto und Marge in `/anfragen` und der Benachrichtigungs-Mail, nie sichtbar für Gäste |
 
 ## Lokal
 ```sh

@@ -4,12 +4,13 @@
  * always render the `en` side of the {de,en} content objects (`useTourLang`), regardless of a saved language choice.
  */
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check, ChevronDown, ChevronRight, Clock, Flag, MapPin, Sailboat, Sparkles, Sunset, Users } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, ChevronRight, Clock, Fish, Flag, MapPin, Sailboat, Sparkles, Sunset, Users } from "lucide-react";
+import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { BRAND, TOURS, altFor, type L, type Tour } from "../secret-islands/content";
 import { GlassCard, SectionTitle, btn } from "../secret-islands/fx";
 import { formatTHB, useSI } from "../secret-islands/store";
-import { BOAT_FACTS, MAX_GUESTS, SUNSET_EXTENSION, formatHours, formatTime, getTourPage, parkFeeText, stopName, tourFaq, tourStarts } from "../secret-islands/tour-pages";
+import { BOAT_FACTS, FISHING_GEAR_NOTE, MAX_GUESTS, SUNSET_EXTENSION, tourMaxGuests, formatHours, formatTime, getTourPage, parkFeeText, stopName, tourFaq, tourStarts } from "../secret-islands/tour-pages";
 import { TOUR_GROUPS, TOUR_SLUGS } from "../secret-islands/tour-slugs";
 import { SmartImage } from "../secret-islands/ui";
 import type { GuideCard } from "./guide-meta";
@@ -80,7 +81,7 @@ export function TourLinkCard({ tour }: { tour: Tour }) {
           <p className="mt-1.5 text-sm leading-relaxed text-slate-300">{bi(tour.short, lang)}</p>
           <p className="mt-auto pt-4 text-sm text-slate-300">
             <span className="si-text-gradient text-xl font-extrabold">{formatTHB(tour.price)}</span>{" "}
-            {lang === "de" ? `pro Boot · bis ${MAX_GUESTS} Gäste` : `per boat · up to ${MAX_GUESTS} guests`}
+            {lang === "de" ? `pro Boot · bis ${tourMaxGuests(tour)} Gäste` : `per boat · up to ${tourMaxGuests(tour)} guests`}
           </p>
           <span className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-cyan-300 transition group-hover:gap-2.5">
             {lang === "de" ? "Details & Ablauf" : "Details & itinerary"}
@@ -127,7 +128,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
         <span className="si-text-gradient text-4xl font-extrabold">{formatTHB(tour.price)}</span>
       </p>
       <p className="mt-2 text-sm font-semibold text-slate-200">
-        {lang === "de" ? `pro Boot · max. ${MAX_GUESTS} Gäste` : `per boat · max. ${MAX_GUESTS} guests`}
+        {lang === "de" ? `pro Boot · max. ${tourMaxGuests(tour)} Gäste` : `per boat · max. ${tourMaxGuests(tour)} guests`}
       </p>
       <dl className="mt-4 space-y-2.5 border-t border-white/10 pt-4 text-sm">
         <div className="flex items-start gap-2.5">
@@ -149,9 +150,18 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
         </div>
         <div className="flex items-start gap-2.5">
           <Users className="mt-0.5 size-4 shrink-0 text-si-cyan" />
-          <dd>{lang === "de" ? `Privat, maximal ${MAX_GUESTS} Gäste` : `Private, maximum ${MAX_GUESTS} guests`}</dd>
+          <dd>{lang === "de" ? `Privat, maximal ${tourMaxGuests(tour)} Gäste` : `Private, maximum ${tourMaxGuests(tour)} guests`}</dd>
         </div>
       </dl>
+      {tour.fishing ? (
+        <div className="mt-4 rounded-2xl border border-cyan-300/25 bg-cyan-400/10 p-3.5 text-sm">
+          <p className="font-bold text-cyan-200">
+            {lang === "de" ? "Angeln" : "Fishing"} · {bi(tour.fishing.depth, lang)}
+            {tour.fishing.modes.length > 1 ? ` · ${lang === "de" ? "Angeln + Schnorcheln oder nur Angeln" : "fishing + snorkelling or fishing only"}` : ` · ${lang === "de" ? "nur Angeln" : "fishing only"}`}
+          </p>
+          <p className="mt-1 leading-relaxed text-slate-300">{bi(FISHING_GEAR_NOTE, lang)}</p>
+        </div>
+      ) : null}
       {tour.sunsetExtension ? (
         <div className="mt-4 rounded-2xl border border-si-gold/30 bg-si-gold/10 p-3.5 text-sm">
           <p className="flex items-center gap-2 font-bold text-amber-200">
@@ -277,7 +287,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
                 {BOAT_FACTS.items.map((it) => (
                   <li key={it.de} className="flex gap-2.5">
                     <Sailboat className="mt-0.5 size-4 shrink-0 text-si-cyan" />
-                    <span>{bi(it, lang)}</span>
+                    <span>{tourMaxGuests(tour) !== MAX_GUESTS ? bi(it, lang).replace(String(MAX_GUESTS), String(tourMaxGuests(tour))) : bi(it, lang)}</span>
                   </li>
                 ))}
               </ul>
@@ -378,9 +388,73 @@ function TimelineItem({ icon, title, text, last }: { icon: React.ReactNode; titl
 
 /* ───────── Overview /tours ───────── */
 const HUB_INTRO: L = {
-  de: "Alle unsere Touren sind privat: Sie fahren mit Ihrer eigenen Gruppe auf einem weißen Power-Katamaran mit Kapitän, für bis zu 12 Gäste und zu einem Preis pro Boot statt pro Person.",
-  en: "Every trip we run is private: just your group on a white power catamaran with captain, for up to 12 guests and at one price per boat instead of per person. Full-day tours leave Ao Nang or Krabi Town at 9 am and are back at 5 pm – add the sunset extension and you return at 7 pm with the sunset on the water. Choose the classic 4 Islands Tour, the emerald lagoon of Hong Island, Phi Phi with Maya Bay and Pileh Lagoon, the reefs of Koh Rok and Koh Ha, a combo day that joins two destinations, or a three-hour sunset trip. With two hulls the catamaran sits calmly in the water, and the large hardtop roof keeps you in the shade between stops. Drinking water, soft drinks, fresh fruit, snorkel gear and life jackets are always included.",
+  de: "Alle Touren sind privat: nur Ihre Gruppe auf einem weißen Power-Katamaran mit Kapitän. Ein Preis pro Boot, nicht pro Person.",
+  en: "Every trip is private: just your group on a white power catamaran with captain. One price per boat, not per person.",
 };
+
+/** Overview facts as scannable cards (icon, label, one short line). Order matters for the 2- and 3-column grids. */
+const HUB_FACTS: { icon: ReactNode; label: L; text: L; chips?: L[]; wide?: boolean }[] = [
+  {
+    icon: <Clock className="size-5" />,
+    label: { de: "Abfahrt", en: "Departure" },
+    text: { de: "Ao Nang oder Krabi Town, 9–17 Uhr", en: "Ao Nang or Krabi Town, 9 am–5 pm" },
+  },
+  {
+    icon: <Sunset className="size-5" />,
+    label: SUNSET_EXTENSION.label,
+    text: { de: `Zurück um 19 Uhr · +${formatTHB(SUNSET_EXTENSION.price)}`, en: `Back at 7 pm · +${formatTHB(SUNSET_EXTENSION.price)}` },
+  },
+  {
+    icon: <Users className="size-5" />,
+    label: { de: "Gäste", en: "Guests" },
+    text: { de: `Bis ${MAX_GUESTS} Gäste, Angeltouren ${tourMaxGuests(TOURS.find((t) => t.fishing))}`, en: `Up to ${MAX_GUESTS} guests, fishing trips ${tourMaxGuests(TOURS.find((t) => t.fishing))}` },
+  },
+  {
+    icon: <Fish className="size-5" />,
+    label: { de: "Angeltouren", en: "Fishing trips" },
+    text: { de: "Ausrüstung für 8 Gäste an Bord", en: "Gear for 8 guests on board" },
+  },
+  {
+    icon: <Check className="size-5" />,
+    label: { de: "Inklusive", en: "Included" },
+    text: { de: "Auf den Inseltouren an Bord:", en: "On the island trips:" },
+    chips: [
+      { de: "Wasser", en: "Water" },
+      { de: "Softdrinks", en: "Soft drinks" },
+      { de: "Frisches Obst", en: "Fresh fruit" },
+      { de: "Schnorchelausrüstung", en: "Snorkel gear" },
+      { de: "Schwimmwesten", en: "Life jackets" },
+    ],
+    wide: true,
+  },
+];
+
+function HubFacts({ lang }: { lang: GuideLang }) {
+  return (
+    <ul className="mt-8 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
+      {HUB_FACTS.map((f) => (
+        <li key={f.label.en} className={cn("si-glass flex items-start gap-4 rounded-3xl p-4 sm:p-5", f.wide && "sm:col-span-2")}>
+          <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-si-cyan/15 text-cyan-300 ring-1 ring-si-cyan/25" aria-hidden>
+            {f.icon}
+          </span>
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-cyan-300">{bi(f.label, lang)}</p>
+            <p className="mt-1 text-base font-semibold leading-snug text-white">{bi(f.text, lang)}</p>
+            {f.chips ? (
+              <ul className="mt-3 flex list-none flex-wrap gap-2 p-0">
+                {f.chips.map((c) => (
+                  <li key={c.en} className="rounded-full border border-white/12 bg-white/5 px-3 py-1 text-sm font-medium text-slate-200">
+                    {bi(c, lang)}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export function ToursHubPage() {
   return (
@@ -402,14 +476,15 @@ function HubView() {
         <h1 className="max-w-4xl text-[2rem] font-extrabold leading-[1.08] tracking-tight sm:text-5xl">
           {lang === "de" ? `Private Katamaran-Touren in Krabi: alle ${TOURS.length} Touren ab Ao Nang & Krabi\u00A0Town` : `Private Boat Tours in Krabi: ${TOURS.length} Catamaran Trips from Ao Nang & Krabi\u00A0Town`}
         </h1>
-        <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-200">{bi(HUB_INTRO, lang)}</p>
-        <p className="mt-4 text-sm font-semibold text-slate-300">
-          {lang === "de" ? "Ab " : "From "}
-          <span className="si-text-gradient text-lg font-extrabold">{formatTHB(min)}</span>{" "}
-          {lang === "de" ? `pro Boot · bis ${MAX_GUESTS} Gäste` : `per boat · up to ${MAX_GUESTS} guests`}
+        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-200 [text-wrap:balance]">{bi(HUB_INTRO, lang)}</p>
+        <p className="mt-5 inline-flex flex-wrap items-baseline gap-x-2 rounded-2xl border border-si-gold/30 bg-si-gold/10 px-4 py-2.5 text-sm font-semibold text-slate-200">
+          <span>{lang === "de" ? "Ab" : "From"}</span>
+          <span className="si-text-gradient text-2xl font-extrabold">{formatTHB(min)}</span>
+          <span>{lang === "de" ? "pro Boot" : "per boat"}</span>
         </p>
-        <p className="mt-1 text-xs text-slate-400">{parkFeeText(lang)}</p>
-        <nav aria-label={lang === "de" ? "Tourarten" : "Tour types"} className="mt-6 flex flex-wrap gap-2">
+        <HubFacts lang={lang} />
+        <p className="mt-4 text-xs text-slate-400">{parkFeeText(lang)}</p>
+        <nav aria-label={lang === "de" ? "Tourarten" : "Tour types"} className="mt-8 flex flex-wrap gap-2">
           {groups.map((g) => (
             <a key={g.id} href={`#${g.anchor}`} className="si-glass inline-flex min-h-11 items-center rounded-full px-4 text-sm font-bold text-cyan-200 hover:text-white">
               {bi(g.title, lang)} ({g.tours.length})

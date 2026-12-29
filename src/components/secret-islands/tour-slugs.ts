@@ -20,6 +20,10 @@ export const TOUR_SLUGS: Record<string, string> = {
   "phi-phi-hong": "phi-phi-hong-island-combo",
   "james-bond-hong": "james-bond-island-hong-island-tour",
   "koh-rok-koh-ha": "koh-rok-koh-ha-tour",
+  "fishing-4-islands": "fishing-trip-4-islands-zone-krabi",
+  "fishing-phi-phi": "fishing-trip-phi-phi-zone-krabi",
+  "fishing-offshore-60-85": "offshore-fishing-krabi-60-85m",
+  "fishing-offshore-100-180": "offshore-fishing-krabi-100-180m",
 };
 
 /**
@@ -73,6 +77,7 @@ export const TOUR_GROUPS: { id: TourCategory; anchor: string; title: L }[] = [
   { id: "single", anchor: "tagestouren", title: { de: "Tagestouren", en: "Day trips" } },
   { id: "combo", anchor: "kombi-touren", title: { de: "Kombi-Touren", en: "Combo trips" } },
   { id: "sunset", anchor: "sunset-tour", title: { de: "Sunset-Tour", en: "Sunset trip" } },
+  { id: "fishing", anchor: "angeltouren", title: { de: "Angeltouren", en: "Fishing trips" } },
 ];
 
 /** Label of the link on the landing-page tour cards. Plain {de,en} object here (not inline in a .tsx) – zh/ko/ja fall back to English. */

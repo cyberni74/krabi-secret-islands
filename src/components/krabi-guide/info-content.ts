@@ -96,12 +96,12 @@ export const INFO_SECTIONS: InfoSection[] = [
     body: {
       de: [
         "Unsere Preise gelten pro Boot für bis zu 12 Gäste, nicht pro Person. Das bedeutet: Je mehr Gäste mitfahren, desto günstiger wird die Tour pro Kopf. Im Tourpreis enthalten sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks und frisches Obst sowie Schnorchelausrüstung und Schwimmwesten. Die genaue Liste steht auf der Seite jeder Tour.",
-        "Die Preise sind Endpreise pro Boot: 4 Islands 16.800 THB, Hong Island 20.400 THB, Phi Phi 22.800 THB, die Kombi-Touren zwischen 24.000 und 33.600 THB, Koh Rok + Koh Ha 46.800 THB. Die kürzeste Tour, die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr, kostet 8.400 THB. Einzige Option: Jede Ganztagestour lässt sich für 4.800 THB bis 19:00 Uhr verlängern, damit Sie den Sonnenuntergang auf dem Wasser erleben. Ein Mittagessen ist nicht Teil der Leistungsliste; bringen Sie gern eigene Snacks mit oder fragen Sie uns bei der Anfrage nach Möglichkeiten.",
+        "Die Preise sind Endpreise pro Boot: 4 Islands 18.400 THB, Hong Island 21.850 THB, Phi Phi 24.150 THB, die Kombi-Touren zwischen 25.300 und 34.500 THB, Koh Rok + Koh Ha 47.150 THB. Die kürzeste Tour, die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr, kostet 8.050 THB. Einzige Option: Jede Ganztagestour lässt sich für 4.600 THB bis 19:00 Uhr verlängern, damit Sie den Sonnenuntergang auf dem Wasser erleben. Ein Mittagessen ist nicht Teil der Leistungsliste; bringen Sie gern eigene Snacks mit oder fragen Sie uns bei der Anfrage nach Möglichkeiten.",
         "Nationalpark-Eintritt: Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr. Diese ist nicht im Tourpreis enthalten und wird vor Ort direkt am Eingang bei den Rangern bezahlt. Bitte halten Sie dafür Bargeld in Baht bereit.",
       ],
       en: [
         "Our prices apply per boat for up to 12 guests, not per person. The more guests join, the cheaper the tour becomes per head. According to the inclusions, the tour price covers the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks and fresh fruit, plus snorkel gear and life jackets. The exact list is on the page of each tour.",
-        "Prices are final prices per boat: 4 Islands 16,800 THB, Hong Island 20,400 THB, Phi Phi 22,800 THB, the combo trips between 24,000 and 33,600 THB, Koh Rok + Koh Ha 46,800 THB. The shortest trip, the 4 Islands Sunset Tour from 5 pm to 8 pm, costs 8,400 THB. The only option: any full-day trip can be extended to 7 pm for 4,800 THB so you see the sunset on the water. Lunch is not part of the inclusions; feel free to bring your own snacks or ask us about options when you inquire.",
+        "Prices are final prices per boat: 4 Islands 18,400 THB, Hong Island 21,850 THB, Phi Phi 24,150 THB, the combo trips between 25,300 and 34,500 THB, Koh Rok + Koh Ha 47,150 THB. The shortest trip, the 4 Islands Sunset Tour from 5 pm to 8 pm, costs 8,050 THB. The only option: any full-day trip can be extended to 7 pm for 4,600 THB so you see the sunset on the water. Lunch is not part of the inclusions; feel free to bring your own snacks or ask us about options when you inquire.",
         "National park entrance: some islands and national parks charge an entrance fee. This is not included in the tour price and is paid on site directly to the rangers at the entrance. Please have cash in baht ready.",
       ],
     },
@@ -109,13 +109,13 @@ export const INFO_SECTIONS: InfoSection[] = [
       de: [
         "Enthalten: privater Power-Katamaran mit Kapitän, Trinkwasser, Softdrinks & frisches Obst, Zeit zum Schnorcheln, Schwimmen & Entspannen",
         "Ebenfalls enthalten: Schnorchelausrüstung & Schwimmwesten",
-        "Optional: Sunset-Verlängerung bis 19:00 Uhr für 4.800 THB pro Boot (Ganztagestouren)",
+        "Optional: Sunset-Verlängerung bis 19:00 Uhr für 4.600 THB pro Boot (Ganztagestouren)",
         "Nicht im Tourpreis: Eintrittsgebühr einzelner Inseln bzw. Nationalparks, vor Ort bei den Rangern",
       ],
       en: [
         "Included: private power catamaran with captain, drinking water, soft drinks & fresh fruit, time to snorkel, swim & relax",
         "Also included: snorkel gear & life jackets",
-        "Optional: sunset extension until 7 pm for 4,800 THB per boat (full-day trips)",
+        "Optional: sunset extension until 7 pm for 4,600 THB per boat (full-day trips)",
         "Not in the tour price: entrance fee of some islands or national parks, paid on site to the rangers",
       ],
     },
@@ -127,8 +127,8 @@ export const INFO_SECTIONS: InfoSection[] = [
       {
         q: { de: "Was ist im Preis einer privaten Bootstour in Krabi enthalten?", en: "What is included in the price of a private boat tour in Krabi?" },
         a: {
-          de: "Laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst, Schnorchelausrüstung und Schwimmwesten. Optional ist bei Ganztagestouren eine Sunset-Verlängerung bis 19:00 Uhr für 4.800 THB pro Boot.",
-          en: "According to the inclusions: the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets. Optionally, full-day trips can be extended to 7 pm for 4,800 THB per boat.",
+          de: "Laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst, Schnorchelausrüstung und Schwimmwesten. Optional ist bei Ganztagestouren eine Sunset-Verlängerung bis 19:00 Uhr für 4.600 THB pro Boot.",
+          en: "According to the inclusions: the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets. Optionally, full-day trips can be extended to 7 pm for 4,600 THB per boat.",
         },
       },
       {
@@ -226,11 +226,11 @@ export const INFO_SECTIONS: InfoSection[] = [
     body: {
       de: [
         "Die beliebteste Tagesroute ist unsere 4 Islands Tour mit dem privaten Katamaran: Wir legen um 09:00 Uhr in Ao Nang oder Krabi Town ab und fahren bis 17:00 Uhr über die vier berühmten Stopps Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang. Je nach Seegang und Gezeiten passt der Kapitän die Reihenfolge an, damit Sie die Sandbank bei Niedrigwasser erreichen.",
-        "Wer den Sonnenuntergang auf dem Wasser erleben möchte, hat zwei Möglichkeiten: die Ganztagestour mit Sunset-Verlängerung bis 19:00 Uhr (4.800 THB pro Boot zusätzlich) oder die kurze 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für 8.400 THB pro Boot. Zu welcher Uhrzeit die Sonne in welchem Monat untergeht, steht in unserer berechneten Übersicht im Guide.",
+        "Wer den Sonnenuntergang auf dem Wasser erleben möchte, hat zwei Möglichkeiten: die Ganztagestour mit Sunset-Verlängerung bis 19:00 Uhr (4.600 THB pro Boot zusätzlich) oder die kurze 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für 8.050 THB pro Boot. Zu welcher Uhrzeit die Sonne in welchem Monat untergeht, steht in unserer berechneten Übersicht im Guide.",
       ],
       en: [
         "The most popular one-day route is our 4 Islands tour by private catamaran: we leave Ao Nang or Krabi Town at 9 am and spend until 5 pm on the four famous stops Koh Poda, Chicken Island, the Tup sandbar and Phra Nang. Depending on sea and tides the captain adjusts the order so you reach the sandbar at low water.",
-        "If you want to see the sunset on the water, there are two options: the full-day trip with the sunset extension until 7 pm (an extra 4,800 THB per boat) or the short 4 Islands Sunset Tour from 5 pm to 8 pm for 8,400 THB per boat. At what time the sun sets in which month is in our calculated overview in the guide.",
+        "If you want to see the sunset on the water, there are two options: the full-day trip with the sunset extension until 7 pm (an extra 4,600 THB per boat) or the short 4 Islands Sunset Tour from 5 pm to 8 pm for 8,050 THB per boat. At what time the sun sets in which month is in our calculated overview in the guide.",
       ],
     },
     list: {
@@ -257,8 +257,8 @@ export const INFO_SECTIONS: InfoSection[] = [
       {
         q: { de: "Wie lange dauert die 4-Islands-Tour?", en: "How long does the 4 Islands tour take?" },
         a: {
-          de: "Die Ganztagestour läuft von 09:00 bis 17:00 Uhr ab Ao Nang oder Krabi Town und kostet 16.800 THB pro Boot für bis zu 12 Gäste. Mit Sunset-Verlängerung sind Sie um 19:00 Uhr zurück. Die 4 Islands Sunset Tour dauert drei Stunden, von 17:00 bis 20:00 Uhr.",
-          en: "The full-day trip runs from 9 am to 5 pm from Ao Nang or Krabi Town and costs 16,800 THB per boat for up to 12 guests. With the sunset extension you are back at 7 pm. The 4 Islands Sunset Tour takes three hours, from 5 pm to 8 pm.",
+          de: "Die Ganztagestour läuft von 09:00 bis 17:00 Uhr ab Ao Nang oder Krabi Town und kostet 18.400 THB pro Boot für bis zu 12 Gäste. Mit Sunset-Verlängerung sind Sie um 19:00 Uhr zurück. Die 4 Islands Sunset Tour dauert drei Stunden, von 17:00 bis 20:00 Uhr.",
+          en: "The full-day trip runs from 9 am to 5 pm from Ao Nang or Krabi Town and costs 18,400 THB per boat for up to 12 guests. With the sunset extension you are back at 7 pm. The 4 Islands Sunset Tour takes three hours, from 5 pm to 8 pm.",
         },
       },
       {

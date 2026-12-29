@@ -5,7 +5,7 @@
  * Model: one private catamaran, price per boat (final price), max MAX_GUESTS guests. The slot is fixed by the tour
  * (full day 09:00–17:00 or sunset 17:00–20:00); full-day trips can be extended to 19:00 (SUNSET_EXTENSION).
  */
-import { BRAND, LANGS, MAX_GUESTS, SLOTS, SUNSET_EXTENSION, type L, type Lang, type SlotId, type Tour } from "./content";
+import { BRAND, FISH_MODES, LANGS, MAX_GUESTS, SLOTS, SUNSET_EXTENSION, tourMaxGuests, type FishMode, type L, type Lang, type SlotId, type Tour } from "./content";
 import { slotStatus, tourById } from "./booking-data";
 import { ENTRANCE_FEE_NOTE, tourClosedOn } from "./park-fees";
 import { formatTHB } from "./store";
@@ -23,12 +23,30 @@ export type Draft = {
   kids: number;
   /** Full-day trip extended to 19:00 (only for tours with `sunsetExtension`). */
   sunsetExtension: boolean;
+  /** Fishing tours with snorkelling: the guest picks "fishing + snorkelling" or "fishing only" (fixed on the other fishing tours). */
+  fishMode: FishMode | null;
   name: string;
   phone: string;
   hotel: string;
+  /** Short single-line remark (optional). */
   wishes: string;
   occasion: string | null;
+  /** "How did you hear about us?" – required, one click. */
+  source: string | null;
 };
+
+/** "Wie haben Sie von uns erfahren?" – options (one click each). */
+export const SOURCES: { id: string; label: L }[] = [
+  { id: "google", label: { de: "Google", en: "Google" } },
+  { id: "instagram", label: { de: "Instagram", en: "Instagram" } },
+  { id: "facebook", label: { de: "Facebook", en: "Facebook" } },
+  { id: "tripadvisor", label: { de: "TripAdvisor", en: "TripAdvisor" } },
+  { id: "hotel", label: { de: "Hotel/Rezeption", en: "Hotel/reception" } },
+  { id: "recommendation", label: { de: "Empfehlung", en: "Recommendation" } },
+  { id: "other", label: { de: "Sonstiges", en: "Other" } },
+];
+export const SOURCE_IDS = SOURCES.map((s) => s.id) as [string, ...string[]];
+export const WISHES_MAX = 140;
 
 export const OCCASIONS: { id: string; emoji: string; label: L }[] = [
   { id: "couple", emoji: "💑", label: { de: "Paar", en: "Couple" } },
@@ -49,6 +67,12 @@ export const STEP_LABELS: L[] = [
 export const STEP_COUNT = STEP_LABELS.length;
 export const LAST_STEP = STEP_COUNT - 1;
 
+/** Fishing tours: "fishing + snorkelling" is preselected where offered, the offshore tours are fishing only. */
+export function defaultFishMode(tour?: Tour): FishMode | null {
+  const m = tour?.fishing?.modes;
+  return m ? m[0] : null;
+}
+
 /** `custom` is ignored (the tour builder no longer exists); kept so older call sites keep working. */
 export function initialDraft(tourId: string | null, custom = false): Draft {
   void custom;
@@ -60,11 +84,13 @@ export function initialDraft(tourId: string | null, custom = false): Draft {
     guests: 2,
     kids: 0,
     sunsetExtension: false,
+    fishMode: defaultFishMode(tour),
     name: "",
     phone: "",
     hotel: "",
     wishes: "",
     occasion: null,
+    source: null,
   };
 }
 
@@ -78,7 +104,15 @@ export function currentSlots(d: Draft): SlotId[] {
 
 /** Patch for choosing a tour: its only slot, and the extension only where the tour offers it. */
 export function selectTour(d: Draft, tour: Tour): Partial<Draft> {
-  return { tourId: tour.id, slot: tour.slots[0] ?? null, sunsetExtension: tour.sunsetExtension ? d.sunsetExtension : false };
+  const max = tourMaxGuests(tour);
+  return {
+    tourId: tour.id,
+    slot: tour.slots[0] ?? null,
+    sunsetExtension: tour.sunsetExtension ? d.sunsetExtension : false,
+    fishMode: defaultFishMode(tour),
+    guests: Math.min(d.guests, max),
+    kids: Math.min(d.kids, Math.min(d.guests, max)),
+  };
 }
 
 export function hasExtension(d: Draft) {
@@ -92,12 +126,19 @@ export function basePrice(d: Draft) {
 export function priceBreakdown(d: Draft) {
   const base = basePrice(d);
   const extension = hasExtension(d) ? SUNSET_EXTENSION.price : 0;
-  return { base, extension, total: base + extension };
+  return { base, extension, total: base + extension, ...netBreakdown(d) };
+}
+
+/** Fixed net table (content.ts): tour net + sunset extension net. Operator use only – never printed in clear in the guest message. */
+export function netBreakdown(d: Draft) {
+  const netBase = currentTour(d)?.net ?? 0;
+  const netExtension = hasExtension(d) ? SUNSET_EXTENSION.net : 0;
+  return { netBase, netExtension, netTotal: netBase + netExtension };
 }
 
 export const PHONE_RE = /^\+?[\d\s()/-]{7,}$/;
 
-export type ContactErrors = { name?: L; phone?: L };
+export type ContactErrors = { name?: L; phone?: L; source?: L };
 
 export function contactErrors(d: Draft): ContactErrors {
   const e: ContactErrors = {};
@@ -105,6 +146,8 @@ export function contactErrors(d: Draft): ContactErrors {
   // Booking runs via WhatsApp only: the guest's number arrives with the message, so phone is optional.
   const phone = d.phone.trim();
   if (phone && !PHONE_RE.test(phone)) e.phone = { de: "Bitte Nummer mit Ländervorwahl angeben, z. B. +49 …", en: "Please include the country code, e.g. +44 …" };
+  if (!d.source || !SOURCES.some((s) => s.id === d.source))
+    e.source = { de: "Bitte wählen Sie, wie Sie von uns erfahren haben.", en: "Please tell us how you heard about us." };
   return e;
 }
 
@@ -121,7 +164,7 @@ export function stepBlocker(d: Draft, i: number, todayISO: string): L | null {
       return { de: "Bitte wählen Sie ein Datum.", en: "Please choose a date." };
   }
   if (i === 2) {
-    if (d.guests < 1 || d.guests > MAX_GUESTS || d.kids > d.guests)
+    if (d.guests < 1 || d.guests > tourMaxGuests(currentTour(d)) || d.kids > d.guests)
       return { de: "Bitte Anzahl der Gäste prüfen.", en: "Please check the number of guests." };
   }
   if (i === LAST_STEP) {
@@ -171,6 +214,8 @@ export function buildMessage(d: Draft, lang: Lang, tOp: (l: L) => string) {
   if (tour) {
     lines.push(`*${tOp({ de: "Tour", en: "Tour" })}:* ${tOp(tour.title)}`);
     lines.push(`${tOp({ de: "Preis Boot", en: "Boat price" })}: ${formatTHB(price.base)}`);
+    const mode = tour.fishing ? FISH_MODES.find((m) => m.id === d.fishMode) : undefined;
+    if (mode) lines.push(`*${tOp({ de: "Variante", en: "Option" })}:* ${tOp(mode.label)}`);
   }
   if (win) lines.push(`*${tOp({ de: "Zeit", en: "Time" })}:* ${win}`);
   if (d.date) {
@@ -206,12 +251,16 @@ export function buildMessage(d: Draft, lang: Lang, tOp: (l: L) => string) {
   if (d.hotel.trim()) lines.push(`${tOp({ de: "Hotel", en: "Hotel" })}: ${d.hotel.trim()}`);
   const occ = OCCASIONS.find((o) => o.id === d.occasion);
   if (occ) lines.push(`${tOp({ de: "Anlass", en: "Occasion" })}: ${tOp(occ.label)}`);
-  // Comment of the guest (optional); the guest can still edit the whole text in WhatsApp before sending.
-  if (d.wishes.trim()) lines.push(`*${tOp({ de: "Kommentar", en: "Comment" })}:* ${d.wishes.trim()}`);
+  const src = SOURCES.find((s) => s.id === d.source);
+  if (src) lines.push(`${tOp({ de: "Wie erfahren", en: "Heard about us via" })}: ${tOp(src.label)}`);
+  // Short remark of the guest (optional); the guest can still edit the whole text in WhatsApp before sending.
+  if (d.wishes.trim()) lines.push(`*${tOp({ de: "Bemerkung", en: "Remark" })}:* ${d.wishes.trim()}`);
   if (lang === "zh" || lang === "ko" || lang === "ja") {
     const label = LANGS.find((l) => l.id === lang)?.label ?? lang;
     lines.push(`${tOp({ de: "Sprache des Gastes", en: "Guest language" })}: ${label}`);
   }
+  // Last line = key for the operator: total net and total gross as plain whole numbers (no words, no currency).
+  lines.push(`N: ${price.netTotal} B: ${price.total}`);
   return lines.join("\n");
 }
 

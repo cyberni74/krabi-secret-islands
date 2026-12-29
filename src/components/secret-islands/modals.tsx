@@ -2,7 +2,7 @@ import { AnimatePresence, motion, useMotionValue, useSpring } from "framer-motio
 import { ArrowRight, Check, ChevronLeft, ChevronRight, Clock, MapPin, Sparkles, Sun, Sunset, Users, X } from "lucide-react";
 import { useCallback, useEffect, useState, type UIEvent } from "react";
 import { cn } from "@/lib/utils";
-import { ARTICLES, MAX_GUESTS, SLOTS, SUNSET_EXTENSION, TOURS, UI, altFor, type Article, type Tour } from "./content";
+import { ARTICLES, FISHING_GEAR_NOTE, SLOTS, tourMaxGuests, SUNSET_EXTENSION, TOURS, UI, altFor, type Article, type Tour } from "./content";
 import { btn } from "./fx";
 import { formatTHB, useSI, useTx } from "./store";
 import { Sheet, SmartImage, useLockBody } from "./ui";
@@ -70,7 +70,7 @@ function TourDetails({ tour }: { tour: Tour }) {
               <b className="text-white">{formatTHB(tour.price)}</b> {t(UI.perBoat)}
             </span>
             <span className="si-glass flex items-center gap-1.5 rounded-xl px-3 py-2 text-slate-200">
-              <Users className="size-4 text-cyan-300" /> {t({ de: `bis ${MAX_GUESTS} Gäste`, en: `up to ${MAX_GUESTS} guests` })}
+              <Users className="size-4 text-cyan-300" /> {t({ de: `bis ${tourMaxGuests(tour)} Gäste`, en: `up to ${tourMaxGuests(tour)} guests` })}
             </span>
           </div>
 
@@ -149,6 +149,12 @@ function TourDetails({ tour }: { tour: Tour }) {
                 })}
               </div>
             </div>
+          ) : null}
+
+          {tour.fishing ? (
+            <p className="rounded-2xl border border-cyan-300/25 bg-cyan-400/10 p-4 text-sm leading-relaxed text-slate-200">
+              <b className="text-cyan-200">{t(tour.fishing.depth)}.</b> {t(FISHING_GEAR_NOTE)}
+            </p>
           ) : null}
 
           {tour.sunsetExtension ? (

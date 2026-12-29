@@ -8,12 +8,13 @@
  * landing page, the schema.org Offer and the FAQ together.
  * No fact may be added here that is not in TOURS, the Insider Guide or the fixed boat facts (BOAT_FACTS).
  */
-import { MAX_GUESTS, SLOTS, SUNSET_EXTENSION, TOURS, type L, type Tour, type TourCategory } from "./content";
+import { FISHING_GEAR_NOTE, MAX_GUESTS, SLOTS, tourMaxGuests, SUNSET_EXTENSION, TOURS, type L, type Tour, type TourCategory } from "./content";
 import { TOUR_PAGES_A } from "./tour-pages-a";
 import { TOUR_PAGES_B } from "./tour-pages-b";
+import { TOUR_PAGES_C } from "./tour-pages-c";
 import { TOUR_GROUPS, TOUR_SLUGS, TOURS_PATH, legacyTourLocation, tourIdForSlug } from "./tour-slugs";
 
-export { MAX_GUESTS, SUNSET_EXTENSION, TOUR_GROUPS, TOUR_SLUGS, TOURS_PATH, legacyTourLocation, tourIdForSlug };
+export { FISHING_GEAR_NOTE, MAX_GUESTS, SUNSET_EXTENSION, tourMaxGuests, TOUR_GROUPS, TOUR_SLUGS, TOURS_PATH, legacyTourLocation, tourIdForSlug };
 export type TourLang = "de" | "en";
 
 export type TourPageContent = {
@@ -34,7 +35,7 @@ export type TourPageContent = {
   figure?: { src: string; alt: L; caption?: L; width: number; height: number };
 };
 
-export const TOUR_PAGES: Record<string, TourPageContent> = { ...TOUR_PAGES_A, ...TOUR_PAGES_B };
+export const TOUR_PAGES: Record<string, TourPageContent> = { ...TOUR_PAGES_A, ...TOUR_PAGES_B, ...TOUR_PAGES_C };
 
 export function getTourPage(slug: string): { tour: Tour; page: TourPageContent; slug: string } | undefined {
   const id = tourIdForSlug(slug);
@@ -92,7 +93,7 @@ export function formatHours(hours: number, lang: TourLang): string {
   return lang === "de" ? `${n} Std.` : `${n} hrs`;
 }
 
-/** Plain-text price for running text: "16.800 THB" (de) / "THB 16,800" (en). */
+/** Plain-text price for running text: "18.400 THB" (de) / "THB 18,400" (en). */
 export function priceText(price: number, lang: TourLang): string {
   const grouped = String(price).replace(/\B(?=(\d{3})+(?!\d))/g, lang === "de" ? "." : ",");
   return lang === "de" ? `${grouped} THB` : `THB ${grouped}`;
@@ -117,12 +118,13 @@ export function parkFeeText(lang: TourLang): string {
 export function tourFaq(tour: Tour, page: TourPageContent, lang: TourLang): { q: string; a: string }[] {
   const items = page.faq.map((f) => ({ q: f.q[lang], a: f.a[lang] }));
   const included = tour.includes.map((i) => i[lang]).join("; ");
+  const fish = tour.fishing ? ` ${FISHING_GEAR_NOTE[lang]}` : "";
   const ext = tour.sunsetExtension ? ` ${sunsetExtensionText(lang)}` : "";
   const q = lang === "de" ? "Was kostet die Tour und was ist enthalten?" : "How much does the tour cost and what is included?";
   const a =
     lang === "de"
-      ? `Die Tour kostet ${priceText(tour.price, lang)} pro Boot für bis zu ${MAX_GUESTS} Gäste, nicht pro Person (${tour.duration.de}). Enthalten sind: ${included}. ${parkFeeText(lang)}${ext}`
-      : `The tour costs ${priceText(tour.price, lang)} per boat for up to ${MAX_GUESTS} guests, not per person (${tour.duration.en}). Included: ${included}. ${parkFeeText(lang)}${ext}`;
+      ? `Die Tour kostet ${priceText(tour.price, lang)} pro Boot für bis zu ${tourMaxGuests(tour)} Gäste, nicht pro Person (${tour.duration.de}). Enthalten sind: ${included}. ${parkFeeText(lang)}${fish}${ext}`
+      : `The tour costs ${priceText(tour.price, lang)} per boat for up to ${tourMaxGuests(tour)} guests, not per person (${tour.duration.en}). Included: ${included}. ${parkFeeText(lang)}${fish}${ext}`;
   const times = tourStarts(tour).map((x) => formatTime(x.time, lang)).join(" / ");
   const startQ = lang === "de" ? "Wo startet die Tour und wann geht es los?" : "Where does the tour start and at what time?";
   const startA =
@@ -137,7 +139,8 @@ const TOURIST_TYPE: Record<TourCategory, L> = {
   single: { de: "Inselhopping-Interessierte", en: "Island-hopping travellers" },
   combo: { de: "Reisende, die zwei Touren an einem Tag verbinden", en: "Travellers combining two trips in one day" },
   sunset: { de: "Paare und Sonnenuntergangs-Fans", en: "Couples and sunset lovers" },
+  fishing: { de: "Angelfreunde", en: "Fishing enthusiasts" },
 };
 export function touristTypes(tour: Tour, lang: TourLang): string[] {
-  return [...tour.categories.map((c) => TOURIST_TYPE[c][lang]), lang === "de" ? `Familien und Gruppen bis ${MAX_GUESTS} Personen` : `Families and groups of up to ${MAX_GUESTS}`];
+  return [...tour.categories.map((c) => TOURIST_TYPE[c][lang]), lang === "de" ? `Familien und Gruppen bis ${tourMaxGuests(tour)} Personen` : `Families and groups of up to ${tourMaxGuests(tour)}`];
 }

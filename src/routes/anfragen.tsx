@@ -13,6 +13,7 @@ import { CostCalculator } from "@/components/admin/cost-calculator";
 import { BookingFinancePanel } from "@/components/admin/booking-finance-panel";
 import { FinanceOverview } from "@/components/admin/finance-overview";
 import { ManualRequestForm } from "@/components/admin/manual-request-form";
+import { captainBlock, rowMoney, sourceLabel } from "@/components/admin/operator-view";
 
 /** Admin inbox for booking requests from the Secret Islands booking wizard (admins only, not indexed). */
 export const Route = createFileRoute("/anfragen")({
@@ -211,6 +212,23 @@ function RequestCard({ row: r }: { row: Row }) {
   const st = STATUS.find((s) => s.id === r.status) ?? STATUS[0];
   const phoneDigits = r.phone?.replace(/\D/g, "") ?? "";
   const created = new Date(r.created_at).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" });
+  const money = rowMoney(r);
+  const [copied, setCopied] = useState(false);
+  const copyCaptain = async () => {
+    const text = captainBlock(r);
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
 
   return (
     <li className="si-glass rounded-3xl p-5">
@@ -222,15 +240,16 @@ function RequestCard({ row: r }: { row: Row }) {
             {r.tour_date ?? "–"} {r.time_window ? `· ${r.time_window}` : r.slot ? `· ${r.slot}` : ""} · {r.guests} Pers.{r.kids ? ` (${r.kids} Kinder)` : ""}
             {r.sunset_extension ? " · 🌅 Sunset-Verlängerung bis 19:00" : ""} ·{" "}
             <b className="text-white">฿{r.total_thb.toLocaleString("de-DE")}</b>
-            {r.net_thb != null ? (
+            {money ? (
               <span className="ml-2 text-xs text-slate-400">
-                Netto ฿{r.net_thb.toLocaleString("de-DE")} · Marge ฿{(r.margin_thb ?? r.total_thb - r.net_thb).toLocaleString("de-DE")}
+                Brutto ฿{money.gross.toLocaleString("de-DE")} · Netto ฿{money.net.toLocaleString("de-DE")} · Provision ฿{money.commission.toLocaleString("de-DE")}
               </span>
             ) : null}
           </p>
           <p className="mt-1 text-xs text-slate-400">
             Eingang {created} · Sprache {r.lang.toUpperCase()} · via {r.channel === "wa" ? "WhatsApp" : "E-Mail"}
             {r.occasion ? ` · Anlass: ${r.occasion}` : ""}
+            {sourceLabel(r.source) ? ` · Wie erfahren: ${sourceLabel(r.source)}` : ""}
           </p>
         </div>
         <span className={cn("rounded-full px-3 py-1 text-xs font-bold", st.cls)}>{st.label}</span>
@@ -257,9 +276,14 @@ function RequestCard({ row: r }: { row: Row }) {
       </div>
       {r.wishes ? <p className="mt-3 rounded-2xl bg-white/5 p-3 text-sm text-slate-200">„{r.wishes}“</p> : null}
 
-      <button type="button" onClick={() => setOpen((o) => !o)} className="mt-3 text-sm font-semibold text-cyan-300">
-        {open ? "Details ausblenden" : "Komplette Anfrage anzeigen"}
-      </button>
+      <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+        <button type="button" onClick={() => setOpen((o) => !o)} className="text-sm font-semibold text-cyan-300">
+          {open ? "Details ausblenden" : "Komplette Anfrage anzeigen"}
+        </button>
+        <button type="button" onClick={copyCaptain} className="si-glass inline-flex min-h-9 items-center rounded-full px-3 text-sm font-semibold text-white">
+          {copied ? "Kopiert ✓" : "Für Captain kopieren"}
+        </button>
+      </div>
       {open ? <pre className="mt-2 whitespace-pre-wrap rounded-2xl bg-black/30 p-3 text-xs text-slate-300">{r.message}</pre> : null}
       <BookingFinancePanel row={r} />
 

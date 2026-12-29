@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
-import { MAX_GUESTS } from "@/components/secret-islands/content";
+import { FISH_MODES, MAX_GUESTS } from "@/components/secret-islands/content";
+import { SOURCE_IDS, WISHES_MAX } from "@/components/secret-islands/booking-model";
 
 const str = (max: number) => z.string().max(max);
 
@@ -11,16 +12,19 @@ const str = (max: number) => z.string().max(max);
 const draftSchema = z.object({
   tourId: str(80).nullable(),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable(),
-  slot: z.enum(["morning", "sunset"]).nullable().catch(null),
+  slot: z.enum(["morning", "sunset", "fish", "offshore"]).nullable().catch(null),
   guests: z.number().int().min(1).max(MAX_GUESTS),
   kids: z.number().int().min(0).max(MAX_GUESTS),
   sunsetExtension: z.boolean().default(false),
+  fishMode: z.enum(FISH_MODES.map((m) => m.id) as [string, ...string[]]).nullable().default(null),
   name: z.string().trim().min(2).max(120),
   email: str(200).optional(),
   phone: str(60),
   hotel: str(200),
-  wishes: str(2000),
+  wishes: str(WISHES_MAX),
   occasion: str(40).nullable(),
+  /** "How did you hear about us?" – optional on the server so a still-open old wizard tab can submit. */
+  source: z.enum(SOURCE_IDS).nullable().default(null),
 });
 
 const submissionSchema = z.object({
