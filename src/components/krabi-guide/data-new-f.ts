@@ -225,12 +225,12 @@ export const NEW_ARTICLES_F: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "4 Islands Sunset Tour: 8.400 THB pro Boot, 17:00–20:00, Koh Poda, Chicken Island, Sonnenuntergang vor Phra Nang",
-            "Sunset-Verlängerung einer Ganztagestour: 4.800 THB pro Boot, Rückkehr 19:00 statt 17:00",
+            "4 Islands Sunset Tour: 8.050 THB pro Boot, 17:00–20:00, Koh Poda, Chicken Island, Sonnenuntergang vor Phra Nang",
+            "Sunset-Verlängerung einer Ganztagestour: 4.600 THB pro Boot, Rückkehr 19:00 statt 17:00",
           ],
           en: [
-            "4 Islands Sunset Tour: 8,400 THB per boat, 5 pm–8 pm, Koh Poda, Chicken Island, sunset off Phra Nang",
-            "Sunset extension of a full-day trip: 4,800 THB per boat, back at 7 pm instead of 5 pm",
+            "4 Islands Sunset Tour: 8,050 THB per boat, 5 pm–8 pm, Koh Poda, Chicken Island, sunset off Phra Nang",
+            "Sunset extension of a full-day trip: 4,600 THB per boat, back at 7 pm instead of 5 pm",
           ],
         },
       },
@@ -299,8 +299,8 @@ export const NEW_ARTICLES_F: GuideArticleInput[] = [
           en: "Can I request a private sunset tour in Krabi?",
         },
         a: {
-          de: "Ja. Die 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.400 THB pro Boot) ist eine private Tour für bis zu 12 Gäste; alternativ verlängern Sie eine Ganztagestour für 4.800 THB bis 19:00 Uhr. Die Anfrage ist unverbindlich.",
-          en: "Yes. The 4 Islands Sunset Tour (5 pm–8 pm, 8,400 THB per boat) is a private tour for up to 12 guests; alternatively, extend a full-day trip until 7 pm for 4,800 THB. The enquiry is non-binding.",
+          de: "Ja. Die 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.050 THB pro Boot) ist eine private Tour für bis zu 12 Gäste; alternativ verlängern Sie eine Ganztagestour für 4.600 THB bis 19:00 Uhr. Die Anfrage ist unverbindlich.",
+          en: "Yes. The 4 Islands Sunset Tour (5 pm–8 pm, 8,050 THB per boat) is a private tour for up to 12 guests; alternatively, extend a full-day trip until 7 pm for 4,600 THB. The enquiry is non-binding.",
         },
       },
     ],

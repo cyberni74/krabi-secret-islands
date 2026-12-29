@@ -79,14 +79,14 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "4 Islands Sunset Tour: 8.400 THB pro Boot, 17:00–20:00; Badestopp bei Koh Poda, vorbei an Chicken Island, Sonnenuntergang vor den Felsen von Phra Nang",
-            "4 Islands Tour mit Sunset-Verlängerung: 16.800 THB plus 4.800 THB pro Boot, 09:00–19:00; Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang und der Sonnenuntergang auf dem Wasser",
-            "Hong Island oder Phi Phi mit Sunset-Verlängerung: Lagunen am Tag, Sonnenuntergang auf der Rückfahrt (20.400 bzw. 22.800 THB plus 4.800 THB pro Boot)",
+            "4 Islands Sunset Tour: 8.050 THB pro Boot, 17:00–20:00; Badestopp bei Koh Poda, vorbei an Chicken Island, Sonnenuntergang vor den Felsen von Phra Nang",
+            "4 Islands Tour mit Sunset-Verlängerung: 18.400 THB plus 4.600 THB pro Boot, 09:00–19:00; Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang und der Sonnenuntergang auf dem Wasser",
+            "Hong Island oder Phi Phi mit Sunset-Verlängerung: Lagunen am Tag, Sonnenuntergang auf der Rückfahrt (21.850 bzw. 24.150 THB plus 4.600 THB pro Boot)",
           ],
           en: [
-            "4 Islands Sunset Tour: 8,400 THB per boat, 5 pm–8 pm; swim stop at Koh Poda, past Chicken Island, sunset in front of the Phra Nang cliffs",
-            "4 Islands Tour with sunset extension: 16,800 THB plus 4,800 THB per boat, 9 am–7 pm; Koh Poda, Chicken Island, the Tup sandbar, Phra Nang and the sunset on the water",
-            "Hong Island or Phi Phi with sunset extension: lagoons by day, sunset on the way back (20,400 or 22,800 THB plus 4,800 THB per boat)",
+            "4 Islands Sunset Tour: 8,050 THB per boat, 5 pm–8 pm; swim stop at Koh Poda, past Chicken Island, sunset in front of the Phra Nang cliffs",
+            "4 Islands Tour with sunset extension: 18,400 THB plus 4,600 THB per boat, 9 am–7 pm; Koh Poda, Chicken Island, the Tup sandbar, Phra Nang and the sunset on the water",
+            "Hong Island or Phi Phi with sunset extension: lagoons by day, sunset on the way back (21,850 or 24,150 THB plus 4,600 THB per boat)",
           ],
         },
       },
@@ -210,8 +210,8 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       {
         q: { de: "Kann ich auf einem privaten Boot in Krabi einen Antrag machen?", en: "Can I propose on a private boat in Krabi?" },
         a: {
-          de: "Ja. Besonders gut passt die 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.400 THB pro Boot) mit dem Sonnenuntergang vor Phra Nang. Teilen Sie uns den Anlass vorab mit; Garantien für Wetter und Sonne gibt es nicht, aber ein Boot ohne fremde Gäste.",
-          en: "Yes. The 4 Islands Sunset Tour (5 pm–8 pm, 8,400 THB per boat) with the sunset off Phra Nang suits it especially well. Tell us the occasion in advance; there are no guarantees for weather and sunshine, but you get a boat without other guests.",
+          de: "Ja. Besonders gut passt die 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.050 THB pro Boot) mit dem Sonnenuntergang vor Phra Nang. Teilen Sie uns den Anlass vorab mit; Garantien für Wetter und Sonne gibt es nicht, aber ein Boot ohne fremde Gäste.",
+          en: "Yes. The 4 Islands Sunset Tour (5 pm–8 pm, 8,050 THB per boat) with the sunset off Phra Nang suits it especially well. Tell us the occasion in advance; there are no guarantees for weather and sunshine, but you get a boat without other guests.",
         },
       },
       {
@@ -270,8 +270,8 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       en: "Krabi Sunset Boat Tour: Private Catamaran Guide",
     },
     metaDescription: {
-      de: "Sonnenuntergang vom Wasser: beste Zeiten, Spots und Ablauf einer privaten Sunset-Tour ab Ao Nang & Krabi Town – 4 Islands Sunset Tour von 17 bis 20 Uhr ab 8.400 THB.",
-      en: "Watch the sunset from the water: best times, spots and schedule of a private sunset tour from Ao Nang & Krabi Town – the 4 Islands Sunset Tour, 5–8 pm, from 8,400 THB.",
+      de: "Sonnenuntergang vom Wasser: beste Zeiten, Spots und Ablauf einer privaten Sunset-Tour ab Ao Nang & Krabi Town – 4 Islands Sunset Tour von 17 bis 20 Uhr ab 8.050 THB.",
+      en: "Watch the sunset from the water: best times, spots and schedule of a private sunset tour from Ao Nang & Krabi Town – the 4 Islands Sunset Tour, 5–8 pm, from 8,050 THB.",
     },
     h1: {
       de: "Sunset-Tour in Krabi: der Sonnenuntergang vom privaten Katamaran",
@@ -353,14 +353,14 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "4 Islands Sunset Tour: 8.400 THB pro Boot, 17:00–20:00; Koh Poda, Chicken Island, Phra Nang Bay",
-            "Sunset-Verlängerung einer Ganztagestour: 4.800 THB pro Boot zusätzlich, Rückkehr 19:00 statt 17:00",
-            "Beispiel: 4 Islands Tour (16.800 THB) mit Verlängerung, 09:00–19:00",
+            "4 Islands Sunset Tour: 8.050 THB pro Boot, 17:00–20:00; Koh Poda, Chicken Island, Phra Nang Bay",
+            "Sunset-Verlängerung einer Ganztagestour: 4.600 THB pro Boot zusätzlich, Rückkehr 19:00 statt 17:00",
+            "Beispiel: 4 Islands Tour (18.400 THB) mit Verlängerung, 09:00–19:00",
           ],
           en: [
-            "4 Islands Sunset Tour: 8,400 THB per boat, 5 pm–8 pm; Koh Poda, Chicken Island, Phra Nang Bay",
-            "Sunset extension of a full-day trip: an extra 4,800 THB per boat, back at 7 pm instead of 5 pm",
-            "Example: 4 Islands Tour (16,800 THB) with the extension, 9 am–7 pm",
+            "4 Islands Sunset Tour: 8,050 THB per boat, 5 pm–8 pm; Koh Poda, Chicken Island, Phra Nang Bay",
+            "Sunset extension of a full-day trip: an extra 4,600 THB per boat, back at 7 pm instead of 5 pm",
+            "Example: 4 Islands Tour (18,400 THB) with the extension, 9 am–7 pm",
           ],
         },
       },
@@ -512,8 +512,8 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
           en: "How much does a private sunset boat tour in Krabi cost?",
         },
         a: {
-          de: "Die 4 Islands Sunset Tour kostet 8.400 THB pro Boot für bis zu 12 Gäste. Die Sunset-Verlängerung einer Ganztagestour bis 19:00 Uhr kostet 4.800 THB pro Boot zusätzlich zum Tourpreis.",
-          en: "The 4 Islands Sunset Tour costs 8,400 THB per boat for up to 12 guests. The sunset extension of a full-day trip until 7 pm costs 4,800 THB per boat on top of the tour price.",
+          de: "Die 4 Islands Sunset Tour kostet 8.050 THB pro Boot für bis zu 12 Gäste. Die Sunset-Verlängerung einer Ganztagestour bis 19:00 Uhr kostet 4.600 THB pro Boot zusätzlich zum Tourpreis.",
+          en: "The 4 Islands Sunset Tour costs 8,050 THB per boat for up to 12 guests. The sunset extension of a full-day trip until 7 pm costs 4,600 THB per boat on top of the tour price.",
         },
       },
       {
@@ -673,12 +673,12 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
           de: [
             "Wer empfindlich ist, kann viel über die Planung gewinnen. In vielen Küstenregionen ist das Meer am Morgen oft ruhiger als am Nachmittag, wenn der Wind auffrischt; auch rund um Krabi ist früh am Morgen meist die angenehmste Zeit. Das ist eine Faustregel, kein Versprechen, denn jeder Tag ist anders.",
             "Eine Route mit kurzen Überfahrten und geschützten Buchten ist leichter zu vertragen als eine lange Fahrt über offenes Wasser. Strecken wie die nahe Küste rund um Railay, Phra Nang und Koh Poda liegen näher am Land als manche Ziele weiter draußen. Sagen Sie uns vorab, dass Seekrankheit ein Thema ist; dann empfehlen wir Ihnen eine Tour mit kürzeren Etappen und der Kapitän legt mehr Badestopps ein.",
-            "Wer unsicher ist, startet mit einer kurzen Tour. Die 4 Islands Sunset Tour dauert drei Stunden (17:00–20:00 Uhr) und kostet 8.400 THB pro Boot für bis zu 12 Gäste; sie bleibt in Küstennähe bei Koh Poda, Chicken Island und Phra Nang. So sehen Sie, wie Sie auf dem Wasser reagieren, bevor Sie einen längeren Tag buchen.",
+            "Wer unsicher ist, startet mit einer kurzen Tour. Die 4 Islands Sunset Tour dauert drei Stunden (17:00–20:00 Uhr) und kostet 8.050 THB pro Boot für bis zu 12 Gäste; sie bleibt in Küstennähe bei Koh Poda, Chicken Island und Phra Nang. So sehen Sie, wie Sie auf dem Wasser reagieren, bevor Sie einen längeren Tag buchen.",
           ],
           en: [
             "If you are sensitive, planning can gain you a lot. In many coastal regions the sea is often calmer in the morning than in the afternoon when the wind freshens; around Krabi, too, early in the morning is usually the most pleasant time. That is a rule of thumb, not a promise, because every day is different.",
             "A route with short crossings and sheltered bays is easier to tolerate than a long ride over open water. Stretches such as the nearby coast around Railay, Phra Nang and Koh Poda are closer to land than some destinations further out. Tell us in advance that seasickness is an issue; then we recommend a tour with shorter legs and the captain adds more swim stops.",
-            "If you are unsure, start with a short trip. The 4 Islands Sunset Tour lasts three hours (5 pm–8 pm) and costs 8,400 THB per boat for up to 12 guests; it stays close to the coast at Koh Poda, Chicken Island and Phra Nang. That way you see how you react on the water before you book a longer day.",
+            "If you are unsure, start with a short trip. The 4 Islands Sunset Tour lasts three hours (5 pm–8 pm) and costs 8,050 THB per boat for up to 12 guests; it stays close to the coast at Koh Poda, Chicken Island and Phra Nang. That way you see how you react on the water before you book a longer day.",
           ],
         },
       },
@@ -712,12 +712,12 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         body: {
           de: [
             "Kinder reagieren sehr unterschiedlich: manche sind vollkommen unempfindlich, andere werden schnell unruhig oder müde. Wichtig sind Pausen, leichtes Essen, Wasser und Ablenkung mit Blick nach draußen statt aufs Tablet. Medikamente für Kinder gehören immer in ärztliche oder apothekerliche Beratung; geben Sie nichts auf eigene Faust.",
-            "Für Familien passt die 4 Islands Tour gut: kurze Fahrten zu Koh Poda, Chicken Island, der Tup-Sandbank und Phra Nang, flache Buchten, 09:00–17:00 Uhr, 16.800 THB pro Boot für bis zu 12 Gäste. Schwimmwesten und Schnorchelausrüstung sind an Bord und im Preis enthalten, und Pausen stimmen Sie mit dem Kapitän ab. Mehr zum Thema Familien im Guide zu Krabi mit Kindern.",
+            "Für Familien passt die 4 Islands Tour gut: kurze Fahrten zu Koh Poda, Chicken Island, der Tup-Sandbank und Phra Nang, flache Buchten, 09:00–17:00 Uhr, 18.400 THB pro Boot für bis zu 12 Gäste. Schwimmwesten und Schnorchelausrüstung sind an Bord und im Preis enthalten, und Pausen stimmen Sie mit dem Kapitän ab. Mehr zum Thema Familien im Guide zu Krabi mit Kindern.",
             "Auch ältere Gäste profitieren von Ruhe und Planung: feste Griffe beim Einsteigen, ein stabiler Sitzplatz, Pausen auf Wunsch. Wer Gleichgewichtsprobleme oder Vorerkrankungen hat, sollte vorab ärztlichen Rat einholen. Sagen Sie uns, worauf wir achten sollen; wir passen Tempo und Ablauf an.",
           ],
           en: [
             "Children react very differently: some are completely unaffected, others quickly become restless or tired. What matters are breaks, light food, water and distraction with a view outside instead of a tablet. Medication for children always belongs in medical or pharmacist advice; do not give anything on your own.",
-            "For families the 4 Islands Tour works well: short rides to Koh Poda, Chicken Island, the Tup sandbar and Phra Nang, shallow bays, 9 am–5 pm, 16,800 THB per boat for up to 12 guests. Life jackets and snorkel gear are on board and included, and you agree breaks with the captain. More about families in our guide to Krabi with kids.",
+            "For families the 4 Islands Tour works well: short rides to Koh Poda, Chicken Island, the Tup sandbar and Phra Nang, shallow bays, 9 am–5 pm, 18,400 THB per boat for up to 12 guests. Life jackets and snorkel gear are on board and included, and you agree breaks with the captain. More about families in our guide to Krabi with kids.",
             "Older guests also benefit from calm and planning: firm handholds when boarding, a stable seat, breaks on request. If you have balance problems or existing conditions, seek medical advice in advance. Tell us what we should pay attention to; we adapt pace and schedule.",
           ],
         },

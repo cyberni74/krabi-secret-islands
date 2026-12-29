@@ -41,8 +41,8 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
       en: "Krabi 9 Islands tour: Hong Island and the 4 Islands in one day – privately",
     },
     intro: {
-      de: "Wer in Ao Nang nach einer 9 Inseln Tour Krabi sucht, meint fast immer dasselbe: Hong Island und die 4 Islands an einem Tag. Unter Namen wie „9 Islands“ oder „Hong + 4 Islands“ kombinieren viele Anbieter die Hong-Gruppe mit der Poda-Gruppe vor Ao Nang. Bei uns heißt diese Tour schlicht Kombi 4 Islands + Hong Island: ein privater Katamaran für bis zu 12 Gäste, 09:00 bis 17:00 Uhr, 24.000 THB pro Boot. Dieser Guide erklärt ehrlich, was an einem Tag realistisch ist, welche Inseln dazugehören und warum Tup-Sandbank und Hong-Lagune unterschiedliche Wasserstände mögen.",
-      en: "If you search for a Krabi 9 Islands tour in Ao Nang, you almost always mean the same thing: Hong Island and the 4 Islands in one day. Under names such as “9 Islands” or “Hong + 4 Islands”, many operators combine the Hong group with the Poda group off Ao Nang. With us this trip is simply called the 4 Islands + Hong Island combo: a private catamaran for up to 12 guests, 9 am to 5 pm, 24,000 THB per boat. This guide explains honestly what is realistic in one day, which islands belong to it and why the Tup sandbar and the Hong lagoon like different water levels.",
+      de: "Wer in Ao Nang nach einer 9 Inseln Tour Krabi sucht, meint fast immer dasselbe: Hong Island und die 4 Islands an einem Tag. Unter Namen wie „9 Islands“ oder „Hong + 4 Islands“ kombinieren viele Anbieter die Hong-Gruppe mit der Poda-Gruppe vor Ao Nang. Bei uns heißt diese Tour schlicht Kombi 4 Islands + Hong Island: ein privater Katamaran für bis zu 12 Gäste, 09:00 bis 17:00 Uhr, 25.300 THB pro Boot. Dieser Guide erklärt ehrlich, was an einem Tag realistisch ist, welche Inseln dazugehören und warum Tup-Sandbank und Hong-Lagune unterschiedliche Wasserstände mögen.",
+      en: "If you search for a Krabi 9 Islands tour in Ao Nang, you almost always mean the same thing: Hong Island and the 4 Islands in one day. Under names such as “9 Islands” or “Hong + 4 Islands”, many operators combine the Hong group with the Poda group off Ao Nang. With us this trip is simply called the 4 Islands + Hong Island combo: a private catamaran for up to 12 guests, 9 am to 5 pm, 25,300 THB per boat. This guide explains honestly what is realistic in one day, which islands belong to it and why the Tup sandbar and the Hong lagoon like different water levels.",
     },
     sections: [
       {
@@ -109,11 +109,11 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Die Kombi startet um 09:00 Uhr in Ao Nang oder Krabi Town und endet um 17:00 Uhr. Sie kostet 24.000 THB pro Boot für bis zu 12 Gäste, nicht pro Person – zu zwölft sind das rechnerisch 2.000 THB pro Kopf. Enthalten sind der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten.",
+            "Die Kombi startet um 09:00 Uhr in Ao Nang oder Krabi Town und endet um 17:00 Uhr. Sie kostet 25.300 THB pro Boot für bis zu 12 Gäste, nicht pro Person – zu zwölft sind das rechnerisch 2.000 THB pro Kopf. Enthalten sind der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten.",
             "Ehrlich gesagt: Sechs Stopps an einem Tag bedeuten kürzere Aufenthalte als bei einer einzelnen Inselgruppe. Wer lieber länger an der Lagune oder auf der Sandbank bleibt, wählt eine der beiden Einzeltouren. Möglich ist die Kombi, weil ein privater Katamaran nicht auf andere Gäste wartet.",
           ],
           en: [
-            "The combo leaves Ao Nang or Krabi Town at 9 am and ends at 5 pm. It costs 24,000 THB per boat for up to 12 guests, not per person – with twelve that works out at 2,000 THB per head. Included are the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets.",
+            "The combo leaves Ao Nang or Krabi Town at 9 am and ends at 5 pm. It costs 25,300 THB per boat for up to 12 guests, not per person – with twelve that works out at 2,000 THB per head. Included are the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets.",
             "To be honest: six stops in one day mean shorter stays than with a single island group. If you would rather stay longer at the lagoon or on the sandbar, choose one of the two single tours. The combo works because a private catamaran waits for no one else.",
           ],
         },
@@ -134,21 +134,21 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
               { de: "4 Islands Tour", en: "4 Islands Tour" },
               { de: "09:00–17:00", en: "9 am–5 pm" },
               { de: "Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang Cave", en: "Koh Poda, Chicken Island, Tup sandbar, Phra Nang Cave" },
-              { de: "16.800 THB", en: "16,800 THB" },
+              { de: "18.400 THB", en: "18,400 THB" },
               { de: "Familien, viel Zeit am Strand und auf der Sandbank", en: "Families, lots of time on the beach and the sandbar" },
             ],
             [
               { de: "Hong Island Tour", en: "Hong Island Tour" },
               { de: "09:00–17:00", en: "9 am–5 pm" },
               { de: "Hong-Lagune, Hong Beach, Koh Lao Lading, Koh Pakbia", en: "Hong Lagoon, Hong Beach, Koh Lao Lading, Koh Pakbia" },
-              { de: "20.400 THB", en: "20,400 THB" },
+              { de: "21.850 THB", en: "21,850 THB" },
               { de: "Lagune und Buchten ohne Zeitdruck", en: "Lagoon and coves without time pressure" },
             ],
             [
               { de: "Kombi 4 Islands + Hong Island", en: "Combo 4 Islands + Hong Island" },
               { de: "09:00–17:00", en: "9 am–5 pm" },
               { de: "Hong-Lagune, Koh Pakbia, Tup-Sandbank, Chicken Island, Koh Poda, Phra Nang Cave", en: "Hong Lagoon, Koh Pakbia, Tup sandbar, Chicken Island, Koh Poda, Phra Nang Cave" },
-              { de: "24.000 THB", en: "24,000 THB" },
+              { de: "25.300 THB", en: "25,300 THB" },
               { de: "Die Highlights beider Gruppen an einem Tag", en: "The highlights of both groups in one day" },
             ],
           ],
@@ -193,14 +193,14 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
             "Nur 4 Islands: für Familien mit kleinen Kindern und alle, die lieber länger an einem Strand bleiben",
             "Nur Hong Island: wenn die Lagune Ihre Priorität ist",
             "Zwei Tage statt einem langen: wenn Sie mehrere Tage in Ao Nang sind und lieber entspannter unterwegs sind",
-            "Sonnenuntergang dazu: jede der drei Touren lässt sich für 4.800 THB pro Boot bis 19:00 Uhr verlängern",
+            "Sonnenuntergang dazu: jede der drei Touren lässt sich für 4.600 THB pro Boot bis 19:00 Uhr verlängern",
           ],
           en: [
             "4 Islands + Hong Island combo: for anyone who wants to see both groups in one day and accepts shorter stops",
             "4 Islands only: for families with small children and anyone who would rather stay longer at one beach",
             "Hong Island only: if the lagoon is your priority",
             "Two days instead of one long one: if you are in Ao Nang for several days and prefer a more relaxed pace",
-            "Add the sunset: each of the three tours can be extended until 7 pm for 4,800 THB per boat",
+            "Add the sunset: each of the three tours can be extended until 7 pm for 4,600 THB per boat",
           ],
         },
       },
@@ -263,8 +263,8 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
           en: "How much does a private Hong Island and 4 Islands tour cost?",
         },
         a: {
-          de: "Bei uns 24.000 THB pro Boot für bis zu 12 Gäste. Mögliche Eintrittsgebühren vor Ort kommen hinzu; die Sunset-Verlängerung bis 19:00 Uhr kostet 4.800 THB pro Boot.",
-          en: "With us 24,000 THB per boat for up to 12 guests. Any entrance fees on site come on top; the sunset extension until 7 pm costs 4,800 THB per boat.",
+          de: "Bei uns 25.300 THB pro Boot für bis zu 12 Gäste. Mögliche Eintrittsgebühren vor Ort kommen hinzu; die Sunset-Verlängerung bis 19:00 Uhr kostet 4.600 THB pro Boot.",
+          en: "With us 25,300 THB per boat for up to 12 guests. Any entrance fees on site come on top; the sunset extension until 7 pm costs 4,600 THB per boat.",
         },
       },
       {
@@ -388,12 +388,12 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
           de: [
             "Unsere private Phi Phi Island Tour mit dem Katamaran verbindet genau diese Ziele. Wir fahren um 09:00 Uhr ab Ao Nang oder Krabi Town los, besuchen Maya Bay, schwimmen in der türkisfarbenen Pileh-Lagune, fahren an der Viking Cave vorbei und machen Pause am weißen Strand von Bamboo Island. Um 17:00 Uhr sind Sie zurück.",
             "Die Reihenfolge passt der Kapitän dem Andrang des Tages an; Maya Bay, wo die Uhrzeit am meisten zählt, kommt oft zuerst. Bamboo Island als Strandstopp passt gut ans Ende, wenn Sie nach Lagune und Felsen einfach im Wasser liegen und essen möchten. Die Tabelle zeigt, was Sie an jedem Stopp tun können.",
-            "Der Preis liegt bei 22.800 THB pro Boot für bis zu 12 Gäste, nicht pro Person. Im Preis enthalten sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Schnorchelausrüstung und Schwimmwesten, Trinkwasser, Softdrinks und frisches Obst. Wer Phi Phi mit einer zweiten Inselgruppe verbinden möchte, wählt die Kombi 4 Islands + Phi Phi (26.400 THB) oder Phi Phi + Hong Island (33.600 THB).",
+            "Der Preis liegt bei 24.150 THB pro Boot für bis zu 12 Gäste, nicht pro Person. Im Preis enthalten sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Schnorchelausrüstung und Schwimmwesten, Trinkwasser, Softdrinks und frisches Obst. Wer Phi Phi mit einer zweiten Inselgruppe verbinden möchte, wählt die Kombi 4 Islands + Phi Phi (27.600 THB) oder Phi Phi + Hong Island (34.500 THB).",
           ],
           en: [
             "Our private Phi Phi Island Tour by catamaran combines exactly these destinations. We leave Ao Nang or Krabi Town at 9 am, visit Maya Bay, swim in turquoise Pileh Lagoon, pass Viking Cave and take a break on Bamboo Island’s white beach. You are back at 5 pm.",
             "The captain adapts the order to the day’s crowds; Maya Bay, where timing matters most, often comes first. Bamboo Island as a beach stop fits well at the end, when after the lagoon and the cliffs you simply want to lie in the water and eat. The table shows what you can do at each stop.",
-            "The price is 22,800 THB per boat for up to 12 guests, not per person. According to the inclusion list it covers the private power catamaran with captain, time to snorkel, swim and relax, snorkel gear and life jackets, drinking water, soft drinks and fresh fruit. If you want to combine Phi Phi with a second island group, choose the 4 Islands + Phi Phi combo (26,400 THB) or Phi Phi + Hong Island (33,600 THB).",
+            "The price is 24,150 THB per boat for up to 12 guests, not per person. According to the inclusion list it covers the private power catamaran with captain, time to snorkel, swim and relax, snorkel gear and life jackets, drinking water, soft drinks and fresh fruit. If you want to combine Phi Phi with a second island group, choose the 4 Islands + Phi Phi combo (27,600 THB) or Phi Phi + Hong Island (34,500 THB).",
           ],
         },
         table: {
@@ -548,8 +548,8 @@ export const NEW_ARTICLES_G: GuideArticleInput[] = [
           en: "What does a private Phi Phi, Maya Bay and Bamboo Island tour cost?",
         },
         a: {
-          de: "Unsere Phi Phi Island Tour kostet 22.800 THB pro Boot für bis zu 12 Gäste, nicht pro Person, und läuft von 09:00 bis 17:00 Uhr. Eine mögliche Eintrittsgebühr wird vor Ort bei den Rangern bezahlt und ist nicht im Tourpreis enthalten.",
-          en: "Our Phi Phi Island Tour costs 22,800 THB per boat for up to 12 guests, not per person, and runs from 9 am to 5 pm. Any entrance fee is paid on site to the rangers and is not included in the tour price.",
+          de: "Unsere Phi Phi Island Tour kostet 24.150 THB pro Boot für bis zu 12 Gäste, nicht pro Person, und läuft von 09:00 bis 17:00 Uhr. Eine mögliche Eintrittsgebühr wird vor Ort bei den Rangern bezahlt und ist nicht im Tourpreis enthalten.",
+          en: "Our Phi Phi Island Tour costs 24,150 THB per boat for up to 12 guests, not per person, and runs from 9 am to 5 pm. Any entrance fee is paid on site to the rangers and is not included in the tour price.",
         },
       },
       {

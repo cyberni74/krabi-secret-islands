@@ -21,6 +21,7 @@ import {
   altFor,
   BOAT_PHOTOS,
   SUNSET_EXTENSION,
+  tourMaxGuests,
   type GalleryCat,
   type L,
   type Tour,
@@ -254,7 +255,7 @@ function TourCard({ tour }: { tour: Tour }) {
             <span className="si-text-gradient text-2xl font-extrabold">{formatTHB(tour.price)}</span>
             <span className="ml-1 text-xs text-slate-400">{t(UI.perBoat)}</span>
             <span className="mt-1.5 block text-xs text-slate-400">
-              {t({ de: "Endpreis · bis 12 Gäste", en: "Final price · up to 12 guests" })}
+              {t({ de: `Endpreis · bis ${tourMaxGuests(tour)} Gäste`, en: `Final price · up to ${tourMaxGuests(tour)} guests` })}
             </span>
           </p>
         </div>
@@ -302,6 +303,7 @@ const CATEGORY_LABEL: Record<TourCategory, L> = {
   single: { de: "Tagestour", en: "Day trip" },
   combo: { de: "Kombi-Tour", en: "Combo trip" },
   sunset: { de: "Sunset", en: "Sunset" },
+  fishing: { de: "Angeln", en: "Fishing" },
 };
 
 /** One line about the optional sunset extension of the full-day trips. */

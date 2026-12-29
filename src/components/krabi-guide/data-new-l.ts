@@ -319,8 +319,8 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
       {
         q: { de: "Was kostet eine private Bootstour?", en: "What does a private boat tour cost?" },
         a: {
-          de: "Bei uns 16.800 THB pro Boot für die 4 Islands Tour, für bis zu 12 Gäste und nicht pro Person; die kürzere 4 Islands Sunset Tour kostet 8.400 THB. Eine Eintrittsgebühr einiger Inseln wird vor Ort bei den Rangern bezahlt und ist nicht enthalten.",
-          en: "With us 16,800 THB per boat for the 4 Islands Tour, for up to 12 guests and not per person; the shorter 4 Islands Sunset Tour costs 8,400 THB. An entrance fee at some islands is paid on site to the rangers and is not included.",
+          de: "Bei uns 18.400 THB pro Boot für die 4 Islands Tour, für bis zu 12 Gäste und nicht pro Person; die kürzere 4 Islands Sunset Tour kostet 8.050 THB. Eine Eintrittsgebühr einiger Inseln wird vor Ort bei den Rangern bezahlt und ist nicht enthalten.",
+          en: "With us 18,400 THB per boat for the 4 Islands Tour, for up to 12 guests and not per person; the shorter 4 Islands Sunset Tour costs 8,050 THB. An entrance fee at some islands is paid on site to the rangers and is not included.",
         },
       },
       {

@@ -9,12 +9,13 @@ Source of truth in code: `src/components/secret-islands/content.ts` (`TOURS`, `S
 
 ## Pricing rules
 - Prices are **per boat**, never per person. Say "per boat" in every quote. They are final customer prices.
-- Never mention net/partner prices, markups or commissions to guests. They are not stored in this repository (it is public).
+- Never mention net/partner prices, markups or commissions to guests. The fixed net table (`net` per tour, customer price = net × 1.15) lives in `content.ts` with the owner's approval; it is operator-only.
 - Tour prices (THB, per boat, up to 12 guests), source `TOURS` in `content.ts`:
-  4 Islands 16,800 · 4 Islands Sunset (17:00–20:00) 8,400 · Hong Island 20,400 · Phi Phi 22,800 ·
-  4 Islands + Hong 24,000 · 4 Islands + Phi Phi 26,400 · Phi Phi + Hong 33,600 · James Bond + Hong 33,600 · Koh Rok + Koh Ha 46,800.
-- Sunset extension of any full-day tour (back 19:00 instead of 17:00): +4,800 per boat (`SUNSET_EXTENSION`).
-- No add-ons exist (no catering, drinks packages, Sekt/champagne, drone, decor, fishing stop). Don't offer them.
+  4 Islands 18,400 · 4 Islands Sunset (17:00–20:00) 8,050 · Hong Island 21,850 · Phi Phi 24,150 ·
+  4 Islands + Hong 25,300 · 4 Islands + Phi Phi 27,600 · Phi Phi + Hong 34,500 · James Bond + Hong 34,500 · Koh Rok + Koh Ha 47,150.
+- Sunset extension of any full-day tour (back 19:00 instead of 17:00): +4,600 per boat (`SUNSET_EXTENSION`).
+- Fishing trips (max. 8 guests, 8 gear sets, private catamaran; source `TOURS` ids `fishing-*`): 4 Islands zone 15–25 m 08:00–17:00 THB 26,450 (fishing + snorkelling or fishing only, chosen at booking) · Phi Phi zone 25–45 m 08:00–17:00 THB 32,200 (same choice) · offshore 60–85 m 06:00–18:00 THB 47,150 (fishing only) · offshore 100–180 m 06:00–18:00 THB 52,900 (fishing only). Sunset extension (17–19 h, +4,600) only on the 4 Islands and Phi Phi zone trips. Gear damage is charged: reel THB 3,000, rod THB 2,000.
+- No other add-ons exist (no catering, drinks packages, Sekt/champagne, drone, decor). Don't offer them.
 - Included: private catamaran with captain, drinking water, soft drinks, fresh fruit, snorkel gear, life jackets.
 - **Never** give national park fee amounts unless the team confirms them. Park fees are paid on site.
 

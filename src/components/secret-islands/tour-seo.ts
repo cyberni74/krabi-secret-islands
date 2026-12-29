@@ -9,7 +9,7 @@ import { TOURS, altFor, type Tour } from "./content";
 import { documentDescription, documentTitle } from "./meta-fit";
 import { BRAND_HEAD_LINKS, BUSINESS_ID, LANDING_PATH, ROBOTS_LARGE_IMAGES, absUrl, businessNode, langLinks, pageUrl, socialMeta } from "./seo";
 import {
-  MAX_GUESTS,
+  tourMaxGuests,
   SUNSET_EXTENSION,
   TOURS_PATH,
   getTourPage,
@@ -69,7 +69,7 @@ function faqNode(url: string, items: { q: string; a: string }[]): Json {
 }
 
 function offerNode(tour: Tour, url: string): Json {
-  const perBoat = `Final price per boat (up to ${MAX_GUESTS} guests), not per person. ${parkFeeText(EN)}`;
+  const perBoat = `Final price per boat (up to ${tourMaxGuests(tour)} guests), not per person. ${parkFeeText(EN)}`;
   return {
     "@type": "Offer",
     url,
@@ -168,8 +168,8 @@ export const TOURS_HUB_META = {
     en: "Private Boat Tours Krabi by Catamaran | Krabi Secret Islands",
   },
   description: {
-    de: "Private catamaran tours from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok and sunset. Up to 12 guests, one price per boat.",
-    en: "Private catamaran tours from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok and sunset. Up to 12 guests, one price per boat.",
+    de: "Private catamaran tours from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok, sunset and fishing. Up to 12 guests (fishing: 8), one price per boat.",
+    en: "Private catamaran tours from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island, Koh Rok, sunset and fishing. Up to 12 guests (fishing: 8), one price per boat.",
   },
 };
 

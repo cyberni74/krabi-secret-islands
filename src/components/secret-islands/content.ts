@@ -450,30 +450,59 @@ export const COMPARISON: {
   },
 ];
 
-export type TourCategory = "single" | "combo" | "sunset";
+export type TourCategory = "single" | "combo" | "sunset" | "fishing";
 export const TOUR_FILTERS: { id: "all" | TourCategory; label: L }[] = [
   { id: "all", label: { de: "Alle", en: "All" } },
   { id: "single", label: { de: "Tagestouren", en: "Day trips" } },
   { id: "combo", label: { de: "Kombi-Touren", en: "Combo trips" } },
   { id: "sunset", label: { de: "Sunset", en: "Sunset" } },
+  { id: "fishing", label: { de: "Angeln", en: "Fishing" } },
 ];
 
 /** Departure slots used by tours and the booking calendar. Full-day trips 09:00–17:00, sunset trip 17:00–20:00. */
-export type SlotId = "morning" | "sunset";
+export type SlotId = "morning" | "sunset" | "fish" | "offshore";
 export const SLOTS: { id: SlotId; time: string; label: L }[] = [
   { id: "morning", time: "09:00", label: { de: "Ganztags", en: "Full day" } },
   { id: "sunset", time: "17:00", label: { de: "Sunset", en: "Sunset" } },
+  { id: "fish", time: "08:00", label: { de: "Angeln", en: "Fishing" } },
+  { id: "offshore", time: "06:00", label: { de: "Offshore-Angeln", en: "Offshore fishing" } },
 ];
 
-/** Maximum guests on the catamaran (private charter, price per boat). */
+/** Maximum guests on the catamaran (private charter, price per boat). Fishing tours: Tour.maxGuests (8 gear sets). */
 export const MAX_GUESTS = 12;
 
+/** Guest limit of a tour: 12 on the catamaran day trips, 8 on the fishing trips (8 gear sets). */
+export const tourMaxGuests = (tour?: { maxGuests?: number } | null): number => tour?.maxGuests ?? MAX_GUESTS;
+
+/** Fishing tours with snorkelling offer a choice at booking. */
+export type FishMode = "fish-snorkel" | "fish-only";
+export const FISH_MODES: { id: FishMode; label: L }[] = [
+  { id: "fish-snorkel", label: { de: "Angeln + Schnorcheln", en: "Fishing + snorkelling" } },
+  { id: "fish-only", label: { de: "Nur Angeln", en: "Fishing only" } },
+];
+/** Shown on fishing tour pages, in the booking summary and in the booking message area. */
+export const FISHING_GEAR_NOTE: L = {
+  de: "Bei Beschädigung der Ausrüstung werden berechnet: Rolle 3.000 THB, Rute 2.000 THB.",
+  en: "If fishing gear is damaged, we charge: reel THB 3,000, rod THB 2,000.",
+};
+
 /**
- * Optional sunset extension of a full-day trip: back at 19:00 instead of 17:00.
- * All prices on the website are final customer prices (THB per boat). Internal net prices are not part of the code.
+ * Fixed net price table (THB per boat). The customer price on the website is net × 1.15 (owner decision 2026-12-29,
+ * net prices may live in the source). Net/gross/commission are never shown to guests – only the compact "N: … B: …"
+ * line at the end of the WhatsApp message and the operator view /anfragen use them.
+ */
+export const PRICE_FACTOR = 1.15;
+export function grossFromNet(net: number): number {
+  return Math.round(net * PRICE_FACTOR);
+}
+
+/**
+ * Optional sunset extension of a full-day trip: back at 19:00 instead of 17:00 (+4,600 THB gross, 4,000 net).
+ * Offered on the full-day tours and on the fishing tours of the 4-Islands and Phi-Phi zone.
  */
 export const SUNSET_EXTENSION = {
-  price: 4800,
+  net: 4000,
+  price: grossFromNet(4000),
   label: { de: "Sunset-Verlängerung bis 19:00", en: "Sunset extension until 19:00" } as L,
   desc: {
     de: "Statt um 17:00 sind Sie erst um 19:00 zurück – Sonnenuntergang auf dem Meer inklusive.",
@@ -483,6 +512,12 @@ export const SUNSET_EXTENSION = {
 
 export type Tour = {
   id: string;
+  /** Fixed partner net price per boat (THB); `price` = grossFromNet(net). Never shown to guests. */
+  net: number;
+  /** Guest limit when below MAX_GUESTS (fishing tours: 8 gear sets). */
+  maxGuests?: number;
+  /** Fishing tours: depth zone and the booking choice (one mode = fixed). */
+  fishing?: { depth: L; modes: FishMode[] };
   title: L;
   short: L;
   categories: TourCategory[];
@@ -503,7 +538,12 @@ export type Tour = {
 const INC_BOAT: L = { de: "Privater Power-Katamaran mit Kapitän – nur Ihre Gruppe", en: "Private power catamaran with captain – your group only" };
 const INC_DRINKS: L = { de: "Trinkwasser, Softdrinks & frisches Obst", en: "Drinking water, soft drinks & fresh fruit" };
 const INC_SNORKEL: L = { de: "Schnorchelausrüstung & Schwimmwesten", en: "Snorkel gear & life jackets" };
+const INC_FISHING: L = { de: "Angelausrüstung für bis zu 8 Gäste (8 Sets)", en: "Fishing gear for up to 8 guests (8 sets)" };
+const INC_SNORKEL_OPT: L = { de: "Schnorchelausrüstung & Schwimmwesten (bei Angeln + Schnorcheln)", en: "Snorkel gear & life jackets (with fishing + snorkelling)" };
+const INC_LIFEJACKETS: L = { de: "Schwimmwesten", en: "Life jackets" };
 const INC_RELAX: L = { de: "Zeit zum Schnorcheln, Schwimmen & Entspannen", en: "Time to snorkel, swim & relax" };
+const FISH_DAY: L = { de: "Ganztags · 08:00–17:00", en: "Full day · 08:00–17:00" };
+const FISH_OFFSHORE: L = { de: "Offshore · 06:00–18:00", en: "Offshore · 06:00–18:00" };
 const FULL_DAY: L = { de: "Ganztags · 09:00–17:00", en: "Full day · 09:00–17:00" };
 
 export const TOURS: Tour[] = [
@@ -516,7 +556,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["single"],
     image: IMG.poda,
-    price: 16800,
+    net: 16000,
+    price: grossFromNet(16000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -538,7 +579,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["sunset"],
     image: IMG.sunsetCat,
-    price: 8400,
+    net: 7000,
+    price: grossFromNet(7000),
     hours: 3,
     duration: { de: "3 Std. · 17:00–20:00", en: "3 hrs · 17:00–20:00" },
     slots: ["sunset"],
@@ -560,7 +602,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["single"],
     image: IMG.hong,
-    price: 20400,
+    net: 19000,
+    price: grossFromNet(19000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -581,7 +624,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["single"],
     image: IMG.maya,
-    price: 22800,
+    net: 21000,
+    price: grossFromNet(21000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -602,7 +646,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["combo"],
     image: IMG.tup,
-    price: 24000,
+    net: 22000,
+    price: grossFromNet(22000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -624,7 +669,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["combo"],
     image: IMG.bamboo,
-    price: 26400,
+    net: 24000,
+    price: grossFromNet(24000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -645,7 +691,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["combo"],
     image: IMG.pileh,
-    price: 33600,
+    net: 30000,
+    price: grossFromNet(30000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -666,7 +713,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["combo"],
     image: IMG.jamesBond,
-    price: 33600,
+    net: 30000,
+    price: grossFromNet(30000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -687,7 +735,8 @@ export const TOURS: Tour[] = [
     },
     categories: ["single"],
     image: IMG.kohRok,
-    price: 46800,
+    net: 41000,
+    price: grossFromNet(41000),
     hours: 8,
     duration: FULL_DAY,
     slots: ["morning"],
@@ -699,6 +748,102 @@ export const TOURS: Tour[] = [
       en: "Our longest trip: to the limestone towers of Koh Ha and the twin islands of Koh Rok in Mu Ko Lanta National Park. Coral gardens, turtles if you're lucky and water clearer than almost anywhere off Krabi.",
     },
     includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
+  },
+  {
+    id: "fishing-4-islands",
+    net: 23000,
+    price: grossFromNet(23000),
+    title: { de: "Angeltour 4-Islands-Zone (15–25 m Tiefe)", en: "Fishing Trip – 4 Islands Zone (15–25 m)" },
+    short: {
+      de: "Privat Angeln vor Ao Nang in 15–25 m Tiefe – wahlweise mit Schnorcheln. Bis 8 Gäste.",
+      en: "Private fishing off Ao Nang in 15–25 m of water – with or without snorkelling. Up to 8 guests.",
+    },
+    categories: ["fishing"],
+    image: IMG.boatCliff,
+    maxGuests: 8,
+    fishing: { depth: { de: "15–25 m Tiefe", en: "15–25 m depth" }, modes: ["fish-snorkel", "fish-only"] },
+    hours: 9,
+    duration: FISH_DAY,
+    slots: ["fish"],
+    sunsetExtension: true,
+    stops: ["4 Islands fishing zone (15–25 m)"],
+    description: {
+      de: "Ein ganzer Tag auf dem privaten Katamaran in der Angelzone der 4 Islands, in 15–25 m Wassertiefe. Sie wählen bei der Buchung: Angeln + Schnorcheln oder nur Angeln. Ausrüstung für alle 8 Gäste ist an Bord.",
+      en: "A full day on the private catamaran in the 4 Islands fishing zone, in 15–25 m of water. You choose when booking: fishing + snorkelling, or fishing only. Gear for all 8 guests is on board.",
+    },
+    includes: [INC_BOAT, INC_FISHING, INC_DRINKS, INC_SNORKEL_OPT],
+  },
+  {
+    id: "fishing-phi-phi",
+    net: 28000,
+    price: grossFromNet(28000),
+    title: { de: "Angeltour Phi-Phi-Zone (25–45 m Tiefe)", en: "Fishing Trip – Phi Phi Zone (25–45 m)" },
+    short: {
+      de: "Privat Angeln in der Phi-Phi-Zone in 25–45 m Tiefe – wahlweise mit Schnorcheln. Bis 8 Gäste.",
+      en: "Private fishing in the Phi Phi zone in 25–45 m of water – with or without snorkelling. Up to 8 guests.",
+    },
+    categories: ["fishing"],
+    image: IMG.boat,
+    maxGuests: 8,
+    fishing: { depth: { de: "25–45 m Tiefe", en: "25–45 m depth" }, modes: ["fish-snorkel", "fish-only"] },
+    hours: 9,
+    duration: FISH_DAY,
+    slots: ["fish"],
+    sunsetExtension: true,
+    stops: ["Phi Phi fishing zone (25–45 m)"],
+    description: {
+      de: "Ein ganzer Tag auf dem privaten Katamaran in der Angelzone bei Phi Phi, in 25–45 m Wassertiefe. Sie wählen bei der Buchung: Angeln + Schnorcheln oder nur Angeln. Ausrüstung für alle 8 Gäste ist an Bord.",
+      en: "A full day on the private catamaran in the Phi Phi fishing zone, in 25–45 m of water. You choose when booking: fishing + snorkelling, or fishing only. Gear for all 8 guests is on board.",
+    },
+    includes: [INC_BOAT, INC_FISHING, INC_DRINKS, INC_SNORKEL_OPT],
+  },
+  {
+    id: "fishing-offshore-60-85",
+    net: 41000,
+    price: grossFromNet(41000),
+    title: { de: "Offshore-Angeln (60–85 m Tiefe)", en: "Offshore Fishing (60–85 m)" },
+    short: {
+      de: "Weit draußen auf der Andamanensee in 60–85 m Tiefe: 12 Stunden nur Angeln, bis 8 Gäste.",
+      en: "Far out on the Andaman Sea in 60–85 m of water: 12 hours of fishing only, up to 8 guests.",
+    },
+    categories: ["fishing"],
+    image: IMG.boatLounge,
+    maxGuests: 8,
+    fishing: { depth: { de: "60–85 m Tiefe", en: "60–85 m depth" }, modes: ["fish-only"] },
+    hours: 12,
+    duration: FISH_OFFSHORE,
+    slots: ["offshore"],
+    sunsetExtension: false,
+    stops: ["Offshore fishing grounds (60–85 m)"],
+    description: {
+      de: "Die lange Angeltour für Fortgeschrittene: Abfahrt um 06:00 Uhr, zwölf Stunden auf dem offenen Meer in 60–85 m Wassertiefe. Nur Angeln, Ausrüstung für alle 8 Gäste ist an Bord.",
+      en: "The long fishing day: leave at 6 am and spend twelve hours on the open sea in 60–85 m of water. Fishing only; gear for all 8 guests is on board.",
+    },
+    includes: [INC_BOAT, INC_FISHING, INC_DRINKS, INC_LIFEJACKETS],
+  },
+  {
+    id: "fishing-offshore-100-180",
+    net: 46000,
+    price: grossFromNet(46000),
+    title: { de: "Offshore-Angeln (100–180 m Tiefe)", en: "Offshore Fishing (100–180 m)" },
+    short: {
+      de: "Tiefsee-Angeln in 100–180 m Tiefe: 12 Stunden nur Angeln, bis 8 Gäste.",
+      en: "Deep-water fishing in 100–180 m of water: 12 hours of fishing only, up to 8 guests.",
+    },
+    categories: ["fishing"],
+    image: IMG.boat,
+    maxGuests: 8,
+    fishing: { depth: { de: "100–180 m Tiefe", en: "100–180 m depth" }, modes: ["fish-only"] },
+    hours: 12,
+    duration: FISH_OFFSHORE,
+    slots: ["offshore"],
+    sunsetExtension: false,
+    stops: ["Deep offshore fishing grounds (100–180 m)"],
+    description: {
+      de: "Unsere weiteste Angeltour: Abfahrt um 06:00 Uhr, zwölf Stunden draußen in 100–180 m Wassertiefe. Nur Angeln, Ausrüstung für alle 8 Gäste ist an Bord.",
+      en: "Our furthest fishing trip: leave at 6 am and spend twelve hours out in 100–180 m of water. Fishing only; gear for all 8 guests is on board.",
+    },
+    includes: [INC_BOAT, INC_FISHING, INC_DRINKS, INC_LIFEJACKETS],
   },
 ];
 
@@ -936,8 +1081,8 @@ export const FAQ: { q: L; a: L }[] = [
   {
     q: { de: "Wie lange dauern die Touren?", en: "How long are the tours?" },
     a: {
-      de: "Alle Tagestouren und Kombi-Touren dauern von 09:00 bis 17:00. Gegen Aufpreis von 4.800 THB verlängern Sie bis 19:00 und erleben den Sonnenuntergang auf dem Meer. Die 4 Islands Sunset Tour läuft von 17:00 bis 20:00.",
-      en: "All day trips and combo trips run from 9 am to 5 pm. For 4,800 THB extra you can extend until 7 pm and watch the sunset at sea. The 4 Islands Sunset Tour runs from 5 pm to 8 pm.",
+      de: "Alle Tagestouren und Kombi-Touren dauern von 09:00 bis 17:00. Gegen Aufpreis von 4.600 THB verlängern Sie bis 19:00 und erleben den Sonnenuntergang auf dem Meer. Die 4 Islands Sunset Tour läuft von 17:00 bis 20:00.",
+      en: "All day trips and combo trips run from 9 am to 5 pm. For 4,600 THB extra you can extend until 7 pm and watch the sunset at sea. The 4 Islands Sunset Tour runs from 5 pm to 8 pm.",
     },
   },
   {
@@ -986,7 +1131,7 @@ export const SEO_META = {
     en: "Catamaran Tours from Ao Nang & Krabi Town | Secret Islands",
   },
   description: {
-    de: "Private Bootstour im Katamaran ab Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Bis 12 Gäste, Preis pro Boot ab 8.400 THB.",
-    en: "Private catamaran tour from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Max 12 guests, price per boat from 8,400 THB.",
+    de: "Private Bootstour im Katamaran ab Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Bis 12 Gäste, Preis pro Boot ab 8.050 THB.",
+    en: "Private catamaran tour from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Max 12 guests, price per boat from 8,050 THB.",
   },
 };

@@ -4,12 +4,13 @@ import { useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
 import { ParkFeeNotice, SeasonNotice } from "./park-fee-notice";
 import { nextOpenDate, tourClosedOn } from "./park-fees";
-import { SUNSET_EXTENSION, TOUR_FILTERS, TOURS, altFor, type TourCategory } from "./content";
+import { FISHING_GEAR_NOTE, FISH_MODES, SUNSET_EXTENSION, TOUR_FILTERS, TOURS, altFor, tourMaxGuests, type TourCategory } from "./content";
 import { dayStatus, slotStatus, toISODate, type SlotStatus } from "./booking-data";
 import { AnimatedPrice, CheckDot, Chip, IncludedStrip, Field, SectionHead, Stepper, inputCls } from "./booking-ui";
 import {
-  MAX_GUESTS,
   OCCASIONS,
+  SOURCES,
+  WISHES_MAX,
   contactErrors,
   currentSlots,
   currentTour,
@@ -318,6 +319,7 @@ function Legend({ dot, label }: { dot: string; label: string }) {
 export function GuestsStep({ draft, patch }: StepProps) {
   const { t } = useTx();
   const tour = currentTour(draft);
+  const maxGuests = tourMaxGuests(tour);
   return (
     <div className="space-y-8">
       <section className="grid gap-3 sm:grid-cols-2">
@@ -328,18 +330,18 @@ export function GuestsStep({ draft, patch }: StepProps) {
                 <Users className="size-5 text-cyan-300" />
                 {t({ de: "Gäste", en: "Guests" })}
               </p>
-              <p className="mt-1 text-xs font-semibold text-amber-300">{t({ de: "max. 12 Gäste – nur Ihre Gruppe", en: "max. 12 guests – just your group" })}</p>
+              <p className="mt-1 text-xs font-semibold text-amber-300">{t({ de: `max. ${maxGuests} Gäste – nur Ihre Gruppe`, en: `max. ${maxGuests} guests – just your group` })}</p>
             </div>
             <Stepper
               value={draft.guests}
               min={1}
-              max={MAX_GUESTS}
+              max={maxGuests}
               label={t({ de: "Anzahl Gäste", en: "Number of guests" })}
               onChange={(v) => patch((d) => ({ guests: v, kids: Math.min(d.kids, v) }))}
             />
           </div>
           <div className="mt-3 flex flex-wrap gap-0.5" aria-hidden>
-            {Array.from({ length: MAX_GUESTS }, (_, i) => (
+            {Array.from({ length: maxGuests }, (_, i) => (
               <motion.span
                 key={i}
                 animate={{ opacity: i < draft.guests ? 1 : 0.2, scale: i < draft.guests ? 1 : 0.85 }}
@@ -360,6 +362,8 @@ export function GuestsStep({ draft, patch }: StepProps) {
           </div>
         </div>
       </section>
+
+      {tour?.fishing ? <FishingChoice draft={draft} patch={patch} /> : null}
 
       {tour?.sunsetExtension ? <ExtensionToggle draft={draft} patch={patch} /> : null}
 
@@ -424,6 +428,33 @@ function ExtensionToggle({ draft, patch }: Pick<StepProps, "draft" | "patch">) {
   );
 }
 
+/** Fishing tours: pick "fishing + snorkelling" or "fishing only" (only where the tour offers both), plus the gear-damage note. */
+function FishingChoice({ draft, patch }: Pick<StepProps, "draft" | "patch">) {
+  const { t } = useTx();
+  const tour = currentTour(draft);
+  if (!tour?.fishing) return null;
+  const modes = FISH_MODES.filter((m) => tour.fishing!.modes.includes(m.id));
+  return (
+    <section className="rounded-3xl border border-white/10 bg-white/[0.04] p-4 sm:p-5">
+      <p className="font-extrabold text-white">
+        {t({ de: "Angeln", en: "Fishing" })} · {t(tour.fishing.depth)}
+      </p>
+      {modes.length > 1 ? (
+        <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label={t({ de: "Variante", en: "Option" })}>
+          {modes.map((m) => (
+            <Chip key={m.id} active={draft.fishMode === m.id} onClick={() => patch({ fishMode: m.id })}>
+              {t(m.label)}
+            </Chip>
+          ))}
+        </div>
+      ) : (
+        <p className="mt-1 text-sm text-slate-300">{t(modes[0].label)}</p>
+      )}
+      <p className="mt-3 text-xs leading-relaxed text-slate-400">{t(FISHING_GEAR_NOTE)}</p>
+    </section>
+  );
+}
+
 /* ═════════════════ Step 4 · Contact & summary ═════════════════ */
 
 
@@ -456,12 +487,22 @@ export function ContactStep({
         <Field label={t({ de: "Hotel (optional)", en: "Hotel (optional)" })} hint={t({ de: "Hilft bei der Absprache des Treffpunkts", en: "Helps us agree the meeting point" })}>
           <input className={inputCls} value={draft.hotel} onChange={(ev) => patch({ hotel: ev.target.value })} placeholder={t({ de: "z. B. Centara Ao Nang", en: "e.g. Centara Ao Nang" })} />
         </Field>
-        <Field label={t({ de: "Kommentar (optional)", en: "Comment (optional)" })}>
-          <textarea
-            className={cn(inputCls, "min-h-28 resize-y py-3")}
+        <Field label={`${t({ de: "Wie haben Sie von uns erfahren?", en: "How did you hear about us?" })} *`} error={e("source")}>
+          <div className="flex flex-wrap gap-2" role="group">
+            {SOURCES.map((s) => (
+              <Chip key={s.id} active={draft.source === s.id} onClick={() => patch({ source: s.id })}>
+                {t(s.label)}
+              </Chip>
+            ))}
+          </div>
+        </Field>
+        <Field label={t({ de: "Bemerkung (optional)", en: "Remark (optional)" })}>
+          <input
+            className={inputCls}
             value={draft.wishes}
-            onChange={(ev) => patch({ wishes: ev.target.value })}
-            placeholder={t({ de: "Allergien, Lieblingsinsel, Überraschung …", en: "Allergies, favourite island, a surprise …" })}
+            maxLength={WISHES_MAX}
+            onChange={(ev) => patch({ wishes: ev.target.value.replace(/[\r\n]+/g, " ") })}
+            placeholder={t({ de: "z. B. Allergien, Lieblingsinsel", en: "e.g. allergies, favourite island" })}
           />
         </Field>
       </section>
@@ -485,8 +526,8 @@ export function ContactStep({
         </div>
         <p className="mt-2 text-center text-xs text-slate-500">
           {t({
-            de: "Buchung nur per WhatsApp: Ihre Buchungsdaten stehen schon in der Nachricht, Sie können noch einen Kommentar ergänzen.",
-            en: "Booking is via WhatsApp only: your booking details are already in the message – just add a comment if you like.",
+            de: "Buchung nur per WhatsApp: Ihre Buchungsdaten stehen schon in der Nachricht.",
+            en: "Booking is via WhatsApp only: your booking details are already in the message.",
           })}
         </p>
       </section>
@@ -535,6 +576,12 @@ export function Receipt({ draft }: { draft: Draft }) {
           </dd>
         </div>
       </dl>
+      {tour?.fishing ? (
+        <p className="mt-3 rounded-xl bg-black/20 p-2.5 text-sm text-slate-200">
+          {t(tour.fishing.depth)}
+          {tour.fishing.modes.length > 1 && draft.fishMode ? ` · ${t(FISH_MODES.find((m) => m.id === draft.fishMode)!.label)}` : ` · ${t({ de: "nur Angeln", en: "fishing only" })}`}
+        </p>
+      ) : null}
       {price.extension ? (
         <ul className="mt-3 border-t border-dashed border-white/15 pt-2">
           <li className="flex items-start justify-between gap-3 py-1.5 text-sm">

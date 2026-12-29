@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 import { BRAND, TOURS, altFor, type L, type Tour } from "../secret-islands/content";
 import { GlassCard, SectionTitle, btn } from "../secret-islands/fx";
 import { formatTHB, useSI } from "../secret-islands/store";
-import { BOAT_FACTS, MAX_GUESTS, SUNSET_EXTENSION, formatHours, formatTime, getTourPage, parkFeeText, stopName, tourFaq, tourStarts } from "../secret-islands/tour-pages";
+import { BOAT_FACTS, FISHING_GEAR_NOTE, MAX_GUESTS, SUNSET_EXTENSION, tourMaxGuests, formatHours, formatTime, getTourPage, parkFeeText, stopName, tourFaq, tourStarts } from "../secret-islands/tour-pages";
 import { TOUR_GROUPS, TOUR_SLUGS } from "../secret-islands/tour-slugs";
 import { SmartImage } from "../secret-islands/ui";
 import type { GuideCard } from "./guide-meta";
@@ -80,7 +80,7 @@ export function TourLinkCard({ tour }: { tour: Tour }) {
           <p className="mt-1.5 text-sm leading-relaxed text-slate-300">{bi(tour.short, lang)}</p>
           <p className="mt-auto pt-4 text-sm text-slate-300">
             <span className="si-text-gradient text-xl font-extrabold">{formatTHB(tour.price)}</span>{" "}
-            {lang === "de" ? `pro Boot · bis ${MAX_GUESTS} Gäste` : `per boat · up to ${MAX_GUESTS} guests`}
+            {lang === "de" ? `pro Boot · bis ${tourMaxGuests(tour)} Gäste` : `per boat · up to ${tourMaxGuests(tour)} guests`}
           </p>
           <span className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-cyan-300 transition group-hover:gap-2.5">
             {lang === "de" ? "Details & Ablauf" : "Details & itinerary"}
@@ -127,7 +127,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
         <span className="si-text-gradient text-4xl font-extrabold">{formatTHB(tour.price)}</span>
       </p>
       <p className="mt-2 text-sm font-semibold text-slate-200">
-        {lang === "de" ? `pro Boot · max. ${MAX_GUESTS} Gäste` : `per boat · max. ${MAX_GUESTS} guests`}
+        {lang === "de" ? `pro Boot · max. ${tourMaxGuests(tour)} Gäste` : `per boat · max. ${tourMaxGuests(tour)} guests`}
       </p>
       <dl className="mt-4 space-y-2.5 border-t border-white/10 pt-4 text-sm">
         <div className="flex items-start gap-2.5">
@@ -149,9 +149,18 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
         </div>
         <div className="flex items-start gap-2.5">
           <Users className="mt-0.5 size-4 shrink-0 text-si-cyan" />
-          <dd>{lang === "de" ? `Privat, maximal ${MAX_GUESTS} Gäste` : `Private, maximum ${MAX_GUESTS} guests`}</dd>
+          <dd>{lang === "de" ? `Privat, maximal ${tourMaxGuests(tour)} Gäste` : `Private, maximum ${tourMaxGuests(tour)} guests`}</dd>
         </div>
       </dl>
+      {tour.fishing ? (
+        <div className="mt-4 rounded-2xl border border-cyan-300/25 bg-cyan-400/10 p-3.5 text-sm">
+          <p className="font-bold text-cyan-200">
+            {lang === "de" ? "Angeln" : "Fishing"} · {bi(tour.fishing.depth, lang)}
+            {tour.fishing.modes.length > 1 ? ` · ${lang === "de" ? "Angeln + Schnorcheln oder nur Angeln" : "fishing + snorkelling or fishing only"}` : ` · ${lang === "de" ? "nur Angeln" : "fishing only"}`}
+          </p>
+          <p className="mt-1 leading-relaxed text-slate-300">{bi(FISHING_GEAR_NOTE, lang)}</p>
+        </div>
+      ) : null}
       {tour.sunsetExtension ? (
         <div className="mt-4 rounded-2xl border border-si-gold/30 bg-si-gold/10 p-3.5 text-sm">
           <p className="flex items-center gap-2 font-bold text-amber-200">
@@ -277,7 +286,7 @@ function TourView({ slug, articles }: { slug: string; articles: GuideCard[] }) {
                 {BOAT_FACTS.items.map((it) => (
                   <li key={it.de} className="flex gap-2.5">
                     <Sailboat className="mt-0.5 size-4 shrink-0 text-si-cyan" />
-                    <span>{bi(it, lang)}</span>
+                    <span>{tourMaxGuests(tour) !== MAX_GUESTS ? bi(it, lang).replace(String(MAX_GUESTS), String(tourMaxGuests(tour))) : bi(it, lang)}</span>
                   </li>
                 ))}
               </ul>
@@ -378,8 +387,8 @@ function TimelineItem({ icon, title, text, last }: { icon: React.ReactNode; titl
 
 /* ───────── Overview /tours ───────── */
 const HUB_INTRO: L = {
-  de: "Alle unsere Touren sind privat: Sie fahren mit Ihrer eigenen Gruppe auf einem weißen Power-Katamaran mit Kapitän, für bis zu 12 Gäste und zu einem Preis pro Boot statt pro Person.",
-  en: "Every trip we run is private: just your group on a white power catamaran with captain, for up to 12 guests and at one price per boat instead of per person. Full-day tours leave Ao Nang or Krabi Town at 9 am and are back at 5 pm – add the sunset extension and you return at 7 pm with the sunset on the water. Choose the classic 4 Islands Tour, the emerald lagoon of Hong Island, Phi Phi with Maya Bay and Pileh Lagoon, the reefs of Koh Rok and Koh Ha, a combo day that joins two destinations, or a three-hour sunset trip. With two hulls the catamaran sits calmly in the water, and the large hardtop roof keeps you in the shade between stops. Drinking water, soft drinks, fresh fruit, snorkel gear and life jackets are always included.",
+  de: "Alle unsere Touren sind privat: Sie fahren mit Ihrer eigenen Gruppe auf einem weißen Power-Katamaran mit Kapitän, für bis zu 12 Gäste (Angeltouren: 8) und zu einem Preis pro Boot statt pro Person.",
+  en: "Every trip we run is private: just your group on a white power catamaran with captain, for up to 12 guests (fishing trips: 8) and at one price per boat instead of per person. Full-day tours leave Ao Nang or Krabi Town at 9 am and are back at 5 pm – add the sunset extension and you return at 7 pm with the sunset on the water. Choose the classic 4 Islands Tour, the emerald lagoon of Hong Island, Phi Phi with Maya Bay and Pileh Lagoon, the reefs of Koh Rok and Koh Ha, a combo day that joins two destinations, a three-hour sunset trip, or a private fishing trip from the 4 Islands zone to deep offshore water. With two hulls the catamaran sits calmly in the water, and the large hardtop roof keeps you in the shade between stops. Drinking water, soft drinks, fresh fruit, snorkel gear and life jackets are included on the island trips; the fishing trips bring gear for 8 guests.",
 };
 
 export function ToursHubPage() {
