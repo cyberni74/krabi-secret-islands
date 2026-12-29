@@ -10,7 +10,7 @@ export const TOUR_PAGES_C: Record<string, TourPageContent> = {
     title: { de: "Angeltour Krabi: 4-Islands-Zone, privat", en: "Fishing Trip Krabi: 4 Islands Zone, Private Boat" },
     description: {
       de: "Private Angeltour ab Ao Nang & Krabi Town in der 4-Islands-Zone, 15–25 m Tiefe: 08:00–17:00 Uhr, bis 8 Gäste, mit oder ohne Schnorcheln. Ein Preis pro Boot.",
-      en: "Private fishing trip from Ao Nang & Krabi Town in the 4 Islands zone, 15–25 m deep: 8 am–5 pm, up to 8 guests, with or without snorkelling. One price per boat.",
+      en: "Private fishing trip from Ao Nang & Krabi Town in the 4 Islands zone, 15–25 m deep: 8 am–5 pm, up to 8 guests, with or without snorkelling. Price per boat.",
     },
     h1: { de: "Angeltour Krabi: 4-Islands-Zone im privaten Katamaran", en: "Fishing Trip Krabi: the 4 Islands Zone on a Private Catamaran" },
     intro: {
@@ -44,7 +44,7 @@ export const TOUR_PAGES_C: Record<string, TourPageContent> = {
     title: { de: "Angeltour Krabi: Phi-Phi-Zone, privat", en: "Fishing Trip Krabi: Phi Phi Zone, Private Boat" },
     description: {
       de: "Private Angeltour ab Ao Nang & Krabi Town in der Phi-Phi-Zone, 25–45 m Tiefe: 08:00–17:00 Uhr, bis 8 Gäste, mit oder ohne Schnorcheln. Ein Preis pro Boot.",
-      en: "Private fishing trip from Ao Nang & Krabi Town in the Phi Phi zone, 25–45 m deep: 8 am–5 pm, up to 8 guests, with or without snorkelling. One price per boat.",
+      en: "Private fishing trip from Ao Nang & Krabi Town in the Phi Phi zone, 25–45 m deep: 8 am–5 pm, up to 8 guests, with or without snorkelling. Price per boat.",
     },
     h1: { de: "Angeltour Krabi: Phi-Phi-Zone im privaten Katamaran", en: "Fishing Trip Krabi: the Phi Phi Zone on a Private Catamaran" },
     intro: {
@@ -78,7 +78,7 @@ export const TOUR_PAGES_C: Record<string, TourPageContent> = {
     title: { de: "Offshore-Angeln Krabi: 60–85 m, privat", en: "Offshore Fishing Krabi: 60–85 m, Private Boat" },
     description: {
       de: "Private Offshore-Angeltour ab Ao Nang & Krabi Town in 60–85 m Tiefe: 06:00–18:00 Uhr, bis 8 Gäste, nur Angeln. Ein Preis pro Boot, Ausrüstung für 8 Gäste.",
-      en: "Private offshore fishing trip from Ao Nang & Krabi Town in 60–85 m of water: 6 am–6 pm, up to 8 guests, fishing only. One price per boat, gear for 8 guests.",
+      en: "Private offshore fishing trip from Ao Nang & Krabi Town in 60–85 m of water: 6 am–6 pm, up to 8 guests, fishing only. Price per boat, gear for 8.",
     },
     h1: { de: "Offshore-Angeln Krabi: 60–85 m Tiefe im privaten Katamaran", en: "Offshore Fishing Krabi: 60–85 m Deep on a Private Catamaran" },
     intro: {
@@ -112,7 +112,7 @@ export const TOUR_PAGES_C: Record<string, TourPageContent> = {
     title: { de: "Offshore-Angeln Krabi: 100–180 m, privat", en: "Offshore Fishing Krabi: 100–180 m, Private Boat" },
     description: {
       de: "Private Tiefsee-Angeltour ab Ao Nang & Krabi Town in 100–180 m Tiefe: 06:00–18:00 Uhr, bis 8 Gäste, nur Angeln. Ein Preis pro Boot, Ausrüstung für 8 Gäste.",
-      en: "Private deep-water fishing trip from Ao Nang & Krabi Town in 100–180 m of water: 6 am–6 pm, up to 8 guests, fishing only. One price per boat, gear for 8 guests.",
+      en: "Private deep-water fishing trip from Ao Nang & Krabi Town in 100–180 m of water: 6 am–6 pm, up to 8 guests, fishing only. Price per boat, gear for 8.",
     },
     h1: { de: "Offshore-Angeln Krabi: 100–180 m Tiefe im privaten Katamaran", en: "Offshore Fishing Krabi: 100–180 m Deep on a Private Catamaran" },
     intro: {
