@@ -1,5 +1,13 @@
-import { IMG } from "../secret-islands/content";
+import { IMG, TOURS } from "../secret-islands/content";
 import type { GuideArticleInput } from "./types";
+
+/** Per-person examples derived from the same gross tour prices as the booking form. */
+function guidePrice(id: string, lang: "de" | "en", guests = 1): string {
+  const tour = TOURS.find((t) => t.id === id);
+  if (!tour) throw new Error(`Unknown tour: ${id}`);
+  const value = Math.round(tour.price / guests);
+  return value.toLocaleString(lang === "de" ? "de-DE" : "en-US", { maximumFractionDigits: 0 });
+}
 
 /**
  * New guide articles, batch A: cost pillar, national park fees, longtail vs speedboat.
@@ -180,12 +188,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Teilen Sie den Preis pro Boot durch die Zahl der Gäste – so bekommen Sie einen ehrlichen Pro-Kopf-Wert. Beispiele mit unseren Preisen: Die 4 Islands Tour (18.400 THB) ergibt bei 12 Gästen rechnerisch 1.400 THB pro Person, bei 8 Gästen 2.100 THB, bei 4 Gästen 4.200 THB und zu zweit 8.050 THB. Die Hong Island Tour (21.850 THB) liegt bei 12 Gästen bei 1.700 THB pro Person, bei 6 Gästen bei 3.400 THB. Die 4 Islands Sunset Tour (8.050 THB) kostet zu zweit 4.200 THB pro Person.",
+            `Teilen Sie den Preis pro Boot durch die Zahl der Gäste – so bekommen Sie einen ehrlichen Pro-Kopf-Wert. Beispiele mit unseren Preisen: Die 4 Islands Tour (${guidePrice("4-islands", "de")} THB) ergibt bei 12 Gästen rechnerisch ${guidePrice("4-islands", "de", 12)} THB pro Person, bei 8 Gästen ${guidePrice("4-islands", "de", 8)} THB, bei 4 Gästen ${guidePrice("4-islands", "de", 4)} THB und zu zweit ${guidePrice("4-islands", "de", 2)} THB. Die Hong Island Tour (${guidePrice("hong-island", "de")} THB) liegt bei 12 Gästen bei ${guidePrice("hong-island", "de", 12)} THB pro Person, bei 6 Gästen bei ${guidePrice("hong-island", "de", 6)} THB. Die 4 Islands Sunset Tour (${guidePrice("4-islands-sunset", "de")} THB) kostet zu zweit ${guidePrice("4-islands-sunset", "de", 2)} THB pro Person.`,
             "Zu zweit ist eine private Charter pro Kopf klar teurer als ein Platz auf einem Sammelboot. Der Preis kauft dann etwas anderes: ein eigenes Boot, Ruhe für besondere Anlässe und kein Warten auf andere Gäste. Ob das den Aufpreis wert ist, ist eine ehrliche persönliche Entscheidung – für Flitterwochen, Jubiläen oder Fotofans oft ja, für ein knappes Budget nicht.",
             "Ab etwa sechs Gästen, etwa Familien, zwei befreundete Paare mit Kindern oder Freundesgruppen, verschiebt sich die Rechnung deutlich: Das Boot ist für alle voll nutzbar, und der Pro-Kopf-Wert liegt näher an dem, was Sie auf Sammeltouren zahlen würden, während Sie das Boot mit niemandem teilen. Vergleichen Sie dabei bitte immer die Leistungen, nicht nur die Zahl.",
           ],
           en: [
-            "Divide the price per boat by the number of guests to get an honest per-head figure. Examples using our prices: the 4 Islands Tour (18,400 THB) works out at 1,400 THB per person with 12 guests, 2,100 THB with 8 guests, 4,200 THB with 4 guests and 8,050 THB for two. The Hong Island Tour (21,850 THB) is 1,700 THB per person with 12 guests and 3,400 THB with 6. The 4 Islands Sunset Tour (8,050 THB) comes to 4,200 THB per person for two.",
+            `Divide the price per boat by the number of guests to get an honest per-head figure. Examples using our prices: the 4 Islands Tour (${guidePrice("4-islands", "en")} THB) works out at ${guidePrice("4-islands", "en", 12)} THB per person with 12 guests, ${guidePrice("4-islands", "en", 8)} THB with 8 guests, ${guidePrice("4-islands", "en", 4)} THB with 4 guests and ${guidePrice("4-islands", "en", 2)} THB for two. The Hong Island Tour (${guidePrice("hong-island", "en")} THB) is ${guidePrice("hong-island", "en", 12)} THB per person with 12 guests and ${guidePrice("hong-island", "en", 6)} THB with 6. The 4 Islands Sunset Tour (${guidePrice("4-islands-sunset", "en")} THB) comes to ${guidePrice("4-islands-sunset", "en", 2)} THB per person for two.`,
             "For two people a private charter is clearly more expensive per head than a seat on a shared boat. The price then buys something different: your own boat, calm for special occasions and no waiting for other guests. Whether that is worth the premium is an honest personal decision – often yes for honeymoons, anniversaries or photo fans, no for a tight budget.",
             "From about six guests – families, two couples with children or groups of friends – the calculation shifts considerably: the boat is fully used by everyone and the per-head value comes closer to what you would pay on shared tours, while you share the boat with no one. Always compare inclusions, not just the number.",
           ],
