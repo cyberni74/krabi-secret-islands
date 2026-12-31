@@ -3,7 +3,7 @@
  * "Für Captain kopieren" block. Never used on guest-facing pages.
  */
 import { FISH_MODES, SUNSET_EXTENSION, TOURS } from "@/components/secret-islands/content";
-import { OCCASIONS, SOURCES } from "@/components/secret-islands/booking-model";
+import { AREAS, OCCASIONS, SOURCES } from "@/components/secret-islands/booking-model";
 
 export type OperatorRow = {
   tour_title: string;
@@ -12,6 +12,7 @@ export type OperatorRow = {
   slot?: string | null;
   guests: number;
   kids: number;
+  area?: string | null;
   hotel: string | null;
   occasion: string | null;
   wishes: string | null;
@@ -37,9 +38,11 @@ export function rowMoney(r: OperatorRow) {
   return net == null ? null : { gross: r.total_thb, net, commission: r.total_thb - net };
 }
 
+export const areaLabel = (id?: string | null) => AREAS.find((a) => a.id === id)?.label.en ?? null;
+
 export const sourceLabel = (id?: string | null) => SOURCES.find((s) => s.id === id)?.label.de ?? null;
 
-/** Block for the captain: tour, date, time, guests/children, hotel, occasion, remark, net price. No gross, no commission, no customer contact. */
+/** Block for the captain: tour, date, time, guests/children, area, hotel, occasion, remark, net price. No gross, no commission, no customer contact. */
 export function captainBlock(r: OperatorRow): string {
   const net = rowNet(r);
   const mode = FISH_MODES.find((m) => m.id === r.fish_mode)?.label.de;
@@ -49,6 +52,7 @@ export function captainBlock(r: OperatorRow): string {
     `Datum: ${r.tour_date ?? "–"}`,
     `Uhrzeit: ${r.time_window ?? "–"}`,
     `Gäste: ${r.guests}${r.kids ? ` (davon Kinder: ${r.kids})` : ""}`,
+    `Area: ${areaLabel(r.area) ?? "–"}`,
     `Hotel: ${r.hotel || "–"}`,
     `Anlass: ${occasion || "–"}`,
     `Bemerkung: ${r.wishes || "–"}`,

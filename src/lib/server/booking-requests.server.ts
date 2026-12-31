@@ -46,6 +46,8 @@ export type BookingRow = {
   name: string;
   email: string | null;
   phone: string | null;
+  /** Pickup area id (see AREAS). Missing on older rows. */
+  area?: string | null;
   hotel: string | null;
   occasion: string | null;
   wishes: string | null;
@@ -203,6 +205,7 @@ export async function storeBookingRequest(input: BookingSubmission) {
     name: draft.name.trim(),
     email: null,
     phone: draft.phone.trim() || null,
+    area: draft.area,
     hotel: draft.hotel.trim() || null,
     occasion: draft.occasion,
     wishes: draft.wishes.trim() || null,

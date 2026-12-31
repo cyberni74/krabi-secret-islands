@@ -13,7 +13,7 @@ import { CostCalculator } from "@/components/admin/cost-calculator";
 import { BookingFinancePanel } from "@/components/admin/booking-finance-panel";
 import { FinanceOverview } from "@/components/admin/finance-overview";
 import { ManualRequestForm } from "@/components/admin/manual-request-form";
-import { captainBlock, rowMoney, sourceLabel } from "@/components/admin/operator-view";
+import { areaLabel, captainBlock, rowMoney, sourceLabel } from "@/components/admin/operator-view";
 
 /** Admin inbox for booking requests from the Secret Islands booking wizard (admins only, not indexed). */
 export const Route = createFileRoute("/anfragen")({
@@ -272,6 +272,7 @@ function RequestCard({ row: r }: { row: Row }) {
             <Mail className="size-4" /> {r.email}
           </a>
         ) : null}
+        {areaLabel(r.area) ? <span className="si-glass rounded-full px-3 py-1.5 text-slate-300">Area: {areaLabel(r.area)}</span> : null}
         {r.hotel ? <span className="si-glass rounded-full px-3 py-1.5 text-slate-300">Hotel: {r.hotel}</span> : null}
       </div>
       {r.wishes ? <p className="mt-3 rounded-2xl bg-white/5 p-3 text-sm text-slate-200">„{r.wishes}“</p> : null}
