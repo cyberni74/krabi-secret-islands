@@ -27,6 +27,8 @@ export type Draft = {
   fishMode: FishMode | null;
   name: string;
   phone: string;
+  /** Pickup area (required), id from AREAS. */
+  area: string | null;
   hotel: string;
   /** Short single-line remark (optional). */
   wishes: string;
@@ -45,6 +47,18 @@ export const SOURCES: { id: string; label: L }[] = [
   { id: "recommendation", label: { de: "Empfehlung", en: "Recommendation" } },
   { id: "other", label: { de: "Sonstiges", en: "Other" } },
 ];
+/** "Abholort / Area" – pickup area, required, one dropdown choice. The value is kept as given (place names are not translated). */
+export const AREAS: { id: string; label: L }[] = [
+  { id: "ao-nang", label: { de: "Ao Nang", en: "Ao Nang" } },
+  { id: "krabi-town", label: { de: "Krabi Town", en: "Krabi Town" } },
+  { id: "klong-muang", label: { de: "Klong Muang", en: "Klong Muang" } },
+  { id: "tubkaek", label: { de: "Tubkaek", en: "Tubkaek" } },
+  { id: "railay", label: { de: "Railay", en: "Railay" } },
+  { id: "nopparat-thara", label: { de: "Nopparat Thara", en: "Nopparat Thara" } },
+  { id: "ao-nam-mao", label: { de: "Ao Nam Mao", en: "Ao Nam Mao" } },
+  { id: "other", label: { de: "Sonstiges", en: "Other" } },
+];
+export const AREA_IDS = AREAS.map((a) => a.id) as [string, ...string[]];
 export const SOURCE_IDS = SOURCES.map((s) => s.id) as [string, ...string[]];
 export const WISHES_MAX = 140;
 
@@ -87,6 +101,7 @@ export function initialDraft(tourId: string | null, custom = false): Draft {
     fishMode: defaultFishMode(tour),
     name: "",
     phone: "",
+    area: null,
     hotel: "",
     wishes: "",
     occasion: null,
@@ -138,7 +153,7 @@ export function netBreakdown(d: Draft) {
 
 export const PHONE_RE = /^\+?[\d\s()/-]{7,}$/;
 
-export type ContactErrors = { name?: L; phone?: L; source?: L };
+export type ContactErrors = { name?: L; phone?: L; area?: L; source?: L };
 
 export function contactErrors(d: Draft): ContactErrors {
   const e: ContactErrors = {};
@@ -146,6 +161,7 @@ export function contactErrors(d: Draft): ContactErrors {
   // Booking runs via WhatsApp only: the guest's number arrives with the message, so phone is optional.
   const phone = d.phone.trim();
   if (phone && !PHONE_RE.test(phone)) e.phone = { de: "Bitte Nummer mit Ländervorwahl angeben, z. B. +49 …", en: "Please include the country code, e.g. +44 …" };
+  if (!d.area || !AREAS.some((a) => a.id === d.area)) e.area = { de: "Bitte wählen Sie den Abholort.", en: "Please choose your pickup area." };
   if (!d.source || !SOURCES.some((s) => s.id === d.source))
     e.source = { de: "Bitte wählen Sie, wie Sie von uns erfahren haben.", en: "Please tell us how you heard about us." };
   return e;
@@ -248,6 +264,8 @@ export function buildMessage(d: Draft, lang: Lang, tOp: (l: L) => string) {
   lines.push(`*${tOp({ de: "Kontakt", en: "Contact" })}:*`);
   lines.push(`${tOp({ de: "Name", en: "Name" })}: ${d.name.trim()}`);
   if (d.phone.trim()) lines.push(`${tOp({ de: "WhatsApp/Telefon", en: "WhatsApp/phone" })}: ${d.phone.trim()}`);
+  const area = AREAS.find((a) => a.id === d.area);
+  if (area) lines.push(`${tOp({ de: "Area", en: "Area" })}: ${tOp(area.label)}`);
   if (d.hotel.trim()) lines.push(`${tOp({ de: "Hotel", en: "Hotel" })}: ${d.hotel.trim()}`);
   const occ = OCCASIONS.find((o) => o.id === d.occasion);
   if (occ) lines.push(`${tOp({ de: "Anlass", en: "Occasion" })}: ${tOp(occ.label)}`);
@@ -259,8 +277,8 @@ export function buildMessage(d: Draft, lang: Lang, tOp: (l: L) => string) {
     const label = LANGS.find((l) => l.id === lang)?.label ?? lang;
     lines.push(`${tOp({ de: "Sprache des Gastes", en: "Guest language" })}: ${label}`);
   }
-  // Last line = key for the operator: total net and total gross as plain whole numbers (no words, no currency).
-  lines.push(`N: ${price.netTotal} B: ${price.total}`);
+  // Last line = key for the operator, exact format "Referenz:N21000B24150" (net after N, gross after B, whole numbers, no spaces).
+  lines.push(`Referenz:N${price.netTotal}B${price.total}`);
   return lines.join("\n");
 }
 

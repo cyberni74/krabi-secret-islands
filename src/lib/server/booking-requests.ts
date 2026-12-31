@@ -1,7 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { FISH_MODES, MAX_GUESTS } from "@/components/secret-islands/content";
-import { SOURCE_IDS, WISHES_MAX } from "@/components/secret-islands/booking-model";
+import { AREA_IDS, SOURCE_IDS, WISHES_MAX } from "@/components/secret-islands/booking-model";
 
 const str = (max: number) => z.string().max(max);
 
@@ -20,6 +20,8 @@ const draftSchema = z.object({
   name: z.string().trim().min(2).max(120),
   email: str(200).optional(),
   phone: str(60),
+  /** Pickup area – optional on the server so a still-open old wizard tab can submit; required in the wizard. */
+  area: z.enum(AREA_IDS).nullable().default(null),
   hotel: str(200),
   wishes: str(WISHES_MAX),
   occasion: str(40).nullable(),

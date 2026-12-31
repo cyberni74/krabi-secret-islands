@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { CalendarDays, ChevronLeft, ChevronRight, Clock, Sailboat, Sun, Sunset, Users } from "lucide-react";
+import { CalendarDays, ChevronDown, ChevronLeft, ChevronRight, Clock, Sailboat, Sun, Sunset, Users } from "lucide-react";
 import { useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
 import { ParkFeeNotice, SeasonNotice } from "./park-fee-notice";
@@ -8,6 +8,7 @@ import { FISHING_GEAR_NOTE, FISH_MODES, SUNSET_EXTENSION, TOUR_FILTERS, TOURS, a
 import { dayStatus, slotStatus, toISODate, type SlotStatus } from "./booking-data";
 import { AnimatedPrice, CheckDot, Chip, IncludedStrip, Field, SectionHead, Stepper, inputCls } from "./booking-ui";
 import {
+  AREAS,
   OCCASIONS,
   SOURCES,
   WISHES_MAX,
@@ -483,6 +484,26 @@ export function ContactStep({
           error={e("phone")}
         >
           <input className={inputCls} type="tel" inputMode="tel" value={draft.phone} onChange={(ev) => patch({ phone: ev.target.value })} autoComplete="tel" placeholder="+44 7700 900123" />
+        </Field>
+        <Field label={`${t({ de: "Abholort / Area", en: "Pickup area" })} *`} error={e("area")}>
+          <span className="relative block">
+            <select
+              className={cn(inputCls, "appearance-none pr-11", !draft.area && "text-slate-400")}
+              value={draft.area ?? ""}
+              onChange={(ev) => patch({ area: ev.target.value || null })}
+              aria-required="true"
+            >
+              <option value="" disabled>
+                {t({ de: "Bitte wählen", en: "Please choose" })}
+              </option>
+              {AREAS.map((a) => (
+                <option key={a.id} value={a.id} className="bg-si-navy text-white">
+                  {t(a.label)}
+                </option>
+              ))}
+            </select>
+            <ChevronDown aria-hidden className="pointer-events-none absolute right-4 top-1/2 size-5 -translate-y-1/2 text-slate-400" />
+          </span>
         </Field>
         <Field label={t({ de: "Hotel (optional)", en: "Hotel (optional)" })} hint={t({ de: "Hilft bei der Absprache des Treffpunkts", en: "Helps us agree the meeting point" })}>
           <input className={inputCls} value={draft.hotel} onChange={(ev) => patch({ hotel: ev.target.value })} placeholder={t({ de: "z. B. Centara Ao Nang", en: "e.g. Centara Ao Nang" })} />

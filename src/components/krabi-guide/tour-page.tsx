@@ -407,7 +407,7 @@ const HUB_FACTS: { icon: ReactNode; label: L; text: L; chips?: L[]; wide?: boole
   {
     icon: <Users className="size-5" />,
     label: { de: "Gäste", en: "Guests" },
-    text: { de: `Bis ${MAX_GUESTS} Gäste, Angeltouren ${tourMaxGuests(TOURS.find((t) => t.fishing))}`, en: `Up to ${MAX_GUESTS} guests, fishing trips ${tourMaxGuests(TOURS.find((t) => t.fishing))}` },
+    text: { de: `Bis ${MAX_GUESTS} Gäste, Angeltouren bis ${tourMaxGuests(TOURS.find((t) => t.fishing))}`, en: `Up to ${MAX_GUESTS} guests, fishing trips up to ${tourMaxGuests(TOURS.find((t) => t.fishing))}` },
   },
   {
     icon: <Fish className="size-5" />,
