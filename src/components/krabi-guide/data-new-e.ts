@@ -1,3 +1,5 @@
+import { MAX_GUESTS } from "../secret-islands/content";
+import { tourPriceText } from "./price-text";
 import { IMG } from "../secret-islands/content";
 import type { GuideArticleInput } from "./types";
 
@@ -234,18 +236,18 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         body: {
           de: [
             "Unsere private 4 Islands Tour mit dem Katamaran führt zu Koh Poda, Chicken Island, der Tup-Sandbank und der Phra Nang Cave. Sie läuft von 09:00 bis 17:00 Uhr ab Ao Nang & Krabi Town. Sie baden am weißen Strand von Koh Poda, schnorcheln an Chicken Island, laufen bei Ebbe über die Tup-Sandbank und beenden den Tag an Höhle und Strand von Phra Nang.",
-            "Der Preis liegt bei 18.400 THB pro Boot für bis zu 12 Gäste, nicht pro Person. Zu zweit teilen Sie diesen Betrag also durch zwei, zu zwölft durch zwölf (1.400 THB pro Person). Im Preis sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten enthalten. Optional verlängern Sie für 4.600 THB pro Boot bis 19:00 Uhr.",
+            `Der Preis liegt bei ${tourPriceText("4-islands", "de")} THB pro Boot für bis zu 12 Gäste, nicht pro Person. Zu zweit teilen Sie diesen Betrag also durch zwei, zu zwölft durch zwölf (${tourPriceText("4-islands", "de", MAX_GUESTS)} THB pro Person). Im Preis sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks, frisches Obst sowie Schnorchelausrüstung und Schwimmwesten enthalten. Optional verlängern Sie für ${tourPriceText("sunset-extension", "de")} THB pro Boot bis 19:00 Uhr.`,
             "Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten. Ob und in welcher Höhe sie an Ihrem Ziel erhoben wird, erfahren Sie bei der Buchung; den Hintergrund erklärt unser Artikel zu den Nationalpark-Gebühren in Krabi. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
           ],
           en: [
             "Our private 4 Islands Tour by catamaran visits Koh Poda, Chicken Island, the Tup sandbar and Phra Nang Cave. It runs from 9 am to 5 pm from Ao Nang & Krabi Town. You swim at Koh Poda’s white beach, snorkel at Chicken Island, walk the Tup sandbar at low tide and finish at Phra Nang’s cave and beach.",
-            "The price is 18,400 THB per boat for up to 12 guests, not per person. For two you split that amount between two, for twelve between twelve (1,400 THB per person). According to the inclusion list the price covers the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets. Optionally you extend until 7 pm for 4,600 THB per boat.",
+            `The price is ${tourPriceText("4-islands", "en")} THB per boat for up to 12 guests, not per person. For two you split that amount between two, for twelve between twelve (${tourPriceText("4-islands", "en", MAX_GUESTS)} THB per person). According to the inclusion list the price covers the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks, fresh fruit, snorkel gear and life jackets. Optionally you extend until 7 pm for ${tourPriceText("sunset-extension", "en")} THB per boat.`,
             "An entrance fee is charged on site and is not included in the tour price. Whether and how much applies at your destination, you will learn when booking; our article on national park fees in Krabi explains the background. The enquiry is non-binding, and a date is only reserved once we confirm it.",
           ],
         },
         tip: {
-          de: "Auf der Tourseite der 4 Islands Tour finden Sie Ablauf, Leistungen und das Anfrageformular. Wer nur den Abend frei hat, wählt die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr (8.050 THB pro Boot).",
-          en: "On the 4 Islands Tour page you will find the itinerary, inclusions and the enquiry form. If you only have the evening free, choose the 4 Islands Sunset Tour from 5 pm to 8 pm (8,050 THB per boat).",
+          de: `Auf der Tourseite der 4 Islands Tour finden Sie Ablauf, Leistungen und das Anfrageformular. Wer nur den Abend frei hat, wählt die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr (${tourPriceText("4-islands-sunset", "de")} THB pro Boot).`,
+          en: `On the 4 Islands Tour page you will find the itinerary, inclusions and the enquiry form. If you only have the evening free, choose the 4 Islands Sunset Tour from 5 pm to 8 pm (${tourPriceText("4-islands-sunset", "en")} THB per boat).`,
         },
       },
       {
@@ -317,8 +319,8 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           en: "What does a private 4 Islands tour in Krabi cost?",
         },
         a: {
-          de: "Unsere private 4 Islands Tour kostet 18.400 THB pro Boot für bis zu 12 Gäste, nicht pro Person; die 4 Islands Sunset Tour 8.050 THB pro Boot. Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.",
-          en: "Our private 4 Islands Tour costs 18,400 THB per boat for up to 12 guests, not per person; the 4 Islands Sunset Tour costs 8,050 THB per boat. An entrance fee is charged on site and is not included in the tour price.",
+          de: `Unsere private 4 Islands Tour kostet ${tourPriceText("4-islands", "de")} THB pro Boot für bis zu 12 Gäste, nicht pro Person; die 4 Islands Sunset Tour ${tourPriceText("4-islands-sunset", "de")} THB pro Boot. Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.`,
+          en: `Our private 4 Islands Tour costs ${tourPriceText("4-islands", "en")} THB per boat for up to 12 guests, not per person; the 4 Islands Sunset Tour costs ${tourPriceText("4-islands-sunset", "en")} THB per boat. An entrance fee is charged on site and is not included in the tour price.`,
         },
       },
       {
@@ -419,7 +421,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           ],
           rows: [
             [
-              { de: "Hong Island Tour: 21.850 THB pro Boot, ganztags", en: "Hong Island Tour: 21,850 THB per boat, full day" },
+              { de: `Hong Island Tour: ${tourPriceText("hong-island", "de")} THB pro Boot, ganztags`, en: `Hong Island Tour: ${tourPriceText("hong-island", "en")} THB per boat, full day` },
               { de: "ca. 30 bis 45 Minuten, je nach Seegang", en: "approx. 30 to 45 minutes, depending on the sea" },
               { de: "Smaragdgrüne Hong-Lagune, Koh Lao Lading, Doppelstrände von Koh Pakbia", en: "Emerald Hong lagoon, Koh Lao Lading, the twin beaches of Koh Pakbia" },
               { de: "Langes Schwimm- und Schnorchelpicknick; Ausrüstung inklusive", en: "Long swim and snorkel picnic; gear included" },
@@ -427,7 +429,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
               { de: "Lagune am besten bei höherem Wasserstand, bei Ebbe teils zu flach; Trockenzeit meist ruhiger", en: "Lagoon best at higher water, partly too shallow at low tide; dry season usually calmer" },
             ],
             [
-              { de: "4 Islands Tour: 18.400 THB pro Boot, ganztags", en: "4 Islands Tour: 18,400 THB per boat, full day" },
+              { de: `4 Islands Tour: ${tourPriceText("4-islands", "de")} THB pro Boot, ganztags`, en: `4 Islands Tour: ${tourPriceText("4-islands", "en")} THB per boat, full day` },
               { de: "Poda-Gruppe 15 bis 30 Minuten; zwischen den Inseln wenige Bootsminuten", en: "Poda group 15 to 30 minutes; a few boat minutes between the islands" },
               { de: "Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang Cave, Sunset", en: "Koh Poda, Chicken Island, Tup sandbar, Phra Nang Cave, sunset" },
               { de: "Riffe an Chicken Island, Korallen an Koh Poda (für Einsteiger); Ausrüstung inklusive", en: "Reefs at Chicken Island, coral at Koh Poda (for beginners); gear included" },
@@ -435,7 +437,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
               { de: "Sandbank hängt vom Niedrigwasser des Tages ab, nicht von der Saison; Trockenzeit meist ruhiger", en: "Sandbar depends on the day’s low water, not on the season; dry season usually calmer" },
             ],
             [
-              { de: "Phi Phi Island Tour: 24.150 THB pro Boot, ganztags", en: "Phi Phi Island Tour: 24,150 THB per boat, full day" },
+              { de: `Phi Phi Island Tour: ${tourPriceText("phi-phi", "de")} THB pro Boot, ganztags`, en: `Phi Phi Island Tour: ${tourPriceText("phi-phi", "en")} THB per boat, full day` },
               { de: "ca. 45 bis 60 Minuten bei ruhiger See", en: "approx. 45 to 60 minutes in calm seas" },
               { de: "Maya Bay, Pileh Lagoon, Viking Cave, Bamboo Island", en: "Maya Bay, Pileh Lagoon, Viking Cave, Bamboo Island" },
               { de: "Baden in der Pileh Lagoon und an Bamboo Island; in Maya Bay nicht erlaubt; Ausrüstung inklusive", en: "Swimming in Pileh Lagoon and at Bamboo Island; not allowed in Maya Bay; gear included" },
@@ -547,12 +549,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Alle drei Touren sind private Charter, der Preis gilt also pro Boot für bis zu 12 Gäste: 18.400 THB für die 4 Islands, 21.850 THB für Hong Island und 24.150 THB für Phi Phi. Wer zwei davon verbinden möchte, wählt eine Kombi: 4 Islands + Hong 25.300 THB, 4 Islands + Phi Phi 27.600 THB, Phi Phi + Hong 34.500 THB. Eine Einordnung der Kosten pro Person und der Posten, die bei Angeboten oft fehlen, steht in unserem Kostenguide.",
+            `Alle drei Touren sind private Charter, der Preis gilt also pro Boot für bis zu 12 Gäste: ${tourPriceText("4-islands", "de")} THB für die 4 Islands, ${tourPriceText("hong-island", "de")} THB für Hong Island und ${tourPriceText("phi-phi", "de")} THB für Phi Phi. Wer zwei davon verbinden möchte, wählt eine Kombi: 4 Islands + Hong ${tourPriceText("4-islands-hong", "de")} THB, 4 Islands + Phi Phi ${tourPriceText("4-islands-phi-phi", "de")} THB, Phi Phi + Hong ${tourPriceText("phi-phi-hong", "de")} THB. Eine Einordnung der Kosten pro Person und der Posten, die bei Angeboten oft fehlen, steht in unserem Kostenguide.`,
             "Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten. Ob und in welcher Höhe sie an Ihrem Ziel erhoben wird, erfahren Sie bei der Buchung.",
             "Unsicher, welche Tour zu Ihrem Datum passt? Schreiben Sie uns Wunschdatum, Gruppengröße und Interessen. Wir sagen Ihnen ehrlich, welche Tour an diesem Tag wegen Wasserstand, Wetter und Saison am sinnvollsten ist. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
           ],
           en: [
-            "All three tours are private charters, so the price applies per boat for up to 12 guests: 18,400 THB for the 4 Islands, 21,850 THB for Hong Island and 24,150 THB for Phi Phi. If you want to combine two of them, choose a combo: 4 Islands + Hong 25,300 THB, 4 Islands + Phi Phi 27,600 THB, Phi Phi + Hong 34,500 THB. A breakdown of the cost per person and of the items often missing from offers is in our cost guide.",
+            `All three tours are private charters, so the price applies per boat for up to 12 guests: ${tourPriceText("4-islands", "en")} THB for the 4 Islands, ${tourPriceText("hong-island", "en")} THB for Hong Island and ${tourPriceText("phi-phi", "en")} THB for Phi Phi. If you want to combine two of them, choose a combo: 4 Islands + Hong ${tourPriceText("4-islands-hong", "en")} THB, 4 Islands + Phi Phi ${tourPriceText("4-islands-phi-phi", "en")} THB, Phi Phi + Hong ${tourPriceText("phi-phi-hong", "en")} THB. A breakdown of the cost per person and of the items often missing from offers is in our cost guide.`,
             "An entrance fee is charged on site and is not included in the tour price. Whether and how much applies at your destination, you will learn when booking.",
             "Not sure which tour fits your date? Send us your preferred date, group size and interests. We will tell you honestly which tour makes the most sense on that day given water level, weather and season. The enquiry is non-binding, and a date is only reserved once we confirm it.",
           ],
@@ -610,8 +612,8 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           en: "What do the tours cost, and is the national park fee included?",
         },
         a: {
-          de: "Unsere Preise gelten pro Boot für bis zu 12 Gäste: 18.400 THB (4 Islands), 21.850 THB (Hong Island), 24.150 THB (Phi Phi). Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.",
-          en: "Our prices apply per boat for up to 12 guests: 18,400 THB (4 Islands), 21,850 THB (Hong Island), 24,150 THB (Phi Phi). An entrance fee is charged on site and is not included in the tour price.",
+          de: `Unsere Preise gelten pro Boot für bis zu 12 Gäste: ${tourPriceText("4-islands", "de")} THB (4 Islands), ${tourPriceText("hong-island", "de")} THB (Hong Island), ${tourPriceText("phi-phi", "de")} THB (Phi Phi). Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.`,
+          en: `Our prices apply per boat for up to 12 guests: ${tourPriceText("4-islands", "en")} THB (4 Islands), ${tourPriceText("hong-island", "en")} THB (Hong Island), ${tourPriceText("phi-phi", "en")} THB (Phi Phi). An entrance fee is charged on site and is not included in the tour price.`,
         },
       },
     ],

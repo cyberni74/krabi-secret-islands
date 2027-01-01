@@ -1,3 +1,4 @@
+import { tourPriceText } from "./price-text";
 import { IMG } from "../secret-islands/content";
 import type { GuideArticleInput } from "./types";
 
@@ -284,11 +285,11 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
         body: {
           de: [
             "Die Touren starten in Ao Nang oder Krabi Town; der Treffpunkt wird nach Absprache festgelegt. Einen Hotel-Transfer bieten wir nicht an. Innerhalb von Krabi sind Taxis vor Ort in der Regel günstig und unkompliziert, sodass die Anreise zum Treffpunkt selten ein Problem ist.",
-            "Unsere drei Touren für den Einstieg sind die 4 Islands Tour (18.400 THB pro Boot), die Hong Island Tour (21.850 THB) und die Phi Phi Island Tour (24.150 THB), jeweils von 09:00 bis 17:00 Uhr. Kürzer geht es mit der 4 Islands Sunset Tour (17:00–20:00 Uhr, 8.050 THB). Alle Preise gelten pro Boot für bis zu 12 Gäste. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.",
+            `Unsere drei Touren für den Einstieg sind die 4 Islands Tour (${tourPriceText("4-islands", "de")} THB pro Boot), die Hong Island Tour (${tourPriceText("hong-island", "de")} THB) und die Phi Phi Island Tour (${tourPriceText("phi-phi", "de")} THB), jeweils von 09:00 bis 17:00 Uhr. Kürzer geht es mit der 4 Islands Sunset Tour (17:00–20:00 Uhr, ${tourPriceText("4-islands-sunset", "de")} THB). Alle Preise gelten pro Boot für bis zu 12 Gäste. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.`,
           ],
           en: [
             "Tours start in Ao Nang or Krabi Town; the meeting place is agreed with you. We do not offer hotel transfers. Within Krabi, local taxis are usually cheap and straightforward, so getting to the meeting place is rarely a problem.",
-            "Our three tours to start with are the 4 Islands Tour (18,400 THB per boat), the Hong Island Tour (21,850 THB) and the Phi Phi Island Tour (24,150 THB), each from 9 am to 5 pm. For something shorter there is the 4 Islands Sunset Tour (5 pm–8 pm, 8,050 THB). All prices are per boat for up to 12 guests. The enquiry is non-binding, and a date is only reserved once we confirm it.",
+            `Our three tours to start with are the 4 Islands Tour (${tourPriceText("4-islands", "en")} THB per boat), the Hong Island Tour (${tourPriceText("hong-island", "en")} THB) and the Phi Phi Island Tour (${tourPriceText("phi-phi", "en")} THB), each from 9 am to 5 pm. For something shorter there is the 4 Islands Sunset Tour (5 pm–8 pm, ${tourPriceText("4-islands-sunset", "en")} THB). All prices are per boat for up to 12 guests. The enquiry is non-binding, and a date is only reserved once we confirm it.`,
           ],
         },
         tip: {
@@ -314,8 +315,8 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
           en: "Which islands can you visit from Ao Nang?",
         },
         a: {
-          de: "Drei Gruppen sind besonders gefragt: die 4 Islands (Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang), die Hong-Gruppe (Koh Hong, Koh Lao Lading, Koh Pakbia) und Phi Phi mit Maya Bay, Pileh Lagoon, Viking Cave und Bamboo Island. Nach unseren Tourdaten sind es ca. 10 bis 15, ca. 30 bis 35 und ca. 50 Minuten per Speedboat.",
-          en: "Three groups are especially popular: the 4 Islands (Koh Poda, Chicken Island, Tup sandbar, Phra Nang), the Hong group (Koh Hong, Koh Lao Lading, Koh Pakbia) and Phi Phi with Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island. According to our tour data these are about 10 to 15, about 30 to 35 and about 50 minutes by speedboat.",
+          de: "Drei Gruppen sind besonders gefragt: die 4 Islands (Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang), die Hong-Gruppe (Koh Hong, Koh Lao Lading, Koh Pakbia) und Phi Phi mit Maya Bay, Pileh Lagoon, Viking Cave und Bamboo Island. Als allgemeine Orientierung sind es per Speedboat ca. 10 bis 15, ca. 30 bis 35 und ca. 50 Minuten; wir bieten ausschließlich private Katamaran-Touren an.",
+          en: "Three groups are especially popular: the 4 Islands (Koh Poda, Chicken Island, Tup sandbar, Phra Nang), the Hong group (Koh Hong, Koh Lao Lading, Koh Pakbia) and Phi Phi with Maya Bay, Pileh Lagoon, Viking Cave and Bamboo Island. As a general indication, this is about 10 to 15, about 30 to 35 and about 50 minutes by speedboat; we offer only private catamaran tours.",
         },
       },
       {
@@ -334,8 +335,8 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
           en: "How much does a private boat tour in Krabi cost?",
         },
         a: {
-          de: "Bei uns 18.400 THB pro Boot für die 4 Islands, 21.850 THB für Hong Island und 24.150 THB für Phi Phi, jeweils für bis zu 12 Gäste und nicht pro Person. Eine Eintrittsgebühr, falls fällig, wird vor Ort bezahlt und ist nicht enthalten.",
-          en: "With us 18,400 THB per boat for the 4 Islands, 21,850 THB for Hong Island and 24,150 THB for Phi Phi, each for up to 12 guests and not per person. An entrance fee, if due, is paid on site and is not included.",
+          de: `Bei uns ${tourPriceText("4-islands", "de")} THB pro Boot für die 4 Islands, ${tourPriceText("hong-island", "de")} THB für Hong Island und ${tourPriceText("phi-phi", "de")} THB für Phi Phi, jeweils für bis zu 12 Gäste und nicht pro Person. Eine Eintrittsgebühr, falls fällig, wird vor Ort bezahlt und ist nicht enthalten.`,
+          en: `With us ${tourPriceText("4-islands", "en")} THB per boat for the 4 Islands, ${tourPriceText("hong-island", "en")} THB for Hong Island and ${tourPriceText("phi-phi", "en")} THB for Phi Phi, each for up to 12 guests and not per person. An entrance fee, if due, is paid on site and is not included.`,
         },
       },
       {

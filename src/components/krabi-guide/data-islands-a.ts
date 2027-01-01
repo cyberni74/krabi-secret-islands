@@ -1,3 +1,4 @@
+import { tourPriceText } from "./price-text";
 import { IMG } from "../secret-islands/content";
 import type { GuideArticleInput } from "./types";
 
@@ -673,8 +674,8 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Wie komme ich von Ao Nang nach Koh Lao Lading?", en: "How do you get from Ao Nang to Koh Lao Lading?" },
         a: {
-          de: "Nur per Boot, die Fahrt ab Ao Nang dauert je nach Boot und Seegang etwa eine halbe bis eine Stunde. Koh Lao Lading ist ein Stopp unserer privaten Hong Island Tour mit dem Katamaran (21.850 THB pro Boot, bis zu 12 Gäste), zusammen mit der Hong-Lagune, Hong Beach und Koh Pakbia.",
-          en: "Only by boat; from Ao Nang the ride takes roughly half an hour to an hour depending on the boat and the sea. Koh Lao Lading is a stop on our private Hong Island tour by catamaran (21,850 THB per boat, up to 12 guests), together with Hong Lagoon, Hong Beach and Koh Pakbia.",
+          de: `Nur per Boot, die Fahrt ab Ao Nang dauert je nach Boot und Seegang etwa eine halbe bis eine Stunde. Koh Lao Lading ist ein Stopp unserer privaten Hong Island Tour mit dem Katamaran (${tourPriceText("hong-island", "de")} THB pro Boot, bis zu 12 Gäste), zusammen mit der Hong-Lagune, Hong Beach und Koh Pakbia.`,
+          en: `Only by boat; from Ao Nang the ride takes roughly half an hour to an hour depending on the boat and the sea. Koh Lao Lading is a stop on our private Hong Island tour by catamaran (${tourPriceText("hong-island", "en")} THB per boat, up to 12 guests), together with Hong Lagoon, Hong Beach and Koh Pakbia.`,
         },
       },
       {

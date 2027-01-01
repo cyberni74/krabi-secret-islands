@@ -1,3 +1,4 @@
+import { tourPriceText } from "./price-text";
 import { IMG, TOURS } from "../secret-islands/content";
 import type { GuideArticleInput } from "./types";
 
@@ -61,12 +62,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Der wichtigste Unterschied zwischen einer Gruppentour und einer privaten Charter steckt in der Preislogik. Bei der Gruppentour zahlen Sie pro Kopf und teilen sich das Boot mit Fremden. Bei einer privaten Charter mieten Sie das ganze Boot samt Kapitän für einen festen Zeitraum – der Preis gilt pro Boot, egal ob zwei oder zwölf Gäste mitfahren.",
-            "Bei uns liegen die Preise je nach Tour zwischen 8.050 THB (4 Islands Sunset Tour, 3 Stunden) und 47.150 THB (Koh Rok + Koh Ha, ganztags), jeweils pro Boot für bis zu 12 Gäste. Die Spanne ist groß, weil Dauer und Entfernung stark variieren: Drei Abendstunden bei den nahen Inseln kosten deutlich weniger als ein Ganztag zu den weit entfernten Riffen im Süden.",
+            `Bei uns liegen die Preise je nach Tour zwischen ${tourPriceText("4-islands-sunset", "de")} THB (4 Islands Sunset Tour, 3 Stunden) und ${tourPriceText("koh-rok-koh-ha", "de")} THB (Koh Rok + Koh Ha, ganztags), jeweils pro Boot für bis zu 12 Gäste. Die Spanne ist groß, weil Dauer und Entfernung stark variieren: Drei Abendstunden bei den nahen Inseln kosten deutlich weniger als ein Ganztag zu den weit entfernten Riffen im Süden.`,
             "Rechnen Sie also nicht „Preis pro Person“, sondern „Preis pro Boot geteilt durch Ihre Gruppe“. Genau diese Rechnung machen wir in einem eigenen Abschnitt weiter unten.",
           ],
           en: [
             "The most important difference between a group tour and a private charter lies in the pricing logic. On a group tour you pay per head and share the boat with strangers. On a private charter you rent the whole boat including captain for a fixed period – the price applies per boat, whether two or twelve guests come along.",
-            "With us, prices range from 8,050 THB (4 Islands Sunset Tour, 3 hours) to 47,150 THB (Koh Rok + Koh Ha, full day), each per boat for up to 12 guests. The range is wide because duration and distance vary a lot: three evening hours at the nearby islands cost far less than a full day to the distant reefs in the south.",
+            `With us, prices range from ${tourPriceText("4-islands-sunset", "en")} THB (4 Islands Sunset Tour, 3 hours) to ${tourPriceText("koh-rok-koh-ha", "en")} THB (Koh Rok + Koh Ha, full day), each per boat for up to 12 guests. The range is wide because duration and distance vary a lot: three evening hours at the nearby islands cost far less than a full day to the distant reefs in the south.`,
             "So do not think “price per person” but “price per boat divided by your group”. We do exactly that calculation in a separate section below.",
           ],
         },
@@ -154,31 +155,31 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "4 Islands Sunset Tour: 8.050 THB, 3 Std., 17:00–20:00",
-            "4 Islands Tour: 18.400 THB, ganztags",
-            "Hong Island Tour: 21.850 THB, ganztags",
-            "Phi Phi Island Tour: 24.150 THB, ganztags",
-            "Kombi 4 Islands + Hong Island: 25.300 THB, ganztags",
-            "Kombi 4 Islands + Phi Phi: 27.600 THB, ganztags",
-            "Kombi Phi Phi + Hong Island: 34.500 THB, ganztags",
-            "Kombi James Bond Island + Hong Island: 34.500 THB, ganztags",
-            "Koh Rok + Koh Ha: 47.150 THB, ganztags (nur 16. November bis 15. Mai)",
+            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "de")} THB, 3 Std., 17:00–20:00`,
+            `4 Islands Tour: ${tourPriceText("4-islands", "de")} THB, ganztags`,
+            `Hong Island Tour: ${tourPriceText("hong-island", "de")} THB, ganztags`,
+            `Phi Phi Island Tour: ${tourPriceText("phi-phi", "de")} THB, ganztags`,
+            `Kombi 4 Islands + Hong Island: ${tourPriceText("4-islands-hong", "de")} THB, ganztags`,
+            `Kombi 4 Islands + Phi Phi: ${tourPriceText("4-islands-phi-phi", "de")} THB, ganztags`,
+            `Kombi Phi Phi + Hong Island: ${tourPriceText("phi-phi-hong", "de")} THB, ganztags`,
+            `Kombi James Bond Island + Hong Island: ${tourPriceText("james-bond-hong", "de")} THB, ganztags`,
+            `Koh Rok + Koh Ha: ${tourPriceText("koh-rok-koh-ha", "de")} THB, ganztags (nur 16. November bis 15. Mai)`,
           ],
           en: [
-            "4 Islands Sunset Tour: 8,050 THB, 3 hrs, 5 pm–8 pm",
-            "4 Islands Tour: 18,400 THB, full day",
-            "Hong Island Tour: 21,850 THB, full day",
-            "Phi Phi Island Tour: 24,150 THB, full day",
-            "Combo 4 Islands + Hong Island: 25,300 THB, full day",
-            "Combo 4 Islands + Phi Phi: 27,600 THB, full day",
-            "Combo Phi Phi + Hong Island: 34,500 THB, full day",
-            "Combo James Bond Island + Hong Island: 34,500 THB, full day",
-            "Koh Rok + Koh Ha: 47,150 THB, full day (16 November to 15 May only)",
+            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "en")} THB, 3 hrs, 5 pm–8 pm`,
+            `4 Islands Tour: ${tourPriceText("4-islands", "en")} THB, full day`,
+            `Hong Island Tour: ${tourPriceText("hong-island", "en")} THB, full day`,
+            `Phi Phi Island Tour: ${tourPriceText("phi-phi", "en")} THB, full day`,
+            `Combo 4 Islands + Hong Island: ${tourPriceText("4-islands-hong", "en")} THB, full day`,
+            `Combo 4 Islands + Phi Phi: ${tourPriceText("4-islands-phi-phi", "en")} THB, full day`,
+            `Combo Phi Phi + Hong Island: ${tourPriceText("phi-phi-hong", "en")} THB, full day`,
+            `Combo James Bond Island + Hong Island: ${tourPriceText("james-bond-hong", "en")} THB, full day`,
+            `Koh Rok + Koh Ha: ${tourPriceText("koh-rok-koh-ha", "en")} THB, full day (16 November to 15 May only)`,
           ],
         },
         tip: {
-          de: "Die einzige Zusatzoption ist die Sunset-Verlängerung: Jede Ganztagestour lässt sich für 4.600 THB pro Boot bis 19:00 Uhr verlängern, damit Sie den Sonnenuntergang auf dem Wasser erleben.",
-          en: "The only extra is the sunset extension: any full-day trip can be extended to 7 pm for 4,600 THB per boat so you see the sunset on the water.",
+          de: `Die einzige Zusatzoption ist die Sunset-Verlängerung: Jede Ganztagestour lässt sich für ${tourPriceText("sunset-extension", "de")} THB pro Boot bis 19:00 Uhr verlängern, damit Sie den Sonnenuntergang auf dem Wasser erleben.`,
+          en: `The only extra is the sunset extension: any full-day trip can be extended to 7 pm for ${tourPriceText("sunset-extension", "en")} THB per boat so you see the sunset on the water.`,
         },
       },
       {
@@ -273,8 +274,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "How much does a private boat tour in Krabi cost?",
         },
         a: {
-          de: "Das hängt von Bootsklasse, Dauer und Leistungen ab. Bei uns kostet der private Katamaran pro Boot für bis zu 12 Gäste zwischen 8.050 THB (4 Islands Sunset Tour, 3 Std.) und 47.150 THB (Koh Rok + Koh Ha, ganztags); die 4 Islands Tour liegt bei 18.400 THB. Preise anderer Anbieter schwanken stark nach Saison und Boot; vergleichen Sie immer die Gesamtleistungen.",
-          en: "It depends on boat class, duration and inclusions. With us the private catamaran costs between 8,050 THB (4 Islands Sunset Tour, 3 hrs) and 47,150 THB (Koh Rok + Koh Ha, full day) per boat for up to 12 guests; the 4 Islands Tour is 18,400 THB. Other operators’ prices vary widely by season and boat; always compare the total inclusions.",
+          de: `Das hängt von Bootsklasse, Dauer und Leistungen ab. Bei uns kostet der private Katamaran pro Boot für bis zu 12 Gäste zwischen ${tourPriceText("4-islands-sunset", "de")} THB (4 Islands Sunset Tour, 3 Std.) und ${tourPriceText("koh-rok-koh-ha", "de")} THB (Koh Rok + Koh Ha, ganztags); die 4 Islands Tour liegt bei ${tourPriceText("4-islands", "de")} THB. Preise anderer Anbieter schwanken stark nach Saison und Boot; vergleichen Sie immer die Gesamtleistungen.`,
+          en: `It depends on boat class, duration and inclusions. With us the private catamaran costs between ${tourPriceText("4-islands-sunset", "en")} THB (4 Islands Sunset Tour, 3 hrs) and ${tourPriceText("koh-rok-koh-ha", "en")} THB (Koh Rok + Koh Ha, full day) per boat for up to 12 guests; the 4 Islands Tour is ${tourPriceText("4-islands", "en")} THB. Other operators’ prices vary widely by season and boat; always compare the total inclusions.`,
         },
       },
       {
@@ -313,8 +314,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "Is a private boat worth it for two people?",
         },
         a: {
-          de: "Pro Kopf ist es teurer als eine Sammeltour. Sie bezahlen für Ruhe und ein Boot nur für sich – oft sinnvoll bei Flitterwochen, Jubiläen oder wenn Fotos und Privatsphäre im Vordergrund stehen. Für Paare ist die 4 Islands Sunset Tour (8.050 THB pro Boot) der günstigste Einstieg; für ein knappes Budget ist eine Gruppentour die ehrlichere Wahl.",
-          en: "Per head it is more expensive than a shared tour. You pay for calm and a boat to yourselves – often worthwhile for honeymoons, anniversaries or when photos and privacy matter most. For couples the 4 Islands Sunset Tour (8,050 THB per boat) is the cheapest way in; for a tight budget a group tour is the more honest choice.",
+          de: `Pro Kopf ist es teurer als eine Sammeltour. Sie bezahlen für Ruhe und ein Boot nur für sich – oft sinnvoll bei Flitterwochen, Jubiläen oder wenn Fotos und Privatsphäre im Vordergrund stehen. Für Paare ist die 4 Islands Sunset Tour (${tourPriceText("4-islands-sunset", "de")} THB pro Boot) der günstigste Einstieg. Wir bieten ausschließlich private Katamaran-Touren an, keine Gruppentouren.`,
+          en: `Per head it is more expensive than a shared tour. You pay for calm and a boat to yourselves – often worthwhile for honeymoons, anniversaries or when photos and privacy matter most. For couples the 4 Islands Sunset Tour (${tourPriceText("4-islands-sunset", "en")} THB per boat) is the cheapest way in. We offer only private catamaran tours, no group tours.`,
         },
       },
       {
@@ -495,12 +496,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Ob und in welcher Höhe an Ihrem Ziel eine Eintrittsgebühr anfällt, erfahren Sie bei der Buchung. Sagen Sie uns in der Anfrage einfach, welche Route Sie interessiert, dann klären wir den Stand für Ihr Datum.",
-            "Alle Tourpreise gelten pro Boot für bis zu 12 Gäste, etwa die Hong Island Tour für 21.850 THB oder Koh Rok + Koh Ha für 47.150 THB.",
+            `Alle Tourpreise gelten pro Boot für bis zu 12 Gäste, etwa die Hong Island Tour für ${tourPriceText("hong-island", "de")} THB oder Koh Rok + Koh Ha für ${tourPriceText("koh-rok-koh-ha", "de")} THB.`,
             "Praktisch: Weil unser Preis pro Boot gilt, bleibt die Rechnung übersichtlich. Sie vergleichen am Ende den Gesamtpreis Ihrer Gruppe, nicht Einzelposten.",
           ],
           en: [
             "Whether and how much of an entrance fee applies at your destination, you will learn when booking. Simply tell us in your enquiry which route interests you, and we will clarify the situation for your date.",
-            "All tour prices apply per boat for up to 12 guests, for example the Hong Island Tour at 21,850 THB or Koh Rok + Koh Ha at 47,150 THB.",
+            `All tour prices apply per boat for up to 12 guests, for example the Hong Island Tour at ${tourPriceText("hong-island", "en")} THB or Koh Rok + Koh Ha at ${tourPriceText("koh-rok-koh-ha", "en")} THB.`,
             "In practice: because our price applies per boat, the calculation stays clear. You compare your group’s total price, not individual items.",
           ],
         },
@@ -816,8 +817,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           ],
         },
         tip: {
-          de: "Für Paare oder einen kurzen Abend gibt es die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für 8.050 THB pro Boot – die günstigste Art, den Katamaran kennenzulernen.",
-          en: "For couples or a short evening there is the 4 Islands Sunset Tour from 5 pm to 8 pm at 8,050 THB per boat – the most affordable way to try the catamaran.",
+          de: `Für Paare oder einen kurzen Abend gibt es die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für ${tourPriceText("4-islands-sunset", "de")} THB pro Boot – die günstigste Art, den Katamaran kennenzulernen.`,
+          en: `For couples or a short evening there is the 4 Islands Sunset Tour from 5 pm to 8 pm at ${tourPriceText("4-islands-sunset", "en")} THB per boat – the most affordable way to try the catamaran.`,
         },
       },
       {
@@ -897,12 +898,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Das Longtail ist in der Regel die günstigere Möglichkeit, ein Boot zu mieten, und genau deshalb bleibt es für viele Reisende erste Wahl. Konkrete Preise anderer Anbieter nennen wir nicht, weil sie sich schnell ändern. Bei uns gelten die Preise pro Boot für bis zu 12 Gäste, etwa 8.050 THB für die dreistündige 4 Islands Sunset Tour und 18.400 THB für die 4 Islands Tour ganztags.",
+            `Das Longtail ist in der Regel die günstigere Möglichkeit, ein Boot zu mieten, und genau deshalb bleibt es für viele Reisende erste Wahl. Konkrete Preise anderer Anbieter nennen wir nicht, weil sie sich schnell ändern. Bei uns gelten die Preise pro Boot für bis zu 12 Gäste, etwa ${tourPriceText("4-islands-sunset", "de")} THB für die dreistündige 4 Islands Sunset Tour und ${tourPriceText("4-islands", "de")} THB für die 4 Islands Tour ganztags.`,
             "Der Vergleich pro Kopf hängt von der Gruppengröße ab. Zu zwölft verteilen sich die Kosten, zu zweit nicht. Rechnen Sie außerdem den Zeitgewinn mit: Wer an einem Tag Ziele erreicht, die mit einem langsamen Boot nicht gingen, bekommt für sein Geld mehr Erlebnis, auch wenn die Zahl höher ist.",
             "Die detaillierte Kostenaufstellung, inklusive Nebenkosten und Checkliste, finden Sie im Artikel zu den Kosten einer privaten Bootstour in Krabi.",
           ],
           en: [
-            "The longtail is usually the cheaper way to rent a boat, which is exactly why it remains the first choice for many travellers. We do not quote other operators’ prices because they change quickly. With us, prices apply per boat for up to 12 guests, for example 8,050 THB for the three-hour 4 Islands Sunset Tour and 18,400 THB for the full-day 4 Islands Tour.",
+            `The longtail is usually the cheaper way to rent a boat, which is exactly why it remains the first choice for many travellers. We do not quote other operators’ prices because they change quickly. With us, prices apply per boat for up to 12 guests, for example ${tourPriceText("4-islands-sunset", "en")} THB for the three-hour 4 Islands Sunset Tour and ${tourPriceText("4-islands", "en")} THB for the full-day 4 Islands Tour.`,
             "The per-head comparison depends on group size. With twelve the cost is spread, with two it is not. Also count the time gained: whoever reaches destinations in one day that a slow boat could not manage gets more experience for the money, even if the number is higher.",
             "You will find the detailed cost breakdown, including extras and a checklist, in the article on the cost of a private boat tour in Krabi.",
           ],
