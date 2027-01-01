@@ -902,19 +902,19 @@ export const ARTICLES: Article[] = [
     category: { de: "Planung", en: "Planning" },
     image: IMG.sunset,
     minutes: 4,
-    tourId: "4islands-sunset",
+    tourId: "4-islands-sunset",
     body: {
       de: [
         "Die 4-Islands-Tour ist die beliebteste Tour in Krabi – und genau das ist ihr Problem. Zwischen 10:00 und 14:00 Uhr legen an Koh Poda und der Tup-Sandbank teils über 60 Boote gleichzeitig an.",
-        "Der Trick: antizyklisch fahren. Entweder sehr früh (Abfahrt 07:30) oder spät (ab 13:30). Die Gruppenboote folgen alle demselben Fahrplan, weil Hotel-Pick-ups und Mittagessen fest getaktet sind.",
-        "Mit einem privaten Speedboat starten wir, wenn die anderen gehen. Gegen 16:00 Uhr ist Koh Poda fast leer, das Licht wird golden und die Sandbank zeigt sich bei Ebbe von ihrer schönsten Seite.",
-        "Unser Tipp: Kombinieren Sie die späte Abfahrt mit dem Sonnenuntergang vor Phra Nang. Kein anderes Boot bleibt so lange – das ist der Moment, den Sie nie vergessen werden.",
+        "Gruppenboote folgen oft einem festen Fahrplan, weil Hotel-Pick-ups und Mittagessen geplant sind.",
+        "Mit unserem privaten Katamaran läuft die 4 Islands Tour von 09:00 bis 17:00 Uhr, die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr.",
+        "Für den Sonnenuntergang können Sie die 4 Islands Sunset Tour wählen oder eine Ganztagestour bis 19:00 Uhr verlängern.",
       ],
       en: [
         "The 4-Islands tour is Krabi's most popular trip – and that's exactly its problem. Between 10 am and 2 pm, more than 60 boats can be moored at Koh Poda and Tup sandbar at the same time.",
-        "The trick: go against the flow. Either very early (7:30 am) or late (from 1:30 pm). Group boats all follow the same schedule because hotel pick-ups and lunch are fixed.",
-        "With a private speedboat we leave when the others go home. Around 4 pm Koh Poda is almost empty, the light turns golden and the sandbar shines at low tide.",
-        "Our tip: combine the late departure with sunset at Phra Nang. No other boat stays that long – it's the moment you will never forget.",
+        "Group boats often follow a fixed schedule because hotel pick-ups and lunch are planned.",
+        "Our private catamaran runs the 4 Islands Tour from 9 am to 5 pm and the 4 Islands Sunset Tour from 5 pm to 8 pm.",
+        "For sunset, you can choose the 4 Islands Sunset Tour or extend a full-day trip until 7 pm.",
       ],
     },
   },
@@ -931,7 +931,7 @@ export const ARTICLES: Article[] = [
     category: { de: "Natur", en: "Nature" },
     image: IMG.sandbar,
     minutes: 5,
-    tourId: "4islands-sunset",
+    tourId: "4-islands-sunset",
     body: {
       de: [
         "Krabi hat einen Tidenhub von bis zu 3 Metern. Das verändert die Landschaft komplett: Sandbänke tauchen auf, Lagunen werden zugänglich – oder eben nicht.",
@@ -950,29 +950,29 @@ export const ARTICLES: Article[] = [
   {
     id: "drone-thailand",
     title: {
-      de: "Drohnen-Fotografie in Thailand: Was Sie beachten müssen & unsere VIP-Lösung",
-      en: "Drone photography in Thailand: what to know & our VIP solution",
+      de: "Drohnen-Fotografie in Thailand: Was Sie beachten müssen",
+      en: "Drone photography in Thailand: what to know",
     },
     excerpt: {
-      de: "Registrierung bei CAAT und NBTC, Versicherung, Nationalpark-Regeln – und wie Sie sich all das sparen.",
-      en: "CAAT and NBTC registration, insurance, national park rules – and how to skip all of it.",
+      de: "Registrierung bei CAAT und NBTC, Versicherung und Nationalpark-Regeln.",
+      en: "CAAT and NBTC registration, insurance and national park rules.",
     },
     category: { de: "Drohne", en: "Drone" },
     image: IMG.aerial,
     minutes: 6,
-    tourId: "phang-nga-uncharted",
+    tourId: "james-bond-hong",
     body: {
       de: [
         "Wer in Thailand eine Drohne fliegen will, muss sie bei der NBTC und der CAAT registrieren und eine Haftpflichtversicherung nachweisen. Die Bearbeitung dauert oft mehrere Wochen.",
         "In Nationalparks wie Hat Noppharat Thara – Mu Ko Phi Phi gelten zusätzliche Regeln. Ohne Genehmigung drohen hohe Strafen und die Beschlagnahmung der Drohne.",
         "Starts von einem fahrenden Boot sind technisch anspruchsvoll: Rückkehr-Funktionen orientieren sich am Startpunkt – der aber bewegt sich. Viele Drohnen landen so im Meer.",
-        "Unsere VIP-Lösung: Ein lizenzierter Pilot fliegt mit allen Genehmigungen von unserem Boot aus. Sie genießen den Moment – und bekommen am Abend ein fertig geschnittenes 4K-Reel aufs Handy.",
+        "Wir bieten keine Drohnenpakete an. Unser Angebot besteht ausschließlich aus den privaten Katamaran-Touren in unserer Tourenübersicht.",
       ],
       en: [
         "Flying a drone in Thailand requires registration with both NBTC and CAAT plus proof of liability insurance. Processing often takes several weeks.",
         "National parks such as Hat Noppharat Thara – Mu Ko Phi Phi have additional rules. Flying without a permit risks heavy fines and confiscation.",
         "Launching from a moving boat is technically tricky: return-to-home uses the take-off point – which keeps moving. Many drones end up in the sea.",
-        "Our VIP solution: a licensed pilot flies from our boat with all permits. You enjoy the moment – and receive a finished 4K reel on your phone that evening.",
+        "We do not offer drone packages. Our offering consists only of the private catamaran tours listed in our tour overview.",
       ],
     },
   },
@@ -989,19 +989,19 @@ export const ARTICLES: Article[] = [
     category: { de: "Geheimtipps", en: "Hidden gems" },
     image: IMG.cliffs,
     minutes: 5,
-    tourId: "phang-nga-uncharted",
+    tourId: "james-bond-hong",
     body: {
       de: [
         "Nördlich der bekannten James-Bond-Insel liegen Inseln, die in keinem Reisekatalog stehen. Koh Roi ist eine davon: außen eine steile Kalksteinwand, innen eine smaragdgrüne Lagune.",
         "Der Zugang erfolgt schwimmend durch einen niedrigen Felstunnel – nur bei passendem Wasserstand. Drinnen: Stille, Mangroven und manchmal Makaken.",
         "Koh Kudu besitzt ebenfalls ein „Hong“ – einen eingestürzten Höhlenraum, der zum Himmel offen ist. Am Nachmittag fällt das Licht senkrecht hinein.",
-        "Weil die Anfahrt mit großen Booten zu lang ist, sind diese Inseln Privat-Chartern vorbehalten. Genau dafür ist unsere Uncharted-Tour gemacht.",
+        "Koh Roi und Koh Kudu sind keine Stopps unserer Katamaran-Touren. Die Phang-Nga-Bucht erleben Sie bei uns auf der Kombi James Bond Island + Hong Island.",
       ],
       en: [
         "North of the famous James Bond Island lie islands you won't find in any brochure. Koh Roi is one of them: a sheer limestone wall outside, an emerald lagoon inside.",
         "Access is by swimming through a low rock tunnel – only at the right tide. Inside: silence, mangroves and sometimes macaques.",
         "Koh Kudu also has a 'hong' – a collapsed cave chamber open to the sky. In the afternoon the light falls straight in.",
-        "Because the trip is too long for big boats, these islands are reserved for private charters. That's exactly what our Uncharted tour is made for.",
+        "Koh Roi and Koh Kudu are not stops on our catamaran tours. With us, you experience Phang Nga Bay on the James Bond Island + Hong Island combo.",
       ],
     },
   },
@@ -1056,6 +1056,11 @@ export const REVIEWS: { name: string; origin: L; type: L; text: L; tour: L }[] =
   },
 ];
 
+/** Gross customer prices for homepage FAQ and metadata, derived from the central tour data. */
+function contentPriceText(value: number, lang: "de" | "en"): string {
+  return value.toLocaleString(lang === "de" ? "de-DE" : "en-US", { maximumFractionDigits: 0 });
+}
+
 export const FAQ: { q: L; a: L }[] = [
   {
     q: { de: "Wie viel Zeit bleibt zum Schnorcheln, Schwimmen und Entspannen?", en: "How much time is there to snorkel, swim and relax?" },
@@ -1081,8 +1086,8 @@ export const FAQ: { q: L; a: L }[] = [
   {
     q: { de: "Wie lange dauern die Touren?", en: "How long are the tours?" },
     a: {
-      de: "Alle Tagestouren und Kombi-Touren dauern von 09:00 bis 17:00. Gegen Aufpreis von 4.600 THB verlängern Sie bis 19:00 und erleben den Sonnenuntergang auf dem Meer. Die 4 Islands Sunset Tour läuft von 17:00 bis 20:00.",
-      en: "All day trips and combo trips run from 9 am to 5 pm. For 4,600 THB extra you can extend until 7 pm and watch the sunset at sea. The 4 Islands Sunset Tour runs from 5 pm to 8 pm.",
+      de: `Alle Tagestouren und Kombi-Touren dauern von 09:00 bis 17:00. Gegen Aufpreis von ${contentPriceText(SUNSET_EXTENSION.price, "de")} THB verlängern Sie bis 19:00 und erleben den Sonnenuntergang auf dem Meer. Die 4 Islands Sunset Tour läuft von 17:00 bis 20:00.`,
+      en: `All day trips and combo trips run from 9 am to 5 pm. For ${contentPriceText(SUNSET_EXTENSION.price, "en")} THB extra you can extend until 7 pm and watch the sunset at sea. The 4 Islands Sunset Tour runs from 5 pm to 8 pm.`,
     },
   },
   {
@@ -1131,7 +1136,7 @@ export const SEO_META = {
     en: "Catamaran Tours from Ao Nang & Krabi Town | Secret Islands",
   },
   description: {
-    de: "Private Bootstour im Katamaran ab Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Bis 12 Gäste, Preis pro Boot ab 8.050 THB.",
-    en: "Private catamaran tour from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Max 12 guests, price per boat from 8,050 THB.",
+    de: `Private Bootstour im Katamaran ab Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Bis 12 Gäste, Preis pro Boot ab ${contentPriceText(Math.min(...TOURS.map((t) => t.price)), "de")} THB.`,
+    en: `Private catamaran tour from Ao Nang & Krabi Town: 4 Islands, Hong Island, Phi Phi, James Bond Island. Max 12 guests, price per boat from ${contentPriceText(Math.min(...TOURS.map((t) => t.price)), "en")} THB.`,
   },
 };

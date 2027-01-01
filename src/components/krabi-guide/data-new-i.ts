@@ -1,3 +1,4 @@
+import { tourPriceText } from "./price-text";
 import { IMG } from "../secret-islands/content";
 import type { GuideArticleInput } from "./types";
 
@@ -87,11 +88,11 @@ export const NEW_ARTICLES_I: GuideArticleInput[] = [
         h2: { de: "Allein unterwegs: Was Sie wissen sollten", en: "Travelling alone: what to know" },
         body: {
           de: [
-            "Für Alleinreisende ist ein privates Boot bequem: Route, Tempo und Stopps richten sich nach Ihnen. Der Preis gilt pro Boot für bis zu 12 Gäste, nicht pro Person. Allein zahlen Sie damit deutlich mehr pro Kopf als zu mehreren. Rechnen Sie Ihre Reisegruppe deshalb vorher durch: Bei uns kostet die 4 Islands Tour 18.400 THB pro Boot, die kürzere 4 Islands Sunset Tour 8.050 THB. Für Alleinreisende mit kleinem Budget ist eine Gruppentour oft die ehrlichere Wahl.",
+            `Für Alleinreisende ist ein privates Boot bequem: Route, Tempo und Stopps richten sich nach Ihnen. Der Preis gilt pro Boot für bis zu 12 Gäste, nicht pro Person. Allein zahlen Sie damit deutlich mehr pro Kopf als zu mehreren. Rechnen Sie Ihre Reisegruppe deshalb vorher durch: Bei uns kostet die 4 Islands Tour ${tourPriceText("4-islands", "de")} THB pro Boot, die kürzere 4 Islands Sunset Tour ${tourPriceText("4-islands-sunset", "de")} THB. Wir bieten ausschließlich private Katamaran-Touren an, keine Gruppentouren.`,
             "Wer sich das Boot teilen möchte, kann die Plätze mit Mitreisenden füllen, zum Beispiel aus dem Hotel oder einem Hostel. Fragen Sie vor der Buchung, was enthalten ist, etwa Mittagessen, Getränke und Schnorchelausrüstung. Einige Inseln und Nationalparks verlangen eine Eintrittsgebühr, die nicht im Tourpreis enthalten ist und vor Ort direkt an den Rangern bezahlt wird.",
           ],
           en: [
-            "A private boat is comfortable for solo travellers: route, pace and stops follow you. The price is per boat for up to 12 guests, not per person. Travelling alone, you therefore pay considerably more per head than in a group. Work it out for your party beforehand: with us the 4 Islands Tour costs 18,400 THB per boat, the shorter 4 Islands Sunset Tour 8,050 THB. For solo travellers on a tight budget a group tour is often the more honest choice.",
+            `A private boat is comfortable for solo travellers: route, pace and stops follow you. The price is per boat for up to 12 guests, not per person. Travelling alone, you therefore pay considerably more per head than in a group. Work it out for your party beforehand: with us the 4 Islands Tour costs ${tourPriceText("4-islands", "en")} THB per boat, the shorter 4 Islands Sunset Tour ${tourPriceText("4-islands-sunset", "en")} THB. We offer only private catamaran tours, no group tours.`,
             "If you want to share the boat you can fill the seats with other travellers, for example from your hotel or hostel. Ask before booking what is included, such as lunch, drinks and snorkel gear. Some islands and national parks charge an entrance fee that is not included in the tour price and is paid on site directly to the rangers.",
           ],
         },
