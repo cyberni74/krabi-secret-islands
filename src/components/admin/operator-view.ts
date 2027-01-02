@@ -23,13 +23,19 @@ export type OperatorRow = {
   source?: string | null;
 };
 
+/** Net prices of tours that are no longer offered, keyed by the German title stored with older requests. */
+const RETIRED_TOUR_NETS: Record<string, number> = { "4 Islands Sunset Tour": 7000 };
+
 const thb = (n: number) => `฿${n.toLocaleString("de-DE")}`;
 
 /** Net price of a request: the value stored with the request, otherwise from the fixed table by German tour title. */
 export function rowNet(r: OperatorRow): number | null {
   if (r.net_thb != null) return r.net_thb;
   const tour = TOURS.find((t) => t.title.de === r.tour_title);
-  return tour ? tour.net + (r.sunset_extension ? SUNSET_EXTENSION.net : 0) : null;
+  if (tour) return tour.net + (r.sunset_extension ? SUNSET_EXTENSION.net : 0);
+  // Retired on 2027-01-02: display only, so older stored requests keep their net. Not offered anywhere.
+  const retired = RETIRED_TOUR_NETS[r.tour_title];
+  return retired ?? null;
 }
 
 /** Brutto, Netto and Provision (Brutto − Netto) for display. Null when the tour is not in the table (manual entries). */

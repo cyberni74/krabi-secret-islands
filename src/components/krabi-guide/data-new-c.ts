@@ -457,13 +457,11 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
           de: [
             `Hong-Lagunen (Koh Hong, Koh Lao Lading, Koh Pakbia): Hong Island Tour, ${tourPriceText("hong-island", "de")} THB pro Boot, 09:00–17:00`,
             `Poda, Chicken Island, Tup-Sandbank, Phra Nang: 4 Islands Tour, ${tourPriceText("4-islands", "de")} THB pro Boot, 09:00–17:00`,
-            `Kurzer Abend bei den nahen Inseln: 4 Islands Sunset Tour, ${tourPriceText("4-islands-sunset", "de")} THB pro Boot, 17:00–20:00`,
             `Phang Nga Bucht: Kombi James Bond Island + Hong Island, ${tourPriceText("james-bond-hong", "de")} THB pro Boot, je nach Tag`,
           ],
           en: [
             `Hong lagoons (Koh Hong, Koh Lao Lading, Koh Pakbia): Hong Island Tour, ${tourPriceText("hong-island", "en")} THB per boat, 9 am–5 pm`,
             `Poda, Chicken Island, Tup sandbar, Phra Nang: 4 Islands Tour, ${tourPriceText("4-islands", "en")} THB per boat, 9 am–5 pm`,
-            `A short evening at the nearby islands: 4 Islands Sunset Tour, ${tourPriceText("4-islands-sunset", "en")} THB per boat, 5 pm–8 pm`,
             `Phang Nga Bay: combo James Bond Island + Hong Island, ${tourPriceText("james-bond-hong", "en")} THB per boat, depending on the day`,
           ],
         },
@@ -530,12 +528,12 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Abendtouren sind in der Nebensaison eine Frage der Wolken. Ein Sonnenuntergang vor Phra Nang oder Koh Poda lebt von freiem Horizont. Bei dichter Bewölkung fehlt das Farbspektakel, bei aufgelockertem Himmel kann es besonders dramatisch werden. Planen Sie deshalb nicht mit einer Garantie, sondern mit einem Versuch, und buchen Sie, wenn möglich, mit einem Ausweichtermin.",
-            `Unsere 4 Islands Sunset Tour (17:00–20:00 Uhr, ${tourPriceText("4-islands-sunset", "de")} THB pro Boot) bleibt bei den nahen Inseln vor Ao Nang und ist deshalb auch in der Nebensaison oft machbar, wenn das Meer ruhig genug ist. Auch ohne sichtbare Sonnenscheibe bleiben Badestopp und Abendlicht vor den Felsen.`,
+            `Die Sunset-Verlängerung einer Ganztagestour bis 19:00 Uhr (${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich) bleibt bei den nahen Inseln vor Ao Nang und ist deshalb auch in der Nebensaison oft machbar, wenn das Meer ruhig genug ist. Auch ohne sichtbare Sonnenscheibe bleibt das Abendlicht vor den Felsen.`,
             `Wer den Sonnenuntergang an einen Inseltag anhängen möchte, verlängert eine Ganztagestour für ${tourPriceText("sunset-extension", "de")} THB pro Boot bis 19:00 Uhr – in der Regenzeit am besten erst kurzfristig, wenn die Vorhersage stimmt.`,
           ],
           en: [
             "Evening tours in the low season are a matter of clouds. A sunset off Phra Nang or Koh Poda depends on a clear horizon. With dense cloud the colour show is missing; with broken cloud it can be especially dramatic. Do not plan with a guarantee but with an attempt, and book with a fallback date if possible.",
-            `Our 4 Islands Sunset Tour (5 pm–8 pm, ${tourPriceText("4-islands-sunset", "en")} THB per boat) stays at the nearby islands off Ao Nang and is therefore often doable in the low season too, as long as the sea is calm enough. Even without a visible sun disc you still get the swim stop and the evening light on the cliffs.`,
+            `The sunset extension of a full-day trip until 7 pm (an extra ${tourPriceText("sunset-extension", "en")} THB per boat) stays at the nearby islands off Ao Nang and is therefore often doable in the low season too, as long as the sea is calm enough. Even without a visible sun disc you still get the evening light on the cliffs.`,
             `If you want to add the sunset to an island day, extend a full-day trip until 7 pm for ${tourPriceText("sunset-extension", "en")} THB per boat – in the rainy season ideally at short notice, once the forecast looks right.`,
           ],
         },
@@ -714,13 +712,13 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Mit drei Tagen konzentrieren Sie sich auf das Wesentliche. Der Plan setzt auf einen sanften Start, einen freien Tag und einen großen Boottag.",
-            `Tag 1, Ankunft und Sunset: Wenn Sie bis zum Nachmittag ankommen, ist die 4 Islands Sunset Tour (17:00–20:00 Uhr, ${tourPriceText("4-islands-sunset", "de")} THB pro Boot) ideal. Sie ist kurz und entspannt: Badestopp an Koh Poda, vorbei an Chicken Island und Sonnenuntergang vor den Felsen von Phra Nang. Ein Abend auf dem Wasser ist ein guter Weg, um den Jetlag in der frischen Luft abzuschütteln.`,
+            `Tag 1, Ankunft und Sunset: Am Ankunftstag bleibt Zeit für Strand und Pool. Für den Sonnenuntergang auf dem Wasser bietet sich an einem der nächsten Tage die 4 Islands Tour (${tourPriceText("4-islands", "de")} THB pro Boot) mit Sunset-Verlängerung bis 19:00 Uhr an. Ein Abend auf dem Wasser ist ein guter Weg, um den Jetlag in der frischen Luft abzuschütteln.`,
             "Tag 2, Strand und Land: Ein bewusst ruhiger Tag. Bummeln Sie durch Ao Nang, gönnen Sie sich Strand, Massage oder ein Café. Wer Landprogramm sucht, findet rund um Krabi Tempel, Dschungelpfade und Thermalquellen; Öffnungszeiten und Preise prüfen Sie bitte vor Ort, wir nennen sie hier nicht.",
             `Tag 3, großer Boottag: Je nach Geschmack die Hong Island Tour (09:00–17:00, ${tourPriceText("hong-island", "de")} THB pro Boot) mit smaragdgrüner Lagune und Buchten oder – wer beides will – die Kombi 4 Islands + Hong Island (${tourPriceText("4-islands-hong", "de")} THB pro Boot) mit Hong-Lagune, Tup-Sandbank, Chicken Island, Koh Poda und Phra Nang an einem Tag.`,
           ],
           en: [
             "With three days you concentrate on the essentials. The plan relies on a gentle start, a free day and one big boat day.",
-            `Day 1, arrival and sunset: if you arrive by the afternoon, the 4 Islands Sunset Tour (5 pm–8 pm, ${tourPriceText("4-islands-sunset", "en")} THB per boat) is ideal. It is short and relaxed: a swim stop at Koh Poda, past Chicken Island and the sunset in front of the Phra Nang cliffs. An evening on the water is a good way to shake off jet lag in the fresh air.`,
+            `Day 1, arrival and sunset: on arrival day there is time for the beach and the pool. For the sunset on the water, the 4 Islands Tour (${tourPriceText("4-islands", "en")} THB per boat) with the sunset extension until 7 pm is a good choice on one of the following days. An evening on the water is a good way to shake off jet lag in the fresh air.`,
             "Day 2, beach and land: a deliberately quiet day. Stroll through Ao Nang, treat yourself to a beach, a massage or a café. If you want land activities, you will find temples, jungle trails and hot springs around Krabi; please check opening hours and prices locally, we do not list them here.",
             `Day 3, big boat day: depending on taste, the Hong Island Tour (9 am–5 pm, ${tourPriceText("hong-island", "en")} THB per boat) with an emerald lagoon and bays or – if you want both – the 4 Islands + Hong Island combo (${tourPriceText("4-islands-hong", "en")} THB per boat) with Hong Lagoon, the Tup sandbar, Chicken Island, Koh Poda and Phra Nang in one day.`,
           ],
@@ -734,7 +732,7 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Für einen Krabi Reiseplan über 5 Tage empfehlen wir diesen Rhythmus: eine kurze Tour zum Ankommen, einen Landtag, einen Boottag in der Nähe, einen Pausentag und einen Boottag in der Ferne. So haben Sie Wetterreserven und genügend Zeit zum Erholen.",
-            `Tag 1, Ankommen: die 4 Islands Sunset Tour am Abend, kurz und ohne Stress (${tourPriceText("4-islands-sunset", "de")} THB pro Boot, 17:00–20:00).`,
+            `Tag 1, Ankommen: Strand, Pool und ein ruhiger Abend.`,
             "Tag 2, Landtag: Tempel, Dschungel oder Thermalquellen im Umland, mit Mietwagen oder Fahrer. Planen Sie realistische Strecken ein. Und sparen Sie sich Programm, das Sie nicht interessiert: Ein halber Tag am Strand ist keine verlorene Zeit.",
             `Tag 3, naher Boottag: die 4 Islands Tour (09:00–17:00, ${tourPriceText("4-islands", "de")} THB pro Boot) mit Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang – kurze Wege, flache Buchten, gut auch mit Kindern.`,
             "Tag 4, Pausentag: Schlafen, Strand, Massage, Reserve für einen Wettertausch.",
@@ -742,7 +740,7 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
           ],
           en: [
             "For a Krabi itinerary over 5 days we recommend this rhythm: a short tour to arrive, a land day, a nearby boat day, a rest day and a far boat day. That gives you weather reserves and enough time to recover.",
-            `Day 1, arrival: the 4 Islands Sunset Tour in the evening, short and stress-free (${tourPriceText("4-islands-sunset", "en")} THB per boat, 5 pm–8 pm).`,
+            `Day 1, arrival: beach, pool and a quiet evening.`,
             "Day 2, land day: temples, jungle or hot springs in the surroundings, by rental car or with a driver. Plan realistic distances. And skip programme that does not interest you: half a day on the beach is not wasted time.",
             `Day 3, nearby boat day: the 4 Islands Tour (9 am–5 pm, ${tourPriceText("4-islands", "en")} THB per boat) with Koh Poda, Chicken Island, the Tup sandbar and Phra Nang – short rides and shallow bays, good with children too.`,
             "Day 4, rest day: sleep, beach, massage, reserve for a weather swap.",
@@ -762,13 +760,13 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         body: {
           de: [
             "Mit sieben Tagen können Sie die drei großen Welten rund um Krabi verbinden: die Inseln vor Ao Nang, die Phang Nga Bucht und Phi Phi. Dazu bleiben Abendprogramme und zwei Ruhetage. Der Plan ist locker gesetzt und lässt sich je nach Wetter tauschen.",
-            "Tag 1: Ankunft und 4 Islands Sunset Tour am Abend. Tag 2: Pause oder Landtag. Tag 3: 4 Islands Tour oder Hong Island Tour. Tag 4: Kombi James Bond Island + Hong Island für die Phang Nga Bucht. Tag 5: Pausentag und Reserve. Tag 6: Phi Phi Island Tour. Tag 7: Strand und Packen, bevor es nach Hause geht.",
+            "Tag 1: Ankunft, Strand und Pool. Tag 2: Pause oder Landtag. Tag 3: 4 Islands Tour oder Hong Island Tour. Tag 4: Kombi James Bond Island + Hong Island für die Phang Nga Bucht. Tag 5: Pausentag und Reserve. Tag 6: Phi Phi Island Tour. Tag 7: Strand und Packen, bevor es nach Hause geht.",
             `Für einen zweiten Abend auf dem Wasser hängen Sie an einen der Ganztage die Sunset-Verlängerung bis 19:00 Uhr an (${tourPriceText("sunset-extension", "de")} THB pro Boot). Wer weniger Boottage möchte, fasst zwei Ziele zusammen: Die Kombis 4 Islands + Hong Island (${tourPriceText("4-islands-hong", "de")} THB), 4 Islands + Phi Phi (${tourPriceText("4-islands-phi-phi", "de")} THB) und Phi Phi + Hong Island (${tourPriceText("phi-phi-hong", "de")} THB) verbinden je zwei Inselgruppen an einem Tag.`,
             `In der Trockenzeit können Sie auch Koh Rok + Koh Ha einbauen (${tourPriceText("koh-rok-koh-ha", "de")} THB pro Boot). Die Tour fährt nur vom 16. November bis 15. Mai.`,
           ],
           en: [
             "With seven days you can combine the three big worlds around Krabi: the islands off Ao Nang, Phang Nga Bay and Phi Phi. Evening programmes and two rest days remain. The plan is loosely set and can be swapped depending on the weather.",
-            "Day 1: arrival and the 4 Islands Sunset Tour in the evening. Day 2: rest or land day. Day 3: 4 Islands Tour or Hong Island Tour. Day 4: the James Bond Island + Hong Island combo for Phang Nga Bay. Day 5: rest day and reserve. Day 6: Phi Phi Island Tour. Day 7: beach and packing before you fly home.",
+            "Day 1: arrival, beach and pool. Day 2: rest or land day. Day 3: 4 Islands Tour or Hong Island Tour. Day 4: the James Bond Island + Hong Island combo for Phang Nga Bay. Day 5: rest day and reserve. Day 6: Phi Phi Island Tour. Day 7: beach and packing before you fly home.",
             `For a second evening on the water, add the sunset extension until 7 pm to one of the full days (${tourPriceText("sunset-extension", "en")} THB per boat). If you prefer fewer boat days, combine two destinations: the 4 Islands + Hong Island (${tourPriceText("4-islands-hong", "en")} THB), 4 Islands + Phi Phi (${tourPriceText("4-islands-phi-phi", "en")} THB) and Phi Phi + Hong Island (${tourPriceText("phi-phi-hong", "en")} THB) combos each cover two island groups in one day.`,
             `In the dry season you can also add Koh Rok + Koh Ha (${tourPriceText("koh-rok-koh-ha", "en")} THB per boat). The trip runs only from 16 November to 15 May.`,
           ],
@@ -789,7 +787,7 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         },
         list: {
           de: [
-            `Anreise-Abend: 4 Islands Sunset Tour, 17:00–20:00, ${tourPriceText("4-islands-sunset", "de")} THB`,
+            `Anreise-Abend: ankommen, Strand und Pool`,
             `Nahe Inseln: 4 Islands Tour, ganztags, ${tourPriceText("4-islands", "de")} THB`,
             `Lagunen: Hong Island Tour, ganztags, ${tourPriceText("hong-island", "de")} THB`,
             `Phi Phi: Phi Phi Island Tour, ganztags, ${tourPriceText("phi-phi", "de")} THB`,
@@ -798,7 +796,7 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
             `Saisonal (16. Nov. bis 15. Mai): Koh Rok + Koh Ha, ganztags, ${tourPriceText("koh-rok-koh-ha", "de")} THB`,
           ],
           en: [
-            `Arrival evening: 4 Islands Sunset Tour, 5 pm–8 pm, ${tourPriceText("4-islands-sunset", "en")} THB`,
+            `Arrival evening: arrive, beach and pool`,
             `Nearby islands: 4 Islands Tour, full day, ${tourPriceText("4-islands", "en")} THB`,
             `Lagoons: Hong Island Tour, full day, ${tourPriceText("hong-island", "en")} THB`,
             `Phi Phi: Phi Phi Island Tour, full day, ${tourPriceText("phi-phi", "en")} THB`,
@@ -851,14 +849,14 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Mit Kindern lohnen sich kurze Wege und flache Buchten. Die 4 Islands Tour und die kurze 4 Islands Sunset Tour passen dafür gut; Schwimmwesten und Schnorchelausrüstung sind an Bord. Planen Sie Pausen nach dem Rhythmus der Kinder ein. Der Katamaran bietet Schatten und viel Platz an Deck – und mit bis zu 12 Gästen passt auch eine Großfamilie an Bord.",
-            "Als Paar passt die 4 Islands Sunset Tour am Abend. Ein längerer Phi-Phi- oder Hong-Tag lässt sich mit der Sunset-Verlängerung bis 19:00 Uhr zu einem ruhigen Abend auf dem Wasser ausbauen.",
-            "Für Senioren oder Gäste mit weniger Ausdauer sind nahe Ziele und feste Pausen entscheidend. Die drei Stunden der 4 Islands Sunset Tour sind der kürzeste Ausflug. Sprechen Sie uns bei der Buchung auf Mobilitätswünsche an, damit wir klären können, was an Bord gut machbar ist.",
+            "Mit Kindern lohnen sich kurze Wege und flache Buchten. Die 4 Islands Tour passt dafür gut; Schwimmwesten und Schnorchelausrüstung sind an Bord. Planen Sie Pausen nach dem Rhythmus der Kinder ein. Der Katamaran bietet Schatten und viel Platz an Deck – und mit bis zu 12 Gästen passt auch eine Großfamilie an Bord.",
+            "Als Paar passt ein ruhiger Abend auf dem Wasser. Ein längerer Phi-Phi- oder Hong-Tag lässt sich mit der Sunset-Verlängerung bis 19:00 Uhr zu einem ruhigen Abend auf dem Wasser ausbauen.",
+            "Für Senioren oder Gäste mit weniger Ausdauer sind nahe Ziele und feste Pausen entscheidend. Die 4 Islands Tour bleibt in Küstennähe und hat kurze Wege zwischen den Stopps. Sprechen Sie uns bei der Buchung auf Mobilitätswünsche an, damit wir klären können, was an Bord gut machbar ist.",
           ],
           en: [
-            "With children, short rides and shallow bays are worthwhile. The 4 Islands Tour and the short 4 Islands Sunset Tour suit this well; life jackets and snorkel gear are on board. Plan breaks to the children’s rhythm. The catamaran offers shade and plenty of deck space – and with up to 12 guests even an extended family fits on board.",
-            "As a couple, the 4 Islands Sunset Tour in the evening fits well. A longer Phi Phi or Hong day can be turned into a quiet evening on the water with the sunset extension until 7 pm.",
-            "For seniors or guests with less stamina, nearby destinations and set breaks are decisive. The three hours of the 4 Islands Sunset Tour are the shortest outing. Tell us about mobility wishes when booking so we can clarify what works well on board.",
+            "With children, short rides and shallow bays are worthwhile. The 4 Islands Tour suits this well; life jackets and snorkel gear are on board. Plan breaks to the children’s rhythm. The catamaran offers shade and plenty of deck space – and with up to 12 guests even an extended family fits on board.",
+            "As a couple, a quiet evening on the water fits well. A longer Phi Phi or Hong day can be turned into a quiet evening on the water with the sunset extension until 7 pm.",
+            "For seniors or guests with less stamina, nearby destinations and set breaks are decisive. The 4 Islands Tour stays close to the coast, with short rides between stops. Tell us about mobility wishes when booking so we can clarify what works well on board.",
           ],
         },
       },
@@ -874,8 +872,8 @@ export const NEW_ARTICLES_C: GuideArticleInput[] = [
       {
         q: { de: "Reichen 3 Tage in Krabi?", en: "Is 3 days in Krabi enough?" },
         a: {
-          de: "Ja, wenn Sie Ihre Erwartungen anpassen: ein Ankunftstag mit einer Sunset-Tour, ein Strand- oder Landtag und ein großer Boottag mit den Highlights. Mehr als einen Boottag sollten Sie in drei Tagen nicht erzwingen.",
-          en: "Yes, if you adjust your expectations: an arrival day with a sunset tour, a beach or land day and one big boat day with the highlights. You should not force more than one boat day into three days.",
+          de: "Ja, wenn Sie Ihre Erwartungen anpassen: ein Ankunftstag mit Strand und Pool, ein Strand- oder Landtag und ein großer Boottag mit den Highlights. Mehr als einen Boottag sollten Sie in drei Tagen nicht erzwingen.",
+          en: "Yes, if you adjust your expectations: an arrival day with beach and pool, a beach or land day and one big boat day with the highlights. You should not force more than one boat day into three days.",
         },
       },
       {

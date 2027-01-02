@@ -238,7 +238,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "Bei einem Ganztagesausflug feste Schatten- und Ruhepausen einplanen – für sehr kleine Kinder ist eine kürzere Abendtour eine Alternative",
+            "Bei einem Ganztagesausflug feste Schatten- und Ruhepausen einplanen – für sehr kleine Kinder sind Pausen besonders wichtig",
             "Früh starten, solange es kühl und das Meer ruhig ist",
             "Wenige Stopps, dafür lange Badepausen",
             "Schwimmwesten in Kindergröße – vorher beim Anbieter nachfragen",
@@ -246,7 +246,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
             "Mittel gegen Reiseübelkeit für empfindliche Kinder",
           ],
           en: [
-            "On a full-day trip, build in fixed shade and rest breaks – for very small children a shorter evening trip is an alternative",
+            "On a full-day trip, build in fixed shade and rest breaks – breaks matter especially for very small children",
             "Start early while it is cool and the sea is calm",
             "Fewer stops, longer swim breaks",
             "Child-sized life jackets – check with the operator beforehand",
@@ -578,7 +578,7 @@ export const INSIDER_ARTICLES_B: GuideArticleInput[] = [
       },
     ],
     related: ["chicken-island-tup-sandbar", "koh-poda-guide", "hong-island-krabi", "james-bond-island-phang-nga-bay"],
-    tourIds: ["james-bond-hong", "4-islands", "4-islands-sunset"],
+    tourIds: ["james-bond-hong", "4-islands"],
     image: IMG.droneAerial,
   },
 

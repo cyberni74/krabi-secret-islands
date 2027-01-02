@@ -1,11 +1,13 @@
 /**
  * Global Nitro middleware (auto-registered via `serverDir: "./server"` in vite.config.ts):
- * 1. Old `?lang=` URLs, `/de/…` duplicates and trailing slashes 301 in one hop to the path-based canonical URL.
- * 2. Public HTML pages get CDN-friendly cache headers. `s-maxage` = edge cache 1 h, `stale-while-revalidate` = 24 h.
+ * 1. Removed tour pages (/tours/4-islands-sunset-tour-krabi) 301 to the closest current tour.
+ * 2. Old `?lang=` URLs, `/de/…` duplicates and trailing slashes 301 in one hop to the path-based canonical URL.
+ * 3. Public HTML pages get CDN-friendly cache headers. `s-maxage` = edge cache 1 h, `stale-while-revalidate` = 24 h.
  *    Browsers always revalidate (max-age=0). The admin inbox (/anfragen) and server functions are never cached.
  */
 import { LEGACY_LOCAL_IMAGES, RENAMED_IMAGES } from "../../src/components/secret-islands/image-map";
 import { isContentPath, localeRedirectTarget, splitLocalePrefix } from "../../src/components/secret-islands/locale";
+import { REMOVED_TOUR_PAGES, TOURS_PATH } from "../../src/components/secret-islands/tour-slugs";
 
 interface SeoEvent {
   url: URL;
@@ -35,6 +37,16 @@ export default async function seoMiddleware(event: SeoEvent, next: () => unknown
   if (method !== "GET" && method !== "HEAD") return next();
 
   const { pathname, search } = event.url;
+  // Removed tour pages: one permanent hop to the closest current tour (also with trailing slash, ?lang= or /de/ prefix).
+  const removedPath = splitLocalePrefix(pathname.length > 1 ? pathname.replace(/\/+$/, "") || "/" : pathname).bare;
+  const removed = removedPath.match(/^\/tours\/([^/]+)$/);
+  if (removed && Object.prototype.hasOwnProperty.call(REMOVED_TOUR_PAGES, removed[1])) {
+    return new Response(null, {
+      status: 301,
+      headers: { location: TOURS_PATH + "/" + REMOVED_TOUR_PAGES[removed[1]], "cache-control": "public, max-age=3600" },
+    });
+  }
+
   const target = imageRedirect(pathname) ?? localeRedirectTarget(pathname, search);
   if (target) {
     return new Response(null, { status: 301, headers: { location: target, "cache-control": "public, max-age=3600" } });

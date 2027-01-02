@@ -206,12 +206,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           de: [
             "Die 4 Islands sind klein und nah, deshalb steuern viele Boote sie im selben Zeitfenster an. Nach unseren Insel-Guides erreichen die meisten Tagesausflüge aus Ao Nang Koh Poda zwischen dem späteren Vormittag und dem frühen Nachmittag. Fällt zusätzlich das Niedrigwasser in die späten Vormittagsstunden, drängt sich alles an der Sandbank.",
             "Zwei Zeitfenster sind in der Regel deutlich ruhiger: der frühe Morgen und der späte Nachmittag. Wenn die Gruppenboote zurück nach Ao Nang fahren, legt sich Ruhe über die Inseln, und das Licht wird weich.",
-            "Auf einer privaten Tour kann der Kapitän die Reihenfolge danach richten: Unsere 4 Islands Tour läuft von 09:00 bis 17:00 Uhr, und weil wir an keinen Gruppenfahrplan gebunden sind, legen wir die Stopps so, dass Sie die Sandbank bei Niedrigwasser und die vollsten Strände möglichst außerhalb der Hauptzeit erreichen. Wer den Sonnenuntergang erleben möchte, verlängert bis 19:00 Uhr oder bucht die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr. Mehr zum Thema Timing steht in unserem Guide zu Orten und Zeiten ohne Menschenmassen.",
+            "Auf einer privaten Tour kann der Kapitän die Reihenfolge danach richten: Unsere 4 Islands Tour läuft von 09:00 bis 17:00 Uhr, und weil wir an keinen Gruppenfahrplan gebunden sind, legen wir die Stopps so, dass Sie die Sandbank bei Niedrigwasser und die vollsten Strände möglichst außerhalb der Hauptzeit erreichen. Wer den Sonnenuntergang erleben möchte, verlängert bis 19:00 Uhr. Mehr zum Thema Timing steht in unserem Guide zu Orten und Zeiten ohne Menschenmassen.",
           ],
           en: [
             "The 4 Islands are small and close together, so many boats head for them in the same time window. According to our island guides, most day trips from Ao Nang reach Koh Poda between late morning and early afternoon. If low water also falls in the late morning, everything crowds onto the sandbar.",
             "Two windows are usually much calmer: early morning and late afternoon. When the group boats head back to Ao Nang, calm settles over the islands and the light turns soft.",
-            "On a private tour the captain can order the stops accordingly: our 4 Islands Tour runs from 9 am to 5 pm, and because we are not tied to a group timetable, we plan the stops so you reach the sandbar at low water and the busiest beaches outside peak time where possible. If you want the sunset, extend until 7 pm or book the 4 Islands Sunset Tour from 5 pm to 8 pm. More on timing is in our guide to places and times without the crowds.",
+            "On a private tour the captain can order the stops accordingly: our 4 Islands Tour runs from 9 am to 5 pm, and because we are not tied to a group timetable, we plan the stops so you reach the sandbar at low water and the busiest beaches outside peak time where possible. If you want the sunset, extend until 7 pm. More on timing is in our guide to places and times without the crowds.",
           ],
         },
         list: {
@@ -246,8 +246,8 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           ],
         },
         tip: {
-          de: `Auf der Tourseite der 4 Islands Tour finden Sie Ablauf, Leistungen und das Anfrageformular. Wer nur den Abend frei hat, wählt die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr (${tourPriceText("4-islands-sunset", "de")} THB pro Boot).`,
-          en: `On the 4 Islands Tour page you will find the itinerary, inclusions and the enquiry form. If you only have the evening free, choose the 4 Islands Sunset Tour from 5 pm to 8 pm (${tourPriceText("4-islands-sunset", "en")} THB per boat).`,
+          de: `Auf der Tourseite der 4 Islands Tour finden Sie Ablauf, Leistungen und das Anfrageformular. Wer den Sonnenuntergang auf dem Wasser sehen möchte, bucht die Sunset-Verlängerung bis 19:00 Uhr dazu (${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich).`,
+          en: `On the 4 Islands Tour page you will find the itinerary, inclusions and the enquiry form. If you want to see the sunset on the water, add the sunset extension until 7 pm (an extra ${tourPriceText("sunset-extension", "en")} THB per boat).`,
         },
       },
       {
@@ -319,8 +319,8 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           en: "What does a private 4 Islands tour in Krabi cost?",
         },
         a: {
-          de: `Unsere private 4 Islands Tour kostet ${tourPriceText("4-islands", "de")} THB pro Boot für bis zu 12 Gäste, nicht pro Person; die 4 Islands Sunset Tour ${tourPriceText("4-islands-sunset", "de")} THB pro Boot. Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.`,
-          en: `Our private 4 Islands Tour costs ${tourPriceText("4-islands", "en")} THB per boat for up to 12 guests, not per person; the 4 Islands Sunset Tour costs ${tourPriceText("4-islands-sunset", "en")} THB per boat. An entrance fee is charged on site and is not included in the tour price.`,
+          de: `Unsere private 4 Islands Tour kostet ${tourPriceText("4-islands", "de")} THB pro Boot für bis zu 12 Gäste, nicht pro Person. Eine Eintrittsgebühr fällt vor Ort an und ist nicht im Tourpreis enthalten.`,
+          en: `Our private 4 Islands Tour costs ${tourPriceText("4-islands", "en")} THB per boat for up to 12 guests, not per person. An entrance fee is charged on site and is not included in the tour price.`,
         },
       },
       {
@@ -329,13 +329,13 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           en: "What is the best time for the 4 Islands to avoid crowds?",
         },
         a: {
-          de: "In der Regel der frühe Morgen und der späte Nachmittag. Die meisten Tagesausflüge erreichen die Inseln zwischen dem späteren Vormittag und dem frühen Nachmittag. Auf einer privaten Tour legt der Kapitän die Stopps entsprechend; die 4 Islands Sunset Tour startet um 17:00 Uhr, wenn die Gruppenboote zurück sind.",
-          en: "Usually early morning and late afternoon. Most day trips reach the islands between late morning and early afternoon. On a private tour the captain orders the stops accordingly; the 4 Islands Sunset Tour starts at 5 pm, when the group boats are back.",
+          de: "In der Regel der frühe Morgen und der späte Nachmittag. Die meisten Tagesausflüge erreichen die Inseln zwischen dem späteren Vormittag und dem frühen Nachmittag. Auf einer privaten Tour legt der Kapitän die Stopps entsprechend.",
+          en: "Usually early morning and late afternoon. Most day trips reach the islands between late morning and early afternoon. On a private tour the captain orders the stops accordingly.",
         },
       },
     ],
     related: ["krabi-tides-guide", "chicken-island-tup-sandbar", "koh-poda-guide", "railay-phra-nang-cave"],
-    tourIds: ["4-islands", "4-islands-sunset"],
+    tourIds: ["4-islands"],
     image: IMG.tup,
   },
 
@@ -479,12 +479,12 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         body: {
           de: [
             "Die 4 Islands sind die kompakteste der drei Touren. Die Poda-Gruppe liegt nach unseren Tourdaten nur 15 bis 30 Minuten von Ao Nang entfernt, zwischen den Inseln sind es wenige Bootsminuten. Das heißt: viel Zeit im Wasser, wenig Zeit auf dem Boot. Die Stationen sind Koh Poda, Chicken Island, die Tup-Sandbank und Phra Nang.",
-            "Der Haken ist der Andrang: Die Inseln sind klein und werden von vielen Gruppentouren in demselben Zeitfenster angefahren. Auf unserer privaten Tour legt der Kapitän die Reihenfolge so, dass Sie die vollsten Zeitfenster möglichst umgehen; die kurze 4 Islands Sunset Tour startet ohnehin erst um 17:00 Uhr. Wie Sandbank und Gezeiten zusammenhängen, erklärt unser Guide zu den 4 Islands mit Namen, Lage und Timing.",
+            "Der Haken ist der Andrang: Die Inseln sind klein und werden von vielen Gruppentouren in demselben Zeitfenster angefahren. Auf unserer privaten Tour legt der Kapitän die Reihenfolge so, dass Sie die vollsten Zeitfenster möglichst umgehen. Wie Sandbank und Gezeiten zusammenhängen, erklärt unser Guide zu den 4 Islands mit Namen, Lage und Timing.",
             "Für Erstbesucher ist das oft die beste Wahl: Sie sehen die bekanntesten Motive, die Fahrt ist kurz, und der Tag lässt sich leicht an Kinder oder Einsteiger anpassen.",
           ],
           en: [
             "The 4 Islands are the most compact of the three tours. According to our tour data the Poda group is only 15 to 30 minutes from Ao Nang, with a few boat minutes between the islands. That means a lot of time in the water and little time on the boat. The stops are Koh Poda, Chicken Island, the Tup sandbar and Phra Nang.",
-            "The catch is the crowds: the islands are small and are visited by many group tours in the same time window. On our private tour the captain orders the stops to avoid the busiest windows where possible; the short 4 Islands Sunset Tour only starts at 5 pm anyway. How sandbar and tides relate is explained in our guide to the 4 Islands with names, layout and timing.",
+            "The catch is the crowds: the islands are small and are visited by many group tours in the same time window. On our private tour the captain orders the stops to avoid the busiest windows where possible. How sandbar and tides relate is explained in our guide to the 4 Islands with names, layout and timing.",
             "For first-timers this is often the best choice: you see the best-known motifs, the ride is short, and the day is easy to adapt to children or beginners.",
           ],
         },
@@ -525,7 +525,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
         list: {
           de: [
             "Familien mit Kindern: 4 Islands. Kurze Fahrt, flaches Wasser an der Sandbank und kinderfreundliche Strände (Details im Guide Krabi mit Kindern)",
-            "Paare: Hong Island für Ruhe und Lagunen, oder die kurze 4 Islands Sunset Tour am Abend",
+            "Paare: Hong Island für Ruhe und Lagunen, oder die 4 Islands Tour mit Sunset-Verlängerung bis 19:00 Uhr",
             "Schnorchler: Hong (langes Schwimm- und Schnorchelpicknick) oder 4 Islands (Chicken Island). Für die klarsten Riffe der Andamanensee bietet unsere Koh-Rok-Tour mit rund 9 Stunden einen eigenen Tag",
             "Fotografen: die Hong-Lagune bei passendem Wasserstand, die 4 Islands mit Sandbank und – mit Sunset-Verlängerung – Abendlicht, Phi Phi für Maya Bay und die Pileh-Lagune",
             "Erstbesucher: 4 Islands als kompakter Einstieg, Phi Phi, wenn Sie sich den langen Tag zutrauen",
@@ -533,7 +533,7 @@ export const NEW_ARTICLES_E: GuideArticleInput[] = [
           ],
           en: [
             "Families with children: 4 Islands. Short ride, shallow water at the sandbar and child-friendly beaches (details in the Krabi with kids guide)",
-            "Couples: Hong Island for calm and lagoons, or the short 4 Islands Sunset Tour in the evening",
+            "Couples: Hong Island for calm and lagoons, or the 4 Islands Tour with the sunset extension until 7 pm",
             "Snorkellers: Hong (long swim and snorkel picnic) or 4 Islands (Chicken Island). For the clearest reefs of the Andaman Sea, our Koh Rok tour of about 9 hours is a day of its own",
             "Photographers: Hong Lagoon at the right water level, the 4 Islands with the sandbar and – with the sunset extension – evening light, Phi Phi for Maya Bay and Pileh Lagoon",
             "First-timers: 4 Islands as a compact introduction, Phi Phi if you are up for the long day",

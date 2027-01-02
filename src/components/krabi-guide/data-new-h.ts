@@ -147,7 +147,7 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
               { de: "Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang Cave", en: "Koh Poda, Chicken Island, Tup sandbar, Phra Nang Cave" },
               { de: "ca. 15 bis 30 Minuten", en: "about 15 to 30 minutes" },
               { de: "Sandbank bei Ebbe, Schnorcheln, Abendlicht", en: "Sandbar at low tide, snorkelling, evening light" },
-              { de: "4 Islands Tour (09:00–17:00) oder 4 Islands Sunset Tour (17:00–20:00)", en: "4 Islands Tour (9 am–5 pm) or 4 Islands Sunset Tour (5 pm–8 pm)" },
+              { de: "4 Islands Tour (09:00–17:00, mit Sunset-Verlängerung bis 19:00)", en: "4 Islands Tour (9 am–5 pm, with the sunset extension until 7 pm)" },
             ],
             [
               { de: "Hong-Gruppe", en: "Hong group" },
@@ -285,11 +285,11 @@ export const NEW_ARTICLES_H: GuideArticleInput[] = [
         body: {
           de: [
             "Die Touren starten in Ao Nang oder Krabi Town; der Treffpunkt wird nach Absprache festgelegt. Einen Hotel-Transfer bieten wir nicht an. Innerhalb von Krabi sind Taxis vor Ort in der Regel günstig und unkompliziert, sodass die Anreise zum Treffpunkt selten ein Problem ist.",
-            `Unsere drei Touren für den Einstieg sind die 4 Islands Tour (${tourPriceText("4-islands", "de")} THB pro Boot), die Hong Island Tour (${tourPriceText("hong-island", "de")} THB) und die Phi Phi Island Tour (${tourPriceText("phi-phi", "de")} THB), jeweils von 09:00 bis 17:00 Uhr. Kürzer geht es mit der 4 Islands Sunset Tour (17:00–20:00 Uhr, ${tourPriceText("4-islands-sunset", "de")} THB). Alle Preise gelten pro Boot für bis zu 12 Gäste. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.`,
+            `Unsere drei Touren für den Einstieg sind die 4 Islands Tour (${tourPriceText("4-islands", "de")} THB pro Boot), die Hong Island Tour (${tourPriceText("hong-island", "de")} THB) und die Phi Phi Island Tour (${tourPriceText("phi-phi", "de")} THB), jeweils von 09:00 bis 17:00 Uhr. Alle Preise gelten pro Boot für bis zu 12 Gäste. Die Anfrage ist unverbindlich, ein Termin ist erst nach unserer Bestätigung reserviert.`,
           ],
           en: [
             "Tours start in Ao Nang or Krabi Town; the meeting place is agreed with you. We do not offer hotel transfers. Within Krabi, local taxis are usually cheap and straightforward, so getting to the meeting place is rarely a problem.",
-            `Our three tours to start with are the 4 Islands Tour (${tourPriceText("4-islands", "en")} THB per boat), the Hong Island Tour (${tourPriceText("hong-island", "en")} THB) and the Phi Phi Island Tour (${tourPriceText("phi-phi", "en")} THB), each from 9 am to 5 pm. For something shorter there is the 4 Islands Sunset Tour (5 pm–8 pm, ${tourPriceText("4-islands-sunset", "en")} THB). All prices are per boat for up to 12 guests. The enquiry is non-binding, and a date is only reserved once we confirm it.`,
+            `Our three tours to start with are the 4 Islands Tour (${tourPriceText("4-islands", "en")} THB per boat), the Hong Island Tour (${tourPriceText("hong-island", "en")} THB) and the Phi Phi Island Tour (${tourPriceText("phi-phi", "en")} THB), each from 9 am to 5 pm. All prices are per boat for up to 12 guests. The enquiry is non-binding, and a date is only reserved once we confirm it.`,
           ],
         },
         tip: {

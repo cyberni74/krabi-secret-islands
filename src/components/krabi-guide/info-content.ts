@@ -45,12 +45,12 @@ export const INFO_SECTIONS: InfoSection[] = [
     body: {
       de: [
         "Alle unsere Touren starten in Ao Nang oder Krabi Town an der Küste von Krabi. Vor Ort sind Taxis günstig, sodass Sie von Ihrem Hotel unkompliziert zum Treffpunkt kommen. Anders als bei Gruppentouren wartet dabei kein Sammelbus auf andere Gäste: Ihr Katamaran fährt los, wenn Ihre Gruppe da ist.",
-        "Den genauen Treffpunkt, die Startzeit und eine Wegbeschreibung schicken wir Ihnen nach Ihrer Anfrage per WhatsApp oder E-Mail, abgestimmt auf Ihre Tour. Die Startzeiten sind einfach: Alle Ganztagestouren laufen von 09:00 bis 17:00 Uhr, auf Wunsch mit Sunset-Verlängerung bis 19:00 Uhr. Die 4 Islands Sunset Tour startet um 17:00 Uhr und endet um 20:00 Uhr.",
+        "Den genauen Treffpunkt, die Startzeit und eine Wegbeschreibung schicken wir Ihnen nach Ihrer Anfrage per WhatsApp oder E-Mail, abgestimmt auf Ihre Tour. Die Startzeiten sind einfach: Alle Ganztagestouren laufen von 09:00 bis 17:00 Uhr, auf Wunsch mit Sunset-Verlängerung bis 19:00 Uhr.",
         "Wie es mit Parkplätzen für den eigenen Mietwagen oder Roller aussieht, bestätigen wir Ihnen bei der Anfrage. Nennen Sie uns dazu einfach den gewünschten Tag.",
       ],
       en: [
         "All our tours start in Ao Nang or Krabi Town on the Krabi coast. Taxis are cheap locally, so getting from your hotel to the meeting point is easy. Unlike group tours there is no shuttle bus waiting for other guests: your catamaran leaves when your group is there.",
-        "We send you the exact meeting point, start time and directions by WhatsApp or e-mail after your inquiry, tailored to your tour. Start times are simple: all full-day trips run from 9 am to 5 pm, optionally extended to 7 pm for the sunset. The 4 Islands Sunset Tour starts at 5 pm and ends at 8 pm.",
+        "We send you the exact meeting point, start time and directions by WhatsApp or e-mail after your inquiry, tailored to your tour. Start times are simple: all full-day trips run from 9 am to 5 pm, optionally extended to 7 pm for the sunset.",
         "How parking works for your own rental car or scooter, we confirm when you inquire. Just tell us the day you have in mind.",
       ],
     },
@@ -97,12 +97,12 @@ export const INFO_SECTIONS: InfoSection[] = [
     body: {
       de: [
         "Unsere Preise gelten pro Boot für bis zu 12 Gäste, nicht pro Person. Das bedeutet: Je mehr Gäste mitfahren, desto günstiger wird die Tour pro Kopf. Im Tourpreis enthalten sind laut Leistungsliste der private Power-Katamaran mit Kapitän, Zeit zum Schnorcheln, Schwimmen und Entspannen, Trinkwasser, Softdrinks und frisches Obst sowie Schnorchelausrüstung und Schwimmwesten. Die genaue Liste steht auf der Seite jeder Tour.",
-        `Die Preise sind Endpreise pro Boot: 4 Islands ${tourPriceText("4-islands", "de")} THB, Hong Island ${tourPriceText("hong-island", "de")} THB, Phi Phi ${tourPriceText("phi-phi", "de")} THB, die Kombi-Touren zwischen ${comboPriceText("min", "de")} und ${comboPriceText("max", "de")} THB, Koh Rok + Koh Ha ${tourPriceText("koh-rok-koh-ha", "de")} THB. Die kürzeste Tour, die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr, kostet ${startingPriceText("de")} THB. Einzige Option: Jede Ganztagestour lässt sich für ${tourPriceText("sunset-extension", "de")} THB bis 19:00 Uhr verlängern, damit Sie den Sonnenuntergang auf dem Wasser erleben. Ein Mittagessen ist nicht Teil der Leistungsliste; bringen Sie gern eigene Snacks mit oder fragen Sie uns bei der Anfrage nach Möglichkeiten.`,
+        `Die Preise sind Endpreise pro Boot: 4 Islands ${tourPriceText("4-islands", "de")} THB, Hong Island ${tourPriceText("hong-island", "de")} THB, Phi Phi ${tourPriceText("phi-phi", "de")} THB, die Kombi-Touren zwischen ${comboPriceText("min", "de")} und ${comboPriceText("max", "de")} THB, Koh Rok + Koh Ha ${tourPriceText("koh-rok-koh-ha", "de")} THB. Einzige Option: Jede Ganztagestour lässt sich für ${tourPriceText("sunset-extension", "de")} THB bis 19:00 Uhr verlängern, damit Sie den Sonnenuntergang auf dem Wasser erleben. Ein Mittagessen ist nicht Teil der Leistungsliste; bringen Sie gern eigene Snacks mit oder fragen Sie uns bei der Anfrage nach Möglichkeiten.`,
         "Nationalpark-Eintritt: Einige Inseln bzw. Nationalparks verlangen eine Eintrittsgebühr. Diese ist nicht im Tourpreis enthalten und wird vor Ort direkt am Eingang bei den Rangern bezahlt. Bitte halten Sie dafür Bargeld in Baht bereit.",
       ],
       en: [
         "Our prices apply per boat for up to 12 guests, not per person. The more guests join, the cheaper the tour becomes per head. According to the inclusions, the tour price covers the private power catamaran with captain, time to snorkel, swim and relax, drinking water, soft drinks and fresh fruit, plus snorkel gear and life jackets. The exact list is on the page of each tour.",
-        `Prices are final prices per boat: 4 Islands ${tourPriceText("4-islands", "en")} THB, Hong Island ${tourPriceText("hong-island", "en")} THB, Phi Phi ${tourPriceText("phi-phi", "en")} THB, the combo trips between ${comboPriceText("min", "en")} and ${comboPriceText("max", "en")} THB, Koh Rok + Koh Ha ${tourPriceText("koh-rok-koh-ha", "en")} THB. The shortest trip, the 4 Islands Sunset Tour from 5 pm to 8 pm, costs ${startingPriceText("en")} THB. The only option: any full-day trip can be extended to 7 pm for ${tourPriceText("sunset-extension", "en")} THB so you see the sunset on the water. Lunch is not part of the inclusions; feel free to bring your own snacks or ask us about options when you inquire.`,
+        `Prices are final prices per boat: 4 Islands ${tourPriceText("4-islands", "en")} THB, Hong Island ${tourPriceText("hong-island", "en")} THB, Phi Phi ${tourPriceText("phi-phi", "en")} THB, the combo trips between ${comboPriceText("min", "en")} and ${comboPriceText("max", "en")} THB, Koh Rok + Koh Ha ${tourPriceText("koh-rok-koh-ha", "en")} THB. The only option: any full-day trip can be extended to 7 pm for ${tourPriceText("sunset-extension", "en")} THB so you see the sunset on the water. Lunch is not part of the inclusions; feel free to bring your own snacks or ask us about options when you inquire.`,
         "National park entrance: some islands and national parks charge an entrance fee. This is not included in the tour price and is paid on site directly to the rangers at the entrance. Please have cash in baht ready.",
       ],
     },
@@ -222,16 +222,16 @@ export const INFO_SECTIONS: InfoSection[] = [
 
   /* 4 ─────────────────────────── One-day route */
   {
-    id: "tagesroute-4-islands-sunset",
+    id: "tagesroute-4-islands",
     h2: { de: "Ein-Tages-Route: 4 Islands und Sunset", en: "One-day route: 4 Islands and sunset" },
     body: {
       de: [
         "Die beliebteste Tagesroute ist unsere 4 Islands Tour mit dem privaten Katamaran: Wir legen um 09:00 Uhr in Ao Nang oder Krabi Town ab und fahren bis 17:00 Uhr über die vier berühmten Stopps Koh Poda, Chicken Island, Tup-Sandbank und Phra Nang. Je nach Seegang und Gezeiten passt der Kapitän die Reihenfolge an, damit Sie die Sandbank bei Niedrigwasser erreichen.",
-        `Wer den Sonnenuntergang auf dem Wasser erleben möchte, hat zwei Möglichkeiten: die Ganztagestour mit Sunset-Verlängerung bis 19:00 Uhr (${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich) oder die kurze 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für ${startingPriceText("de")} THB pro Boot. Zu welcher Uhrzeit die Sonne in welchem Monat untergeht, steht in unserer berechneten Übersicht im Guide.`,
+        `Wer den Sonnenuntergang auf dem Wasser erleben möchte, verlängert die Ganztagestour mit der Sunset-Verlängerung bis 19:00 Uhr (${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich). Zu welcher Uhrzeit die Sonne in welchem Monat untergeht, steht in unserer berechneten Übersicht im Guide.`,
       ],
       en: [
         "The most popular one-day route is our 4 Islands tour by private catamaran: we leave Ao Nang or Krabi Town at 9 am and spend until 5 pm on the four famous stops Koh Poda, Chicken Island, the Tup sandbar and Phra Nang. Depending on sea and tides the captain adjusts the order so you reach the sandbar at low water.",
-        `If you want to see the sunset on the water, there are two options: the full-day trip with the sunset extension until 7 pm (an extra ${tourPriceText("sunset-extension", "en")} THB per boat) or the short 4 Islands Sunset Tour from 5 pm to 8 pm for ${startingPriceText("en")} THB per boat. At what time the sun sets in which month is in our calculated overview in the guide.`,
+        `If you want to see the sunset on the water, extend the full-day trip with the sunset extension until 7 pm (an extra ${tourPriceText("sunset-extension", "en")} THB per boat). At what time the sun sets in which month is in our calculated overview in the guide.`,
       ],
     },
     list: {
@@ -250,7 +250,6 @@ export const INFO_SECTIONS: InfoSection[] = [
     },
     links: [
       { kind: "tour", tourId: "4-islands", label: { de: "4 Islands Tour mit dem privaten Katamaran", en: "4 Islands Tour by private catamaran" } },
-      { kind: "tour", tourId: "4-islands-sunset", label: { de: "4 Islands Sunset Tour (17–20 Uhr)", en: "4 Islands Sunset Tour (5–8 pm)" } },
       { kind: "guide", slug: "4-islands-krabi-names-map-sandbar-timing", label: { de: "4 Islands Krabi: Namen, Karte, Sandbank", en: "4 Islands Krabi: names, map, sandbar" } },
       { kind: "guide", slug: "krabi-sunset-time-by-month", label: { de: "Sonnenuntergang Krabi: Uhrzeiten pro Monat", en: "Krabi sunset time by month" } },
     ],
@@ -258,8 +257,8 @@ export const INFO_SECTIONS: InfoSection[] = [
       {
         q: { de: "Wie lange dauert die 4-Islands-Tour?", en: "How long does the 4 Islands tour take?" },
         a: {
-          de: `Die Ganztagestour läuft von 09:00 bis 17:00 Uhr ab Ao Nang oder Krabi Town und kostet ${tourPriceText("4-islands", "de")} THB pro Boot für bis zu 12 Gäste. Mit Sunset-Verlängerung sind Sie um 19:00 Uhr zurück. Die 4 Islands Sunset Tour dauert drei Stunden, von 17:00 bis 20:00 Uhr.`,
-          en: `The full-day trip runs from 9 am to 5 pm from Ao Nang or Krabi Town and costs ${tourPriceText("4-islands", "en")} THB per boat for up to 12 guests. With the sunset extension you are back at 7 pm. The 4 Islands Sunset Tour takes three hours, from 5 pm to 8 pm.`,
+          de: `Die Ganztagestour läuft von 09:00 bis 17:00 Uhr ab Ao Nang oder Krabi Town und kostet ${tourPriceText("4-islands", "de")} THB pro Boot für bis zu 12 Gäste. Mit Sunset-Verlängerung sind Sie um 19:00 Uhr zurück.`,
+          en: `The full-day trip runs from 9 am to 5 pm from Ao Nang or Krabi Town and costs ${tourPriceText("4-islands", "en")} THB per boat for up to 12 guests. With the sunset extension you are back at 7 pm.`,
         },
       },
       {

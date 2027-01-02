@@ -320,8 +320,8 @@ export const NEW_ARTICLES_L: GuideArticleInput[] = [
       {
         q: { de: "Was kostet eine private Bootstour?", en: "What does a private boat tour cost?" },
         a: {
-          de: `Bei uns ${tourPriceText("4-islands", "de")} THB pro Boot für die 4 Islands Tour, für bis zu 12 Gäste und nicht pro Person; die kürzere 4 Islands Sunset Tour kostet ${tourPriceText("4-islands-sunset", "de")} THB. Eine Eintrittsgebühr einiger Inseln wird vor Ort bei den Rangern bezahlt und ist nicht enthalten.`,
-          en: `With us ${tourPriceText("4-islands", "en")} THB per boat for the 4 Islands Tour, for up to 12 guests and not per person; the shorter 4 Islands Sunset Tour costs ${tourPriceText("4-islands-sunset", "en")} THB. An entrance fee at some islands is paid on site to the rangers and is not included.`,
+          de: `Bei uns ${tourPriceText("4-islands", "de")} THB pro Boot für die 4 Islands Tour, für bis zu 12 Gäste und nicht pro Person. Eine Eintrittsgebühr einiger Inseln wird vor Ort bei den Rangern bezahlt und ist nicht enthalten.`,
+          en: `With us ${tourPriceText("4-islands", "en")} THB per boat for the 4 Islands Tour, for up to 12 guests and not per person. An entrance fee at some islands is paid on site to the rangers and is not included.`,
         },
       },
       {
