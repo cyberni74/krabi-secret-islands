@@ -3,7 +3,7 @@
  * Pure helpers only (no components) – shared by booking.tsx and booking-steps.tsx.
  *
  * Model: one private catamaran, price per boat (final price), max MAX_GUESTS guests. The slot is fixed by the tour
- * (full day 09:00–17:00 or sunset 17:00–20:00); full-day trips can be extended to 19:00 (SUNSET_EXTENSION).
+ * (full day 09:00–17:00); full-day trips can be extended to 19:00 (SUNSET_EXTENSION).
  */
 import { BRAND, FISH_MODES, LANGS, MAX_GUESTS, SLOTS, SUNSET_EXTENSION, tourMaxGuests, type FishMode, type L, type Lang, type SlotId, type Tour } from "./content";
 import { slotStatus, tourById } from "./booking-data";
@@ -205,7 +205,7 @@ export function slotInfo(id: SlotId) {
 
 const hhmm = (minutes: number) => `${String(Math.floor(minutes / 60) % 24).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
 
-/** "09:00–17:00", "09:00–19:00" (with extension) or "17:00–20:00"; null without a tour. */
+/** "09:00–17:00", "09:00–19:00" (with extension) ; null without a tour. */
 export function timeWindow(d: Draft): string | null {
   const tour = currentTour(d);
   if (!tour) return null;

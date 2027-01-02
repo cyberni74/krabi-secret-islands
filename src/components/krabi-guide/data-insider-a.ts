@@ -314,8 +314,8 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       en: "Krabi bioluminescent plankton – when, where and how to see it",
     },
     intro: {
-      de: "Es gibt Momente, die man nicht fotografieren kann, aber nie vergisst. Leuchtendes Plankton in Krabi ist so einer: Man gleitet vom Boot ins warme, dunkle Wasser, bewegt die Hände – und ringsum funkeln Tausende winziger blaugrüner Lichtpunkte. Dieser Guide erklärt, was hinter dem Leuchten steckt, warum Dunkelheit und Mondphase wichtiger sind als jede Jahreszeit und worauf Sie bei einer Nachtfahrt achten sollten. Wichtig vorab: Eigene Nacht- oder Plankton-Touren bieten wir nicht an; unser privater Katamaran fährt Tagestouren und die 4 Islands Sunset Tour bis 20:00 Uhr.",
-      en: "Some moments can’t be photographed but are never forgotten. Bioluminescent plankton in Krabi is one of them: you slip from a boat into warm, dark water, move your hands – and thousands of tiny blue-green sparks light up around you. This guide explains what causes the glow, why darkness and moon phase matter more than any season and what to look out for on a night trip. Note up front: we do not run night or plankton tours ourselves; our private catamaran runs day trips and the 4 Islands Sunset Tour until 8 pm.",
+      de: "Es gibt Momente, die man nicht fotografieren kann, aber nie vergisst. Leuchtendes Plankton in Krabi ist so einer: Man gleitet vom Boot ins warme, dunkle Wasser, bewegt die Hände – und ringsum funkeln Tausende winziger blaugrüner Lichtpunkte. Dieser Guide erklärt, was hinter dem Leuchten steckt, warum Dunkelheit und Mondphase wichtiger sind als jede Jahreszeit und worauf Sie bei einer Nachtfahrt achten sollten. Wichtig vorab: Eigene Nacht- oder Plankton-Touren bieten wir nicht an; unser privater Katamaran fährt Tagestouren von 09:00 bis 17:00 Uhr, auf Wunsch mit Sunset-Verlängerung bis 19:00 Uhr.",
+      en: "Some moments can’t be photographed but are never forgotten. Bioluminescent plankton in Krabi is one of them: you slip from a boat into warm, dark water, move your hands – and thousands of tiny blue-green sparks light up around you. This guide explains what causes the glow, why darkness and moon phase matter more than any season and what to look out for on a night trip. Note up front: we do not run night or plankton tours ourselves; our private catamaran runs day trips from 9 am to 5 pm, optionally with the sunset extension until 7 pm.",
     },
     sections: [
       {
@@ -381,12 +381,12 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
           de: [
             "Das Leuchten lebt von Dunkelheit und Ruhe. Auf einem großen, voll besetzten Boot mit Lichtern, Musik und vielen Menschen im Wasser geht genau das verloren. Fragen Sie deshalb vorab, wie groß die Gruppe ist, ob eine abgelegene Bucht angefahren wird und ob Schwimmwesten und Notlicht an Bord sind.",
             "Sicherheit geht vor: Das Boot sollte immer in der Nähe bleiben, die Crew alle Schwimmer im Blick behalten, und bei Wind oder Wellen sollte der Schwimmstopp ausfallen. Seriöse Anbieter sagen das offen.",
-            `Und wenn Sie Krabi lieber bei Tageslicht und Sonnenuntergang vom Wasser aus erleben möchten: Unsere 4 Islands Sunset Tour mit dem privaten Katamaran läuft von 17:00 bis 20:00 Uhr für ${tourPriceText("4-islands-sunset", "de")} THB pro Boot (bis zu 12 Gäste). Leuchtendes Plankton ist dabei kein Programmpunkt und wird nicht versprochen.`,
+            `Und wenn Sie Krabi lieber bei Tageslicht und Sonnenuntergang vom Wasser aus erleben möchten: Verlängern Sie eine Ganztagestour mit unserem privaten Katamaran für ${tourPriceText("sunset-extension", "de")} THB pro Boot bis 19:00 Uhr und erleben Sie den Sonnenuntergang auf dem Meer (bis zu 12 Gäste). Leuchtendes Plankton ist dabei kein Programmpunkt und wird nicht versprochen.`,
           ],
           en: [
             "The glow depends on darkness and calm. On a large, full boat with lights, music and lots of people in the water, that is exactly what gets lost. So ask in advance how big the group is, whether a secluded bay is visited and whether life jackets and emergency lights are on board.",
             "Safety first: the boat should always stay close, the crew should keep an eye on every swimmer, and in wind or waves the swim stop should be cancelled. Reputable operators say so openly.",
-            `And if you would rather experience Krabi from the water in daylight and at sunset: our 4 Islands Sunset Tour by private catamaran runs from 5 pm to 8 pm for ${tourPriceText("4-islands-sunset", "en")} THB per boat (up to 12 guests). Bioluminescent plankton is not part of the programme and is not promised.`,
+            `And if you would rather experience Krabi from the water in daylight and at sunset: extend a full-day trip on our private catamaran until 7 pm for ${tourPriceText("sunset-extension", "en")} THB per boat and watch the sunset at sea (up to 12 guests). Bioluminescent plankton is not part of the programme and is not promised.`,
           ],
         },
       },
@@ -429,8 +429,8 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       {
         q: { de: "Bieten Sie eine Plankton-Tour an?", en: "Do you offer a plankton tour?" },
         a: {
-          de: `Nein. Unser privater Katamaran fährt Ganztagestouren von 09:00 bis 17:00 Uhr und die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr (${tourPriceText("4-islands-sunset", "de")} THB pro Boot, bis zu 12 Gäste). Leuchtendes Plankton ist dabei kein Programmpunkt und wird nicht versprochen.`,
-          en: `No. Our private catamaran runs full-day trips from 9 am to 5 pm and the 4 Islands Sunset Tour from 5 pm to 8 pm (${tourPriceText("4-islands-sunset", "en")} THB per boat, up to 12 guests). Bioluminescent plankton is not part of the programme and is not promised.`,
+          de: `Nein. Unser privater Katamaran fährt Ganztagestouren von 09:00 bis 17:00 Uhr, auf Wunsch mit Sunset-Verlängerung bis 19:00 Uhr (${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich, bis zu 12 Gäste). Leuchtendes Plankton ist dabei kein Programmpunkt und wird nicht versprochen.`,
+          en: `No. Our private catamaran runs full-day trips from 9 am to 5 pm, optionally with the sunset extension until 7 pm (an extra ${tourPriceText("sunset-extension", "en")} THB per boat, up to 12 guests). Bioluminescent plankton is not part of the programme and is not promised.`,
         },
       },
       {
@@ -456,7 +456,7 @@ export const INSIDER_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["koh-poda-guide", "railay-phra-nang-cave", "krabi-with-kids", "boat-day-packing-list-etiquette"],
-    tourIds: ["4-islands-sunset"],
+    tourIds: ["4-islands"],
     image: IMG.plankton,
     images: [
       {

@@ -12,7 +12,6 @@ export const LEGACY_TOURS_PATH = "/touren";
  */
 export const TOUR_SLUGS: Record<string, string> = {
   "4-islands": "4-islands-tour-krabi",
-  "4-islands-sunset": "4-islands-sunset-tour-krabi",
   "hong-island": "hong-island-tour-krabi",
   "phi-phi": "phi-phi-tour-from-krabi",
   "4-islands-hong": "4-islands-hong-island-combo",
@@ -34,7 +33,7 @@ export const TOUR_SLUGS: Record<string, string> = {
 export const LEGACY_TOUR_SLUGS: Record<string, string | null> = {
   // German slugs of the current tours
   "4-islands-tour-krabi": "4-islands-tour-krabi",
-  "4-islands-sunset-tour-krabi": "4-islands-sunset-tour-krabi",
+  "4-islands-sunset-tour-krabi": "4-islands-tour-krabi",
   "hong-island-tour-krabi": "hong-island-tour-krabi",
   "phi-phi-tour-krabi": "phi-phi-tour-from-krabi",
   "4-islands-hong-island-kombi": "4-islands-hong-island-combo",
@@ -43,21 +42,28 @@ export const LEGACY_TOUR_SLUGS: Record<string, string | null> = {
   "james-bond-island-hong-island-tour": "james-bond-island-hong-island-tour",
   "koh-rok-koh-ha-tour": "koh-rok-koh-ha-tour",
   // Removed tours (old speedboat programme)
-  "4-islands-sunset": "4-islands-sunset-tour-krabi",
   "hong-island-privat": "hong-island-tour-krabi",
   "phi-phi-frueh": "phi-phi-tour-from-krabi",
   "koh-rok-koh-haa-schnorcheln": "koh-rok-koh-ha-tour",
   "james-bond-island-privat": "james-bond-island-hong-island-tour",
   "railay-phra-nang-halbtagestour": "4-islands-tour-krabi",
   "familien-bootstour-krabi": "4-islands-tour-krabi",
-  "sunset-dinner-krabi": "4-islands-sunset-tour-krabi",
-  "sunset-plankton-kombi": "4-islands-sunset-tour-krabi",
-  "leuchtendes-plankton-krabi": "4-islands-sunset-tour-krabi",
+  "sunset-dinner-krabi": "4-islands-tour-krabi",
+  "sunset-plankton-kombi": "4-islands-tour-krabi",
+  "leuchtendes-plankton-krabi": "4-islands-tour-krabi",
   "koh-roi-phang-nga-bucht": "james-bond-island-hong-island-tour",
   "riff-angeln-krabi": null,
   "hochseeangeln-krabi": null,
   "nacht-tintenfisch-angeln": null,
   "catch-and-cook-sunset-bbq": null,
+};
+
+/**
+ * Removed tour pages under /tours/<slug> -> closest current tour page (permanent 301, see server/middleware/seo.ts).
+ * The standalone 4 Islands Sunset Tour (17:00-20:00) was removed on 2027-01-02: only the 12 tours of the owner's list.
+ */
+export const REMOVED_TOUR_PAGES: Record<string, string> = {
+  "4-islands-sunset-tour-krabi": "4-islands-tour-krabi",
 };
 
 const ID_BY_SLUG = new Map(Object.entries(TOUR_SLUGS).map(([id, slug]) => [slug, id]));
@@ -76,7 +82,6 @@ export function legacyTourLocation(slug: string): string {
 export const TOUR_GROUPS: { id: TourCategory; anchor: string; title: L }[] = [
   { id: "single", anchor: "tagestouren", title: { de: "Tagestouren", en: "Day trips" } },
   { id: "combo", anchor: "kombi-touren", title: { de: "Kombi-Touren", en: "Combo trips" } },
-  { id: "sunset", anchor: "sunset-tour", title: { de: "Sunset-Tour", en: "Sunset trip" } },
   { id: "fishing", anchor: "angeltouren", title: { de: "Angeltouren", en: "Fishing trips" } },
 ];
 

@@ -31,8 +31,8 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       en: "Krabi Honeymoon Boat Trip: Romantic Private Charter",
     },
     metaDescription: {
-      de: "Flitterwochen oder Heiratsantrag in Krabi: Sunset Tour zu zweit, Antrag auf dem eigenen Katamaran, beste Reisezeit und Tipps – so planen Sie den Bootstag.",
-      en: "Honeymoon or proposal in Krabi: a sunset tour for two, proposing on your own private catamaran, the best season and practical tips for a romantic day out.",
+      de: "Flitterwochen oder Heiratsantrag in Krabi: Sonnenuntergang zu zweit auf dem eigenen Katamaran, beste Reisezeit und Tipps – so planen Sie den Bootstag.",
+      en: "Honeymoon or proposal in Krabi: sunset for two on your own private catamaran, the best season and practical tips for a romantic day out.",
     },
     h1: {
       de: "Flitterwochen und Heiratsantrag in Krabi – Ihr privates Boot",
@@ -72,20 +72,18 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         },
         body: {
           de: [
-            "Für Paare bieten sich vor allem zwei Varianten an: der kurze Abend auf dem Wasser oder ein ganzer Inseltag mit Sonnenuntergang zum Abschluss. Alle Preise gelten pro Boot für bis zu 12 Gäste.",
+            "Für Paare bietet sich vor allem ein ganzer Inseltag mit Sonnenuntergang zum Abschluss an. Alle Preise gelten pro Boot für bis zu 12 Gäste.",
           ],
           en: [
-            "For couples two options stand out: a short evening on the water or a full island day with the sunset as its finale. All prices are per boat for up to 12 guests.",
+            "For couples, a full island day with the sunset as its finale stands out. All prices are per boat for up to 12 guests.",
           ],
         },
         list: {
           de: [
-            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "de")} THB pro Boot, 17:00–20:00; Badestopp bei Koh Poda, vorbei an Chicken Island, Sonnenuntergang vor den Felsen von Phra Nang`,
             `4 Islands Tour mit Sunset-Verlängerung: ${tourPriceText("4-islands", "de")} THB plus ${tourPriceText("sunset-extension", "de")} THB pro Boot, 09:00–19:00; Koh Poda, Chicken Island, Tup-Sandbank, Phra Nang und der Sonnenuntergang auf dem Wasser`,
             `Hong Island oder Phi Phi mit Sunset-Verlängerung: Lagunen am Tag, Sonnenuntergang auf der Rückfahrt (${tourPriceText("hong-island", "de")} bzw. ${tourPriceText("phi-phi", "de")} THB plus ${tourPriceText("sunset-extension", "de")} THB pro Boot)`,
           ],
           en: [
-            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "en")} THB per boat, 5 pm–8 pm; swim stop at Koh Poda, past Chicken Island, sunset in front of the Phra Nang cliffs`,
             `4 Islands Tour with sunset extension: ${tourPriceText("4-islands", "en")} THB plus ${tourPriceText("sunset-extension", "en")} THB per boat, 9 am–7 pm; Koh Poda, Chicken Island, the Tup sandbar, Phra Nang and the sunset on the water`,
             `Hong Island or Phi Phi with sunset extension: lagoons by day, sunset on the way back (${tourPriceText("hong-island", "en")} or ${tourPriceText("phi-phi", "en")} THB plus ${tourPriceText("sunset-extension", "en")} THB per boat)`,
           ],
@@ -155,11 +153,11 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         body: {
           de: [
             "Die ruhigere Jahreszeit ist in der Regel die Trockenzeit von etwa November bis April. In dieser Zeit sind Meer und Himmel meist zuverlässiger, und Sunset-Touren profitieren davon. In den übrigen Monaten gibt es je nach Tag Schauer, Wind und rauere See. Das heißt nicht, dass nichts geht, aber der Plan braucht mehr Flexibilität. Mehr dazu in unserem Guide zur besten Reisezeit.",
-            "Wann die Sonne in Ihrem Reisemonat untergeht, finden Sie in unserer Übersicht der Sonnenuntergangszeiten. Grob liegt der Sonnenuntergang in Krabi das ganze Jahr zwischen etwa 18 und 19 Uhr – die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr deckt das ab.",
+            "Wann die Sonne in Ihrem Reisemonat untergeht, finden Sie in unserer Übersicht der Sonnenuntergangszeiten. Grob liegt der Sonnenuntergang in Krabi das ganze Jahr zwischen etwa 18 und 19 Uhr – mit der Sunset-Verlängerung bis 19:00 Uhr sind Sie zum Sonnenuntergang auf dem Wasser.",
           ],
           en: [
             "The calmer season is usually the dry season from about November to April. During that period sea and sky are generally more reliable, and sunset tours benefit from that. In the remaining months there are showers, wind and sometimes rougher water, depending on the day. That does not mean nothing works, but the plan needs more flexibility. More in our guide to the best time to visit Krabi.",
-            "When the sun sets in your travel month is in our overview of sunset times. Roughly, sunset in Krabi falls between about 6 and 7 pm all year – the 4 Islands Sunset Tour from 5 pm to 8 pm covers that window.",
+            "When the sun sets in your travel month is in our overview of sunset times. Roughly, sunset in Krabi falls between about 6 and 7 pm all year – with the sunset extension until 7 pm you are on the water for sunset.",
           ],
         },
       },
@@ -189,12 +187,12 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         body: {
           de: [
             "Sie müssen nicht jeden Tag auf dem Wasser verbringen. Für Flitterwochen funktioniert oft ein Rhythmus aus Ankommen, Strand und einem Boots-Highlight.",
-            "Tag 1: ankommen, Pool, Strand, früher Abend. Tag 2: das Boots-Highlight, etwa die 4 Islands Sunset Tour um 17:00 Uhr nach einem entspannten Tag. Tag 3: Ruhetag oder Landprogramm.",
+            "Tag 1: ankommen, Pool, Strand, früher Abend. Tag 2: das Boots-Highlight, etwa die 4 Islands Tour mit Sunset-Verlängerung bis 19:00 Uhr nach einem entspannten Vormittag. Tag 3: Ruhetag oder Landprogramm.",
             "Wer zwei Bootstage mag, ergänzt einen Ganztag, etwa die Hong Island Tour mit ihrer Lagune oder Phi Phi mit Maya Bay – auf Wunsch mit Sunset-Verlängerung bis 19:00 Uhr.",
           ],
           en: [
             "You do not have to spend every day on the water. For a honeymoon, a rhythm of arrival, beach and one boat highlight often works well.",
-            "Day 1: arrive, pool, beach and an early evening. Day 2: the boat highlight, for example the 4 Islands Sunset Tour at 5 pm after a relaxed day. Day 3: rest day or a land programme.",
+            "Day 1: arrive, pool, beach and an early evening. Day 2: the boat highlight, for example the 4 Islands Tour with the sunset extension until 7 pm after a relaxed morning. Day 3: rest day or a land programme.",
             "If you like the idea of two boat days, add a full day such as the Hong Island Tour with its lagoon or Phi Phi with Maya Bay – optionally with the sunset extension until 7 pm.",
           ],
         },
@@ -211,15 +209,15 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       {
         q: { de: "Kann ich auf einem privaten Boot in Krabi einen Antrag machen?", en: "Can I propose on a private boat in Krabi?" },
         a: {
-          de: `Ja. Besonders gut passt die 4 Islands Sunset Tour (17:00–20:00 Uhr, ${tourPriceText("4-islands-sunset", "de")} THB pro Boot) mit dem Sonnenuntergang vor Phra Nang. Teilen Sie uns den Anlass vorab mit; Garantien für Wetter und Sonne gibt es nicht, aber ein Boot ohne fremde Gäste.`,
-          en: `Yes. The 4 Islands Sunset Tour (5 pm–8 pm, ${tourPriceText("4-islands-sunset", "en")} THB per boat) with the sunset off Phra Nang suits it especially well. Tell us the occasion in advance; there are no guarantees for weather and sunshine, but you get a boat without other guests.`,
+          de: `Ja. Besonders gut passt die 4 Islands Tour mit Sunset-Verlängerung bis 19:00 Uhr (${tourPriceText("4-islands", "de")} THB plus ${tourPriceText("sunset-extension", "de")} THB pro Boot) mit dem Sonnenuntergang auf dem Wasser. Teilen Sie uns den Anlass vorab mit; Garantien für Wetter und Sonne gibt es nicht, aber ein Boot ohne fremde Gäste.`,
+          en: `Yes. The 4 Islands Tour with the sunset extension until 7 pm (${tourPriceText("4-islands", "en")} THB plus ${tourPriceText("sunset-extension", "en")} THB per boat) with the sunset at sea suits it especially well. Tell us the occasion in advance; there are no guarantees for weather and sunshine, but you get a boat without other guests.`,
         },
       },
       {
         q: { de: "Welche Tour ist für Paare in Krabi am romantischsten?", en: "What is the most romantic boat tour in Krabi for couples?" },
         a: {
-          de: "Das ist Geschmackssache. Für einen kurzen Abend ist die 4 Islands Sunset Tour ideal. Wer tagsüber schwimmen und schnorcheln und den Sonnenuntergang trotzdem auf dem Wasser erleben möchte, bucht eine Ganztagestour mit Sunset-Verlängerung bis 19:00 Uhr.",
-          en: "That is a matter of taste. For a short evening the 4 Islands Sunset Tour is ideal. If you want to swim and snorkel during the day and still see the sunset on the water, book a full-day trip with the sunset extension until 7 pm.",
+          de: "Wer tagsüber schwimmen und schnorcheln und den Sonnenuntergang auf dem Wasser erleben möchte, bucht eine Ganztagestour mit Sunset-Verlängerung bis 19:00 Uhr.",
+          en: "If you want to swim and snorkel during the day and see the sunset on the water, book a full-day trip with the sunset extension until 7 pm.",
         },
       },
       {
@@ -243,7 +241,7 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       "railay-phra-nang-cave",
       "best-time-to-visit-krabi",
     ],
-    tourIds: ["4-islands-sunset", "4-islands"],
+    tourIds: ["4-islands"],
     image: IMG.sunset,
   },
   /* ───────────────────────── Private sunset tour ───────────────────────── */
@@ -271,16 +269,16 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       en: "Krabi Sunset Boat Tour: Private Catamaran Guide",
     },
     metaDescription: {
-      de: `Sonnenuntergang vom Wasser: beste Zeiten, Spots und Ablauf einer privaten Sunset-Tour ab Ao Nang & Krabi Town – 4 Islands Sunset Tour von 17 bis 20 Uhr ab ${tourPriceText("4-islands-sunset", "de")} THB.`,
-      en: `Watch the sunset from the water: best times, spots and schedule of a private sunset tour from Ao Nang & Krabi Town – the 4 Islands Sunset Tour, 5–8 pm, from ${tourPriceText("4-islands-sunset", "en")} THB.`,
+      de: `Sonnenuntergang vom Wasser: beste Zeiten, Spots und Ablauf einer privaten Sunset-Tour ab Ao Nang & Krabi Town – Ganztagestour mit Sunset-Verlängerung bis 19 Uhr für ${tourPriceText("sunset-extension", "de")} THB zusätzlich.`,
+      en: `Watch the sunset from the water: best times, spots and schedule of a private sunset tour from Ao Nang & Krabi Town – a full-day trip with the sunset extension until 7 pm for an extra ${tourPriceText("sunset-extension", "en")} THB.`,
     },
     h1: {
       de: "Sunset-Tour in Krabi: der Sonnenuntergang vom privaten Katamaran",
       en: "Krabi sunset boat tour: the sunset from a private catamaran",
     },
     intro: {
-      de: "Krabi liegt an der Andamanensee, und wer abends aufs Meer blickt, schaut nach Westen – genau dorthin, wo die Sonne untergeht. Vom Strand aus ist das schön, vom Wasser aus ist es etwas anderes: Sie sehen die Kalksteinfelsen als Silhouetten, das Licht färbt Wasser und Wolken, und niemand steht zwischen Ihnen und dem Horizont. Eine private Sunset-Tour in Krabi ab Ao Nang & Krabi Town bringt Sie genau dorthin, mit eigenem Katamaran für bis zu 12 Gäste und ohne fremde Mitfahrer. Dieser Guide erklärt die besten Spots, unsere beiden Sunset-Optionen mit Zeiten und Preisen, wie Gezeiten und Jahreszeit den Abend beeinflussen und wie Sie auch bei Wolken einen guten Abend haben.",
-      en: "Krabi sits on the Andaman Sea, and when you look out over the water in the evening you look west – exactly where the sun goes down. From the beach that is lovely; from the water it is something else: you see the limestone cliffs as silhouettes, the light colours water and clouds, and nobody stands between you and the horizon. A private sunset boat tour in Krabi from Ao Nang & Krabi Town takes you right there, on your own catamaran for up to 12 guests and with no strangers on board. This guide explains the best spots, our two sunset options with times and prices, how tides and season shape the evening, and how to have a good evening even with clouds.",
+      de: "Krabi liegt an der Andamanensee, und wer abends aufs Meer blickt, schaut nach Westen – genau dorthin, wo die Sonne untergeht. Vom Strand aus ist das schön, vom Wasser aus ist es etwas anderes: Sie sehen die Kalksteinfelsen als Silhouetten, das Licht färbt Wasser und Wolken, und niemand steht zwischen Ihnen und dem Horizont. Eine private Sunset-Tour in Krabi ab Ao Nang & Krabi Town bringt Sie genau dorthin, mit eigenem Katamaran für bis zu 12 Gäste und ohne fremde Mitfahrer. Dieser Guide erklärt die besten Spots, unsere Sunset-Verlängerung mit Zeiten und Preisen, wie Gezeiten und Jahreszeit den Abend beeinflussen und wie Sie auch bei Wolken einen guten Abend haben.",
+      en: "Krabi sits on the Andaman Sea, and when you look out over the water in the evening you look west – exactly where the sun goes down. From the beach that is lovely; from the water it is something else: you see the limestone cliffs as silhouettes, the light colours water and clouds, and nobody stands between you and the horizon. A private sunset boat tour in Krabi from Ao Nang & Krabi Town takes you right there, on your own catamaran for up to 12 guests and with no strangers on board. This guide explains the best spots, our sunset extension with times and prices, how tides and season shape the evening, and how to have a good evening even with clouds.",
     },
     sections: [
       {
@@ -324,12 +322,12 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         },
         list: {
           de: [
-            "Phra Nang Bay: Kalksteinfelsen im Abendlicht, Sunset-Spot unserer 4 Islands Sunset Tour",
+            "Phra Nang Bay: Kalksteinfelsen im Abendlicht, schöner Sunset-Spot",
             "Koh Poda: Badestopp am späten Nachmittag, bevor es zum Sonnenuntergang geht",
             "Ao Nang Bay: guter Blick zurück zur Küste, wenn die Lichter angehen",
           ],
           en: [
-            "Phra Nang Bay: limestone cliffs in evening light, the sunset spot of our 4 Islands Sunset Tour",
+            "Phra Nang Bay: limestone cliffs in evening light, a beautiful sunset spot",
             "Koh Poda: swim stop in the late afternoon before the sunset",
             "Ao Nang Bay: good view back to the coast when the lights come on",
           ],
@@ -337,29 +335,27 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       },
       {
         h2: {
-          de: "Zeiten, Preise und Ablauf: unsere zwei Sunset-Optionen",
-          en: "Times, prices and schedule: our two sunset options",
+          de: "Zeiten, Preise und Ablauf: die Sunset-Verlängerung",
+          en: "Times, prices and schedule: the sunset extension",
         },
         body: {
           de: [
-            "Wir bieten zwei Möglichkeiten, den Sonnenuntergang auf dem Wasser zu erleben. Beide sind privat und gelten pro Boot für bis zu 12 Gäste.",
-            "Die 4 Islands Sunset Tour startet um 17:00 Uhr, wenn die Gruppenboote zurück sind: ein Badestopp bei Koh Poda, vorbei an Chicken Island und den Sonnenuntergang vor den Felsen von Phra Nang. Um 20:00 Uhr sind Sie zurück in Ao Nang. Alternativ verlängern Sie eine Ganztagestour (09:00–17:00 Uhr) bis 19:00 Uhr und erleben den Sonnenuntergang zum Abschluss eines Inseltags.",
+            "Den Sonnenuntergang auf dem Wasser erleben Sie mit der Sunset-Verlängerung einer Ganztagestour. Sie ist privat und gilt pro Boot für bis zu 12 Gäste.",
+            "Für den Sonnenuntergang verlängern Sie eine Ganztagestour (09:00–17:00 Uhr) bis 19:00 Uhr und erleben den Sonnenuntergang zum Abschluss eines Inseltags.",
             "Der genaue Ablauf richtet sich nach Wetter, Wind und Gezeiten.",
           ],
           en: [
-            "We offer two ways to see the sunset on the water. Both are private and priced per boat for up to 12 guests.",
-            "The 4 Islands Sunset Tour leaves at 5 pm, when the group boats are back: a swim stop at Koh Poda, past Chicken Island and the sunset in front of the Phra Nang cliffs. You are back in Ao Nang at 8 pm. Alternatively, extend a full-day trip (9 am–5 pm) until 7 pm and see the sunset as the finale of an island day.",
+            "You see the sunset on the water with the sunset extension of a full-day trip. It is private and priced per boat for up to 12 guests.",
+            "For the sunset, extend a full-day trip (9 am–5 pm) until 7 pm and see the sunset as the finale of an island day.",
             "The exact schedule depends on weather, wind and tides.",
           ],
         },
         list: {
           de: [
-            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "de")} THB pro Boot, 17:00–20:00; Koh Poda, Chicken Island, Phra Nang Bay`,
             `Sunset-Verlängerung einer Ganztagestour: ${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich, Rückkehr 19:00 statt 17:00`,
             `Beispiel: 4 Islands Tour (${tourPriceText("4-islands", "de")} THB) mit Verlängerung, 09:00–19:00`,
           ],
           en: [
-            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "en")} THB per boat, 5 pm–8 pm; Koh Poda, Chicken Island, Phra Nang Bay`,
             `Sunset extension of a full-day trip: an extra ${tourPriceText("sunset-extension", "en")} THB per boat, back at 7 pm instead of 5 pm`,
             `Example: 4 Islands Tour (${tourPriceText("4-islands", "en")} THB) with the extension, 9 am–7 pm`,
           ],
@@ -383,22 +379,20 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
           ],
         },
         tip: {
-          de: "Prüfen Sie am Tag vorher Wetter und Gezeiten. Wer bei Niedrigwasser an der Tup-Sandbank sein möchte, wählt eher die Ganztagestour mit Sunset-Verlängerung als die kurze Abendtour.",
-          en: "Check weather and tides the day before. If you want to walk the Tup sandbar at low water, the full-day trip with the sunset extension is a better fit than the short evening tour.",
+          de: "Prüfen Sie am Tag vorher Wetter und Gezeiten. Wer bei Niedrigwasser an der Tup-Sandbank sein möchte, wählen Sie die Ganztagestour mit Sunset-Verlängerung bis 19:00 Uhr.",
+          en: "Check weather and tides the day before. If you want to walk the Tup sandbar at low water, choose the full-day trip with the sunset extension until 7 pm.",
         },
       },
       {
         h2: {
-          de: "Kurze Sunset Tour oder Ganztag mit Verlängerung?",
-          en: "Short sunset tour or a full day with the extension?",
+          de: "Ganztagestour mit Sunset-Verlängerung",
+          en: "Full-day trip with the sunset extension",
         },
         body: {
           de: [
-            "Die kurze 4 Islands Sunset Tour passt zum Anreisetag, zu Paaren und zu allen, die tagsüber etwas anderes vorhaben. Sie ist die günstigste Art, den Katamaran zu erleben.",
             "Die Ganztagestour mit Verlängerung lohnt sich, wenn Sie Schnorcheln, Strände und Lagunen mit dem Sonnenuntergang verbinden möchten – etwa die 4 Islands mit Tup-Sandbank oder die Hong-Lagune. Dann sind Sie zehn Stunden auf dem Wasser; mit Kindern sollten Sie Pausen fest einplanen.",
           ],
           en: [
-            "The short 4 Islands Sunset Tour suits arrival day, couples and anyone with other plans during the day. It is the most affordable way to experience the catamaran.",
             "The full-day trip with the extension is worth it if you want to combine snorkelling, beaches and lagoons with the sunset – for example the 4 Islands with the Tup sandbar, or Hong Lagoon. You are then ten hours on the water; with children, build in fixed breaks.",
           ],
         },
@@ -465,12 +459,12 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
         body: {
           de: [
             "Eine Sunset-Tour ist kein langer Ausflug, aber ein paar Dinge machen den Abend angenehmer. Dazu gehören eine leichte Jacke oder ein Tuch, weil der Fahrtwind abends kühler wirken kann, Badekleidung, falls Sie am späten Nachmittag baden, ein Handtuch für die Rückfahrt und Sonnenschutz für die erste Hälfte des Nachmittags. Schnorchelausrüstung und Schwimmwesten sind bei uns an Bord und im Preis enthalten.",
-            "An Bord gibt es Trinkwasser, Softdrinks und frisches Obst. Ein Abendessen ist nicht enthalten – planen Sie es nach der Rückkehr um 20:00 Uhr in Ao Nang ein.",
+            "An Bord gibt es Trinkwasser, Softdrinks und frisches Obst. Ein Abendessen ist nicht enthalten – planen Sie es nach der Rückkehr in Ao Nang ein.",
             "Und: Kommen Sie entspannt an. Der Plan ist einfach – raus aufs Wasser, ankern, schauen. Mehr braucht ein guter Sonnenuntergang nicht.",
           ],
           en: [
             "A sunset tour is not a long outing, but a few things make the evening more pleasant. They include a light jacket or wrap because the wind of the ride can feel cooler in the evening, swimwear if you swim in the late afternoon, a towel for the ride back and sun protection for the first half of the afternoon. Snorkel gear and life jackets are on board and included in the price.",
-            "Drinking water, soft drinks and fresh fruit are on board. Dinner is not included – plan it in Ao Nang after you are back at 8 pm.",
+            "Drinking water, soft drinks and fresh fruit are on board. Dinner is not included – plan it in Ao Nang after you are back.",
             "And arrive relaxed. The plan is simple – out on the water, anchor, watch. A good sunset needs nothing more.",
           ],
         },
@@ -513,8 +507,8 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
           en: "How much does a private sunset boat tour in Krabi cost?",
         },
         a: {
-          de: `Die 4 Islands Sunset Tour kostet ${tourPriceText("4-islands-sunset", "de")} THB pro Boot für bis zu 12 Gäste. Die Sunset-Verlängerung einer Ganztagestour bis 19:00 Uhr kostet ${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich zum Tourpreis.`,
-          en: `The 4 Islands Sunset Tour costs ${tourPriceText("4-islands-sunset", "en")} THB per boat for up to 12 guests. The sunset extension of a full-day trip until 7 pm costs ${tourPriceText("sunset-extension", "en")} THB per boat on top of the tour price.`,
+          de: `Die Sunset-Verlängerung einer Ganztagestour bis 19:00 Uhr kostet ${tourPriceText("sunset-extension", "de")} THB pro Boot zusätzlich zum Tourpreis.`,
+          en: `The sunset extension of a full-day trip until 7 pm costs ${tourPriceText("sunset-extension", "en")} THB per boat on top of the tour price.`,
         },
       },
       {
@@ -523,8 +517,8 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
           en: "How long is a sunset tour from Ao Nang & Krabi Town?",
         },
         a: {
-          de: "Die 4 Islands Sunset Tour dauert drei Stunden, von 17:00 bis 20:00 Uhr. Wer den ganzen Tag auf dem Wasser verbringen möchte, bucht eine Ganztagestour (09:00–17:00 Uhr) mit Sunset-Verlängerung bis 19:00 Uhr.",
-          en: "The 4 Islands Sunset Tour takes three hours, from 5 pm to 8 pm. If you want to spend the whole day on the water, book a full-day trip (9 am–5 pm) with the sunset extension until 7 pm.",
+          de: "Eine Ganztagestour dauert von 09:00 bis 17:00 Uhr; mit Sunset-Verlängerung sind Sie um 19:00 Uhr zurück, also rund zehn Stunden auf dem Wasser.",
+          en: "A full-day trip runs from 9 am to 5 pm; with the sunset extension you are back at 7 pm, so about ten hours on the water.",
         },
       },
     ],
@@ -534,7 +528,7 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
       "krabi-sunset-time-by-month",
       "krabi-tides-guide",
     ],
-    tourIds: ["4-islands-sunset", "4-islands"],
+    tourIds: ["4-islands"],
     image: IMG.sunsetCat,
   },
   /* ───────────────────────── Seasickness tips ───────────────────────── */
@@ -674,12 +668,12 @@ export const NEW_ARTICLES_B: GuideArticleInput[] = [
           de: [
             "Wer empfindlich ist, kann viel über die Planung gewinnen. In vielen Küstenregionen ist das Meer am Morgen oft ruhiger als am Nachmittag, wenn der Wind auffrischt; auch rund um Krabi ist früh am Morgen meist die angenehmste Zeit. Das ist eine Faustregel, kein Versprechen, denn jeder Tag ist anders.",
             "Eine Route mit kurzen Überfahrten und geschützten Buchten ist leichter zu vertragen als eine lange Fahrt über offenes Wasser. Strecken wie die nahe Küste rund um Railay, Phra Nang und Koh Poda liegen näher am Land als manche Ziele weiter draußen. Sagen Sie uns vorab, dass Seekrankheit ein Thema ist; dann empfehlen wir Ihnen eine Tour mit kürzeren Etappen und der Kapitän legt mehr Badestopps ein.",
-            `Wer unsicher ist, startet mit einer kurzen Tour. Die 4 Islands Sunset Tour dauert drei Stunden (17:00–20:00 Uhr) und kostet ${tourPriceText("4-islands-sunset", "de")} THB pro Boot für bis zu 12 Gäste; sie bleibt in Küstennähe bei Koh Poda, Chicken Island und Phra Nang. So sehen Sie, wie Sie auf dem Wasser reagieren, bevor Sie einen längeren Tag buchen.`,
+            `Wer unsicher ist, startet mit einer Tour in Küstennähe. Die 4 Islands Tour (${tourPriceText("4-islands", "de")} THB pro Boot für bis zu 12 Gäste) bleibt bei Koh Poda, Chicken Island, der Tup-Sandbank und Phra Nang. So sehen Sie, wie Sie auf dem Wasser reagieren, bevor Sie einen längeren Tag buchen.`,
           ],
           en: [
             "If you are sensitive, planning can gain you a lot. In many coastal regions the sea is often calmer in the morning than in the afternoon when the wind freshens; around Krabi, too, early in the morning is usually the most pleasant time. That is a rule of thumb, not a promise, because every day is different.",
             "A route with short crossings and sheltered bays is easier to tolerate than a long ride over open water. Stretches such as the nearby coast around Railay, Phra Nang and Koh Poda are closer to land than some destinations further out. Tell us in advance that seasickness is an issue; then we recommend a tour with shorter legs and the captain adds more swim stops.",
-            `If you are unsure, start with a short trip. The 4 Islands Sunset Tour lasts three hours (5 pm–8 pm) and costs ${tourPriceText("4-islands-sunset", "en")} THB per boat for up to 12 guests; it stays close to the coast at Koh Poda, Chicken Island and Phra Nang. That way you see how you react on the water before you book a longer day.`,
+            `If you are unsure, start with a trip close to the coast. The 4 Islands Tour (${tourPriceText("4-islands", "en")} THB per boat for up to 12 guests) stays at Koh Poda, Chicken Island, the Tup sandbar and Phra Nang. That way you see how you react on the water before you book a longer day.`,
           ],
         },
       },

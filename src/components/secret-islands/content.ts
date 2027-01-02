@@ -342,8 +342,8 @@ export const UI = {
   toursEyebrow: { de: "Exklusive Touren", en: "Exclusive tours" },
   toursTitle: { de: "Ihre private Route. Ihr Tempo.", en: "Your private route. Your pace." },
   toursSub: {
-    de: "Ganztags 09:00–17:00 oder Sunset 17:00–20:00. Endpreis pro Boot für bis zu 12 Gäste, nicht pro Person.",
-    en: "Full day 09:00–17:00 or sunset 17:00–20:00. Final price per boat for up to 12 guests, not per person.",
+    de: "Ganztags 09:00–17:00, auf Wunsch mit Sunset-Verlängerung bis 19:00. Endpreis pro Boot für bis zu 12 Gäste, nicht pro Person.",
+    en: "Full day 09:00–17:00, optionally with the sunset extension until 19:00. Final price per boat for up to 12 guests, not per person.",
   },
   perBoat: { de: "pro Boot", en: "per boat" },
   from: { de: "ab", en: "from" },
@@ -455,11 +455,10 @@ export const TOUR_FILTERS: { id: "all" | TourCategory; label: L }[] = [
   { id: "all", label: { de: "Alle", en: "All" } },
   { id: "single", label: { de: "Tagestouren", en: "Day trips" } },
   { id: "combo", label: { de: "Kombi-Touren", en: "Combo trips" } },
-  { id: "sunset", label: { de: "Sunset", en: "Sunset" } },
   { id: "fishing", label: { de: "Angeln", en: "Fishing" } },
 ];
 
-/** Departure slots used by tours and the booking calendar. Full-day trips 09:00–17:00, sunset trip 17:00–20:00. */
+/** Departure slots used by tours and the booking calendar. Full-day trips 09:00–17:00. */
 export type SlotId = "morning" | "sunset" | "fish" | "offshore";
 export const SLOTS: { id: SlotId; time: string; label: L }[] = [
   { id: "morning", time: "09:00", label: { de: "Ganztags", en: "Full day" } },
@@ -569,29 +568,6 @@ export const TOURS: Tour[] = [
       en: "The most famous islands off Ao Nang, at your own pace: swim at Koh Poda's white beach, snorkel the reef at Chicken Island, walk the Tup sandbar at low tide and finish at Phra Nang's cave and beach. Short hops, lots of time in the water.",
     },
     includes: [INC_BOAT, INC_RELAX, INC_DRINKS, INC_SNORKEL],
-  },
-  {
-    id: "4-islands-sunset",
-    title: { de: "4 Islands Sunset Tour", en: "4 Islands Sunset Tour" },
-    short: {
-      de: "Drei Stunden am späten Nachmittag – Baden, dann Sonnenuntergang vor den Kalksteinfelsen.",
-      en: "Three late-afternoon hours – a swim, then sunset in front of the limestone cliffs.",
-    },
-    categories: ["sunset"],
-    image: IMG.sunsetCat,
-    net: 7000,
-    price: grossFromNet(7000),
-    hours: 3,
-    duration: { de: "3 Std. · 17:00–20:00", en: "3 hrs · 17:00–20:00" },
-    slots: ["sunset"],
-    sunsetExtension: false,
-    badge: { de: "Kurz & günstig", en: "Short & great value" },
-    stops: ["Koh Poda", "Chicken Island", "Phra Nang Bay"],
-    description: {
-      de: "Wenn die Gruppenboote zurück sind, fahren wir los: ein Badestopp bei Koh Poda, vorbei an Chicken Island und den Sonnenuntergang erleben Sie vor den Felsen von Phra Nang. Ideal für den Anreisetag oder als romantischer Abend zu zweit.",
-      en: "We set off when the group boats are back: a swim stop at Koh Poda, past Chicken Island and the sunset in front of Phra Nang's cliffs. Ideal on arrival day or as a romantic evening for two.",
-    },
-    includes: [INC_BOAT, INC_DRINKS, INC_SNORKEL],
   },
   {
     id: "hong-island",
@@ -902,19 +878,19 @@ export const ARTICLES: Article[] = [
     category: { de: "Planung", en: "Planning" },
     image: IMG.sunset,
     minutes: 4,
-    tourId: "4-islands-sunset",
+    tourId: "4-islands",
     body: {
       de: [
         "Die 4-Islands-Tour ist die beliebteste Tour in Krabi – und genau das ist ihr Problem. Zwischen 10:00 und 14:00 Uhr legen an Koh Poda und der Tup-Sandbank teils über 60 Boote gleichzeitig an.",
         "Gruppenboote folgen oft einem festen Fahrplan, weil Hotel-Pick-ups und Mittagessen geplant sind.",
-        "Mit unserem privaten Katamaran läuft die 4 Islands Tour von 09:00 bis 17:00 Uhr, die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr.",
-        "Für den Sonnenuntergang können Sie die 4 Islands Sunset Tour wählen oder eine Ganztagestour bis 19:00 Uhr verlängern.",
+        "Mit unserem privaten Katamaran läuft die 4 Islands Tour von 09:00 bis 17:00 Uhr.",
+        "Für den Sonnenuntergang können Sie eine Ganztagestour bis 19:00 Uhr verlängern.",
       ],
       en: [
         "The 4-Islands tour is Krabi's most popular trip – and that's exactly its problem. Between 10 am and 2 pm, more than 60 boats can be moored at Koh Poda and Tup sandbar at the same time.",
         "Group boats often follow a fixed schedule because hotel pick-ups and lunch are planned.",
-        "Our private catamaran runs the 4 Islands Tour from 9 am to 5 pm and the 4 Islands Sunset Tour from 5 pm to 8 pm.",
-        "For sunset, you can choose the 4 Islands Sunset Tour or extend a full-day trip until 7 pm.",
+        "Our private catamaran runs the 4 Islands Tour from 9 am to 5 pm.",
+        "For sunset, you can extend a full-day trip until 7 pm.",
       ],
     },
   },
@@ -931,7 +907,7 @@ export const ARTICLES: Article[] = [
     category: { de: "Natur", en: "Nature" },
     image: IMG.sandbar,
     minutes: 5,
-    tourId: "4-islands-sunset",
+    tourId: "4-islands",
     body: {
       de: [
         "Krabi hat einen Tidenhub von bis zu 3 Metern. Das verändert die Landschaft komplett: Sandbänke tauchen auf, Lagunen werden zugänglich – oder eben nicht.",
@@ -1086,8 +1062,8 @@ export const FAQ: { q: L; a: L }[] = [
   {
     q: { de: "Wie lange dauern die Touren?", en: "How long are the tours?" },
     a: {
-      de: `Alle Tagestouren und Kombi-Touren dauern von 09:00 bis 17:00. Gegen Aufpreis von ${contentPriceText(SUNSET_EXTENSION.price, "de")} THB verlängern Sie bis 19:00 und erleben den Sonnenuntergang auf dem Meer. Die 4 Islands Sunset Tour läuft von 17:00 bis 20:00.`,
-      en: `All day trips and combo trips run from 9 am to 5 pm. For ${contentPriceText(SUNSET_EXTENSION.price, "en")} THB extra you can extend until 7 pm and watch the sunset at sea. The 4 Islands Sunset Tour runs from 5 pm to 8 pm.`,
+      de: `Alle Tagestouren und Kombi-Touren dauern von 09:00 bis 17:00. Gegen Aufpreis von ${contentPriceText(SUNSET_EXTENSION.price, "de")} THB verlängern Sie bis 19:00 und erleben den Sonnenuntergang auf dem Meer.`,
+      en: `All day trips and combo trips run from 9 am to 5 pm. For ${contentPriceText(SUNSET_EXTENSION.price, "en")} THB extra you can extend until 7 pm and watch the sunset at sea.`,
     },
   },
   {

@@ -62,12 +62,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         body: {
           de: [
             "Der wichtigste Unterschied zwischen einer Gruppentour und einer privaten Charter steckt in der Preislogik. Bei der Gruppentour zahlen Sie pro Kopf und teilen sich das Boot mit Fremden. Bei einer privaten Charter mieten Sie das ganze Boot samt Kapitän für einen festen Zeitraum – der Preis gilt pro Boot, egal ob zwei oder zwölf Gäste mitfahren.",
-            `Bei uns liegen die Preise je nach Tour zwischen ${tourPriceText("4-islands-sunset", "de")} THB (4 Islands Sunset Tour, 3 Stunden) und ${tourPriceText("koh-rok-koh-ha", "de")} THB (Koh Rok + Koh Ha, ganztags), jeweils pro Boot für bis zu 12 Gäste. Die Spanne ist groß, weil Dauer und Entfernung stark variieren: Drei Abendstunden bei den nahen Inseln kosten deutlich weniger als ein Ganztag zu den weit entfernten Riffen im Süden.`,
+            `Bei uns liegen die Preise je nach Tour zwischen ${tourPriceText("4-islands", "de")} THB (4 Islands Tour, ganztags) und ${tourPriceText("koh-rok-koh-ha", "de")} THB (Koh Rok + Koh Ha, ganztags), jeweils pro Boot für bis zu 12 Gäste. Die Spanne ist groß, weil Dauer und Entfernung stark variieren: Ein Ganztag bei den nahen Inseln kostet deutlich weniger als ein Ganztag zu den weit entfernten Riffen im Süden.`,
             "Rechnen Sie also nicht „Preis pro Person“, sondern „Preis pro Boot geteilt durch Ihre Gruppe“. Genau diese Rechnung machen wir in einem eigenen Abschnitt weiter unten.",
           ],
           en: [
             "The most important difference between a group tour and a private charter lies in the pricing logic. On a group tour you pay per head and share the boat with strangers. On a private charter you rent the whole boat including captain for a fixed period – the price applies per boat, whether two or twelve guests come along.",
-            `With us, prices range from ${tourPriceText("4-islands-sunset", "en")} THB (4 Islands Sunset Tour, 3 hours) to ${tourPriceText("koh-rok-koh-ha", "en")} THB (Koh Rok + Koh Ha, full day), each per boat for up to 12 guests. The range is wide because duration and distance vary a lot: three evening hours at the nearby islands cost far less than a full day to the distant reefs in the south.`,
+            `With us, prices range from ${tourPriceText("4-islands", "en")} THB (4 Islands Tour, full day) to ${tourPriceText("koh-rok-koh-ha", "en")} THB (Koh Rok + Koh Ha, full day), each per boat for up to 12 guests. The range is wide because duration and distance vary a lot: a full day at the nearby islands costs far less than a full day to the distant reefs in the south.`,
             "So do not think “price per person” but “price per boat divided by your group”. We do exactly that calculation in a separate section below.",
           ],
         },
@@ -155,7 +155,6 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         list: {
           de: [
-            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "de")} THB, 3 Std., 17:00–20:00`,
             `4 Islands Tour: ${tourPriceText("4-islands", "de")} THB, ganztags`,
             `Hong Island Tour: ${tourPriceText("hong-island", "de")} THB, ganztags`,
             `Phi Phi Island Tour: ${tourPriceText("phi-phi", "de")} THB, ganztags`,
@@ -166,7 +165,6 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
             `Koh Rok + Koh Ha: ${tourPriceText("koh-rok-koh-ha", "de")} THB, ganztags (nur 16. November bis 15. Mai)`,
           ],
           en: [
-            `4 Islands Sunset Tour: ${tourPriceText("4-islands-sunset", "en")} THB, 3 hrs, 5 pm–8 pm`,
             `4 Islands Tour: ${tourPriceText("4-islands", "en")} THB, full day`,
             `Hong Island Tour: ${tourPriceText("hong-island", "en")} THB, full day`,
             `Phi Phi Island Tour: ${tourPriceText("phi-phi", "en")} THB, full day`,
@@ -189,12 +187,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            `Teilen Sie den Preis pro Boot durch die Zahl der Gäste – so bekommen Sie einen ehrlichen Pro-Kopf-Wert. Beispiele mit unseren Preisen: Die 4 Islands Tour (${guidePrice("4-islands", "de")} THB) ergibt bei 12 Gästen rechnerisch ${guidePrice("4-islands", "de", 12)} THB pro Person, bei 8 Gästen ${guidePrice("4-islands", "de", 8)} THB, bei 4 Gästen ${guidePrice("4-islands", "de", 4)} THB und zu zweit ${guidePrice("4-islands", "de", 2)} THB. Die Hong Island Tour (${guidePrice("hong-island", "de")} THB) liegt bei 12 Gästen bei ${guidePrice("hong-island", "de", 12)} THB pro Person, bei 6 Gästen bei ${guidePrice("hong-island", "de", 6)} THB. Die 4 Islands Sunset Tour (${guidePrice("4-islands-sunset", "de")} THB) kostet zu zweit ${guidePrice("4-islands-sunset", "de", 2)} THB pro Person.`,
+            `Teilen Sie den Preis pro Boot durch die Zahl der Gäste – so bekommen Sie einen ehrlichen Pro-Kopf-Wert. Beispiele mit unseren Preisen: Die 4 Islands Tour (${guidePrice("4-islands", "de")} THB) ergibt bei 12 Gästen rechnerisch ${guidePrice("4-islands", "de", 12)} THB pro Person, bei 8 Gästen ${guidePrice("4-islands", "de", 8)} THB, bei 4 Gästen ${guidePrice("4-islands", "de", 4)} THB und zu zweit ${guidePrice("4-islands", "de", 2)} THB. Die Hong Island Tour (${guidePrice("hong-island", "de")} THB) liegt bei 12 Gästen bei ${guidePrice("hong-island", "de", 12)} THB pro Person, bei 6 Gästen bei ${guidePrice("hong-island", "de", 6)} THB.`,
             "Zu zweit ist eine private Charter pro Kopf klar teurer als ein Platz auf einem Sammelboot. Der Preis kauft dann etwas anderes: ein eigenes Boot, Ruhe für besondere Anlässe und kein Warten auf andere Gäste. Ob das den Aufpreis wert ist, ist eine ehrliche persönliche Entscheidung – für Flitterwochen, Jubiläen oder Fotofans oft ja, für ein knappes Budget nicht.",
             "Ab etwa sechs Gästen, etwa Familien, zwei befreundete Paare mit Kindern oder Freundesgruppen, verschiebt sich die Rechnung deutlich: Das Boot ist für alle voll nutzbar, und der Pro-Kopf-Wert liegt näher an dem, was Sie auf Sammeltouren zahlen würden, während Sie das Boot mit niemandem teilen. Vergleichen Sie dabei bitte immer die Leistungen, nicht nur die Zahl.",
           ],
           en: [
-            `Divide the price per boat by the number of guests to get an honest per-head figure. Examples using our prices: the 4 Islands Tour (${guidePrice("4-islands", "en")} THB) works out at ${guidePrice("4-islands", "en", 12)} THB per person with 12 guests, ${guidePrice("4-islands", "en", 8)} THB with 8 guests, ${guidePrice("4-islands", "en", 4)} THB with 4 guests and ${guidePrice("4-islands", "en", 2)} THB for two. The Hong Island Tour (${guidePrice("hong-island", "en")} THB) is ${guidePrice("hong-island", "en", 12)} THB per person with 12 guests and ${guidePrice("hong-island", "en", 6)} THB with 6. The 4 Islands Sunset Tour (${guidePrice("4-islands-sunset", "en")} THB) comes to ${guidePrice("4-islands-sunset", "en", 2)} THB per person for two.`,
+            `Divide the price per boat by the number of guests to get an honest per-head figure. Examples using our prices: the 4 Islands Tour (${guidePrice("4-islands", "en")} THB) works out at ${guidePrice("4-islands", "en", 12)} THB per person with 12 guests, ${guidePrice("4-islands", "en", 8)} THB with 8 guests, ${guidePrice("4-islands", "en", 4)} THB with 4 guests and ${guidePrice("4-islands", "en", 2)} THB for two. The Hong Island Tour (${guidePrice("hong-island", "en")} THB) is ${guidePrice("hong-island", "en", 12)} THB per person with 12 guests and ${guidePrice("hong-island", "en", 6)} THB with 6.`,
             "For two people a private charter is clearly more expensive per head than a seat on a shared boat. The price then buys something different: your own boat, calm for special occasions and no waiting for other guests. Whether that is worth the premium is an honest personal decision – often yes for honeymoons, anniversaries or photo fans, no for a tight budget.",
             "From about six guests – families, two couples with children or groups of friends – the calculation shifts considerably: the boat is fully used by everyone and the per-head value comes closer to what you would pay on shared tours, while you share the boat with no one. Always compare inclusions, not just the number.",
           ],
@@ -202,12 +200,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         list: {
           de: [
             "Gruppe ab 6 bis 12: Privatcharter lohnt sich meist am deutlichsten",
-            "Paare: eher bei besonderen Anlässen oder als kurze Sunset Tour",
+            "Paare: eher bei besonderen Anlässen",
             "Familien mit Kindern: eigenes Boot, Schatten und Platz an Deck sind ein echter Vorteil",
           ],
           en: [
             "Groups of 6 to 12: a private charter usually pays off most clearly",
-            "Couples: more for special occasions or as the short sunset tour",
+            "Couples: more for special occasions",
             "Families with children: your own boat, shade and deck space are a real advantage",
           ],
         },
@@ -221,12 +219,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           de: [
             "Die Nachfrage ist nicht das ganze Jahr gleich. In der Hochsaison – in der Regel von November bis April – sind gute Boote und beliebte Termine früher vergeben. In der Nebensaison sind Wetter und Seegang wechselhafter, dafür ist es leerer. Mehr dazu in unserem Artikel zur besten Reisezeit für Krabi.",
             "Wie früh sollten Sie anfragen? Je nach Saison und Wunschtermin reicht in ruhigen Wochen oft ein kurzer Vorlauf, zu Feiertagen und in der Hochsaison empfehlen wir deutlich früher. Bei uns erfolgt die Anfrage unverbindlich, die Antwort kommt meist innerhalb von 30 Minuten; ein Termin ist erst nach unserer Bestätigung reserviert.",
-            "Verhandeln ist am Strand von Ao Nang verbreitet, bei einer Privatcharter aber nur begrenzt sinnvoll. Der Preis hängt an echten Kosten wie Treibstoff, Crew und Wartung, und ein sehr niedriger Preis spart meist an Sicherheit oder Leistungen. Sinnvoller ist es, die passende Tour zu wählen: Eine kurze Sunset Tour kostet deutlich weniger als ein Ganztag mit zwei Inselgruppen.",
+            "Verhandeln ist am Strand von Ao Nang verbreitet, bei einer Privatcharter aber nur begrenzt sinnvoll. Der Preis hängt an echten Kosten wie Treibstoff, Crew und Wartung, und ein sehr niedriger Preis spart meist an Sicherheit oder Leistungen. Sinnvoller ist es, die passende Tour zu wählen: Eine Ganztagestour bei den nahen Inseln kostet deutlich weniger als ein Ganztag mit zwei Inselgruppen.",
           ],
           en: [
             "Demand is not the same all year. In high season – usually from November to April – good boats and popular dates are taken earlier. In low season weather and sea state are more changeable, but it is quieter. More in our article on the best time to visit Krabi.",
             "How early should you ask? Depending on season and date, a short lead time is often enough in quiet weeks, while around holidays and in high season we recommend booking much earlier. With us the enquiry is non-binding, the reply usually comes within 30 minutes, and a date is only reserved once we confirm it.",
-            "Haggling is common on the beach in Ao Nang, but only of limited use for a private charter. The price rests on real costs such as fuel, crew and maintenance, and a very low price usually saves on safety or inclusions. It makes more sense to pick the right tour: a short sunset tour costs far less than a full day with two island groups.",
+            "Haggling is common on the beach in Ao Nang, but only of limited use for a private charter. The price rests on real costs such as fuel, crew and maintenance, and a very low price usually saves on safety or inclusions. It makes more sense to pick the right tour: a full day at the nearby islands costs far less than a full day with two island groups.",
           ],
         },
       },
@@ -274,8 +272,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "How much does a private boat tour in Krabi cost?",
         },
         a: {
-          de: `Das hängt von Bootsklasse, Dauer und Leistungen ab. Bei uns kostet der private Katamaran pro Boot für bis zu 12 Gäste zwischen ${tourPriceText("4-islands-sunset", "de")} THB (4 Islands Sunset Tour, 3 Std.) und ${tourPriceText("koh-rok-koh-ha", "de")} THB (Koh Rok + Koh Ha, ganztags); die 4 Islands Tour liegt bei ${tourPriceText("4-islands", "de")} THB. Preise anderer Anbieter schwanken stark nach Saison und Boot; vergleichen Sie immer die Gesamtleistungen.`,
-          en: `It depends on boat class, duration and inclusions. With us the private catamaran costs between ${tourPriceText("4-islands-sunset", "en")} THB (4 Islands Sunset Tour, 3 hrs) and ${tourPriceText("koh-rok-koh-ha", "en")} THB (Koh Rok + Koh Ha, full day) per boat for up to 12 guests; the 4 Islands Tour is ${tourPriceText("4-islands", "en")} THB. Other operators’ prices vary widely by season and boat; always compare the total inclusions.`,
+          de: `Das hängt von Bootsklasse, Dauer und Leistungen ab. Bei uns kostet der private Katamaran pro Boot für bis zu 12 Gäste zwischen ${tourPriceText("4-islands", "de")} THB (4 Islands Tour, ganztags) und ${tourPriceText("koh-rok-koh-ha", "de")} THB (Koh Rok + Koh Ha, ganztags). Preise anderer Anbieter schwanken stark nach Saison und Boot; vergleichen Sie immer die Gesamtleistungen.`,
+          en: `It depends on boat class, duration and inclusions. With us the private catamaran costs between ${tourPriceText("4-islands", "en")} THB (4 Islands Tour, full day) and ${tourPriceText("koh-rok-koh-ha", "en")} THB (Koh Rok + Koh Ha, full day) per boat for up to 12 guests. Other operators’ prices vary widely by season and boat; always compare the total inclusions.`,
         },
       },
       {
@@ -314,8 +312,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           en: "Is a private boat worth it for two people?",
         },
         a: {
-          de: `Pro Kopf ist es teurer als eine Sammeltour. Sie bezahlen für Ruhe und ein Boot nur für sich – oft sinnvoll bei Flitterwochen, Jubiläen oder wenn Fotos und Privatsphäre im Vordergrund stehen. Für Paare ist die 4 Islands Sunset Tour (${tourPriceText("4-islands-sunset", "de")} THB pro Boot) der günstigste Einstieg. Wir bieten ausschließlich private Katamaran-Touren an, keine Gruppentouren.`,
-          en: `Per head it is more expensive than a shared tour. You pay for calm and a boat to yourselves – often worthwhile for honeymoons, anniversaries or when photos and privacy matter most. For couples the 4 Islands Sunset Tour (${tourPriceText("4-islands-sunset", "en")} THB per boat) is the cheapest way in. We offer only private catamaran tours, no group tours.`,
+          de: `Pro Kopf ist es teurer als eine Sammeltour. Sie bezahlen für Ruhe und ein Boot nur für sich – oft sinnvoll bei Flitterwochen, Jubiläen oder wenn Fotos und Privatsphäre im Vordergrund stehen. Für Paare ist die 4 Islands Tour (${tourPriceText("4-islands", "de")} THB pro Boot) der günstigste Einstieg. Wir bieten ausschließlich private Katamaran-Touren an, keine Gruppentouren.`,
+          en: `Per head it is more expensive than a shared tour. You pay for calm and a boat to yourselves – often worthwhile for honeymoons, anniversaries or when photos and privacy matter most. For couples the 4 Islands Tour (${tourPriceText("4-islands", "en")} THB per boat) is the cheapest way in. We offer only private catamaran tours, no group tours.`,
         },
       },
       {
@@ -336,7 +334,7 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
       "avoid-crowds-krabi-timing",
       "best-time-to-visit-krabi",
     ],
-    tourIds: ["4-islands", "4-islands-sunset", "hong-island"],
+    tourIds: ["4-islands", "hong-island"],
     image: IMG.boat,
   },
 
@@ -817,8 +815,8 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
           ],
         },
         tip: {
-          de: `Für Paare oder einen kurzen Abend gibt es die 4 Islands Sunset Tour von 17:00 bis 20:00 Uhr für ${tourPriceText("4-islands-sunset", "de")} THB pro Boot – die günstigste Art, den Katamaran kennenzulernen.`,
-          en: `For couples or a short evening there is the 4 Islands Sunset Tour from 5 pm to 8 pm at ${tourPriceText("4-islands-sunset", "en")} THB per boat – the most affordable way to try the catamaran.`,
+          de: `Für Paare oder einen Abend auf dem Wasser lässt sich jede Ganztagestour für ${tourPriceText("sunset-extension", "de")} THB pro Boot bis 19:00 Uhr verlängern, mit Sonnenuntergang auf dem Meer.`,
+          en: `For couples or an evening on the water, any full-day trip can be extended until 7 pm for ${tourPriceText("sunset-extension", "en")} THB per boat, with the sunset at sea.`,
         },
       },
       {
@@ -898,12 +896,12 @@ export const NEW_ARTICLES_A: GuideArticleInput[] = [
         },
         body: {
           de: [
-            `Das Longtail ist in der Regel die günstigere Möglichkeit, ein Boot zu mieten, und genau deshalb bleibt es für viele Reisende erste Wahl. Konkrete Preise anderer Anbieter nennen wir nicht, weil sie sich schnell ändern. Bei uns gelten die Preise pro Boot für bis zu 12 Gäste, etwa ${tourPriceText("4-islands-sunset", "de")} THB für die dreistündige 4 Islands Sunset Tour und ${tourPriceText("4-islands", "de")} THB für die 4 Islands Tour ganztags.`,
+            `Das Longtail ist in der Regel die günstigere Möglichkeit, ein Boot zu mieten, und genau deshalb bleibt es für viele Reisende erste Wahl. Konkrete Preise anderer Anbieter nennen wir nicht, weil sie sich schnell ändern. Bei uns gelten die Preise pro Boot für bis zu 12 Gäste, etwa ${tourPriceText("4-islands", "de")} THB für die 4 Islands Tour ganztags.`,
             "Der Vergleich pro Kopf hängt von der Gruppengröße ab. Zu zwölft verteilen sich die Kosten, zu zweit nicht. Rechnen Sie außerdem den Zeitgewinn mit: Wer an einem Tag Ziele erreicht, die mit einem langsamen Boot nicht gingen, bekommt für sein Geld mehr Erlebnis, auch wenn die Zahl höher ist.",
             "Die detaillierte Kostenaufstellung, inklusive Nebenkosten und Checkliste, finden Sie im Artikel zu den Kosten einer privaten Bootstour in Krabi.",
           ],
           en: [
-            `The longtail is usually the cheaper way to rent a boat, which is exactly why it remains the first choice for many travellers. We do not quote other operators’ prices because they change quickly. With us, prices apply per boat for up to 12 guests, for example ${tourPriceText("4-islands-sunset", "en")} THB for the three-hour 4 Islands Sunset Tour and ${tourPriceText("4-islands", "en")} THB for the full-day 4 Islands Tour.`,
+            `The longtail is usually the cheaper way to rent a boat, which is exactly why it remains the first choice for many travellers. We do not quote other operators’ prices because they change quickly. With us, prices apply per boat for up to 12 guests, for example ${tourPriceText("4-islands", "en")} THB for the full-day 4 Islands Tour.`,
             "The per-head comparison depends on group size. With twelve the cost is spread, with two it is not. Also count the time gained: whoever reaches destinations in one day that a slow boat could not manage gets more experience for the money, even if the number is higher.",
             "You will find the detailed cost breakdown, including extras and a checklist, in the article on the cost of a private boat tour in Krabi.",
           ],

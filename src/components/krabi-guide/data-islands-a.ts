@@ -150,7 +150,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["chicken-island-tup-sandbar", "railay-phra-nang-cave", "avoid-crowds-krabi-timing", "krabi-bioluminescent-plankton-night-boat-tour"],
-    tourIds: ["4-islands", "4-islands-sunset"],
+    tourIds: ["4-islands"],
     image: IMG.poda,
   },
 
@@ -421,7 +421,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["koh-poda-guide", "chicken-island-tup-sandbar", "krabi-photo-drone-spots", "secret-beaches-lagoons-krabi"],
-    tourIds: ["4-islands", "4-islands-sunset"],
+    tourIds: ["4-islands"],
     image: IMG.railayBeach,
   },
 
@@ -560,7 +560,7 @@ export const ISLAND_ARTICLES_A: GuideArticleInput[] = [
       },
     ],
     related: ["koh-lao-lading-koh-pakbia", "krabi-tides-guide", "secret-beaches-lagoons-krabi", "krabi-bioluminescent-plankton-night-boat-tour"],
-    tourIds: ["hong-island", "4-islands-sunset"],
+    tourIds: ["hong-island", "4-islands"],
     image: IMG.emeraldLagoon,
   },
 
